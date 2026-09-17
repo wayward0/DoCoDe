@@ -30,3 +30,6 @@ id_*
 .vscode/
 .idea/
 .DS_Store
+
+# 论文 PDF（版权 + 体积；用 papers/fetch.py 重新下载）
+papers/*.pdf
