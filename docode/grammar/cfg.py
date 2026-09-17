@@ -124,12 +124,13 @@ class Grammar:
 
     # ---------------------------------------------------------------- GBNF
 
-    def to_gbnf(self) -> str:
+    def to_gbnf(self, comments: bool = True) -> str:
+        """``comments=False`` drops the ``#`` lines, for engines that reject them."""
         self.validate()
         order = [self.root] + [name for name in self.rules if name != self.root]
         lines = []
         for name in order:
-            if name in self.comments:
+            if comments and name in self.comments:
                 lines.append(f"# {self.comments[name]}")
             lines.append(f"{name} ::= {_emit(self.rules[name], top=True)}")
         return "\n".join(lines) + "\n"

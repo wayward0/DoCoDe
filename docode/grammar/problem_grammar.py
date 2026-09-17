@@ -30,7 +30,9 @@ _EMPTY_BODY = f"{SECTION_BREAK}(:init){SECTION_BREAK}(:goal (and)){CLOSING}"
 
 def _add_shared_rules(g: Grammar) -> None:
     g.add("sep", alt(*ITEM_BREAKS))
-    g.add("name", seq(Chars("a-z"), star(Chars("a-z0-9_-"))))
+    # The hyphen is a separate alternative, not part of the character class:
+    # grammar engines disagree on how a literal '-' inside [...] is written.
+    g.add("name", seq(Chars("a-z"), star(alt(Chars("a-z0-9_"), "-"))))
 
 
 def _add_init_and_goal(g: Grammar) -> None:

@@ -1,0 +1,29 @@
+{
+  "domain": "blocksworld",
+  "example": {
+    "description": "There are three blocks: a, b and c. All three are on the table and nothing is on top of any of them. The hand is empty. Build a tower with a on b and b on c. Call the problem tower-3.",
+    "problem_file": "example_problem.pddl"
+  },
+  "tasks": [
+    {
+      "id": "stack-two",
+      "description": "There are two blocks: a and b. Both are on the table, both are clear, and the hand is empty. Put a on b. Call the problem stack-two.",
+      "gold": "(define (problem stack-two) (:domain blocksworld) (:objects a b) (:init (ontable a) (ontable b) (clear a) (clear b) (handempty)) (:goal (on a b)))"
+    },
+    {
+      "id": "restack",
+      "description": "There are three blocks: a, b and c. Block c is on block a. Blocks a and b are on the table. Blocks b and c are clear. The hand is empty. The goal is to have a on b and b on c. Call the problem restack.",
+      "gold": "(define (problem restack) (:domain blocksworld) (:objects a b c) (:init (on c a) (ontable a) (ontable b) (clear b) (clear c) (handempty)) (:goal (and (on a b) (on b c))))"
+    },
+    {
+      "id": "tower-four",
+      "description": "There are four blocks: a, b, c and d. They are all on the table, all clear, and the hand is empty. Build one tower with d on c, c on b and b on a. Call the problem tower-four.",
+      "gold": "(define (problem tower-four) (:domain blocksworld) (:objects a b c d) (:init (ontable a) (ontable b) (ontable c) (ontable d) (clear a) (clear b) (clear c) (clear d) (handempty)) (:goal (and (on d c) (on c b) (on b a))))"
+    },
+    {
+      "id": "holding",
+      "description": "There are three blocks: a, b and c. The hand is holding block a. Block b is on the table and block c is on block b. Block c is clear. The goal is to have a on c. Call the problem holding.",
+      "gold": "(define (problem holding) (:domain blocksworld) (:objects a b c) (:init (holding a) (ontable b) (on c b) (clear c)) (:goal (on a c)))"
+    }
+  ]
+}

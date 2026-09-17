@@ -36,6 +36,20 @@ python3 -m docode.cli grammar --level 3 --domain data/domains/logistics-lite/dom
 python3 -m docode.cli grammar --level 3 --domain data/domains/logistics-lite/domain.pddl --header header.txt
 ```
 
+## 在 GPU 机器上运行
+
+需要一张支持 BF16 的 NVIDIA 显卡和较新的驱动；不需要 CUDA 编译器（vLLM 的安装包自带运行库）。
+
+```bash
+bash scripts/setup_gpu.sh        # 一次性：建 .venv、装 vLLM、下载两个小模型（约 9 GB），可重复运行
+.venv/bin/python -m unittest discover -s tests -t .
+.venv/bin/python scripts/gpu_smoke_test.py --model models/Qwen2.5-1.5B-Instruct
+```
+
+冒烟测试用 4 道手写的 BlocksWorld 题把 L0–L3 各跑一遍，报告：输出是否符合 domain（conform）、是否与标准答案一致（exact）、推理引擎的约束输出是否被本项目自己的识别器接受（in-grammar，用来验证导出的语法格式与引擎兼容）、以及推理速度。
+
+`scripts/gateway_check.py` 用来探测一个 OpenAI 兼容的模型网关是否支持语法约束参数（只用标准库，不需要 GPU）。
+
 ## 支持的 PDDL 范围
 
 problem 文件：有类型或无类型的 `:objects`；`:init` 中的正原子；由 `and` / `or` / `not` 组成的目标。

@@ -1,0 +1,70 @@
+"""Batched generation with vLLM, optionally constrained by a grammar.
+
+Prompts are plain strings (the chat template is applied here, once), so that a
+second generation stage can continue an answer by appending to the prompt.
+That is how the two-stage L3 protocol works: prompt + stage-1 header is the
+prompt of stage 2.
+
+Not unit-tested: it needs a GPU. ``scripts/gpu_smoke_test.py`` exercises it.
+"""
+
+from __future__ import annotations
+
+import os
+import time
+from dataclasses import dataclass
+
+
+@dataclass
+class Generation:
+    text: str
+    tokens: int
+    finish_reason: str | None
+
+
+class VllmBackend:
+    def __init__(self, model_path: str, max_model_len: int = 4096,
+                 gpu_memory_utilization: float = 0.85, seed: int = 0):
+        # Models are loaded from local folders; never wait on huggingface.co.
+        os.environ.setdefault("HF_HUB_OFFLINE", "1")
+        from vllm import LLM
+
+        started = time.time()
+        self.llm = LLM(model=model_path, dtype="bfloat16", max_model_len=max_model_len,
+                       gpu_memory_utilization=gpu_memory_utilization, seed=seed)
+        self.load_seconds = time.time() - started
+        self.tokenizer = self.llm.get_tokenizer()
+
+    def chat_prompt(self, messages: list[dict[str, str]]) -> str:
+        """The prompt text up to the point where the assistant starts answering."""
+        return self.tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+
+    def generate(self, prompts: list[str], grammars: list[str | None],
+                 max_tokens: int = 1024) -> tuple[list[Generation], float]:
+        """Greedy decoding; ``grammars[i]`` (GBNF text or None) constrains ``prompts[i]``.
+
+        Returns the generations and the wall-clock seconds the batch took.
+        """
+        params = [_sampling_params(grammar, max_tokens) for grammar in grammars]
+        started = time.time()
+        outputs = self.llm.generate(prompts, params, use_tqdm=False)
+        seconds = time.time() - started
+        generations = []
+        for output in outputs:
+            best = output.outputs[0]
+            generations.append(Generation(best.text, len(best.token_ids), best.finish_reason))
+        return generations, seconds
+
+
+def _sampling_params(grammar: str | None, max_tokens: int):
+    from vllm import SamplingParams
+
+    common = dict(temperature=0.0, max_tokens=max_tokens)
+    if grammar is None:
+        return SamplingParams(**common)
+    try:  # current vLLM
+        from vllm.sampling_params import StructuredOutputsParams
+        return SamplingParams(**common, structured_outputs=StructuredOutputsParams(grammar=grammar))
+    except ImportError:  # vLLM before the structured-outputs rename
+        from vllm.sampling_params import GuidedDecodingParams
+        return SamplingParams(**common, guided_decoding=GuidedDecodingParams(grammar=grammar))
