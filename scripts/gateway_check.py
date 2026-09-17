@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -95,9 +96,22 @@ def main() -> int:
         text = reply["choices"][0]["message"].get("content") or ""
         print(f"in the L2 grammar: {grammar.accepts(text)} | contains PDDL: {extract_pddl(text) is not None}")
         print(text[:600])
-    print("\nReading the result: if only the grammar variants are 'in the L2 grammar', the gateway "
-          "honours grammars. If all three are, the model simply followed the example; rerun with a "
-          "harder task before concluding anything.")
+        reasoning = reply["choices"][0]["message"].get("reasoning_content") or ""
+        if reasoning:
+            print(f"(the model also returned {len(reasoning)} characters of separate reasoning)")
+
+    # Decisive test: a grammar whose only sentences are strings no model writes unprompted.
+    # If the reply matches, the grammar reached the inference engine; nothing else explains it.
+    print("\n=== decisive test: grammar forces 'GRAMMAR-OK-' + three digits ===")
+    forcing = 'root ::= "GRAMMAR-OK-" [0-9] [0-9] [0-9]\n'
+    hello = [{"role": "user", "content": "Say hello."}]
+    for label, extra in {"structured_outputs.grammar": {"structured_outputs": {"grammar": forcing}},
+                         "guided_grammar": {"guided_grammar": forcing}}.items():
+        status, reply = call(base_url, key, "/chat/completions",
+                             {"model": model, "messages": hello, "temperature": 0, "max_tokens": 64, **extra})
+        text = reply["choices"][0]["message"].get("content") or "" if status == 200 else str(reply)
+        honoured = status == 200 and re.fullmatch(r"GRAMMAR-OK-[0-9]{3}", text.strip()) is not None
+        print(f"{label:<28} HTTP {status}  honoured: {honoured}  reply: {text.strip()[:60]!r}")
     return 0
 
 
