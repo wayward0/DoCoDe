@@ -152,6 +152,14 @@ class Grammar:
         matcher.ends(self.rules[self.root], 0)
         return matcher.furthest
 
+    def is_valid_prefix(self, text: str) -> bool:
+        """Could ``text`` still be completed to an accepted string?
+
+        This is the test a constrained decoder applies to every candidate token:
+        a token is masked exactly when prefix + token is not a valid prefix.
+        """
+        return self.longest_valid_prefix(text) == len(text)
+
 
 def _refs(node: Node):
     if isinstance(node, Ref):

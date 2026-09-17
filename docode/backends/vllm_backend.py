@@ -63,6 +63,20 @@ class VllmBackend:
             generations.append(Generation(best.text, len(best.token_ids), best.finish_reason))
         return generations, seconds
 
+    def next_token_distribution(self, prompts: list[str], top: int = 20) -> list[list[tuple[str, float]]]:
+        """The unconstrained model's ``top`` most likely next tokens, as (text, probability)."""
+        import math
+
+        from vllm import SamplingParams
+
+        params = SamplingParams(temperature=0.0, max_tokens=1, logprobs=top)
+        distributions = []
+        for output in self.llm.generate(prompts, params, use_tqdm=False):
+            candidates = output.outputs[0].logprobs[0].values()
+            ranked = sorted(candidates, key=lambda c: c.logprob, reverse=True)
+            distributions.append([(c.decoded_token or "", math.exp(c.logprob)) for c in ranked])
+        return distributions
+
 
 def _sampling_params(grammar: str | None, max_tokens: int):
     from vllm import SamplingParams

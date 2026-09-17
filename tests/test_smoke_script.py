@@ -4,19 +4,13 @@ The real script needs a GPU. This keeps everything around the model call
 (prompting, two-stage L3, scoring, reporting) from breaking unnoticed.
 """
 
-import contextlib
-import importlib.util
-import io
 import json
-import sys
-import types
 import unittest
-from unittest import mock
 
 from docode.pddl import parse_domain, parse_problem
 from docode.serialize import body_text, header_text, problem_text
 
-from .helpers import DOMAINS
+from .helpers import DOMAINS, run_gpu_script
 
 ROOT = DOMAINS.parent.parent
 
@@ -54,23 +48,7 @@ class FakeBackend:
 
 
 def run_script(backend_class):
-    fake_module = types.ModuleType("docode.backends.vllm_backend")
-    real = importlib.import_module("docode.backends.vllm_backend")
-    fake_module.Generation = real.Generation
-    fake_module.VllmBackend = backend_class
-
-    spec = importlib.util.spec_from_file_location("gpu_smoke_test", ROOT / "scripts/gpu_smoke_test.py")
-    script = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(script)
-
-    output = io.StringIO()
-    with mock.patch.dict(sys.modules, {"docode.backends.vllm_backend": fake_module}), \
-            mock.patch.object(sys, "argv", ["gpu_smoke_test.py"]), \
-            mock.patch.object(script, "report_environment", lambda: None), \
-            mock.patch("pathlib.Path.write_text", lambda *a, **k: 0), \
-            contextlib.redirect_stdout(output):
-        code = script.main()
-    return code, output.getvalue()
+    return run_gpu_script("gpu_smoke_test.py", backend_class)
 
 
 class SmokeScriptTests(unittest.TestCase):
