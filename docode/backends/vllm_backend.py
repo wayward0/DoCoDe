@@ -24,14 +24,17 @@ class Generation:
 
 class VllmBackend:
     def __init__(self, model_path: str, max_model_len: int = 4096,
-                 gpu_memory_utilization: float = 0.85, seed: int = 0):
+                 gpu_memory_utilization: float = 0.85, seed: int = 0, enforce_eager: bool = False):
+        """``enforce_eager`` skips torch.compile and CUDA graphs: slower, but it
+        starts on machines where run-time compilation is not possible."""
         # Models are loaded from local folders; never wait on huggingface.co.
         os.environ.setdefault("HF_HUB_OFFLINE", "1")
         from vllm import LLM
 
         started = time.time()
         self.llm = LLM(model=model_path, dtype="bfloat16", max_model_len=max_model_len,
-                       gpu_memory_utilization=gpu_memory_utilization, seed=seed)
+                       gpu_memory_utilization=gpu_memory_utilization, seed=seed,
+                       enforce_eager=enforce_eager)
         self.load_seconds = time.time() - started
         self.tokenizer = self.llm.get_tokenizer()
 

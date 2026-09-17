@@ -37,12 +37,18 @@ from docode.prompt import build_messages  # noqa: E402
 
 def report_environment() -> None:
     print("=" * 78)
+    import shutil
+    from importlib import metadata
+
     print("python", sys.version.split()[0])
-    for module in ("torch", "vllm", "xgrammar", "transformers"):
+    for package in ("torch", "vllm", "xgrammar", "llguidance", "flashinfer-python", "triton", "transformers"):
         try:
-            print(module, __import__(module).__version__)
-        except Exception as error:  # noqa: BLE001 - report and carry on
-            print(module, "NOT IMPORTABLE:", repr(error)[:200])
+            print(package, metadata.version(package))
+        except metadata.PackageNotFoundError:
+            print(package, "not installed")
+    # Triton compiles a small C stub at run time; without a C compiler vLLM cannot start.
+    print("C compiler:", shutil.which("gcc") or shutil.which("cc") or shutil.which("clang") or "NONE FOUND",
+          "| nvcc:", shutil.which("nvcc") or "none")
     try:
         import torch
         print("cuda build", torch.version.cuda, "| available", torch.cuda.is_available())
@@ -70,6 +76,8 @@ def main() -> int:
     parser.add_argument("--model", default="models/Qwen2.5-1.5B-Instruct")
     parser.add_argument("--max-tokens", type=int, default=512)
     parser.add_argument("--gpu-memory-utilization", type=float, default=0.5)
+    parser.add_argument("--enforce-eager", action="store_true",
+                        help="skip torch.compile and CUDA graphs (use when run-time compilation fails)")
     args = parser.parse_args()
 
     report_environment()
@@ -83,7 +91,8 @@ def main() -> int:
     golds = [parse_problem(task["gold"]) for task in tasks]
 
     from docode.backends.vllm_backend import VllmBackend
-    backend = VllmBackend(args.model, gpu_memory_utilization=args.gpu_memory_utilization)
+    backend = VllmBackend(args.model, gpu_memory_utilization=args.gpu_memory_utilization,
+                          enforce_eager=args.enforce_eager)
     print(f"\nmodel loaded in {backend.load_seconds:.1f}s: {args.model}", flush=True)
 
     prompts = [backend.chat_prompt(build_messages(domain_text, domain, spec["example"]["description"],
