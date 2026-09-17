@@ -1,0 +1,32 @@
+# 本机环境笔记（含服务器内部细节）
+LOCAL_NOTES.md
+
+# 模型与缓存
+models/
+*.gguf
+.cache/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# 第三方工具的源码与构建产物
+third_party/
+
+# 实验输出（结果汇总表单独挑出来提交）
+experiments/runs/
+*.log
+
+# 密钥与环境变量
+.env
+*.pem
+id_*
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
