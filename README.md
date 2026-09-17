@@ -38,7 +38,7 @@ python3 -m docode.cli grammar --level 3 --domain data/domains/logistics-lite/dom
 
 ## 在 GPU 机器上运行
 
-需要一张支持 BF16 的 NVIDIA 显卡和较新的驱动；不需要 CUDA 编译器（vLLM 的安装包自带运行库）。
+需要一张支持 BF16 的 NVIDIA 显卡和较新的驱动；不需要 CUDA 编译器（vLLM 的安装包自带运行库；后端默认关闭需要现场编译的 FlashInfer 采样器，我们用贪心解码，不受影响）。
 
 ```bash
 bash scripts/setup_gpu.sh        # 一次性：建 .venv、装 vLLM、下载两个小模型（约 9 GB），可重复运行

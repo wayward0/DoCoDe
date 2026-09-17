@@ -29,6 +29,11 @@ class VllmBackend:
         starts on machines where run-time compilation is not possible."""
         # Models are loaded from local folders; never wait on huggingface.co.
         os.environ.setdefault("HF_HUB_OFFLINE", "1")
+        # FlashInfer's top-k/top-p sampler is compiled with nvcc on first use, and
+        # vLLM's warm-up calls it even for greedy decoding. Machines that only have
+        # the CUDA runtime (no toolkit) cannot start without this. We decode greedily,
+        # so the PyTorch-native sampler costs nothing.
+        os.environ.setdefault("VLLM_USE_FLASHINFER_SAMPLER", "0")
         from vllm import LLM
 
         started = time.time()

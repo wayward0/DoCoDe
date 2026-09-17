@@ -25,7 +25,7 @@ class FakeBackend:
     """Returns the gold answer in the fixed layout; honours the L3 stage split."""
 
     load_seconds = 0.0
-    fail_on_comments = False
+    never_close_objects = False
 
     def __init__(self, model_path, **_):
         spec = json.loads((ROOT / "data/smoke/blocksworld_tasks.json").read_text())
@@ -39,15 +39,16 @@ class FakeBackend:
         from docode.backends.vllm_backend import Generation
         replies = []
         for prompt, grammar in zip(prompts, grammars):
-            if self.fail_on_comments and grammar and "#" in grammar:
-                raise ValueError("fake engine: comments not supported")
             gold = next(g for description, g in self.golds.items() if description in prompt)
-            if grammar is None or grammar.startswith('root ::= "(define') and " init " in grammar:
+            root = (grammar or "").splitlines()[0] if grammar else ""
+            if grammar is None or " goal " in root and root.startswith('root ::= "(define'):
                 text = problem_text(gold, self.domain)
-            elif grammar.startswith('root ::= "(define'):
-                text = header_text(gold, self.domain)
+            elif root.startswith('root ::= "(define'):
+                text = header_text(gold, self.domain, aligned=root.endswith('"(:init"'))
+                if self.never_close_objects:
+                    text = text[:text.index(")", text.index("(:objects"))] + " x" * 50
             else:
-                text = body_text(gold)
+                text = body_text(gold, aligned=root.startswith("root ::= facts"))
             replies.append(Generation(text, len(text) // 4, "stop"))
         return replies, 0.5
 
@@ -77,22 +78,26 @@ class SmokeScriptTests(unittest.TestCase):
         code, output = run_script(FakeBackend)
         self.assertEqual(code, 0)
         summary = output[output.index("SUMMARY"):]
-        for level in ("L0", "L1", "L2", "L3"):
+        for level in ("L0", "L1", "L2", "L3 ", "L3-naive-split"):
             line = next(l for l in summary.splitlines() if l.startswith(level))
             self.assertIn("conform 4/4", line)
             self.assertIn("exact 4/4", line)
         self.assertIn("in-grammar 4/4", summary)
         self.assertNotIn("FAILED", summary)
 
-    def test_falls_back_to_grammars_without_comments(self):
-        class NoComments(FakeBackend):
-            fail_on_comments = True
+    def test_a_header_that_never_closes_fails_that_level_only(self):
+        class Rambling(FakeBackend):
+            never_close_objects = True
 
-        _, output = run_script(NoComments)
+        code, output = run_script(Rambling)
+        self.assertEqual(code, 0)
         summary = output[output.index("SUMMARY"):]
-        self.assertIn("comments had to be stripped", summary)
         self.assertNotIn("FAILED", summary)
-
+        l2 = next(l for l in summary.splitlines() if l.startswith("L2"))
+        l3 = next(l for l in summary.splitlines() if l.startswith("L3 "))
+        self.assertIn("exact 4/4", l2)
+        self.assertIn("exact 0/4", l3)
+        self.assertIn("in-grammar 0/4", l3)
 
 if __name__ == "__main__":
     unittest.main()

@@ -8,9 +8,20 @@ L3  ``header_grammar`` then       + atom arguments must be declared objects of a
 
 L3 is context-sensitive (the objects are chosen by the model while it writes),
 so it is generated in two stages: the header grammar covers the text up to the
-end of ``(:objects ...)``; the declared objects are read back with
-:func:`objects_from_header`; the body grammar for ``:init`` and ``:goal`` is
-then compiled for exactly those objects.
+objects; the declared objects are read back with :func:`objects_from_header`;
+the body grammar for ``:init`` and ``:goal`` is then compiled for exactly those
+objects.
+
+Where stage 1 stops matters (``aligned``). If the grammar ends right at the
+``)`` that closes ``(:objects``, that ``)`` is also a *choice point*: the model
+decides between one more object and closing. A model that would naturally emit
+the single token ``)\n`` finds it masked (it overshoots the end of the grammar),
+is left with a bare ``)`` it considers unlikely, and prefers to keep listing
+objects: Qwen2.5-1.5B declared ``a b c ... z`` for a two-block task. With
+``aligned=True`` (default) stage 1 runs on through the fixed text
+``\n  (:init``, so every token the model likes at the choice point stays legal
+and the grammar ends where there is nothing left to choose. ``aligned=False``
+keeps the naive split, to reproduce and measure the effect.
 
 All levels share one fixed layout (see :mod:`docode.serialize`). Whitespace is
 deliberately bounded: a grammar with free whitespace lets a model loop on
@@ -25,7 +36,8 @@ from .cfg import Chars, Grammar, Node, Ref, alt, opt, plus, seq, star
 SECTION_BREAK = "\n  "
 ITEM_BREAKS = (" ", "\n    ")
 CLOSING = "\n)"
-_EMPTY_BODY = f"{SECTION_BREAK}(:init){SECTION_BREAK}(:goal (and)){CLOSING}"
+INIT_OPEN = "(:init"
+_EMPTY_GOAL = f"{SECTION_BREAK}(:goal (and)){CLOSING}"
 
 
 def _add_shared_rules(g: Grammar) -> None:
@@ -38,7 +50,8 @@ def _add_shared_rules(g: Grammar) -> None:
 def _add_init_and_goal(g: Grammar) -> None:
     """Needs an ``atom`` rule."""
     atom, sep, gd = Ref("atom"), Ref("sep"), Ref("gd")
-    g.add("init", seq("(:init", star(seq(sep, atom)), ")"))
+    g.add("facts", seq(star(seq(sep, atom)), ")"), comment="the rest of (:init after its opening")
+    g.add("init", seq(INIT_OPEN, Ref("facts")))
     g.add("literal", alt(atom, seq("(not ", atom, ")")))
     g.add("gd", alt(
         Ref("literal"),
@@ -105,28 +118,33 @@ def domain_problem_grammar(domain: Domain) -> Grammar:
 
 # ------------------------------------------------------------------ L3
 
-def header_grammar(domain: Domain) -> Grammar:
-    """Stage 1: everything up to and including ``(:objects ...)``."""
+def header_grammar(domain: Domain, aligned: bool = True) -> Grammar:
+    """Stage 1: up to ``(:objects ...)``, plus the opening of ``:init`` if ``aligned``."""
     g = Grammar()
-    g.add("root", seq(*_header(Ref("name"), domain.name)))
+    tail = [SECTION_BREAK, INIT_OPEN] if aligned else []
+    g.add("root", seq(*_header(Ref("name"), domain.name), *tail))
     _add_shared_rules(g)
     _add_domain_objects(g, domain)
     return g
 
 
 def objects_from_header(header: str) -> list[tuple[str, Types]]:
-    """Read the declared objects back out of a stage-1 output."""
-    return parse_problem(header + _EMPTY_BODY).objects
+    """Read the declared objects back out of a stage-1 output (either split)."""
+    rest = ")" if header.endswith(INIT_OPEN) else f"{SECTION_BREAK}{INIT_OPEN})"
+    return parse_problem(header + rest + _EMPTY_GOAL).objects
 
 
-def body_grammar(domain: Domain, objects: list[tuple[str, Types]]) -> Grammar:
-    """Stage 2: ``:init`` and ``:goal`` over the given objects only."""
+def body_grammar(domain: Domain, objects: list[tuple[str, Types]], aligned: bool = True) -> Grammar:
+    """Stage 2: ``:init`` and ``:goal`` over the given objects only.
+
+    ``aligned`` must match the header grammar that produced the objects.
+    """
     pool: dict[str, Types] = dict(domain.constants)
     for name, types in objects:
         pool.setdefault(name, types)
 
     g = Grammar()
-    g.add("root", seq(*_body()))
+    g.add("root", seq(Ref("facts"), *_body()[2:]) if aligned else seq(*_body()))
     _add_shared_rules(g)
 
     slot_rules: dict[Types, Ref | None] = {}

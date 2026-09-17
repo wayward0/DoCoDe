@@ -7,7 +7,10 @@ It answers three questions before any real experiment is built on top:
   2. Does the grammar engine accept the GBNF that DoCoDe exports? ("in-grammar"
      re-checks every constrained output with DoCoDe's own recogniser: if the
      engine and the recogniser disagree, the export format needs fixing.)
-  3. Does the two-stage L3 protocol (header -> read objects -> body) work?
+  3. Does the two-stage L3 protocol (header -> read objects -> body) work, and
+     does it matter where stage 1 stops? ("L3-naive-split" ends the first grammar
+     right at the closing parenthesis of (:objects, which invites the model to
+     keep listing objects; see docode/grammar/problem_grammar.py.)
 
 Paste the whole output back when something fails; every level runs in its own
 try/except so that one failure does not hide the others.
@@ -99,56 +102,59 @@ def main() -> int:
                                                   example, task["description"])) for task in tasks]
     n = len(tasks)
 
-    def single_stage(grammar, comments):
-        text = None if grammar is None else grammar.to_gbnf(comments=comments)
+    def single_stage(grammar):
+        text = None if grammar is None else grammar.to_gbnf()
         generations, seconds = backend.generate(prompts, [text] * n, args.max_tokens)
         replies = [g.text for g in generations]
         in_grammar = None if grammar is None else [grammar.accepts(reply) for reply in replies]
         return replies, in_grammar, sum(g.tokens for g in generations), seconds
 
-    def two_stage(comments):
-        head = header_grammar(domain)
-        headers, seconds_1 = backend.generate(prompts, [head.to_gbnf(comments=comments)] * n, args.max_tokens)
-        bodies_grammars = [body_grammar(domain, objects_from_header(h.text)) for h in headers]
-        bodies, seconds_2 = backend.generate(
-            [prompt + h.text for prompt, h in zip(prompts, headers)],
-            [g.to_gbnf(comments=comments) for g in bodies_grammars], args.max_tokens)
-        replies = [h.text + b.text for h, b in zip(headers, bodies)]
-        in_grammar = [head.accepts(h.text) and g.accepts(b.text)
-                      for h, b, g in zip(headers, bodies, bodies_grammars)]
-        tokens = sum(g.tokens for g in headers) + sum(g.tokens for g in bodies)
-        return replies, in_grammar, tokens, seconds_1 + seconds_2
+    def two_stage(aligned):
+        head = header_grammar(domain, aligned=aligned)
+        headers, seconds = backend.generate(prompts, [head.to_gbnf()] * n, args.max_tokens)
+        grammars = []
+        for header in headers:
+            try:
+                grammars.append(body_grammar(domain, objects_from_header(header.text), aligned=aligned))
+            except ValueError:  # the header ran into max_tokens without closing (:objects
+                grammars.append(None)
+        todo = [i for i, grammar in enumerate(grammars) if grammar is not None]
+        bodies = {}
+        if todo:
+            generations, seconds_2 = backend.generate(
+                [prompts[i] + headers[i].text for i in todo], [grammars[i].to_gbnf() for i in todo],
+                args.max_tokens)
+            bodies = dict(zip(todo, generations))
+            seconds += seconds_2
+        replies = [headers[i].text + (bodies[i].text if i in bodies else "") for i in range(n)]
+        in_grammar = [i in bodies and head.accepts(headers[i].text) and grammars[i].accepts(bodies[i].text)
+                      for i in range(n)]
+        tokens = sum(g.tokens for g in headers) + sum(g.tokens for g in bodies.values())
+        return replies, in_grammar, tokens, seconds
 
     levels = {
-        "L0": lambda comments: single_stage(None, comments),
-        "L1": lambda comments: single_stage(generic_problem_grammar(), comments),
-        "L2": lambda comments: single_stage(domain_problem_grammar(domain), comments),
-        "L3": two_stage,
+        "L0": lambda: single_stage(None),
+        "L1": lambda: single_stage(generic_problem_grammar()),
+        "L2": lambda: single_stage(domain_problem_grammar(domain)),
+        "L3": lambda: two_stage(aligned=True),
+        "L3-naive-split": lambda: two_stage(aligned=False),
     }
 
     results, rows = {}, []
     for level, run in levels.items():
-        outcome = None
-        for comments in (True, False):
-            try:
-                outcome = run(comments)
-                note = "" if comments else " (grammar comments had to be stripped)"
-                break
-            except Exception:  # noqa: BLE001 - we want to see every failure
-                print(f"\n!!! {level} failed with comments={comments}:\n{traceback.format_exc()[-1500:]}", flush=True)
-                if level == "L0":
-                    break
-        if outcome is None:
-            rows.append(f"{level:<4} FAILED (see traceback above)")
+        try:
+            replies, in_grammar, tokens, seconds = run()
+        except Exception:  # noqa: BLE001 - we want to see every failure
+            print(f"\n!!! {level} failed:\n{traceback.format_exc()[-1500:]}", flush=True)
+            rows.append(f"{level:<15} FAILED (see traceback above)")
             continue
 
-        replies, in_grammar, tokens, seconds = outcome
         scores = [evaluate(domain, reply, gold) for reply, gold in zip(replies, golds)]
         results[level] = [{"task": t["id"], "reply": r, **s} for t, r, s in zip(tasks, replies, scores)]
         grammar_column = "-" if in_grammar is None else f"{sum(in_grammar)}/{n}"
-        rows.append(f"{level:<4} conform {sum(s['conforms'] for s in scores)}/{n}   "
+        rows.append(f"{level:<15} conform {sum(s['conforms'] for s in scores)}/{n}   "
                     f"exact {sum(s['exact'] for s in scores)}/{n}   in-grammar {grammar_column:<4} "
-                    f"{tokens:>5} tok  {tokens / seconds:>7.0f} tok/s{note}")
+                    f"{tokens:>5} tok  {tokens / seconds:>7.0f} tok/s")
 
         print(f"\n----- {level}: reply to task '{tasks[0]['id']}' -----\n{replies[0]}")
         for task, reply, score, ok in zip(tasks, replies, scores, in_grammar or [True] * n):

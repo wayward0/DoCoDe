@@ -18,14 +18,17 @@ with what the constrained decoder is allowed to produce.
 
 from __future__ import annotations
 
-from .grammar.problem_grammar import CLOSING, ITEM_BREAKS, SECTION_BREAK
+from .grammar.problem_grammar import CLOSING, INIT_OPEN, ITEM_BREAKS, SECTION_BREAK
 from .pddl import Domain, Formula, Problem
 
 _LINE = ITEM_BREAKS[1]
 
 
-def header_text(problem: Problem, domain: Domain) -> str:
-    """Stage-1 text: up to and including ``(:objects ...)``."""
+def header_text(problem: Problem, domain: Domain, aligned: bool = True) -> str:
+    """Stage-1 text: up to ``(:objects ...)``, plus the opening of ``:init`` if ``aligned``.
+
+    See :mod:`docode.grammar.problem_grammar` for why the split point matters.
+    """
     if domain.typed:
         groups: list[tuple[str, list[str]]] = []
         for name, types in problem.objects:
@@ -39,14 +42,15 @@ def header_text(problem: Problem, domain: Domain) -> str:
     else:
         objects = "".join(f" {name}" for name, _ in problem.objects)
     return (f"(define (problem {problem.name}){SECTION_BREAK}"
-            f"(:domain {problem.domain_name}){SECTION_BREAK}(:objects{objects})")
+            f"(:domain {problem.domain_name}){SECTION_BREAK}(:objects{objects})"
+            + (f"{SECTION_BREAK}{INIT_OPEN}" if aligned else ""))
 
 
-def body_text(problem: Problem) -> str:
-    """Stage-2 text: ``:init``, ``:goal`` and the closing parenthesis."""
-    init = "".join(f"{_LINE}({' '.join(atom)})" for atom in problem.init)
-    return (f"{SECTION_BREAK}(:init{init}){SECTION_BREAK}"
-            f"(:goal {_formula(problem.goal)}){CLOSING}")
+def body_text(problem: Problem, aligned: bool = True) -> str:
+    """Stage-2 text: whatever of ``:init`` the header left open, ``:goal``, closing parenthesis."""
+    facts = "".join(f"{_LINE}({' '.join(atom)})" for atom in problem.init) + ")"
+    start = facts if aligned else f"{SECTION_BREAK}{INIT_OPEN}{facts}"
+    return f"{start}{SECTION_BREAK}(:goal {_formula(problem.goal)}){CLOSING}"
 
 
 def problem_text(problem: Problem, domain: Domain) -> str:

@@ -140,6 +140,25 @@ class LevelSeparationTests(unittest.TestCase):
 
 
 class TwoStageTests(unittest.TestCase):
+    def test_both_split_points_cover_the_same_text(self):
+        for name in ("blocksworld", "logistics-lite"):
+            domain, problem = load(name)
+            whole = problem_text(problem, domain)
+            for aligned in (True, False):
+                with self.subTest(domain=name, aligned=aligned):
+                    header = header_text(problem, domain, aligned=aligned)
+                    body = body_text(problem, aligned=aligned)
+                    self.assertEqual(header + body, whole)
+                    self.assertEqual(header.endswith("(:init"), aligned)
+                    self.assertTrue(header_grammar(domain, aligned=aligned).accepts(header))
+                    self.assertEqual(objects_from_header(header), problem.objects)
+                    self.assertTrue(body_grammar(domain, problem.objects, aligned=aligned).accepts(body))
+
+    def test_a_body_does_not_fit_the_other_split(self):
+        domain, problem = load("blocksworld")
+        self.assertFalse(body_grammar(domain, problem.objects, aligned=True)
+                         .accepts(body_text(problem, aligned=False)))
+
     def test_objects_are_read_back_from_the_header(self):
         domain, problem = load("logistics-lite")
         header = header_text(problem, domain)
