@@ -22,6 +22,7 @@
 | B3 | [CRANE: Reasoning with constrained LLM generation](https://arxiv.org/abs/2502.09061) | Banerjee et al. | ICML 2025 | `B3-crane-2502.09061.pdf` | 约束会损害推理；先自由推理、再约束输出。我们 L4 的依据。 |
 | B4 | [Grammar-Aligned Decoding](https://arxiv.org/abs/2405.21047) | Park et al. | NeurIPS 2024 | `B4-grammar-aligned-decoding-2405.21047.pdf` | 从理论上解释约束解码为什么会扭曲模型的输出分布。RQ3 的依据。 |
 | B5 | [Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models](https://arxiv.org/abs/2408.02442) | Tam et al. | EMNLP 2024 Industry | `B5-let-me-speak-freely-2408.02442.pdf` | 格式约束降低推理表现的实证研究。RQ3 的依据。 |
+| B6 | [Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation](https://arxiv.org/abs/2403.06988) | Beurer-Kellner et al. | ICML 2024 | `B6-domino-2403.06988.pdf` | 约束与模型的分词习惯不对齐会扭曲生成；约束应当'最小侵入'。我们在 L3 阶段边界上观察到的现象 A 属于这一类，必须引用并说清区别。 |
 
 ## C. 背景与相关工作（写开题动机和相关工作时查阅）
 

@@ -53,6 +53,9 @@ PAPERS = [
     ("B", "2408.02442", "Speak Freely", "let-me-speak-freely", "EMNLP 2024 Industry",
      "格式约束降低推理表现的实证研究。RQ3 的依据。"),
 
+    ("B", "2403.06988", "Non-Invasive", "domino", "ICML 2024",
+     "约束与模型的分词习惯不对齐会扭曲生成；约束应当'最小侵入'。我们在 L3 阶段边界上观察到的现象 A 属于这一类，必须引用并说清区别。"),
+
     ("C", "2503.18971", "Planning Formalizers", "formalizers-survey", "Findings of ACL 2025",
      "本方向的综述。不用通读，写相关工作时按图索骥。"),
     ("C", "2402.01817", "LLM-Modulo", "llm-modulo", "ICML 2024",
@@ -83,10 +86,20 @@ PAPERS = [
 ]
 
 
-def fetch(url: str, timeout: int = 60) -> bytes:
+def fetch(url: str, timeout: int = 60, attempts: int = 5) -> bytes:
+    """GET with patient retries: the arXiv API intermittently answers 406 / 5xx."""
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        return response.read()
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read()
+        except OSError as error:  # URLError, HTTPError and timeouts are all OSError
+            if attempt == attempts:
+                raise
+            wait = 15 * attempt
+            print(f"  请求失败（{error}），{wait} 秒后重试（第 {attempt}/{attempts - 1} 次）")
+            time.sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def arxiv_metadata(ids: list[str]) -> dict[str, dict]:
