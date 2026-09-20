@@ -85,8 +85,11 @@ def main() -> int:
                                              args.max_tokens) if todo else ([], 0.0)
         merged = list(headers)
         for i, body in zip(todo, bodies):
+            # Stage 1 ends with a forced EOS; keeping it would put a spurious
+            # "intervention" at the seam when the merged output is re-scored.
+            head_ids = backend.strip_trailing_special(headers[i].token_ids)
             merged[i] = Generation(headers[i].text + body.text, headers[i].tokens + body.tokens,
-                                   body.finish_reason, headers[i].token_ids + body.token_ids)
+                                   body.finish_reason, head_ids + body.token_ids)
         for i in set(range(len(tasks))) - set(todo):
             merged[i].finish_reason = "header_failed"
         return merged, seconds + seconds_2

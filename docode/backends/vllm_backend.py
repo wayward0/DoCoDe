@@ -71,6 +71,20 @@ class VllmBackend:
                                           list(best.token_ids)))
         return generations, seconds
 
+    def strip_trailing_special(self, token_ids: list[int]) -> list[int]:
+        """Drop end-of-text / end-of-turn tokens from the tail of a completion.
+
+        When a grammar is satisfied the decoder must emit EOS, so every constrained
+        output ends in a "forced" token the model did not rank first. That is an
+        artefact of the protocol, not of the grammar's content, and it would swamp
+        any count of real interventions.
+        """
+        special = set(self.tokenizer.all_special_ids or ())
+        end = len(token_ids)
+        while end and token_ids[end - 1] in special:
+            end -= 1
+        return token_ids[:end]
+
     def annotate_interventions(self, prompts: list[str], generations: list[Generation], top: int = 5,
                                batch: int = 10) -> None:
         """Find where a grammar overrode the model, by re-scoring the finished outputs.
@@ -89,12 +103,12 @@ class VllmBackend:
         started = time.time()
         for start in range(0, len(prompts), batch):
             chunk = list(zip(prompts, generations))[start:start + batch]
-            inputs = [{"prompt_token_ids": self.tokenizer(p, add_special_tokens=False).input_ids + g.token_ids}
-                      for p, g in chunk]
+            inputs = [{"prompt_token_ids": self.tokenizer(p, add_special_tokens=False).input_ids
+                       + self.strip_trailing_special(g.token_ids)} for p, g in chunk]
             for (_, generation), output in zip(chunk, self.llm.generate(inputs, params, use_tqdm=False)):
-                n = len(generation.token_ids)
+                n = len(self.strip_trailing_special(generation.token_ids))
                 scored = output.prompt_logprobs[-n:] if n else []
-                generation.interventions = _interventions(generation.token_ids, scored)
+                generation.interventions = _interventions(generation.token_ids[:n], scored)
             print(f"      re-scored {min(start + batch, len(prompts))}/{len(prompts)} "
                   f"({time.time() - started:.0f}s)", flush=True)
 

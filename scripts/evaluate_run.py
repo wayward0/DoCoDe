@@ -30,6 +30,12 @@ from docode.pddl import parse_domain  # noqa: E402
 HEAVY = 0.5  # an intervention that removed at least this much probability mass
 
 
+def _is_format_break(wanted: str | None) -> bool:
+    """Was the model about to leave the answer format (end the turn, start a new one)?"""
+    text = (wanted or "").strip()
+    return not text or text.startswith("<|") or text in ("Human", "Assistant", "User", "```")
+
+
 class _Timeout(Exception):
     pass
 
@@ -61,14 +67,17 @@ def score(record: dict, task: dict, domain) -> dict:
     unreadable = {"no_pddl", IssueKind.SYNTAX.value, IssueKind.UNSUPPORTED.value}
     parse = not unreadable & set(kinds)
     heavy = [step for step in record.get("interventions", []) if step["mass_above"] >= HEAVY]
+    # A grammar that merely keeps the model inside the format is doing its job; what
+    # matters is a grammar that rewrites content the model was committed to.
+    derail = [step for step in heavy if not _is_format_break(step["preferred"])]
     return {
         "level": record["level"], "task_id": record["task_id"], "domain": task["domain"],
         "abstract": bool(task["init_is_abstract"] or task["goal_is_abstract"]),
         "parse": parse, "conform": not kinds, "kinds": kinds,
         "equiv": parse and equivalent(task["problem_pddl"], pddl, bool(task["is_placeholder"])),
         "tokens": record["tokens"], "truncated": record["finish_reason"] in ("length", "header_failed"),
-        "interventions": len(record.get("interventions", [])), "heavy": len(heavy),
-        "heavy_examples": [(s["preferred"], s["token"], round(s["mass_above"], 3)) for s in heavy[:3]],
+        "interventions": len(record.get("interventions", [])), "heavy": len(heavy), "derail": len(derail),
+        "heavy_examples": [(s["preferred"], s["token"], round(s["mass_above"], 3)) for s in derail[:3]],
     }
 
 
@@ -85,17 +94,19 @@ def report(run: Path, tasks: dict, domains: dict) -> str:
 
     lines = [f"## {run.name}  ({len(by_level[levels[0]])} tasks)", "",
              "| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | "
-             "mean tokens | truncated | outputs with a heavy intervention | equiv with / without one |",
-             "|---|---|---|---|---|---|---|---|---|---|"]
+             "mean tokens | truncated | outputs the grammar kept in format | outputs the grammar "
+             "steered mid-answer | equiv with / without steering |",
+             "|---|---|---|---|---|---|---|---|---|---|---|"]
     for level, group in by_level.items():
-        with_heavy = [r for r in group if r["heavy"]]
-        without = [r for r in group if not r["heavy"]]
+        steered = [r for r in group if r["derail"]]
+        untouched = [r for r in group if not r["derail"]]
+        kept = [r for r in group if r["heavy"] and not r["derail"]]
         lines.append(
             f"| {level} | {pct(group, 'parse')} | {pct(group, 'conform')} | **{pct(group, 'equiv')}** | "
             f"{pct([r for r in group if not r['abstract']], 'equiv')} | "
             f"{pct([r for r in group if r['abstract']], 'equiv')} | "
             f"{sum(r['tokens'] for r in group) / len(group):.0f} | {sum(r['truncated'] for r in group)} | "
-            f"{len(with_heavy)} | {pct(with_heavy, 'equiv')} / {pct(without, 'equiv')} |")
+            f"{len(kept)} | {len(steered)} | {pct(steered, 'equiv')} / {pct(untouched, 'equiv')} |")
 
     lines += ["", "Equivalence by domain:", "", "| level | " + " | ".join(sorted(domains)) + " |",
               "|---|" + "---|" * len(domains)]
@@ -123,7 +134,7 @@ def report(run: Path, tasks: dict, domains: dict) -> str:
 
     moves = Counter((ex[0], ex[1]) for r in rows if r["level"] != "L0" for ex in r["heavy_examples"])
     if moves:
-        lines += ["", "Most frequent heavy interventions (model wanted -> grammar forced):", ""]
+        lines += ["", "Most frequent mid-answer steers (model wanted -> grammar forced):", ""]
         lines += [f"- {wanted!r} -> {forced!r}: {count}" for (wanted, forced), count in moves.most_common(8)]
 
     fixed = defaultdict(int)
