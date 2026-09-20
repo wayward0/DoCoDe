@@ -3,20 +3,20 @@
   "gateway": true,
   "shots": 4,
   "thinking": true,
-  "max_tokens": 4096,
+  "max_tokens": 8192,
   "tasks": 100,
   "levels": {
     "L0": {
-      "seconds": 314.8,
-      "tokens": 270678
+      "seconds": 385.1,
+      "tokens": 320321
     },
     "L2": {
-      "seconds": 309.7,
-      "tokens": 269704
+      "seconds": 425.0,
+      "tokens": 351772
     },
     "L3": {
-      "seconds": 323.8,
-      "tokens": 279273
+      "seconds": 438.8,
+      "tokens": 351202
     }
   }
 }
