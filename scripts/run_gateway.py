@@ -14,68 +14,45 @@ pass, which a chat API does not expose).
 L3 needs the model to continue its own half-written answer. That is attempted
 with ``continue_final_message``; if the gateway rejects it, L3 is skipped with
 a message rather than silently producing something else.
+
+A reasoning model needs care in the two-stage levels. A continued assistant
+message carries no ``<think>`` boundary, so the gateway's reasoning parser
+files the whole continuation under ``reasoning_content`` and hands back an
+empty answer. The second stage therefore always asks for thinking to be off:
+the thinking belongs to the first stage, which decides the objects.
+
+L4 is the combination the other levels keep apart: think freely, then write
+the answer under the domain grammar, with the model's own analysis handed back
+to it as context.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
-import os
 import sys
 import threading
 import time
-import urllib.error
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from docode.gateway import GatewayError, complete, credentials, pick_model  # noqa: E402
 from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
 from docode.prompt import build_messages  # noqa: E402
 
-LEVELS = ("L0", "L1", "L2", "L3", "L3n")
+LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4")
+THINK_BUDGET = 8192  # first stage of L4: enough that the analysis is rarely cut off
+
+RECALL = ("This is the analysis you have already made of the task:\n\n{analysis}\n\n"
+          "Now write the problem file only, in the layout of the previous answers.")
+
 _print_lock = threading.Lock()
-
-
-class GatewayError(RuntimeError):
-    pass
-
-
-def complete(base_url: str, key: str, body: dict, timeout: int = 600,
-             attempts: int = 4) -> tuple[str, int, str, int]:
-    """One chat completion; returns (text, completion tokens, finish reason, reasoning chars).
-
-    A reasoning model spends completion tokens on thought that the gateway strips
-    from the reply, so the visible answer can be empty while the budget is spent.
-    """
-    request = urllib.request.Request(
-        base_url.rstrip("/") + "/chat/completions",
-        data=json.dumps(body).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-    )
-    for attempt in range(1, attempts + 1):
-        try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:
-                reply = json.loads(response.read())
-            message = reply["choices"][0]["message"]
-            return (message.get("content") or "",
-                    reply.get("usage", {}).get("completion_tokens", 0),
-                    reply["choices"][0].get("finish_reason") or "stop",
-                    len(message.get("reasoning_content") or ""))
-        except urllib.error.HTTPError as error:
-            detail = error.read().decode(errors="replace")[:300]
-            if error.code < 500 or attempt == attempts:
-                raise GatewayError(f"HTTP {error.code}: {detail}") from None
-        except OSError as error:
-            if attempt == attempts:
-                raise GatewayError(str(error)) from None
-        time.sleep(5 * attempt)
-    raise AssertionError("unreachable")
 
 
 def main() -> int:
@@ -87,32 +64,23 @@ def main() -> int:
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shots", type=int, default=4)
     parser.add_argument("--max-tokens", type=int,
-                        help="default 1024, or 4096 with --thinking (reasoning is charged to the "
+                        help="default 1024, or 8192 with --thinking (reasoning is charged to the "
                              "same budget, and an exhausted budget leaves the answer empty)")
     parser.add_argument("--concurrency", type=int, default=8)
     parser.add_argument("--thinking", action="store_true",
                         help="let a reasoning model think first (it spends the token budget on "
-                             "hidden reasoning; the grammar only constrains the visible answer)")
+                             "hidden reasoning; the grammar only constrains the visible answer). "
+                             "L4 thinks whether or not this is given.")
     args = parser.parse_args()
     if args.max_tokens is None:
-        args.max_tokens = 4096 if args.thinking else 1024
+        args.max_tokens = THINK_BUDGET if args.thinking else 1024
 
-    base_url, key = os.environ.get(args.base_url_var), os.environ.get(args.key_var)
-    if not base_url or not key:
-        print(f"Set {args.base_url_var} and {args.key_var} first.")
+    try:
+        base_url, key = credentials(args.base_url_var, args.key_var)
+        model = args.model or pick_model(base_url, key)
+    except GatewayError as error:
+        print(error)
         return 2
-
-    model = args.model
-    if model is None:
-        listing = urllib.request.Request(base_url.rstrip("/") + "/models",
-                                         headers={"Authorization": f"Bearer {key}"})
-        with urllib.request.urlopen(listing, timeout=60) as response:
-            names = [m["id"] for m in json.loads(response.read()).get("data", [])]
-        skip = ("embed", "rerank", "ocr", "asr", "funasr")
-        model = next((n for n in names if not any(s in n.lower() for s in skip)), None)
-        if model is None:
-            print("no chat model found; pass --model")
-            return 1
     print(f"model: {model}")
 
     data = ROOT / "data/planetarium"
@@ -128,9 +96,12 @@ def main() -> int:
         conversations.append(build_messages(domain_texts[name], domains[name], None, None,
                                             task["natural_language"], shots))
 
-    def ask(messages, grammar: str | None, partial: str | None = None):
-        body = {"model": model, "messages": messages, "temperature": 0, "max_tokens": args.max_tokens}
-        if not args.thinking:
+    def ask(messages, grammar: str | None, partial: str | None = None,
+            thinking: bool | None = None, max_tokens: int | None = None):
+        think = args.thinking if thinking is None else thinking
+        body = {"model": model, "messages": messages, "temperature": 0,
+                "max_tokens": max_tokens or args.max_tokens}
+        if not think:
             body["chat_template_kwargs"] = {"enable_thinking": False}
         if grammar is not None:
             body["structured_outputs"] = {"grammar": grammar}
@@ -176,12 +147,38 @@ def main() -> int:
                 grammar = body_grammar(domains[tasks[index]["domain"]],
                                        objects_from_header(header_text), aligned=aligned)
             except Exception:  # noqa: BLE001 - header never closed (:objects
-                return "", 0, "header_failed", 0
-            return ask(conversations[index], grammar.to_gbnf(comments=False), partial=header_text)
+                return "", 0, "header_failed", ""
+            # Thinking off: a continued message has no <think> boundary, so a reasoning
+            # gateway would file the whole continuation as thought and return nothing.
+            return ask(conversations[index], grammar.to_gbnf(comments=False),
+                       partial=header_text, thinking=False)
 
         bodies = in_parallel([(lambda i=i: body(i)) for i in range(len(tasks))])
         return [(headers[i][0] + bodies[i][0], headers[i][1] + bodies[i][1], bodies[i][2],
                  headers[i][3] + bodies[i][3]) for i in range(len(tasks))]
+
+    def reason_then_constrain():
+        """L4: think freely first, then write the answer under the domain grammar.
+
+        The analysis is handed back as a user turn rather than kept in a hidden
+        thinking block, because the second call has thinking off - that is what
+        makes the grammar apply to the answer itself.
+        """
+        thoughts = in_parallel([(lambda m=messages: ask(m, None, thinking=True,
+                                                        max_tokens=max(args.max_tokens, THINK_BUDGET)))
+                                for messages in conversations])
+        grammars = {name: domain_problem_grammar(domain).to_gbnf(comments=False)
+                    for name, domain in domains.items()}
+
+        def answer(index):
+            analysis = (thoughts[index][3] or thoughts[index][0]).strip()
+            if not analysis:
+                return "", thoughts[index][1], "no_analysis", ""
+            messages = conversations[index] + [{"role": "user", "content": RECALL.format(analysis=analysis)}]
+            text, count, reason, _ = ask(messages, grammars[tasks[index]["domain"]], thinking=False)
+            return text, thoughts[index][1] + count, reason, thoughts[index][3]
+
+        return in_parallel([(lambda i=i: answer(i)) for i in range(len(tasks))])
 
     runners = {
         "L0": lambda: single_stage(lambda domain: None),
@@ -189,6 +186,7 @@ def main() -> int:
         "L2": lambda: single_stage(domain_problem_grammar),
         "L3": lambda: two_stage(True),
         "L3n": lambda: two_stage(False),
+        "L4": reason_then_constrain,
     }
 
     suffix = "-gw-think" if args.thinking else "-gw"
@@ -213,7 +211,7 @@ def main() -> int:
                                          "tokens": count, "finish_reason": reason,
                                          "interventions": []}, ensure_ascii=False) + "\n")
             handle.flush()
-            thought = sum(r[3] for r in results)
+            thought = sum(len(r[3]) for r in results)
             print(f"{level:<4} {tokens:>7} tok  {seconds:>6.1f}s  "
                   f"truncated {sum(r[2] == 'length' for r in results)}  "
                   f"header failed {sum(r[2] == 'header_failed' for r in results)}"
