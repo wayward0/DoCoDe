@@ -194,7 +194,17 @@ def main() -> int:
     out.mkdir(parents=True, exist_ok=True)
     meta = {"model": model, "gateway": True, "shots": args.shots, "thinking": args.thinking,
             "max_tokens": args.max_tokens, "tasks": len(tasks), "levels": {}}
-    with (out / "generations.jsonl").open("w") as handle:
+    # Re-running one level must not discard the others: keep what is already there
+    # for every level this call is not about, and replace only the ones it redoes.
+    kept, previous = [], out / "generations.jsonl"
+    if previous.exists() and (out / "meta.json").exists():
+        meta["levels"] = json.loads((out / "meta.json").read_text()).get("levels", {})
+    if previous.exists():
+        kept = [line for line in previous.read_text().splitlines()
+                if line.strip() and json.loads(line)["level"] not in args.levels]
+    with previous.open("w") as handle:
+        for line in kept:
+            handle.write(line + "\n")
         for level in args.levels:
             print(f"[{time.strftime('%H:%M:%S')}] {level}: {len(tasks)} tasks ...", flush=True)
             started = time.time()
@@ -205,7 +215,8 @@ def main() -> int:
                 continue
             seconds = time.time() - started
             tokens = sum(r[1] for r in results)
-            meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}
+            meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens,
+                                     "max_tokens": args.max_tokens}
             for task, (text, count, reason, _) in zip(tasks, results):
                 handle.write(json.dumps({"level": level, "task_id": task["id"], "text": text,
                                          "tokens": count, "finish_reason": reason,
