@@ -46,8 +46,13 @@ class GatewayError(RuntimeError):
     pass
 
 
-def complete(base_url: str, key: str, body: dict, timeout: int = 600, attempts: int = 4) -> tuple[str, int, str]:
-    """One chat completion; returns (text, completion tokens, finish reason)."""
+def complete(base_url: str, key: str, body: dict, timeout: int = 600,
+             attempts: int = 4) -> tuple[str, int, str, int]:
+    """One chat completion; returns (text, completion tokens, finish reason, reasoning chars).
+
+    A reasoning model spends completion tokens on thought that the gateway strips
+    from the reply, so the visible answer can be empty while the budget is spent.
+    """
     request = urllib.request.Request(
         base_url.rstrip("/") + "/chat/completions",
         data=json.dumps(body).encode(),
@@ -57,10 +62,11 @@ def complete(base_url: str, key: str, body: dict, timeout: int = 600, attempts: 
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 reply = json.loads(response.read())
-            choice = reply["choices"][0]
-            return (choice["message"].get("content") or "",
+            message = reply["choices"][0]["message"]
+            return (message.get("content") or "",
                     reply.get("usage", {}).get("completion_tokens", 0),
-                    choice.get("finish_reason") or "stop")
+                    reply["choices"][0].get("finish_reason") or "stop",
+                    len(message.get("reasoning_content") or ""))
         except urllib.error.HTTPError as error:
             detail = error.read().decode(errors="replace")[:300]
             if error.code < 500 or attempt == attempts:
@@ -82,6 +88,9 @@ def main() -> int:
     parser.add_argument("--shots", type=int, default=4)
     parser.add_argument("--max-tokens", type=int, default=1024)
     parser.add_argument("--concurrency", type=int, default=8)
+    parser.add_argument("--thinking", action="store_true",
+                        help="let a reasoning model think first (it spends the token budget on "
+                             "hidden reasoning; the grammar only constrains the visible answer)")
     args = parser.parse_args()
 
     base_url, key = os.environ.get(args.base_url_var), os.environ.get(args.key_var)
@@ -117,6 +126,8 @@ def main() -> int:
 
     def ask(messages, grammar: str | None, partial: str | None = None):
         body = {"model": model, "messages": messages, "temperature": 0, "max_tokens": args.max_tokens}
+        if not args.thinking:
+            body["chat_template_kwargs"] = {"enable_thinking": False}
         if grammar is not None:
             body["structured_outputs"] = {"grammar": grammar}
         if partial is not None:
@@ -161,12 +172,12 @@ def main() -> int:
                 grammar = body_grammar(domains[tasks[index]["domain"]],
                                        objects_from_header(header_text), aligned=aligned)
             except Exception:  # noqa: BLE001 - header never closed (:objects
-                return "", 0, "header_failed"
+                return "", 0, "header_failed", 0
             return ask(conversations[index], grammar.to_gbnf(comments=False), partial=header_text)
 
         bodies = in_parallel([(lambda i=i: body(i)) for i in range(len(tasks))])
-        return [(headers[i][0] + bodies[i][0], headers[i][1] + bodies[i][1], bodies[i][2])
-                for i in range(len(tasks))]
+        return [(headers[i][0] + bodies[i][0], headers[i][1] + bodies[i][1], bodies[i][2],
+                 headers[i][3] + bodies[i][3]) for i in range(len(tasks))]
 
     runners = {
         "L0": lambda: single_stage(lambda domain: None),
@@ -191,14 +202,17 @@ def main() -> int:
             seconds = time.time() - started
             tokens = sum(r[1] for r in results)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}
-            for task, (text, count, reason) in zip(tasks, results):
+            for task, (text, count, reason, _) in zip(tasks, results):
                 handle.write(json.dumps({"level": level, "task_id": task["id"], "text": text,
                                          "tokens": count, "finish_reason": reason,
                                          "interventions": []}, ensure_ascii=False) + "\n")
             handle.flush()
+            thought = sum(r[3] for r in results)
             print(f"{level:<4} {tokens:>7} tok  {seconds:>6.1f}s  "
                   f"truncated {sum(r[2] == 'length' for r in results)}  "
-                  f"header failed {sum(r[2] == 'header_failed' for r in results)}", flush=True)
+                  f"header failed {sum(r[2] == 'header_failed' for r in results)}"
+                  + (f"  hidden reasoning {thought // max(len(results), 1)} chars/task" if thought else ""),
+                  flush=True)
     (out / "meta.json").write_text(json.dumps(meta, indent=2))
     print(f"\nwritten to {out.relative_to(ROOT)}/ ; next: "
           f".venv-eval/bin/python scripts/evaluate_run.py {out.relative_to(ROOT)}")
