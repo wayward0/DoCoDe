@@ -1,0 +1,42 @@
+## Qwen2.5-1.5B-Instruct-k4  (100 tasks)
+
+| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | mean tokens | truncated | outputs with a heavy intervention | equiv with / without one |
+|---|---|---|---|---|---|---|---|---|---|
+| L0 |  80.0 |  74.0 | **  1.0** |   2.0 |   0.0 | 405 | 20 | 0 |     - /   1.0 |
+| L2 |  80.0 |  78.0 | **  1.0** |   2.0 |   0.0 | 409 | 20 | 69 |   0.0 /   3.2 |
+| L3 |  80.0 |  80.0 | **  1.0** |   2.0 |   0.0 | 417 | 20 | 100 |   1.0 /     - |
+| L3n |  23.0 |  23.0 | **  0.0** |   0.0 |   0.0 | 852 | 77 | 100 |   0.0 /     - |
+
+Equivalence by domain:
+
+| level | blocksworld | gripper |
+|---|---|---|
+| L0 |   0.0 |   2.0 |
+| L2 |   0.0 |   2.0 |
+| L3 |   0.0 |   2.0 |
+| L3n |   0.0 |   0.0 |
+
+What is wrong with the 99 non-equivalent L0 outputs (an output can have several kinds):
+
+| kind | outputs | lowest level that prevents it |
+|---|---|---|
+| semantic only (reads fine, conforms, wrong meaning) | 73 | none |
+| syntax | 20 | L1 |
+| arity_mismatch | 3 | L2 |
+| undeclared_object | 3 | L3 |
+| unknown_predicate | 1 | L2 |
+
+Addressable share: 26/99 = 26% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+
+Most frequent heavy interventions (model wanted -> grammar forced):
+
+- ')\n' -> ' room': 106
+- '\n' -> '<|endoftext|>': 94
+- 'Human' -> '\n': 78
+- ')\n' -> '))\n': 29
+- ')\n' -> ' b': 27
+- '1' -> '2': 23
+- ')\n' -> ')': 23
+- '<|endoftext|>' -> ' ': 23
+
+Relative to L0 (tasks fixed / tasks broken): L2 +0/-0, L3 +0/-0, L3n +0/-1

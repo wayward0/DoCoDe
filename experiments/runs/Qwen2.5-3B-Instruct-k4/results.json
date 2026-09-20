@@ -1,0 +1,10614 @@
+[
+ {
+  "level": "L0",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 266,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 297,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 207,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 127,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 222,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 459,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 326,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 295,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 212,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 283,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 309,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 312,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 249,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 303,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 227,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 154,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 475,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 334,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 279,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 213,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 282,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 294,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 279,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 258,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 166,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 159,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 196,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 318,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 272,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 159,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 425,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 294,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 244,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 302,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 243,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 200,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 484,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 269,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 293,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 266,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 194,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 223,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150220,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 142,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168848,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 173,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150222,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168910,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 199,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150418,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168850,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 169054,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 161,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150130,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 143,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 169136,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168904,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 201,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150152,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 173,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150224,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150294,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 186,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109736,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150168,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 183,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150188,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150652,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150562,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150102,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 193,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 151084,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150472,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 172,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150208,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150100,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 191,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150382,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 157,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150742,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 205,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168899,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 141565,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 184,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109849,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 166,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150635,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 260,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109737,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 254,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168923,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109735,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109729,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 160,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150239,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 228,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150363,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150221,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 247,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150309,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 247,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150669,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 240,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150813,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 311,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168987,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 234,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168869,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150113,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 179,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 151443,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 276,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150189,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 273,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 169053,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 168905,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 287,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150383,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 242,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109733,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 206,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 109841,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 144,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L0",
+  "task_id": 150367,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 266,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 323,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 207,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 127,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "4",
+    "5",
+    0.529
+   ],
+   [
+    "9",
+    "8",
+    0.53
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 236,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    0.53
+   ],
+   [
+    "on",
+    "clear",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 459,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 326,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 295,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 212,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "on",
+    "clear",
+    0.561
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 368,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 309,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "6",
+    "4",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 312,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 249,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 303,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "5",
+    "9",
+    0.527
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 227,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "on",
+    "clear",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 154,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 427,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "))\n",
+    ")\n",
+    0.517
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 334,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "clear",
+    "on",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 269,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "7",
+    "8",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 213,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 282,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 294,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 279,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 258,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 183,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 159,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 196,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 275,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "))\n",
+    ")\n",
+    0.529
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 368,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "8",
+    "1",
+    0.506
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 358,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    0.529
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    0.528
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 302,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 243,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 200,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 358,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    ")\n",
+    "0",
+    0.523
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "3",
+    "4",
+    0.595
+   ],
+   [
+    "8",
+    "7",
+    0.531
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 293,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 216,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "arity_mismatch"
+  ],
+  "equiv": false,
+  "tokens": 190,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 223,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150220,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 140,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168848,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 146,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " ",
+    ")",
+    0.986
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 150222,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168910,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 199,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150418,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168850,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 169054,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 161,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150130,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 143,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 169136,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168904,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 200,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150152,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 213,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150224,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150294,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 186,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109736,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150168,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150188,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150652,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150562,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150102,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 193,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 151084,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150472,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 172,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150208,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150100,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 191,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150382,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 155,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "_",
+    ")\n",
+    0.53
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 150742,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 205,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168899,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 141565,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 184,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109849,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 166,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    ")\n",
+    "_",
+    0.531
+   ]
+  ]
+ },
+ {
+  "level": "L1",
+  "task_id": 150635,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 260,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109737,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 254,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168923,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109735,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109729,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 160,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150239,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 228,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150363,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 201,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150221,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 247,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150309,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 247,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150669,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 240,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150813,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 311,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168987,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 234,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168869,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 199,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150113,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 179,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 151443,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 276,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150189,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 273,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 169053,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 168905,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 287,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150383,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 242,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109733,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 206,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 109841,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 144,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L1",
+  "task_id": 150367,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 266,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 297,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 207,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 127,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "4",
+    "5",
+    0.529
+   ],
+   [
+    "9",
+    "8",
+    0.53
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "3",
+    "4",
+    0.572
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 377,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " b",
+    "-table",
+    0.537
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 326,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 295,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 212,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "on",
+    "clear",
+    0.561
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 368,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 309,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "6",
+    "4",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 312,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 249,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 337,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 227,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "on",
+    "clear",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 154,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 475,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "7",
+    "8",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 334,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "clear",
+    "on",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 269,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 213,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 282,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 292,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 279,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 258,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 166,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "version",
+    "vert",
+    0.507
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 159,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 196,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 355,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " b",
+    ")\n",
+    0.643
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 272,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 159,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 460,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 322,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " b",
+    ")\n",
+    0.692
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 302,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 243,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 202,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 358,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    ")\n",
+    "0",
+    0.523
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 422,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " b",
+    ")\n",
+    0.528
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 293,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 353,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 266,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 274,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " b",
+    ")\n",
+    0.678
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 223,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150220,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 140,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168848,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 146,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " ",
+    ")",
+    0.986
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 150222,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168910,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 199,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150418,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168850,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 169054,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 161,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "4",
+    "3",
+    0.523
+   ],
+   [
+    " ",
+    ")",
+    0.731
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 150130,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 143,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 169136,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168904,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 216,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " ball",
+    ")\n",
+    0.795
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 150152,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 197,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " ball",
+    "-",
+    0.561
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 150224,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    " room",
+    ")\n",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L2",
+  "task_id": 150294,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 187,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109736,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150168,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150188,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 198,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150652,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150562,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150102,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 206,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 151084,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150472,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 172,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150208,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150100,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 191,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150382,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 171,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150742,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 205,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168899,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 141565,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 184,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109849,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 164,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150635,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 243,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109737,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 254,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168923,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109735,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109729,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 160,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150239,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 228,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150363,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 201,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150221,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 247,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150309,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 247,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150669,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 240,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150813,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 311,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168987,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 234,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168869,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150113,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 179,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 151443,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 276,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150189,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 273,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 169053,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 168905,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 287,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150383,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 242,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109733,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 206,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 109841,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 144,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L2",
+  "task_id": 150367,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L3",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 267,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "8",
+    "1",
+    0.617
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.755
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 298,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.993
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 257,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.958
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.88
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 128,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.986
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.97
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 292,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.817
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 223,
+  "truncated": false,
+  "interventions": 7,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "clear",
+    "on",
+    0.754
+   ],
+   [
+    " ",
+    "   ",
+    0.706
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 460,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "-table",
+    " b",
+    0.592
+   ],
+   [
+    "-table",
+    " b",
+    0.564
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 327,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.867
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 296,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.775
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 213,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.94
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 257,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.946
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 369,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 1,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 310,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "-table",
+    " b",
+    0.62
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.976
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 313,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "4",
+    "3",
+    0.53
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.877
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 326,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.754
+   ],
+   [
+    " b",
+    "-table",
+    0.777
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 304,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "9",
+    "1",
+    0.577
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.678
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 172,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.971
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 228,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " ",
+    "   ",
+    0.531
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.817
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 155,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.776
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 455,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "8",
+    "7",
+    0.679
+   ],
+   [
+    "6",
+    "7",
+    0.679
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 335,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "-table",
+    " b",
+    0.622
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 270,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "8",
+    "1",
+    0.589
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.651
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.974
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 283,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " ",
+    "   ",
+    0.798
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.73
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 295,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.99
+   ],
+   [
+    "-table",
+    " b",
+    0.621
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 280,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.987
+   ],
+   [
+    "7",
+    "6",
+    0.645
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 259,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.943
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.541
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 167,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.978
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 354,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "5",
+    "4",
+    0.52
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.678
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 160,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.901
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 240,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "4",
+    "3",
+    0.549
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.984
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 356,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " b",
+    ")\n",
+    0.763
+   ],
+   [
+    " ",
+    "   ",
+    0.798
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 273,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.835
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 172,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.944
+   ],
+   [
+    "clear",
+    "on",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 461,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.53
+   ],
+   [
+    ")\n",
+    "0",
+    0.521
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 359,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " ",
+    "   ",
+    0.755
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.73
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 323,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " b",
+    ")\n",
+    0.633
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.979
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 303,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "clear",
+    "on",
+    0.523
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.776
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.945
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 244,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.962
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 203,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " b",
+    ")\n",
+    0.788
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.979
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 429,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "-table",
+    " b",
+    0.529
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.561
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 265,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " b",
+    ")\n",
+    0.528
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.972
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 294,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.892
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 354,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.73
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 217,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.922
+   ],
+   [
+    "1",
+    "4",
+    0.571
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 275,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " b",
+    ")\n",
+    0.628
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.88
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 224,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.968
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150220,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 161,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.982
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168848,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 147,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "at",
+    "carry",
+    0.691
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.977
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150222,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 215,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.971
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168910,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 200,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.982
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150418,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 186,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.924
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168850,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 199,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.953
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 169054,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 162,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.971
+   ],
+   [
+    " ",
+    ")",
+    0.731
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150130,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 144,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.971
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 169136,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.982
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168904,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 201,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.953
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150152,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 200,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " ball",
+    "-",
+    0.561
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.905
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150224,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 233,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.977
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150294,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 187,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "-",
+    " ball",
+    0.53
+   ],
+   [
+    "at",
+    "carry",
+    0.607
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109736,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.905
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150168,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 183,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.905
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150188,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 199,
+  "truncated": false,
+  "interventions": 9,
+  "heavy": 8,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " room",
+    " ",
+    0.998
+   ],
+   [
+    "1",
+    "ball",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150652,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 186,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.982
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150562,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.977
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150102,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 194,
+  "truncated": false,
+  "interventions": 7,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " gri",
+    " room",
+    0.53
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.94
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 151084,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 215,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.852
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150472,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 194,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " room",
+    " ",
+    0.989
+   ],
+   [
+    "0",
+    "ball",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150208,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 341,
+  "truncated": false,
+  "interventions": 10,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " room",
+    " gri",
+    1.0
+   ],
+   [
+    " room",
+    " gri",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150100,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 192,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.974
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150382,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 158,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.997
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150742,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 206,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.905
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168899,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 186,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.971
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 141565,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 185,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.852
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109849,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 167,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.977
+   ],
+   [
+    "2",
+    "1",
+    0.911
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150635,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 261,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.924
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109737,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 255,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.952
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168923,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 210,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.952
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109735,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 231,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.904
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109729,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 161,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.957
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150239,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 229,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.905
+   ],
+   [
+    "carry",
+    "free",
+    0.509
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150363,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 196,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "free",
+    "carry",
+    0.828
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.952
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150221,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 248,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.932
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150309,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 248,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.94
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150669,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 241,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.977
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150813,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 312,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.958
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.56
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168987,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 235,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.958
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168869,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.967
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150113,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 180,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.946
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 151443,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 277,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.881
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150189,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 274,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.867
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 169053,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 210,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.993
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 168905,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 288,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.967
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150383,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 243,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "g",
+    "carry",
+    0.75
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.946
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109733,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 207,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.924
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 109841,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 145,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.967
+   ],
+   [
+    "1",
+    "2",
+    0.622
+   ]
+  ]
+ },
+ {
+  "level": "L3",
+  "task_id": 150367,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 292,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    "\n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.97
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.527
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 219,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    "It",
+    " ",
+    0.557
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 299,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.823
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 258,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.986
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.995
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.991
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 129,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.992
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.969
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.997
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.981
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 293,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.625
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 224,
+  "truncated": false,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.995
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.985
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 5,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    1.0
+   ],
+   [
+    ")\n",
+    " b",
+    0.798
+   ],
+   [
+    ")\n",
+    " b",
+    0.989
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 328,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.614
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 297,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.997
+   ],
+   [
+    "9",
+    "1",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 214,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.99
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 258,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.987
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 285,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    1.0
+   ],
+   [
+    ")\n",
+    " b",
+    0.867
+   ],
+   [
+    ")\n",
+    " b",
+    0.755
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 314,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.997
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 251,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.985
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 326,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.59
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 173,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.995
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.99
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 211,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.997
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.989
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 156,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.992
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.978
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 456,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    "It",
+    " ",
+    0.513
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 336,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ],
+   [
+    "3",
+    "1",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 294,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.998
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.988
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 215,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|im_end|>",
+    0.997
+   ],
+   [
+    "<|im_start|>",
+    " ",
+    0.987
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.814
+   ],
+   [
+    ")\n",
+    " b",
+    0.706
+   ],
+   [
+    ")\n",
+    " b",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.672
+   ],
+   [
+    ")\n",
+    " b",
+    0.991
+   ],
+   [
+    ")\n",
+    " b",
+    0.754
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.994
+   ],
+   [
+    ")\n",
+    " b",
+    0.995
+   ],
+   [
+    ")\n",
+    " b",
+    0.679
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.998
+   ],
+   [
+    ")\n",
+    " b",
+    0.866
+   ],
+   [
+    ")\n",
+    " b",
+    0.531
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 8,
+  "heavy": 8,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.995
+   ],
+   [
+    ")\n",
+    " b",
+    0.777
+   ],
+   [
+    ")\n",
+    " b",
+    0.992
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.666
+   ],
+   [
+    ")\n",
+    " b",
+    0.995
+   ],
+   [
+    ")\n",
+    " b",
+    0.651
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.991
+   ],
+   [
+    ")\n",
+    " b",
+    0.592
+   ],
+   [
+    ")\n",
+    " b",
+    0.979
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 8,
+  "heavy": 8,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.651
+   ],
+   [
+    ")\n",
+    " b",
+    0.905
+   ],
+   [
+    ")\n",
+    " b",
+    0.622
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 3,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.999
+   ],
+   [
+    ")\n",
+    " b",
+    0.834
+   ],
+   [
+    ")\n",
+    " b",
+    0.621
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.862
+   ],
+   [
+    ")\n",
+    " b",
+    0.706
+   ],
+   [
+    ")\n",
+    " b",
+    0.993
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    1.0
+   ],
+   [
+    ")\n",
+    " b",
+    0.918
+   ],
+   [
+    ")\n",
+    " b",
+    0.591
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.958
+   ],
+   [
+    ")\n",
+    " b",
+    0.995
+   ],
+   [
+    ")\n",
+    " b",
+    0.592
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 5,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.519
+   ],
+   [
+    ")\n",
+    " b",
+    0.994
+   ],
+   [
+    ")\n",
+    " b",
+    0.651
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 5,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.929
+   ],
+   [
+    ")\n",
+    " b",
+    0.98
+   ],
+   [
+    ")\n",
+    " b",
+    0.994
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 4,
+  "heavy": 4,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.999
+   ],
+   [
+    ")\n",
+    " b",
+    0.531
+   ],
+   [
+    ")\n",
+    " b",
+    0.592
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.994
+   ],
+   [
+    ")\n",
+    " b",
+    0.904
+   ],
+   [
+    ")\n",
+    " b",
+    0.976
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 10,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " a",
+    1.0
+   ],
+   [
+    ")\n",
+    " d",
+    0.726
+   ],
+   [
+    ")\n",
+    " h",
+    0.561
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 5,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.997
+   ],
+   [
+    ")\n",
+    " b",
+    0.994
+   ],
+   [
+    ")\n",
+    " b",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.744
+   ],
+   [
+    ")\n",
+    " b",
+    0.996
+   ],
+   [
+    ")\n",
+    " b",
+    0.679
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.842
+   ],
+   [
+    ")\n",
+    " b",
+    0.679
+   ],
+   [
+    ")\n",
+    " b",
+    0.755
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.991
+   ],
+   [
+    ")\n",
+    " b",
+    0.755
+   ],
+   [
+    ")\n",
+    " b",
+    0.755
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.958
+   ],
+   [
+    ")\n",
+    " b",
+    0.994
+   ],
+   [
+    ")\n",
+    " b",
+    0.651
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 5,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.997
+   ],
+   [
+    ")\n",
+    " b",
+    0.893
+   ],
+   [
+    ")\n",
+    " b",
+    0.755
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 8,
+  "heavy": 8,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.99
+   ],
+   [
+    ")\n",
+    " b",
+    0.562
+   ],
+   [
+    ")\n",
+    " b",
+    0.998
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 7,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.879
+   ],
+   [
+    ")\n",
+    " b",
+    0.924
+   ],
+   [
+    ")\n",
+    " b",
+    0.991
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150220,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 160,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168848,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 151,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " ",
+    ")",
+    0.992
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150222,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 216,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168910,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 201,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150418,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 187,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168850,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 200,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    "-",
+    " ball",
+    0.53
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 169054,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 163,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ],
+   [
+    " ",
+    ")",
+    0.952
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150130,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 145,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 169136,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168904,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 202,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150152,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 217,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150224,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 234,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150294,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 189,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109736,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150168,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 173,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150188,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 194,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    0.963
+   ],
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150652,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 187,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150562,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 210,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150102,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 192,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 151084,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 216,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150472,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 13,
+  "heavy": 12,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    0.679
+   ],
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.974
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150208,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 250,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    0.679
+   ],
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150100,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 177,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150382,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 157,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150742,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 13,
+  "heavy": 12,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.952
+   ],
+   [
+    ")\n",
+    " room",
+    0.996
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168899,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 12,
+  "heavy": 11,
+  "heavy_examples": [
+   [
+    ")\n",
+    " rob",
+    1.0
+   ],
+   [
+    ")\n",
+    "_start",
+    0.96
+   ],
+   [
+    ")\n",
+    "_room",
+    0.885
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 141565,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 9,
+  "heavy": 8,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.989
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109849,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 166,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ],
+   [
+    "2",
+    "1",
+    0.832
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150635,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 256,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109737,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 11,
+  "heavy": 11,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.992
+   ],
+   [
+    ")\n",
+    " room",
+    0.531
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168923,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 13,
+  "heavy": 12,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.992
+   ],
+   [
+    ")\n",
+    " room",
+    0.962
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109735,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 232,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109729,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 162,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150239,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 230,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150363,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 179,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.997
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150221,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 249,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150309,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 249,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150669,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 242,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150813,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 13,
+  "heavy": 10,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.867
+   ],
+   [
+    ")\n",
+    " room",
+    0.562
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168987,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 236,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168869,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 201,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150113,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 189,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    0.881
+   ],
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 151443,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 6,
+  "heavy": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.946
+   ],
+   [
+    ")\n",
+    " room",
+    0.88
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150189,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 275,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 169053,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 16,
+  "heavy": 16,
+  "heavy_examples": [
+   [
+    ")\n",
+    " rob",
+    1.0
+   ],
+   [
+    ")\n",
+    "_start",
+    0.979
+   ],
+   [
+    ")\n",
+    "_room",
+    0.927
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 168905,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 12,
+  "heavy": 12,
+  "heavy_examples": [
+   [
+    ")\n",
+    " rob",
+    1.0
+   ],
+   [
+    ")\n",
+    "_start",
+    0.971
+   ],
+   [
+    ")\n",
+    "_room",
+    0.881
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150383,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 209,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109733,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 208,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 109841,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1024,
+  "truncated": true,
+  "interventions": 10,
+  "heavy": 9,
+  "heavy_examples": [
+   [
+    ")\n",
+    " room",
+    1.0
+   ],
+   [
+    ")\n",
+    " room",
+    0.999
+   ],
+   [
+    ")\n",
+    " room",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L3n",
+  "task_id": 150367,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 293,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    ")",
+    1.0
+   ],
+   [
+    "  \n",
+    "<|endoftext|>",
+    0.998
+   ]
+  ]
+ }
+]

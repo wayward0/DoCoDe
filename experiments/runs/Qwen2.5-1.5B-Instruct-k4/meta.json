@@ -1,0 +1,24 @@
+{
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "shots": 4,
+  "tasks": 100,
+  "started": "2026-09-20 07:33:34",
+  "levels": {
+    "L0": {
+      "seconds": 4.6,
+      "tokens": 40469
+    },
+    "L2": {
+      "seconds": 11.9,
+      "tokens": 40930
+    },
+    "L3": {
+      "seconds": 6.4,
+      "tokens": 41711
+    },
+    "L3n": {
+      "seconds": 47.9,
+      "tokens": 85207
+    }
+  }
+}
