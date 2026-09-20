@@ -2,9 +2,10 @@
 
     python3 scripts/inspect_run.py experiments/runs/Qwen2.5-3B-Instruct --level L0
 
-Explicit task descriptions name every object and list every fact, so the
-predicted and gold problems can be compared as plain sets (no isomorphism
-needed). Abstract tasks are only counted, not diffed. Standard library only.
+Both kinds of description fix the object names ("You have 4 blocks, b1 through
+b4"), so predicted and gold can be compared as plain sets of facts, no
+isomorphism needed. --only explicit|abstract narrows it; abstract tasks are
+where a strong model still fails. Standard library only.
 """
 
 from __future__ import annotations
@@ -31,6 +32,7 @@ def main() -> int:
     parser.add_argument("run", type=Path)
     parser.add_argument("--level", default="L0")
     parser.add_argument("--examples", type=int, default=3)
+    parser.add_argument("--only", choices=("explicit", "abstract"), help="restrict to one kind of task")
     args = parser.parse_args()
 
     run = args.run if args.run.is_absolute() else ROOT / args.run
@@ -40,8 +42,8 @@ def main() -> int:
     outcome, patterns, shown = Counter(), Counter(), 0
     for record in records:
         task = tasks[record["task_id"]]
-        if task["init_is_abstract"] or task["goal_is_abstract"]:
-            outcome["abstract task (not diffed)"] += 1
+        abstract = bool(task["init_is_abstract"] or task["goal_is_abstract"])
+        if args.only and abstract != (args.only == "abstract"):
             continue
         if record["finish_reason"] in ("length", "header_failed"):
             tail = record["text"][-300:]
@@ -67,7 +69,7 @@ def main() -> int:
         if not wrong:
             outcome["same facts as gold"] += 1
             continue
-        outcome["readable, facts differ"] += 1
+        outcome[f"facts differ ({'abstract' if abstract else 'explicit'})"] += 1
         for name in wrong:
             patterns[name] += 1
         goal_in_init = diffs["init: facts invented"] & set(iter_atoms(gold.goal))
@@ -78,7 +80,9 @@ def main() -> int:
                 patterns[f"  missing predicate: {atom[0]}"] += 1
         if shown < args.examples:
             shown += 1
-            print(f"--- task {task['id']} ({task['domain']}, {task['num_objects']} objects)")
+            print(f"--- task {task['id']} ({task['domain']}, {task['num_objects']} objects, "
+                  f"{'abstract' if abstract else 'explicit'})")
+            print("    " + " / ".join(task["natural_language"].split("\n")[:3])[:200])
             for name, atoms in diffs.items():
                 if atoms:
                     print(f"    {name:<22} {show(atoms)[:300]}")
@@ -86,7 +90,7 @@ def main() -> int:
     print(f"\n=== {run.name} / {args.level}: {len(records)} outputs")
     for name, count in outcome.most_common():
         print(f"{count:>4}  {name}")
-    print("\namong 'readable, facts differ' (one output can show several):")
+    print("\namong the outputs whose facts differ (one output can show several):")
     for name, count in sorted(patterns.items(), key=lambda kv: (kv[0].startswith("  "), -kv[1])):
         print(f"{count:>4}  {name}")
     return 0
