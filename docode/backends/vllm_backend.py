@@ -40,6 +40,7 @@ class VllmBackend:
         # the CUDA runtime (no toolkit) cannot start without this. We decode greedily,
         # so the PyTorch-native sampler costs nothing.
         os.environ.setdefault("VLLM_USE_FLASHINFER_SAMPLER", "0")
+        _require_free_memory(gpu_memory_utilization)
         from vllm import LLM
 
         started = time.time()
@@ -110,6 +111,28 @@ class VllmBackend:
             ranked = sorted(candidates, key=lambda c: c.logprob, reverse=True)
             distributions.append([(c.decoded_token or "", math.exp(c.logprob)) for c in ranked])
         return distributions
+
+
+def _require_free_memory(utilization: float) -> None:
+    """Fail early and clearly when a leftover process still holds the GPU.
+
+    Interrupting vLLM often orphans its EngineCore child, which keeps its share
+    of VRAM. The error vLLM itself raises is buried under two tracebacks.
+    """
+    import torch
+
+    if not torch.cuda.is_available():
+        raise RuntimeError("no CUDA device visible; start a GPU workspace")
+    free, total = torch.cuda.mem_get_info()
+    gib = 1024 ** 3
+    if free < utilization * total:
+        raise RuntimeError(
+            f"only {free / gib:.1f} GiB of {total / gib:.1f} GiB free, but "
+            f"--gpu-memory-utilization {utilization} asks for {utilization * total / gib:.1f} GiB.\n"
+            "A leftover process is probably still holding the GPU. List and clear it with:\n"
+            '    pgrep -af "/.venv/bin/python"\n'
+            '    pkill -9 -f "/.venv/bin/python"\n'
+            "Or pass a smaller --gpu-memory-utilization.")
 
 
 def _interventions(token_ids, per_position) -> list[dict]:
