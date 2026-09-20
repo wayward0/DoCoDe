@@ -1,0 +1,14 @@
+{
+  "model": "Qwen3.8-27B-FP8",
+  "gateway": true,
+  "shots": 4,
+  "repair_of": "Qwen3.8-27B-FP8-k4-gw/L0",
+  "rounds": 2,
+  "constrained": false,
+  "critique": true,
+  "planner": false,
+  "tasks": 100,
+  "repair_calls": 100,
+  "extra_tokens": 24075,
+  "seconds": 39.6
+}
