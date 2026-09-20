@@ -33,3 +33,5 @@ id_*
 
 # 论文 PDF（版权 + 体积；用 papers/fetch.py 重新下载）
 papers/*.pdf
+.venv-eval/
+data/planetarium/

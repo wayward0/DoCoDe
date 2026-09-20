@@ -48,6 +48,17 @@ bash scripts/setup_gpu.sh        # 一次性：建 .venv、装 vLLM、下载两�
 
 冒烟测试用 4 道手写的 BlocksWorld 题把 L0–L3 各跑一遍，报告：输出是否符合 domain（conform）、是否与标准答案一致（exact）、推理引擎的约束输出是否被本项目自己的识别器接受（in-grammar，用来验证导出的语法格式与引擎兼容）、以及推理速度。
 
+### 正式实验（Planetarium 子集）
+
+```bash
+bash scripts/setup_eval.sh                                   # 一次性：评测环境 .venv-eval（Planetarium，纯 CPU）
+.venv-eval/bin/python scripts/make_subset.py --per-cell 25   # 分层抽样，固定随机种子；写入 data/planetarium/
+.venv/bin/python scripts/run_experiment.py --model models/Qwen2.5-1.5B-Instruct     # GPU：L0/L1/L2/L3/L3n
+.venv-eval/bin/python scripts/evaluate_run.py experiments/runs/Qwen2.5-1.5B-Instruct # CPU：打分并汇总
+```
+
+生成和评测分成两步、两个环境：Planetarium 的依赖不会影响 vLLM，评测也不占 GPU。主指标是 Planetarium 的语义等价性；同时报告可解析率、domain 符合率、L0 失败样本的错误类型分布，以及约束解码的“重干预”（语法屏蔽掉模型 ≥50% 概率质量的步骤）统计。
+
 `scripts/gateway_check.py` 用来探测一个 OpenAI 兼容的模型网关是否支持语法约束参数（只用标准库，不需要 GPU）。
 
 ## 支持的 PDDL 范围

@@ -40,7 +40,7 @@ def l3_accepts(domain: Domain, problem: Problem) -> bool:
     return body_grammar(domain, objects).accepts(body_text(problem))
 
 
-def run_gpu_script(script_name: str, backend_class) -> tuple[int, str]:
+def run_gpu_script(script_name: str, backend_class, argv: tuple[str, ...] = ()) -> tuple[int, str]:
     """Run ``scripts/<script_name>`` with ``backend_class`` standing in for vLLM."""
     root = DOMAINS.parent.parent
     real = importlib.import_module("docode.backends.vllm_backend")
@@ -54,7 +54,7 @@ def run_gpu_script(script_name: str, backend_class) -> tuple[int, str]:
 
     output = io.StringIO()
     patches = [mock.patch.dict(sys.modules, {"docode.backends.vllm_backend": fake_module}),
-               mock.patch.object(sys, "argv", [script_name]),
+               mock.patch.object(sys, "argv", [script_name, *argv]),
                mock.patch("pathlib.Path.write_text", lambda *a, **k: 0),
                contextlib.redirect_stdout(output)]
     if hasattr(script, "report_environment"):

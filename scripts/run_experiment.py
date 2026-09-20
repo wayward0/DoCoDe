@@ -1,0 +1,123 @@
+"""Generate problem files for the Planetarium subset at every constraint level (GPU).
+
+    .venv/bin/python scripts/run_experiment.py --model models/Qwen2.5-1.5B-Instruct
+
+Reads data/planetarium/ (made by scripts/make_subset.py) and writes
+experiments/runs/<model>/generations.jsonl, one line per (level, task).
+Scoring is a separate CPU step: scripts/evaluate_run.py.
+
+Levels: L0 none, L1 generic grammar, L2 domain grammar, L3 two-stage object
+grammar (aligned split), L3n the same with the naive split.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import time
+from dataclasses import asdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from docode.grammar import (  # noqa: E402
+    body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
+)
+from docode.pddl import parse_domain, parse_problem  # noqa: E402
+from docode.prompt import build_messages  # noqa: E402
+
+LEVELS = ("L0", "L1", "L2", "L3", "L3n")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--model", required=True)
+    parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
+    parser.add_argument("--limit", type=int, help="only the first N tasks (for a quick check)")
+    parser.add_argument("--max-tokens", type=int, default=1024)
+    parser.add_argument("--track", type=int, default=5, help="top-k raw logprobs kept per step (0 = off)")
+    parser.add_argument("--gpu-memory-utilization", type=float, default=0.85)
+    args = parser.parse_args()
+
+    data = ROOT / "data/planetarium"
+    tasks = [json.loads(line) for line in (data / "subset.jsonl").open()][:args.limit]
+    examples = json.loads((data / "examples.json").read_text())
+    domain_texts = {path.stem: path.read_text() for path in (data / "domains").glob("*.pddl")}
+    domains = {name: parse_domain(text) for name, text in domain_texts.items()}
+
+    from docode.backends.vllm_backend import Generation, VllmBackend
+    backend = VllmBackend(args.model, gpu_memory_utilization=args.gpu_memory_utilization)
+
+    prompts = []
+    for task in tasks:
+        name = task["domain"]
+        example = examples[name]
+        prompts.append(backend.chat_prompt(build_messages(
+            domain_texts[name], domains[name], example["natural_language"],
+            parse_problem(example["problem_pddl"]), task["natural_language"])))
+
+    def single_stage(make_grammar):
+        cache: dict[str, str | None] = {}
+        grammars = []
+        for task in tasks:
+            if task["domain"] not in cache:
+                grammar = make_grammar(domains[task["domain"]])
+                cache[task["domain"]] = None if grammar is None else grammar.to_gbnf()
+            grammars.append(cache[task["domain"]])
+        return backend.generate(prompts, grammars, args.max_tokens, args.track)
+
+    def two_stage(aligned: bool):
+        heads = {name: header_grammar(domain, aligned=aligned).to_gbnf() for name, domain in domains.items()}
+        headers, seconds = backend.generate(prompts, [heads[t["domain"]] for t in tasks],
+                                            args.max_tokens, args.track)
+        todo, grammars = [], []
+        for i, (task, header) in enumerate(zip(tasks, headers)):
+            try:
+                grammar = body_grammar(domains[task["domain"]], objects_from_header(header.text), aligned=aligned)
+            except ValueError:  # header never closed (:objects, or nothing can be instantiated
+                continue
+            todo.append(i)
+            grammars.append(grammar.to_gbnf())
+        bodies, seconds_2 = backend.generate([prompts[i] + headers[i].text for i in todo], grammars,
+                                             args.max_tokens, args.track) if todo else ([], 0.0)
+        merged = list(headers)
+        for i, body in zip(todo, bodies):
+            shifted = [{**step, "position": step["position"] + headers[i].tokens} for step in body.interventions]
+            merged[i] = Generation(headers[i].text + body.text, headers[i].tokens + body.tokens,
+                                   body.finish_reason, headers[i].interventions + shifted)
+        for i in set(range(len(tasks))) - set(todo):
+            merged[i].finish_reason = "header_failed"
+        return merged, seconds + seconds_2
+
+    runners = {
+        "L0": lambda: single_stage(lambda domain: None),
+        "L1": lambda: single_stage(lambda domain: generic_problem_grammar()),
+        "L2": lambda: single_stage(domain_problem_grammar),
+        "L3": lambda: two_stage(True),
+        "L3n": lambda: two_stage(False),
+    }
+
+    out = ROOT / "experiments/runs" / Path(args.model).name
+    out.mkdir(parents=True, exist_ok=True)
+    meta = {"model": args.model, "tasks": len(tasks), "started": time.strftime("%Y-%m-%d %H:%M:%S"), "levels": {}}
+    with (out / "generations.jsonl").open("w") as handle:
+        for level in args.levels:
+            generations, seconds = runners[level]()
+            tokens = sum(g.tokens for g in generations)
+            meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}
+            for task, generation in zip(tasks, generations):
+                handle.write(json.dumps({"level": level, "task_id": task["id"], **asdict(generation)},
+                                        ensure_ascii=False) + "\n")
+            handle.flush()
+            print(f"{level:<4} {len(generations)} tasks  {tokens:>7} tok  {seconds:>6.1f}s  "
+                  f"{tokens / max(seconds, 1e-9):>6.0f} tok/s  "
+                  f"truncated {sum(g.finish_reason == 'length' for g in generations)}", flush=True)
+    (out / "meta.json").write_text(json.dumps(meta, indent=2))
+    print(f"\nwritten to {out.relative_to(ROOT)}/ ; next: .venv-eval/bin/python scripts/evaluate_run.py {out.relative_to(ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
