@@ -5,7 +5,8 @@
 Strata: domain x init abstract/explicit x goal abstract/explicit (8 cells).
 Writes data/planetarium/ (git-ignored; regenerate with the same seed instead):
     subset.jsonl        one task per line
-    examples.json       one explicit-to-explicit training problem per domain (the 1-shot example)
+    examples.json       per domain, a list of small training problems with distinct init/goal
+                        templates, alternating explicit and abstract descriptions (few-shot pool)
     domains/<name>.pddl the domain files Planetarium evaluates against
 
 Every gold problem is checked against DoCoDe's own reader, checker and all
@@ -67,6 +68,7 @@ def main() -> int:
     parser.add_argument("--max-propositions", type=int, default=40, help="init + goal")
     parser.add_argument("--domains", nargs="+", default=["blocksworld", "gripper"])
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--pool", type=int, default=8, help="few-shot examples kept per domain")
     args = parser.parse_args()
 
     import planetarium
@@ -111,19 +113,30 @@ def main() -> int:
         print(f"{cell[0]:<12} init_abstract={cell[1]} goal_abstract={cell[2]}: "
               f"{taken} taken of {len(indices)} candidates")
 
-    examples = {}
-    for name, domain in domains.items():
-        for row in dataset["train"]:
-            if (row["domain"] == name and not row["init_is_abstract"] and not row["goal_is_abstract"]
-                    and 3 <= row["num_objects"] <= 5 and coverage_problem(domain, row["problem_pddl"]) is None):
-                examples[name] = {key: row[key] for key in KEEP}
-                break
+    # Few-shot pool: explicit, abstract, explicit, ... each with a new (init, goal) template pair.
+    examples = {name: [] for name in domains}
+    seen = {name: set() for name in domains}
+    for row in dataset["train"]:
+        name = row["domain"]
+        if name not in domains or len(examples[name]) >= args.pool or not 3 <= row["num_objects"] <= 6:
+            continue
+        want_abstract = len(examples[name]) % 2 == 1
+        abstract = bool(row["init_is_abstract"] and row["goal_is_abstract"])
+        explicit = not row["init_is_abstract"] and not row["goal_is_abstract"]
+        # A new init template AND a new goal template each time (within the description style):
+        # examples that all start from the same kind of state invite small models to copy it.
+        keys = {(want_abstract, "init", row["init"]), (want_abstract, "goal", row["goal"])}
+        if not (abstract if want_abstract else explicit) or keys & seen[name]:
+            continue
+        if coverage_problem(domains[name], row["problem_pddl"]) is None:
+            seen[name] |= keys
+            examples[name].append({key: row[key] for key in KEEP})
 
     with (out / "subset.jsonl").open("w") as handle:
         for task in chosen:
             handle.write(json.dumps(task, ensure_ascii=False) + "\n")
     (out / "examples.json").write_text(json.dumps(examples, indent=2, ensure_ascii=False))
-    print(f"\n{len(chosen)} tasks -> {out / 'subset.jsonl'};  examples for: {sorted(examples)}")
+    print(f"\n{len(chosen)} tasks -> {out / 'subset.jsonl'};  examples per domain: { {k: len(v) for k, v in examples.items()} }")
     if rejected:
         print("gold answers DoCoDe cannot represent (left out):")
         for reason, count in rejected.most_common():

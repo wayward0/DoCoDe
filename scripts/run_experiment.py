@@ -36,6 +36,7 @@ def main() -> int:
     parser.add_argument("--model", required=True)
     parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
     parser.add_argument("--limit", type=int, help="only the first N tasks (for a quick check)")
+    parser.add_argument("--shots", type=int, default=4, help="worked examples per prompt (from the pool)")
     parser.add_argument("--max-tokens", type=int, default=1024)
     parser.add_argument("--track", type=int, default=5, help="top-k used when re-scoring outputs for interventions (0 = off)")
     parser.add_argument("--gpu-memory-utilization", type=float, default=0.85)
@@ -48,15 +49,14 @@ def main() -> int:
     domains = {name: parse_domain(text) for name, text in domain_texts.items()}
 
     from docode.backends.vllm_backend import Generation, VllmBackend
-    backend = VllmBackend(args.model, gpu_memory_utilization=args.gpu_memory_utilization)
+    backend = VllmBackend(args.model, max_model_len=8192, gpu_memory_utilization=args.gpu_memory_utilization)
 
     prompts = []
     for task in tasks:
         name = task["domain"]
-        example = examples[name]
+        shots = [(e["natural_language"], parse_problem(e["problem_pddl"])) for e in examples[name][:args.shots]]
         prompts.append(backend.chat_prompt(build_messages(
-            domain_texts[name], domains[name], example["natural_language"],
-            parse_problem(example["problem_pddl"]), task["natural_language"])))
+            domain_texts[name], domains[name], None, None, task["natural_language"], shots)))
 
     def single_stage(make_grammar):
         cache: dict[str, str | None] = {}
@@ -97,9 +97,9 @@ def main() -> int:
         "L3n": lambda: two_stage(False),
     }
 
-    out = ROOT / "experiments/runs" / Path(args.model).name
+    out = ROOT / "experiments/runs" / f"{Path(args.model).name}-k{args.shots}"
     out.mkdir(parents=True, exist_ok=True)
-    meta = {"model": args.model, "tasks": len(tasks), "started": time.strftime("%Y-%m-%d %H:%M:%S"), "levels": {}}
+    meta = {"model": args.model, "shots": args.shots, "tasks": len(tasks), "started": time.strftime("%Y-%m-%d %H:%M:%S"), "levels": {}}
     with (out / "generations.jsonl").open("w") as handle:
         for level in args.levels:
             generations, seconds = runners[level]()

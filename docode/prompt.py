@@ -18,11 +18,15 @@ SYSTEM = (
 )
 
 
-def build_messages(domain_text: str, domain: Domain, example_description: str,
-                   example_problem: Problem, task_description: str) -> list[dict[str, str]]:
-    return [
-        {"role": "system", "content": SYSTEM.format(domain=domain_text.strip())},
-        {"role": "user", "content": example_description.strip()},
-        {"role": "assistant", "content": problem_text(example_problem, domain)},
-        {"role": "user", "content": task_description.strip()},
-    ]
+def build_messages(domain_text: str, domain: Domain, example_description: str | None,
+                   example_problem: Problem | None, task_description: str,
+                   more_examples: list[tuple[str, Problem]] = ()) -> list[dict[str, str]]:
+    """One worked example, or several: benchmarks have conventions (facts that the
+    description leaves implicit, such as type predicates) that only examples convey."""
+    shots = ([(example_description, example_problem)] if example_problem is not None else []) + list(more_examples)
+    messages = [{"role": "system", "content": SYSTEM.format(domain=domain_text.strip())}]
+    for description, problem in shots:
+        messages.append({"role": "user", "content": description.strip()})
+        messages.append({"role": "assistant", "content": problem_text(problem, domain)})
+    messages.append({"role": "user", "content": task_description.strip()})
+    return messages
