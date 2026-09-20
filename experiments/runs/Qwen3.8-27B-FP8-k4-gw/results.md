@@ -7,7 +7,7 @@
 | L2 | 100.0 | 100.0 | ** 74.0** | 100.0 |  48.0 | 243 | 0 | 0 | 0 |     - /  74.0 |
 | L3 | 100.0 | 100.0 | ** 74.0** | 100.0 |  48.0 | 242 | 0 | 0 | 0 |     - /  74.0 |
 | L3n | 100.0 | 100.0 | ** 73.0** |  98.0 |  48.0 | 242 | 0 | 0 | 0 |     - /  73.0 |
-| L4 |  95.0 |  95.0 | ** 95.0** | 100.0 |  90.0 | 3718 | 0 | 0 | 0 |     - /  95.0 |
+| L4 |  97.0 |  97.0 | ** 96.0** | 100.0 |  92.0 | 3744 | 0 | 0 | 0 |     - /  96.0 |
 
 Equivalence by domain:
 
@@ -18,7 +18,7 @@ Equivalence by domain:
 | L2 |  54.0 |  94.0 |
 | L3 |  54.0 |  94.0 |
 | L3n |  52.0 |  94.0 |
-| L4 | 100.0 |  90.0 |
+| L4 | 100.0 |  92.0 |
 
 What is wrong with the 28 non-equivalent L0 outputs (an output can have several kinds):
 
@@ -28,4 +28,4 @@ What is wrong with the 28 non-equivalent L0 outputs (an output can have several 
 
 Addressable share: 0/28 = 0% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
 
-Relative to L0 (tasks fixed / tasks broken): L1 +2/-0, L2 +2/-0, L3 +2/-0, L3n +2/-1, L4 +26/-3
+Relative to L0 (tasks fixed / tasks broken): L1 +2/-0, L2 +2/-0, L3 +2/-0, L3n +2/-1, L4 +25/-1
