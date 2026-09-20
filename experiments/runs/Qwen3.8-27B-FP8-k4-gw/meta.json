@@ -1,0 +1,30 @@
+{
+  "model": "Qwen3.8-27B-FP8",
+  "gateway": true,
+  "shots": 4,
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 39.1,
+      "tokens": 24040
+    },
+    "L1": {
+      "seconds": 59.0,
+      "tokens": 24132
+    },
+    "L2": {
+      "seconds": 38.4,
+      "tokens": 24293
+    },
+    "L3": {
+      "seconds": 49.8,
+      "tokens": 24183
+    },
+    "L3n": {
+      "seconds": 49.7,
+      "tokens": 24224
+    }
+  }
+}
