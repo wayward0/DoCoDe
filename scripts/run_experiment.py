@@ -7,7 +7,14 @@ experiments/runs/<model>/generations.jsonl, one line per (level, task).
 Scoring is a separate CPU step: scripts/evaluate_run.py.
 
 Levels: L0 none, L1 generic grammar, L2 domain grammar, L3 two-stage object
-grammar (aligned split), L3n the same with the naive split.
+grammar (aligned split), L3n the same with the naive split, L4 work the task
+out in words first and only then write the answer under the domain grammar.
+
+These models have no thinking mode, so L4 asks for the analysis in a turn of
+its own (docode.prompt.ANALYSE). That is the only difference from L4 on a
+reasoning model, which produces the same analysis unprompted.
+
+Re-running one level keeps the others: only the levels named are replaced.
 """
 
 from __future__ import annotations
@@ -26,9 +33,9 @@ from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
-from docode.prompt import build_messages  # noqa: E402
+from docode.prompt import ANALYSE, RECALL, build_messages  # noqa: E402
 
-LEVELS = ("L0", "L1", "L2", "L3", "L3n")
+LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4")
 
 
 def main() -> int:
@@ -53,12 +60,13 @@ def main() -> int:
 
     print(f"[{time.strftime('%H:%M:%S')}] model loaded in {backend.load_seconds:.0f}s; "
           f"{len(tasks)} tasks, {args.shots} shots", flush=True)
-    prompts = []
+    conversations = []
     for task in tasks:
         name = task["domain"]
         shots = [(e["natural_language"], parse_problem(e["problem_pddl"])) for e in examples[name][:args.shots]]
-        prompts.append(backend.chat_prompt(build_messages(
-            domain_texts[name], domains[name], None, None, task["natural_language"], shots)))
+        conversations.append(build_messages(
+            domain_texts[name], domains[name], None, None, task["natural_language"], shots))
+    prompts = [backend.chat_prompt(messages) for messages in conversations]
 
     def single_stage(make_grammar):
         cache: dict[str, str | None] = {}
@@ -68,7 +76,7 @@ def main() -> int:
                 grammar = make_grammar(domains[task["domain"]])
                 cache[task["domain"]] = None if grammar is None else grammar.to_gbnf()
             grammars.append(cache[task["domain"]])
-        return backend.generate(prompts, grammars, args.max_tokens)
+        return (*backend.generate(prompts, grammars, args.max_tokens), prompts)
 
     def two_stage(aligned: bool):
         heads = {name: header_grammar(domain, aligned=aligned).to_gbnf() for name, domain in domains.items()}
@@ -92,7 +100,22 @@ def main() -> int:
                                    body.finish_reason, head_ids + body.token_ids)
         for i in set(range(len(tasks))) - set(todo):
             merged[i].finish_reason = "header_failed"
-        return merged, seconds + seconds_2
+        return merged, seconds + seconds_2, prompts
+
+    def reason_then_constrain():
+        """L4: one pass to work the task out, a second to write it under the domain grammar."""
+        asked = [backend.chat_prompt(messages + [{"role": "user", "content": ANALYSE}])
+                 for messages in conversations]
+        analyses, first = backend.generate(asked, [None] * len(asked), args.max_tokens)
+        answering = [backend.chat_prompt(messages + [{"role": "user", "content": RECALL.format(
+            analysis=analysis.text.strip())}]) for messages, analysis in zip(conversations, analyses)]
+        grammars = [domain_problem_grammar(domains[task["domain"]]).to_gbnf() for task in tasks]
+        answers, second = backend.generate(answering, grammars, args.max_tokens)
+        # The analysis is a cost, not an answer: its tokens are charged, its text is not scored.
+        merged = [Generation(answer.text, analysis.tokens + answer.tokens,
+                             answer.finish_reason, answer.token_ids)
+                  for analysis, answer in zip(analyses, answers)]
+        return merged, first + second, answering
 
     runners = {
         "L0": lambda: single_stage(lambda domain: None),
@@ -100,18 +123,28 @@ def main() -> int:
         "L2": lambda: single_stage(domain_problem_grammar),
         "L3": lambda: two_stage(True),
         "L3n": lambda: two_stage(False),
+        "L4": reason_then_constrain,
     }
 
     out = ROOT / "experiments/runs" / f"{Path(args.model).name}-k{args.shots}"
     out.mkdir(parents=True, exist_ok=True)
     meta = {"model": args.model, "shots": args.shots, "tasks": len(tasks), "started": time.strftime("%Y-%m-%d %H:%M:%S"), "levels": {}}
-    with (out / "generations.jsonl").open("w") as handle:
+    # Re-running one level must not discard the others.
+    kept, previous = [], out / "generations.jsonl"
+    if previous.exists() and (out / "meta.json").exists():
+        meta["levels"] = json.loads((out / "meta.json").read_text()).get("levels", {})
+    if previous.exists():
+        kept = [line for line in previous.read_text().splitlines()
+                if line.strip() and json.loads(line)["level"] not in args.levels]
+    with previous.open("w") as handle:
+        for line in kept:
+            handle.write(line + "\n")
         for level in args.levels:
             print(f"[{time.strftime('%H:%M:%S')}] {level}: generating ...", flush=True)
-            generations, seconds = runners[level]()
+            generations, seconds, scored_against = runners[level]()
             print(f"[{time.strftime('%H:%M:%S')}] {level}: generated in {seconds:.0f}s", flush=True)
             if args.track and level != "L0":  # unconstrained greedy output has no interventions
-                backend.annotate_interventions(prompts, generations, args.track)
+                backend.annotate_interventions(scored_against, generations, args.track)
             tokens = sum(g.tokens for g in generations)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}
             for task, generation in zip(tasks, generations):

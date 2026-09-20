@@ -44,13 +44,10 @@ from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
-from docode.prompt import build_messages  # noqa: E402
+from docode.prompt import RECALL, build_messages  # noqa: E402
 
 LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4")
 THINK_BUDGET = 8192  # first stage of L4: enough that the analysis is rarely cut off
-
-RECALL = ("This is the analysis you have already made of the task:\n\n{analysis}\n\n"
-          "Now write the problem file only, in the layout of the previous answers.")
 
 _print_lock = threading.Lock()
 

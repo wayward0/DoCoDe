@@ -18,6 +18,20 @@ SYSTEM = (
 )
 
 
+# L4 asks twice: work the task out first, then write the answer under the grammar.
+# A model with a thinking mode does the first part by itself and ANALYSE is unused;
+# one without a thinking mode has to be asked for it, which is the only difference
+# between L4 on the two kinds of model.
+ANALYSE = (
+    "Before writing anything, work the task out in words: list the objects the description "
+    "names, then every fact it states about the starting situation, then every fact it asks "
+    "for at the end. Do not write the problem file yet."
+)
+
+RECALL = ("This is the analysis you have already made of the task:\n\n{analysis}\n\n"
+          "Now write the problem file only, in the layout of the previous answers.")
+
+
 def build_messages(domain_text: str, domain: Domain, example_description: str | None,
                    example_problem: Problem | None, task_description: str,
                    more_examples: list[tuple[str, Problem]] = ()) -> list[dict[str, str]]:

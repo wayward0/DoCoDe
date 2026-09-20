@@ -1,7 +1,12 @@
 """Feedback repair: the control that constrained decoding has to be compared against.
 
+    # a hosted model through the gateway
     python3 scripts/run_repair.py --from experiments/runs/Qwen3.8-27B-FP8-k4-gw \
         --base-url-var IAH_BASE_URL --key-var IAH_API_KEY
+
+    # a local model on the GPU, where the checker still has something to say
+    .venv/bin/python scripts/run_repair.py --from experiments/runs/Qwen2.5-3B-Instruct-k4 \
+        --backend local --model models/Qwen2.5-3B-Instruct
 
 Constrained decoding prevents a mistake before it is written. The obvious
 alternative is to let the model write whatever it likes and then tell it what
@@ -13,6 +18,9 @@ strategies can be put side by side on cost as well as accuracy.
 The loop never sees the gold answer. That is the whole point: a repair loop
 that peeked would measure nothing an agent could do at run time.
 
+Repair happens in rounds over the whole set rather than task by task, so a
+local backend can decode a whole round as one batch.
+
 Writes experiments/runs/<source>-repair/, holding the original answers under
 level "L0" and the repaired ones under "repair", so scripts/evaluate_run.py
 scores both and prints how many tasks the repair fixed and how many it broke.
@@ -23,7 +31,6 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -37,7 +44,7 @@ from docode.gateway import GatewayError, complete, credentials, pick_model  # no
 from docode.grammar import domain_problem_grammar  # noqa: E402
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
 from docode.prompt import build_messages  # noqa: E402
-from docode.solver import solvable  # noqa: E402
+from docode.solver import find_planner, solvable  # noqa: E402
 
 FIXABLE = ("The problem file you wrote has these problems:\n\n{complaints}\n\n"
            "Write the corrected problem file only, in the same layout.")
@@ -45,11 +52,9 @@ CRITIQUE = ("Read the task description again and check your problem file against
             "the description states must appear, and nothing may appear that it does not state. "
             "If the file is already right, write it again unchanged. Write the problem file only.")
 
-_print_lock = threading.Lock()
-
 
 def complaints(domain, domain_text: str, text: str, use_planner: bool) -> tuple[list[str], str]:
-    """What a verifier with no access to the gold answer can say; plus the kind of check that spoke."""
+    """What a verifier with no access to the gold answer can say, and which check spoke."""
     pddl = extract_pddl(text)
     if pddl is None:
         return ["the reply does not contain a problem file"], "no_pddl"
@@ -61,18 +66,58 @@ def complaints(domain, domain_text: str, text: str, use_planner: bool) -> tuple[
     return [], "clean"
 
 
+class Gateway:
+    """Asks the model over HTTP, a task per thread."""
+
+    def __init__(self, base_url, key, model, max_tokens, concurrency):
+        self.base_url, self.key, self.model = base_url, key, model
+        self.max_tokens, self.concurrency = max_tokens, concurrency
+
+    def __call__(self, requests: list[tuple[list[dict], str | None]]) -> list[str]:
+        def one(request):
+            messages, grammar = request
+            body = {"model": self.model, "messages": messages, "temperature": 0,
+                    "max_tokens": self.max_tokens, "chat_template_kwargs": {"enable_thinking": False}}
+            if grammar is not None:
+                body["structured_outputs"] = {"grammar": grammar}
+            text, tokens, _, _ = complete(self.base_url, self.key, body)
+            return text, tokens
+
+        with ThreadPoolExecutor(max_workers=self.concurrency) as pool:
+            return list(pool.map(one, requests))
+
+
+class Local:
+    """Asks a local model, a whole round as one batch."""
+
+    def __init__(self, model_path, max_tokens, gpu_memory_utilization):
+        from docode.backends.vllm_backend import VllmBackend
+
+        self.backend = VllmBackend(model_path, max_model_len=8192,
+                                   gpu_memory_utilization=gpu_memory_utilization)
+        self.max_tokens = max_tokens
+
+    def __call__(self, requests: list[tuple[list[dict], str | None]]) -> list[str]:
+        prompts = [self.backend.chat_prompt(messages) for messages, _ in requests]
+        generations, _ = self.backend.generate(prompts, [g for _, g in requests], self.max_tokens)
+        return [(g.text, g.tokens) for g in generations]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--from", dest="source", required=True, type=Path,
                         help="a run directory whose answers are the starting point")
     parser.add_argument("--level", default="L0", help="which level of that run to repair")
+    parser.add_argument("--backend", choices=("gateway", "local"), default="gateway")
+    parser.add_argument("--model", help="gateway: default is whatever the source run used; "
+                                        "local: the path to the model folder")
     parser.add_argument("--base-url-var", default="OPENAI_BASE_URL")
     parser.add_argument("--key-var", default="OPENAI_API_KEY")
-    parser.add_argument("--model", help="default: whatever the source run used")
     parser.add_argument("--rounds", type=int, default=2, help="at most this many repair calls per task")
     parser.add_argument("--shots", type=int, help="default: whatever the source run used")
     parser.add_argument("--max-tokens", type=int, default=1024)
-    parser.add_argument("--concurrency", type=int, default=8)
+    parser.add_argument("--concurrency", type=int, default=8, help="gateway only")
+    parser.add_argument("--gpu-memory-utilization", type=float, default=0.85, help="local only")
     parser.add_argument("--constrained", action="store_true",
                         help="write the repaired answer under the L2 grammar (constraints and "
                              "repair together, rather than as alternatives)")
@@ -87,19 +132,27 @@ def main() -> int:
     source_meta = json.loads((source / "meta.json").read_text())
     shots = args.shots if args.shots is not None else source_meta.get("shots", 4)
 
-    try:
-        base_url, key = credentials(args.base_url_var, args.key_var)
-        model = args.model or source_meta.get("model") or pick_model(base_url, key)
-    except GatewayError as error:
-        print(error)
-        return 2
+    if args.backend == "local":
+        model = args.model or source_meta.get("model")
+        if not model:
+            print("--backend local needs --model (the path to the model folder)")
+            return 2
+        ask = Local(model, args.max_tokens, args.gpu_memory_utilization)
+    else:
+        try:
+            base_url, key = credentials(args.base_url_var, args.key_var)
+            model = args.model or source_meta.get("model") or pick_model(base_url, key)
+        except GatewayError as error:
+            print(error)
+            return 2
+        ask = Gateway(base_url, key, model, args.max_tokens, args.concurrency)
 
     data = ROOT / "data/planetarium"
     tasks = {t["id"]: t for t in map(json.loads, (data / "subset.jsonl").open())}
     examples = json.loads((data / "examples.json").read_text())
     domain_texts = {path.stem: path.read_text() for path in (data / "domains").glob("*.pddl")}
     domains = {name: parse_domain(text) for name, text in domain_texts.items()}
-    grammars = {name: domain_problem_grammar(domain).to_gbnf(comments=False)
+    grammars = {name: domain_problem_grammar(domain).to_gbnf()
                 for name, domain in domains.items()} if args.constrained else {}
 
     records = [json.loads(line) for line in (source / "generations.jsonl").open()
@@ -107,66 +160,59 @@ def main() -> int:
     if not records:
         print(f"{source.name} has no level {args.level}")
         return 1
-    use_planner = not args.no_planner
-    from docode.solver import find_planner
-    if use_planner and find_planner() is None:
+    use_planner = not args.no_planner and find_planner() is not None
+    if not args.no_planner and not use_planner:
         print("Fast Downward not found: repairing on the checker's complaints only "
               "(see scripts/setup_planner.sh)")
-        use_planner = False
     print(f"model: {model}   source: {source.name}/{args.level}   {len(records)} tasks   "
           f"rounds: {args.rounds}   planner: {'yes' if use_planner else 'no'}   "
-          f"critique: {'yes' if args.critique else 'no'}")
+          f"critique: {'yes' if args.critique else 'no'}", flush=True)
 
-    def repair(record: dict) -> dict:
+    conversations, state = {}, []
+    for record in records:
         task = tasks[record["task_id"]]
         name = task["domain"]
-        domain, domain_text = domains[name], domain_texts[name]
         shot_pairs = [(e["natural_language"], parse_problem(e["problem_pddl"]))
                       for e in examples[name][:shots]]
-        messages = build_messages(domain_text, domain, None, None, task["natural_language"], shot_pairs)
-
-        text, spent, reason = record["text"], record["tokens"], record["finish_reason"]
-        trace, critiqued = [], False
-        for _ in range(args.rounds):
-            said, kind = complaints(domain, domain_text, text, use_planner)
-            if not said:
-                if not (args.critique and not critiqued):
-                    break
-                critiqued, kind, feedback = True, "critique", CRITIQUE
-            else:
-                feedback = FIXABLE.format(complaints="\n".join(f"- {line}" for line in said))
-            trace.append({"kind": kind, "said": said})
-            turn = messages + [{"role": "assistant", "content": text},
-                               {"role": "user", "content": feedback}]
-            body = {"model": model, "messages": turn, "temperature": 0,
-                    "max_tokens": args.max_tokens, "chat_template_kwargs": {"enable_thinking": False}}
-            if args.constrained:
-                body["structured_outputs"] = {"grammar": grammars[name]}
-            new_text, count, reason, _ = complete(base_url, key, body)
-            spent += count
-            if not new_text.strip():  # nothing came back; keep what we had
-                trace[-1]["empty_reply"] = True
-                break
-            text = new_text
-        final, _ = complaints(domain, domain_text, text, use_planner)
-        return {"level": "repair", "task_id": record["task_id"], "text": text, "tokens": spent,
-                "finish_reason": reason, "interventions": [], "rounds": len(trace),
-                "trace": trace, "still_complains": final}
-
-    done = [0]
-
-    def run(record):
-        result = repair(record)
-        with _print_lock:
-            done[0] += 1
-            if done[0] % 20 == 0 or done[0] == len(records):
-                print(f"      {done[0]}/{len(records)}", flush=True)
-        return result
+        conversations[record["task_id"]] = build_messages(
+            domain_texts[name], domains[name], None, None, task["natural_language"], shot_pairs)
+        state.append({"task_id": record["task_id"], "domain": name, "text": record["text"],
+                      "tokens": record["tokens"], "finish_reason": record["finish_reason"],
+                      "trace": [], "critiqued": False})
 
     started = time.time()
-    with ThreadPoolExecutor(max_workers=args.concurrency) as pool:
-        repaired = list(pool.map(run, records))
+    for round_number in range(args.rounds):
+        pending, requests = [], []
+        for item in state:
+            said, kind = complaints(domains[item["domain"]], domain_texts[item["domain"]],
+                                    item["text"], use_planner)
+            if said:
+                feedback = FIXABLE.format(complaints="\n".join(f"- {line}" for line in said))
+            elif args.critique and not item["critiqued"]:
+                item["critiqued"], kind, feedback = True, "critique", CRITIQUE
+            else:
+                continue
+            item["trace"].append({"kind": kind, "said": said})
+            pending.append(item)
+            requests.append((conversations[item["task_id"]]
+                             + [{"role": "assistant", "content": item["text"]},
+                                {"role": "user", "content": feedback}],
+                             grammars.get(item["domain"]) if args.constrained else None))
+        print(f"  round {round_number + 1}: {len(requests)} of {len(state)} tasks need a repair",
+              flush=True)
+        if not requests:
+            break
+        for item, (text, tokens) in zip(pending, ask(requests)):
+            item["tokens"] += tokens
+            if text.strip():
+                item["text"] = text
+            else:  # nothing came back; keep what we had
+                item["trace"][-1]["empty_reply"] = True
     seconds = time.time() - started
+
+    for item in state:
+        item["still_complains"] = complaints(domains[item["domain"]], domain_texts[item["domain"]],
+                                             item["text"], use_planner)[0]
 
     tag = "-repair" + ("-constrained" if args.constrained else "") + ("-critique" if args.critique else "")
     out = ROOT / "experiments/runs" / (source.name + tag)
@@ -174,25 +220,28 @@ def main() -> int:
     with (out / "generations.jsonl").open("w") as handle:
         for record in records:  # the untouched starting point, so the report has a baseline
             handle.write(json.dumps({**record, "level": "L0"}, ensure_ascii=False) + "\n")
-        for record in repaired:
-            handle.write(json.dumps({k: v for k, v in record.items() if k not in ("trace", "still_complains")},
-                                    ensure_ascii=False) + "\n")
+        for item in state:
+            handle.write(json.dumps(
+                {"level": "repair", "task_id": item["task_id"], "text": item["text"],
+                 "tokens": item["tokens"], "finish_reason": item["finish_reason"],
+                 "interventions": [], "rounds": len(item["trace"])}, ensure_ascii=False) + "\n")
     (out / "repair.json").write_text(json.dumps(
-        [{"task_id": r["task_id"], "rounds": r["rounds"], "trace": r["trace"],
-          "still_complains": r["still_complains"]} for r in repaired], indent=1, ensure_ascii=False))
+        [{"task_id": i["task_id"], "rounds": len(i["trace"]), "trace": i["trace"],
+          "still_complains": i["still_complains"]} for i in state], indent=1, ensure_ascii=False))
 
-    asked = sum(r["rounds"] for r in repaired)
-    extra = sum(r["tokens"] for r in repaired) - sum(r["tokens"] for r in records)
-    unresolved = sum(1 for r in repaired if r["still_complains"])
-    kinds = {}
-    for record in repaired:
-        for step in record["trace"]:
+    asked = sum(len(item["trace"]) for item in state)
+    extra = sum(item["tokens"] for item in state) - sum(r["tokens"] for r in records)
+    unresolved = sum(1 for item in state if item["still_complains"])
+    kinds: dict[str, int] = {}
+    for item in state:
+        for step in item["trace"]:
             kinds[step["kind"]] = kinds.get(step["kind"], 0) + 1
     (out / "meta.json").write_text(json.dumps(
-        {"model": model, "gateway": True, "shots": shots, "repair_of": f"{source.name}/{args.level}",
-         "rounds": args.rounds, "constrained": args.constrained, "critique": args.critique,
-         "planner": use_planner, "tasks": len(records), "repair_calls": asked,
-         "extra_tokens": extra, "seconds": round(seconds, 1)}, indent=2))
+        {"model": model, "backend": args.backend, "shots": shots,
+         "repair_of": f"{source.name}/{args.level}", "rounds": args.rounds,
+         "constrained": args.constrained, "critique": args.critique, "planner": use_planner,
+         "tasks": len(records), "repair_calls": asked, "extra_tokens": extra,
+         "seconds": round(seconds, 1)}, indent=2))
 
     print(f"\n{asked} repair calls over {len(records)} tasks ({asked / len(records):.2f} per task), "
           f"{extra} extra tokens ({extra / len(records):.0f} per task), {seconds:.0f}s")
