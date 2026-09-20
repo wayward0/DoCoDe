@@ -129,9 +129,10 @@ def _require_free_memory(utilization: float) -> None:
         raise RuntimeError(
             f"only {free / gib:.1f} GiB of {total / gib:.1f} GiB free, but "
             f"--gpu-memory-utilization {utilization} asks for {utilization * total / gib:.1f} GiB.\n"
-            "A leftover process is probably still holding the GPU. List and clear it with:\n"
-            '    pgrep -af "/.venv/bin/python"\n'
-            '    pkill -9 -f "/.venv/bin/python"\n'
+            "A leftover process is probably still holding the GPU. vLLM renames its child\n"
+            "to VLLM::EngineCore, so look for that name rather than the python path:\n"
+            "    ps -eo pid,etime,rss,args --sort=-rss | head\n"
+            '    pkill -9 -f "VLLM"; pkill -9 -f "EngineCore"\n'
             "Or pass a smaller --gpu-memory-utilization.")
 
 
