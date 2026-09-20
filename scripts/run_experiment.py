@@ -51,6 +51,8 @@ def main() -> int:
     from docode.backends.vllm_backend import Generation, VllmBackend
     backend = VllmBackend(args.model, max_model_len=8192, gpu_memory_utilization=args.gpu_memory_utilization)
 
+    print(f"[{time.strftime('%H:%M:%S')}] model loaded in {backend.load_seconds:.0f}s; "
+          f"{len(tasks)} tasks, {args.shots} shots", flush=True)
     prompts = []
     for task in tasks:
         name = task["domain"]
@@ -102,8 +104,10 @@ def main() -> int:
     meta = {"model": args.model, "shots": args.shots, "tasks": len(tasks), "started": time.strftime("%Y-%m-%d %H:%M:%S"), "levels": {}}
     with (out / "generations.jsonl").open("w") as handle:
         for level in args.levels:
+            print(f"[{time.strftime('%H:%M:%S')}] {level}: generating ...", flush=True)
             generations, seconds = runners[level]()
-            if args.track:
+            print(f"[{time.strftime('%H:%M:%S')}] {level}: generated in {seconds:.0f}s", flush=True)
+            if args.track and level != "L0":  # unconstrained greedy output has no interventions
                 backend.annotate_interventions(prompts, generations, args.track)
             tokens = sum(g.tokens for g in generations)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}

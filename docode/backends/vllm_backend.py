@@ -70,7 +70,8 @@ class VllmBackend:
                                           list(best.token_ids)))
         return generations, seconds
 
-    def annotate_interventions(self, prompts: list[str], generations: list[Generation], top: int = 5) -> None:
+    def annotate_interventions(self, prompts: list[str], generations: list[Generation], top: int = 5,
+                               batch: int = 10) -> None:
         """Find where a grammar overrode the model, by re-scoring the finished outputs.
 
         vLLM applies the grammar mask *before* it computes the log-probabilities it
@@ -82,12 +83,19 @@ class VllmBackend:
         from vllm import SamplingParams
 
         params = SamplingParams(temperature=0.0, max_tokens=1, prompt_logprobs=top)
-        inputs = [{"prompt_token_ids": self.tokenizer(p, add_special_tokens=False).input_ids + g.token_ids}
-                  for p, g in zip(prompts, generations)]
-        for generation, output in zip(generations, self.llm.generate(inputs, params, use_tqdm=False)):
-            n = len(generation.token_ids)
-            scored = output.prompt_logprobs[-n:] if n else []
-            generation.interventions = _interventions(generation.token_ids, scored)
+        # Small batches with progress: prompt_logprobs materialises vocabulary-sized
+        # log-probabilities for every prompt position, which is slow and memory-hungry.
+        started = time.time()
+        for start in range(0, len(prompts), batch):
+            chunk = list(zip(prompts, generations))[start:start + batch]
+            inputs = [{"prompt_token_ids": self.tokenizer(p, add_special_tokens=False).input_ids + g.token_ids}
+                      for p, g in chunk]
+            for (_, generation), output in zip(chunk, self.llm.generate(inputs, params, use_tqdm=False)):
+                n = len(generation.token_ids)
+                scored = output.prompt_logprobs[-n:] if n else []
+                generation.interventions = _interventions(generation.token_ids, scored)
+            print(f"      re-scored {min(start + batch, len(prompts))}/{len(prompts)} "
+                  f"({time.time() - started:.0f}s)", flush=True)
 
     def next_token_distribution(self, prompts: list[str], top: int = 20) -> list[list[tuple[str, float]]]:
         """The unconstrained model's ``top`` most likely next tokens, as (text, probability)."""
