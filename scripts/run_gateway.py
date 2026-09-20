@@ -172,11 +172,15 @@ def main() -> int:
 
         def answer(index):
             analysis = (thoughts[index][3] or thoughts[index][0]).strip()
-            if not analysis:
-                return "", thoughts[index][1], "no_analysis", ""
-            messages = conversations[index] + [{"role": "user", "content": RECALL.format(analysis=analysis)}]
+            # Thinking that runs past the budget never closes its block, and the gateway
+            # then returns neither answer nor reasoning. Falling back to a plain
+            # constrained answer keeps such a task at L2 instead of losing it entirely.
+            messages = conversations[index]
+            if analysis:
+                messages = messages + [{"role": "user", "content": RECALL.format(analysis=analysis)}]
             text, count, reason, _ = ask(messages, grammars[tasks[index]["domain"]], thinking=False)
-            return text, thoughts[index][1] + count, reason, thoughts[index][3]
+            return (text, thoughts[index][1] + count,
+                    reason if analysis else "no_analysis", thoughts[index][3])
 
         return in_parallel([(lambda i=i: answer(i)) for i in range(len(tasks))])
 
