@@ -37,7 +37,7 @@ def main() -> int:
     parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
     parser.add_argument("--limit", type=int, help="only the first N tasks (for a quick check)")
     parser.add_argument("--max-tokens", type=int, default=1024)
-    parser.add_argument("--track", type=int, default=5, help="top-k raw logprobs kept per step (0 = off)")
+    parser.add_argument("--track", type=int, default=5, help="top-k used when re-scoring outputs for interventions (0 = off)")
     parser.add_argument("--gpu-memory-utilization", type=float, default=0.85)
     args = parser.parse_args()
 
@@ -66,12 +66,11 @@ def main() -> int:
                 grammar = make_grammar(domains[task["domain"]])
                 cache[task["domain"]] = None if grammar is None else grammar.to_gbnf()
             grammars.append(cache[task["domain"]])
-        return backend.generate(prompts, grammars, args.max_tokens, args.track)
+        return backend.generate(prompts, grammars, args.max_tokens)
 
     def two_stage(aligned: bool):
         heads = {name: header_grammar(domain, aligned=aligned).to_gbnf() for name, domain in domains.items()}
-        headers, seconds = backend.generate(prompts, [heads[t["domain"]] for t in tasks],
-                                            args.max_tokens, args.track)
+        headers, seconds = backend.generate(prompts, [heads[t["domain"]] for t in tasks], args.max_tokens)
         todo, grammars = [], []
         for i, (task, header) in enumerate(zip(tasks, headers)):
             try:
@@ -81,12 +80,11 @@ def main() -> int:
             todo.append(i)
             grammars.append(grammar.to_gbnf())
         bodies, seconds_2 = backend.generate([prompts[i] + headers[i].text for i in todo], grammars,
-                                             args.max_tokens, args.track) if todo else ([], 0.0)
+                                             args.max_tokens) if todo else ([], 0.0)
         merged = list(headers)
         for i, body in zip(todo, bodies):
-            shifted = [{**step, "position": step["position"] + headers[i].tokens} for step in body.interventions]
             merged[i] = Generation(headers[i].text + body.text, headers[i].tokens + body.tokens,
-                                   body.finish_reason, headers[i].interventions + shifted)
+                                   body.finish_reason, headers[i].token_ids + body.token_ids)
         for i in set(range(len(tasks))) - set(todo):
             merged[i].finish_reason = "header_failed"
         return merged, seconds + seconds_2
@@ -105,10 +103,14 @@ def main() -> int:
     with (out / "generations.jsonl").open("w") as handle:
         for level in args.levels:
             generations, seconds = runners[level]()
+            if args.track:
+                backend.annotate_interventions(prompts, generations, args.track)
             tokens = sum(g.tokens for g in generations)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}
             for task, generation in zip(tasks, generations):
-                handle.write(json.dumps({"level": level, "task_id": task["id"], **asdict(generation)},
+                record = asdict(generation)
+                record.pop("token_ids")
+                handle.write(json.dumps({"level": level, "task_id": task["id"], **record},
                                         ensure_ascii=False) + "\n")
             handle.flush()
             print(f"{level:<4} {len(generations)} tasks  {tokens:>7} tok  {seconds:>6.1f}s  "

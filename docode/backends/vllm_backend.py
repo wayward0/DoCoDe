@@ -20,7 +20,8 @@ class Generation:
     text: str
     tokens: int
     finish_reason: str | None
-    # Steps where the emitted token was not the model's own first choice. Decoding is
+    token_ids: list[int] = field(default_factory=list)
+    # Filled by VllmBackend.annotate_interventions. Steps where the emitted token was not the model's own first choice. Decoding is
     # greedy, so every token the model ranked higher must have been masked by the grammar:
     # "mass_above" is the unconstrained probability that the mask took away at that step
     # (a lower bound when the emitted token lies outside the recorded top-k).
@@ -53,14 +54,12 @@ class VllmBackend:
         return self.tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
 
     def generate(self, prompts: list[str], grammars: list[str | None],
-                 max_tokens: int = 1024, track: int = 0) -> tuple[list[Generation], float]:
+                 max_tokens: int = 1024) -> tuple[list[Generation], float]:
         """Greedy decoding; ``grammars[i]`` (GBNF text or None) constrains ``prompts[i]``.
 
         Returns the generations and the wall-clock seconds the batch took.
-        ``track`` > 0 records interventions using the model's top-``track`` raw
-        (unconstrained) log-probabilities per step.
         """
-        params = [_sampling_params(grammar, max_tokens, track) for grammar in grammars]
+        params = [_sampling_params(grammar, max_tokens) for grammar in grammars]
         started = time.time()
         outputs = self.llm.generate(prompts, params, use_tqdm=False)
         seconds = time.time() - started
@@ -68,8 +67,27 @@ class VllmBackend:
         for output in outputs:
             best = output.outputs[0]
             generations.append(Generation(best.text, len(best.token_ids), best.finish_reason,
-                                          _interventions(best) if track else []))
+                                          list(best.token_ids)))
         return generations, seconds
+
+    def annotate_interventions(self, prompts: list[str], generations: list[Generation], top: int = 5) -> None:
+        """Find where a grammar overrode the model, by re-scoring the finished outputs.
+
+        vLLM applies the grammar mask *before* it computes the log-probabilities it
+        reports, so they cannot show what the model wanted. Instead the emitted tokens
+        are fed back as a prompt, unconstrained, and ``prompt_logprobs`` gives the
+        model's own ranking at every position. Decoding was greedy, so wherever the
+        emitted token is not rank 1, everything ranked above it had been masked.
+        """
+        from vllm import SamplingParams
+
+        params = SamplingParams(temperature=0.0, max_tokens=1, prompt_logprobs=top)
+        inputs = [{"prompt_token_ids": self.tokenizer(p, add_special_tokens=False).input_ids + g.token_ids}
+                  for p, g in zip(prompts, generations)]
+        for generation, output in zip(generations, self.llm.generate(inputs, params, use_tqdm=False)):
+            n = len(generation.token_ids)
+            scored = output.prompt_logprobs[-n:] if n else []
+            generation.interventions = _interventions(generation.token_ids, scored)
 
     def next_token_distribution(self, prompts: list[str], top: int = 20) -> list[list[tuple[str, float]]]:
         """The unconstrained model's ``top`` most likely next tokens, as (text, probability)."""
@@ -86,12 +104,12 @@ class VllmBackend:
         return distributions
 
 
-def _interventions(completion) -> list[dict]:
+def _interventions(token_ids, per_position) -> list[dict]:
     import math
 
     found = []
-    for position, (token_id, candidates) in enumerate(zip(completion.token_ids, completion.logprobs or [])):
-        chosen = candidates.get(token_id)
+    for position, (token_id, candidates) in enumerate(zip(token_ids, per_position)):
+        chosen = (candidates or {}).get(token_id)
         if chosen is None or chosen.rank is None or chosen.rank <= 1:
             continue
         above = [c for c in candidates.values() if c.rank is not None and c.rank < chosen.rank]
@@ -103,12 +121,10 @@ def _interventions(completion) -> list[dict]:
     return found
 
 
-def _sampling_params(grammar: str | None, max_tokens: int, track: int = 0):
+def _sampling_params(grammar: str | None, max_tokens: int):
     from vllm import SamplingParams
 
     common = dict(temperature=0.0, max_tokens=max_tokens)
-    if track:
-        common["logprobs"] = track
     if grammar is None:
         return SamplingParams(**common)
     try:  # current vLLM
