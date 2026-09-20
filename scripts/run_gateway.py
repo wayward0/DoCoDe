@@ -86,12 +86,16 @@ def main() -> int:
     parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shots", type=int, default=4)
-    parser.add_argument("--max-tokens", type=int, default=1024)
+    parser.add_argument("--max-tokens", type=int,
+                        help="default 1024, or 4096 with --thinking (reasoning is charged to the "
+                             "same budget, and an exhausted budget leaves the answer empty)")
     parser.add_argument("--concurrency", type=int, default=8)
     parser.add_argument("--thinking", action="store_true",
                         help="let a reasoning model think first (it spends the token budget on "
                              "hidden reasoning; the grammar only constrains the visible answer)")
     args = parser.parse_args()
+    if args.max_tokens is None:
+        args.max_tokens = 4096 if args.thinking else 1024
 
     base_url, key = os.environ.get(args.base_url_var), os.environ.get(args.key_var)
     if not base_url or not key:
@@ -187,9 +191,11 @@ def main() -> int:
         "L3n": lambda: two_stage(False),
     }
 
-    out = ROOT / "experiments/runs" / f"{model.replace('/', '_')}-k{args.shots}-gw"
+    suffix = "-gw-think" if args.thinking else "-gw"
+    out = ROOT / "experiments/runs" / f"{model.replace('/', '_')}-k{args.shots}{suffix}"
     out.mkdir(parents=True, exist_ok=True)
-    meta = {"model": model, "gateway": True, "shots": args.shots, "tasks": len(tasks), "levels": {}}
+    meta = {"model": model, "gateway": True, "shots": args.shots, "thinking": args.thinking,
+            "max_tokens": args.max_tokens, "tasks": len(tasks), "levels": {}}
     with (out / "generations.jsonl").open("w") as handle:
         for level in args.levels:
             print(f"[{time.strftime('%H:%M:%S')}] {level}: {len(tasks)} tasks ...", flush=True)
