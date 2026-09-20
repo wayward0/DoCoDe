@@ -25,6 +25,11 @@
     "L3n": {
       "seconds": 49.7,
       "tokens": 24224
+    },
+    "L4": {
+      "seconds": 448.4,
+      "tokens": 371770,
+      "max_tokens": 1024
     }
   }
 }
