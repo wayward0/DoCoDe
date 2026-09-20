@@ -15,8 +15,9 @@
       "tokens": 351772
     },
     "L3": {
-      "seconds": 438.8,
-      "tokens": 351202
+      "seconds": 421.4,
+      "tokens": 343107,
+      "max_tokens": 8192
     }
   }
 }
