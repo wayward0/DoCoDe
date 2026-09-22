@@ -124,12 +124,14 @@ def family_divider(ax, present, top: float) -> None:
 
 
 def title(fig, main: str, sub: str) -> None:
-    fig.text(0.04, 0.965, main, fontsize=15, color=INK, weight="bold", va="top")
-    fig.text(0.04, 0.905, sub, fontsize=10.5, color=INK2, va="top", linespacing=1.7)
+    """Placed in inches from the top, so a taller figure does not open a gap under the title."""
+    height = fig.get_figheight()
+    fig.text(0.04, 1 - 0.18 / height, main, fontsize=15, color=INK, weight="bold", va="top")
+    fig.text(0.04, 1 - 0.5 / height, sub, fontsize=10.5, color=INK2, va="top", linespacing=1.7)
 
 
 def save(fig, name: str, foot: str = FOOT) -> None:
-    fig.text(0.04, 0.025, foot, fontsize=8.5, color=MUTED)
+    fig.text(0.04, 0.13 / fig.get_figheight(), foot, fontsize=8.5, color=MUTED)
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / name, dpi=200)
     plt.close(fig)
@@ -393,9 +395,12 @@ def fig_gated() -> None:
         return
     rows = json.loads(path.read_text())
     names = {"prompted": "提示式", "native": "原生思考"}
-    labels = [f"{r['model']} · {names[r['reasoning']]}" for r in rows]
-    fig, (acc, cost) = plt.subplots(1, 2, figsize=(12, 6.0), sharey=True, gridspec_kw={"wspace": 0.08})
-    fig.subplots_adjust(left=0.25, right=0.97, top=0.74, bottom=0.13)
+    labels = [f"{r['model'].replace(' floor-tile', '')} · {names[r['reasoning']]}"
+              + ("  (floor-tile)" if "floor-tile" in r["model"] else "") for r in rows]
+    fig, (acc, cost) = plt.subplots(1, 2, figsize=(12, 3.2 + 0.52 * len(rows)), sharey=True,
+                                    gridspec_kw={"wspace": 0.08})
+    height = fig.get_figheight()
+    fig.subplots_adjust(left=0.25, right=0.97, top=1 - 1.65 / height, bottom=1.05 / height)
     title(fig, "验证器门控推理：只在世界不可能时才思考",
           "先直接作答（L0），交给不看标准答案的符号验证器；只有它报错的题才改用「先推理再作答」。\n"
           "左：语义等价；右：每题平均生成 token（对数刻度）。门控从不替换正确答案：验证器对正确答案零误报。")
@@ -422,7 +427,12 @@ def fig_gated() -> None:
     cost.set_xscale("log")
     cost.set_xticks([200, 500, 1000, 2000, 5000], ["200", "500", "1000", "2000", "5000"])
     cost.minorticks_off()
-    cost.set_xlim(170, 6000)
+    cost.set_xlim(140, 9000)
+    # a rule between the domains, the floor-tile rows below it
+    split = [y for y, row in zip(ys, rows) if "floor-tile" in row["model"]]
+    if split and len(split) < len(rows):
+        for ax in (acc, cost):
+            ax.axhline(max(split) + 0.5, color=AXIS, linewidth=0.8, zorder=1)
     cost.set_xlabel("每题 token（对数刻度）", color=INK2)
     acc.set_yticks(ys, labels)
     acc.tick_params(axis="y", labelcolor=INK, labelsize=10.5)
