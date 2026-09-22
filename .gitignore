@@ -34,3 +34,4 @@ id_*
 papers/*.pdf
 .venv-eval/
 data/planetarium/
+logs/
