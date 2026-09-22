@@ -1,0 +1,46 @@
+{
+  "model": "Qwen3.8-27B-FP8",
+  "gateway": true,
+  "shots": 4,
+  "subset": "floor-tile",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 36.0,
+      "tokens": 20162,
+      "max_tokens": 1024
+    },
+    "L1": {
+      "seconds": 46.5,
+      "tokens": 20164,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 37.6,
+      "tokens": 20153,
+      "max_tokens": 1024
+    },
+    "L3": {
+      "seconds": 48.7,
+      "tokens": 20263,
+      "max_tokens": 1024
+    },
+    "L3n": {
+      "seconds": 49.4,
+      "tokens": 20262,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 92.5,
+      "tokens": 45714,
+      "max_tokens": 1024
+    },
+    "L4": {
+      "seconds": 795.1,
+      "tokens": 628942,
+      "max_tokens": 1024
+    }
+  }
+}
