@@ -10,8 +10,10 @@
   "equiv": false,
   "tokens": 265,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -25,8 +27,10 @@
   "equiv": false,
   "tokens": 342,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -42,8 +46,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -57,8 +63,10 @@
   "equiv": false,
   "tokens": 207,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -72,8 +80,10 @@
   "equiv": true,
   "tokens": 127,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -89,8 +99,10 @@
   "equiv": false,
   "tokens": 286,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -106,8 +118,10 @@
   "equiv": false,
   "tokens": 274,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -121,8 +135,10 @@
   "equiv": false,
   "tokens": 205,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -136,8 +152,10 @@
   "equiv": false,
   "tokens": 337,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -153,8 +171,10 @@
   "equiv": false,
   "tokens": 276,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -168,8 +188,10 @@
   "equiv": true,
   "tokens": 295,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -183,8 +205,10 @@
   "equiv": false,
   "tokens": 201,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -198,8 +222,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -213,8 +239,10 @@
   "equiv": false,
   "tokens": 320,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -230,8 +258,10 @@
   "equiv": false,
   "tokens": 329,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -247,8 +277,10 @@
   "equiv": false,
   "tokens": 419,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -264,8 +296,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -281,8 +315,10 @@
   "equiv": false,
   "tokens": 312,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -296,8 +332,10 @@
   "equiv": false,
   "tokens": 168,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -311,8 +349,10 @@
   "equiv": false,
   "tokens": 259,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -326,8 +366,10 @@
   "equiv": false,
   "tokens": 153,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -341,8 +383,10 @@
   "equiv": false,
   "tokens": 338,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -358,8 +402,10 @@
   "equiv": false,
   "tokens": 356,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -373,8 +419,10 @@
   "equiv": false,
   "tokens": 258,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -388,8 +436,10 @@
   "equiv": false,
   "tokens": 261,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -403,8 +453,10 @@
   "equiv": false,
   "tokens": 282,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -418,8 +470,10 @@
   "equiv": false,
   "tokens": 341,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -433,8 +487,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -448,8 +504,10 @@
   "equiv": false,
   "tokens": 145,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -463,8 +521,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -478,8 +538,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -493,8 +555,10 @@
   "equiv": false,
   "tokens": 118,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -508,8 +572,10 @@
   "equiv": false,
   "tokens": 254,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -523,8 +589,10 @@
   "equiv": false,
   "tokens": 249,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -538,8 +606,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -553,8 +623,10 @@
   "equiv": false,
   "tokens": 201,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -568,8 +640,10 @@
   "equiv": false,
   "tokens": 292,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -583,8 +657,10 @@
   "equiv": false,
   "tokens": 163,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -598,8 +674,10 @@
   "equiv": false,
   "tokens": 183,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -613,8 +691,10 @@
   "equiv": false,
   "tokens": 383,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -628,8 +708,10 @@
   "equiv": false,
   "tokens": 259,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -643,8 +725,10 @@
   "equiv": false,
   "tokens": 269,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -658,8 +742,10 @@
   "equiv": false,
   "tokens": 248,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -673,8 +759,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -688,8 +776,10 @@
   "equiv": false,
   "tokens": 289,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -705,8 +795,10 @@
   "equiv": false,
   "tokens": 217,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -720,8 +812,10 @@
   "equiv": false,
   "tokens": 296,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -735,8 +829,10 @@
   "equiv": false,
   "tokens": 229,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -750,8 +846,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -765,8 +863,10 @@
   "equiv": false,
   "tokens": 259,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -780,8 +880,10 @@
   "equiv": false,
   "tokens": 140,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -797,8 +899,10 @@
   "equiv": false,
   "tokens": 152,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -814,8 +918,10 @@
   "equiv": false,
   "tokens": 158,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -831,8 +937,10 @@
   "equiv": false,
   "tokens": 150,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -846,8 +954,10 @@
   "equiv": false,
   "tokens": 183,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -863,8 +973,10 @@
   "equiv": false,
   "tokens": 178,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -880,8 +992,10 @@
   "equiv": false,
   "tokens": 135,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -895,8 +1009,10 @@
   "equiv": true,
   "tokens": 141,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -912,8 +1028,10 @@
   "equiv": false,
   "tokens": 179,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -927,8 +1045,10 @@
   "equiv": false,
   "tokens": 187,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -944,8 +1064,10 @@
   "equiv": false,
   "tokens": 155,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -961,8 +1083,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -976,8 +1100,10 @@
   "equiv": false,
   "tokens": 181,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -993,8 +1119,10 @@
   "equiv": false,
   "tokens": 203,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1008,8 +1136,10 @@
   "equiv": false,
   "tokens": 143,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1025,8 +1155,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1040,8 +1172,10 @@
   "equiv": false,
   "tokens": 185,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1057,8 +1191,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1074,8 +1210,10 @@
   "equiv": false,
   "tokens": 187,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1089,8 +1227,10 @@
   "equiv": false,
   "tokens": 222,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1106,8 +1246,10 @@
   "equiv": false,
   "tokens": 174,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1123,8 +1265,10 @@
   "equiv": false,
   "tokens": 214,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1140,8 +1284,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1157,8 +1303,10 @@
   "equiv": false,
   "tokens": 136,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1174,8 +1322,10 @@
   "equiv": false,
   "tokens": 188,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1191,8 +1341,10 @@
   "equiv": false,
   "tokens": 204,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1208,8 +1360,10 @@
   "equiv": false,
   "tokens": 225,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1225,8 +1379,10 @@
   "equiv": false,
   "tokens": 471,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1240,8 +1396,10 @@
   "equiv": false,
   "tokens": 228,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1255,8 +1413,10 @@
   "equiv": true,
   "tokens": 237,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "free",
@@ -1276,8 +1436,10 @@
   "equiv": false,
   "tokens": 176,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1291,8 +1453,10 @@
   "equiv": false,
   "tokens": 215,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1308,8 +1472,10 @@
   "equiv": false,
   "tokens": 466,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1323,8 +1489,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1340,8 +1508,10 @@
   "equiv": false,
   "tokens": 133,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1355,8 +1525,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1370,8 +1542,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1387,8 +1561,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1402,8 +1578,10 @@
   "equiv": false,
   "tokens": 253,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1419,8 +1597,10 @@
   "equiv": false,
   "tokens": 297,
   "truncated": false,
+  "error": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1436,8 +1616,10 @@
   "equiv": false,
   "tokens": 271,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1451,8 +1633,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1468,8 +1652,10 @@
   "equiv": false,
   "tokens": 279,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1485,8 +1671,10 @@
   "equiv": false,
   "tokens": 178,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1502,8 +1690,10 @@
   "equiv": false,
   "tokens": 168,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1519,8 +1709,10 @@
   "equiv": false,
   "tokens": 208,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1536,8 +1728,10 @@
   "equiv": false,
   "tokens": 196,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1551,8 +1745,10 @@
   "equiv": false,
   "tokens": 191,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1568,8 +1764,10 @@
   "equiv": false,
   "tokens": 475,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1585,8 +1783,10 @@
   "equiv": false,
   "tokens": 211,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1600,8 +1800,10 @@
   "equiv": false,
   "tokens": 265,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1615,8 +1817,10 @@
   "equiv": false,
   "tokens": 342,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1630,8 +1834,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1645,8 +1851,10 @@
   "equiv": false,
   "tokens": 207,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1660,8 +1868,10 @@
   "equiv": true,
   "tokens": 127,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1675,8 +1885,10 @@
   "equiv": false,
   "tokens": 306,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1690,8 +1902,10 @@
   "equiv": false,
   "tokens": 332,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1705,8 +1919,10 @@
   "equiv": false,
   "tokens": 211,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1720,8 +1936,10 @@
   "equiv": false,
   "tokens": 337,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "9",
@@ -1741,8 +1959,10 @@
   "equiv": false,
   "tokens": 276,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1756,8 +1976,10 @@
   "equiv": true,
   "tokens": 295,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1768,13 +1990,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1788,8 +2012,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1803,8 +2029,10 @@
   "equiv": false,
   "tokens": 320,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1818,8 +2046,10 @@
   "equiv": false,
   "tokens": 340,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1830,13 +2060,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1850,8 +2082,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1865,8 +2099,10 @@
   "equiv": false,
   "tokens": 336,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1880,8 +2116,10 @@
   "equiv": false,
   "tokens": 168,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1895,8 +2133,10 @@
   "equiv": false,
   "tokens": 241,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1910,8 +2150,10 @@
   "equiv": false,
   "tokens": 153,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1927,8 +2169,10 @@
   "equiv": false,
   "tokens": 404,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1942,8 +2186,10 @@
   "equiv": false,
   "tokens": 366,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1957,8 +2203,10 @@
   "equiv": false,
   "tokens": 258,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1972,8 +2220,10 @@
   "equiv": false,
   "tokens": 264,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1989,8 +2239,10 @@
   "equiv": false,
   "tokens": 289,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2001,13 +2253,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2021,8 +2275,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2036,8 +2292,10 @@
   "equiv": false,
   "tokens": 217,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2051,8 +2309,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2066,8 +2326,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2081,8 +2343,10 @@
   "equiv": false,
   "tokens": 118,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2093,13 +2357,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2110,13 +2376,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2130,8 +2398,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2145,8 +2415,10 @@
   "equiv": false,
   "tokens": 201,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2160,8 +2432,10 @@
   "equiv": false,
   "tokens": 292,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2175,8 +2449,10 @@
   "equiv": false,
   "tokens": 163,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2190,8 +2466,10 @@
   "equiv": false,
   "tokens": 183,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2202,13 +2480,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2222,8 +2502,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2237,8 +2519,10 @@
   "equiv": false,
   "tokens": 269,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2252,8 +2536,10 @@
   "equiv": false,
   "tokens": 246,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2267,8 +2553,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2282,8 +2570,10 @@
   "equiv": false,
   "tokens": 289,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2297,8 +2587,10 @@
   "equiv": false,
   "tokens": 217,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2312,8 +2604,10 @@
   "equiv": false,
   "tokens": 296,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2327,8 +2621,10 @@
   "equiv": false,
   "tokens": 222,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2342,8 +2638,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2357,8 +2655,10 @@
   "equiv": false,
   "tokens": 259,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2372,8 +2672,10 @@
   "equiv": false,
   "tokens": 140,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2389,8 +2691,10 @@
   "equiv": false,
   "tokens": 152,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2406,8 +2710,10 @@
   "equiv": false,
   "tokens": 158,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2423,8 +2729,10 @@
   "equiv": false,
   "tokens": 150,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2438,8 +2746,10 @@
   "equiv": false,
   "tokens": 183,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2455,8 +2765,10 @@
   "equiv": false,
   "tokens": 178,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2472,8 +2784,10 @@
   "equiv": false,
   "tokens": 151,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2487,8 +2801,10 @@
   "equiv": true,
   "tokens": 141,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2504,8 +2820,10 @@
   "equiv": false,
   "tokens": 179,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2519,8 +2837,10 @@
   "equiv": false,
   "tokens": 187,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2536,8 +2856,10 @@
   "equiv": false,
   "tokens": 155,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2553,8 +2875,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2568,8 +2892,10 @@
   "equiv": false,
   "tokens": 181,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2585,8 +2911,10 @@
   "equiv": false,
   "tokens": 203,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2600,8 +2928,10 @@
   "equiv": false,
   "tokens": 143,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2617,8 +2947,10 @@
   "equiv": false,
   "tokens": 182,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2632,8 +2964,10 @@
   "equiv": false,
   "tokens": 185,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2649,8 +2983,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2666,8 +3002,10 @@
   "equiv": false,
   "tokens": 187,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2681,8 +3019,10 @@
   "equiv": false,
   "tokens": 222,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2698,8 +3038,10 @@
   "equiv": false,
   "tokens": 174,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2715,8 +3057,10 @@
   "equiv": false,
   "tokens": 214,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2732,8 +3076,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2749,8 +3095,10 @@
   "equiv": false,
   "tokens": 136,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2766,8 +3114,10 @@
   "equiv": false,
   "tokens": 188,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2783,8 +3133,10 @@
   "equiv": false,
   "tokens": 140,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2798,8 +3150,10 @@
   "equiv": false,
   "tokens": 145,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2815,8 +3169,10 @@
   "equiv": false,
   "tokens": 160,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2830,8 +3186,10 @@
   "equiv": false,
   "tokens": 207,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2845,8 +3203,10 @@
   "equiv": false,
   "tokens": 239,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2860,8 +3220,10 @@
   "equiv": false,
   "tokens": 176,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2875,8 +3237,10 @@
   "equiv": false,
   "tokens": 215,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2892,8 +3256,10 @@
   "equiv": false,
   "tokens": 117,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2907,8 +3273,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2922,8 +3290,10 @@
   "equiv": false,
   "tokens": 141,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2937,8 +3307,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2952,8 +3324,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2967,8 +3341,10 @@
   "equiv": false,
   "tokens": 185,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2984,8 +3360,10 @@
   "equiv": false,
   "tokens": 294,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2999,8 +3377,10 @@
   "equiv": false,
   "tokens": 206,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3016,8 +3396,10 @@
   "equiv": false,
   "tokens": 148,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3031,8 +3413,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3046,8 +3430,10 @@
   "equiv": false,
   "tokens": 248,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3061,8 +3447,10 @@
   "equiv": false,
   "tokens": 194,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3078,8 +3466,10 @@
   "equiv": false,
   "tokens": 168,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3095,8 +3485,10 @@
   "equiv": false,
   "tokens": 208,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3112,8 +3504,10 @@
   "equiv": false,
   "tokens": 196,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3127,8 +3521,10 @@
   "equiv": false,
   "tokens": 191,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3144,8 +3540,10 @@
   "equiv": false,
   "tokens": 152,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3161,8 +3559,10 @@
   "equiv": false,
   "tokens": 196,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3176,8 +3576,10 @@
   "equiv": false,
   "tokens": 265,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3191,8 +3593,10 @@
   "equiv": false,
   "tokens": 342,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3206,8 +3610,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3221,8 +3627,10 @@
   "equiv": false,
   "tokens": 207,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3236,8 +3644,10 @@
   "equiv": true,
   "tokens": 127,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3251,8 +3661,10 @@
   "equiv": false,
   "tokens": 306,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3266,8 +3678,10 @@
   "equiv": false,
   "tokens": 274,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3281,8 +3695,10 @@
   "equiv": false,
   "tokens": 220,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3296,8 +3712,10 @@
   "equiv": false,
   "tokens": 337,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3311,8 +3729,10 @@
   "equiv": false,
   "tokens": 276,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3326,8 +3746,10 @@
   "equiv": true,
   "tokens": 295,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3338,13 +3760,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3358,8 +3782,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3373,8 +3799,10 @@
   "equiv": false,
   "tokens": 320,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3388,8 +3816,10 @@
   "equiv": false,
   "tokens": 327,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3400,13 +3830,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3420,8 +3852,10 @@
   "equiv": false,
   "tokens": 286,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3435,8 +3869,10 @@
   "equiv": false,
   "tokens": 336,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3450,8 +3886,10 @@
   "equiv": false,
   "tokens": 168,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3465,8 +3903,10 @@
   "equiv": false,
   "tokens": 241,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3480,8 +3920,10 @@
   "equiv": false,
   "tokens": 153,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3495,8 +3937,10 @@
   "equiv": false,
   "tokens": 331,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3510,8 +3954,10 @@
   "equiv": false,
   "tokens": 356,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3525,8 +3971,10 @@
   "equiv": false,
   "tokens": 258,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3540,8 +3988,10 @@
   "equiv": false,
   "tokens": 261,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3555,8 +4005,10 @@
   "equiv": false,
   "tokens": 478,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3570,8 +4022,10 @@
   "equiv": false,
   "tokens": 653,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3585,8 +4039,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3600,8 +4056,10 @@
   "equiv": false,
   "tokens": 217,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3615,8 +4073,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3630,8 +4090,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3645,8 +4107,10 @@
   "equiv": false,
   "tokens": 118,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3660,8 +4124,10 @@
   "equiv": false,
   "tokens": 428,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3675,8 +4141,10 @@
   "equiv": false,
   "tokens": 251,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3690,8 +4158,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3705,8 +4175,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3720,8 +4192,10 @@
   "equiv": false,
   "tokens": 292,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3735,8 +4209,10 @@
   "equiv": false,
   "tokens": 163,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3750,8 +4226,10 @@
   "equiv": false,
   "tokens": 183,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3762,13 +4240,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3782,8 +4262,10 @@
   "equiv": false,
   "tokens": 259,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3797,8 +4279,10 @@
   "equiv": false,
   "tokens": 269,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3809,13 +4293,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3829,8 +4315,10 @@
   "equiv": false,
   "tokens": 324,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3844,8 +4332,10 @@
   "equiv": false,
   "tokens": 289,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3859,8 +4349,10 @@
   "equiv": false,
   "tokens": 229,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3874,8 +4366,10 @@
   "equiv": false,
   "tokens": 296,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3889,8 +4383,10 @@
   "equiv": false,
   "tokens": 229,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3904,8 +4400,10 @@
   "equiv": false,
   "tokens": 245,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3919,8 +4417,10 @@
   "equiv": false,
   "tokens": 428,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3934,8 +4434,10 @@
   "equiv": false,
   "tokens": 140,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3949,8 +4451,10 @@
   "equiv": true,
   "tokens": 156,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3966,8 +4470,10 @@
   "equiv": false,
   "tokens": 158,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3983,8 +4489,10 @@
   "equiv": false,
   "tokens": 150,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3998,8 +4506,10 @@
   "equiv": false,
   "tokens": 159,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4015,8 +4525,10 @@
   "equiv": false,
   "tokens": 178,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4030,8 +4542,10 @@
   "equiv": false,
   "tokens": 143,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4045,8 +4559,10 @@
   "equiv": true,
   "tokens": 141,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4060,8 +4576,10 @@
   "equiv": true,
   "tokens": 201,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4075,8 +4593,10 @@
   "equiv": false,
   "tokens": 187,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4092,8 +4612,10 @@
   "equiv": false,
   "tokens": 155,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4109,8 +4631,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4124,8 +4648,10 @@
   "equiv": false,
   "tokens": 181,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4141,8 +4667,10 @@
   "equiv": false,
   "tokens": 203,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4156,8 +4684,10 @@
   "equiv": false,
   "tokens": 143,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4173,8 +4703,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4188,8 +4720,10 @@
   "equiv": false,
   "tokens": 185,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4205,8 +4739,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4222,8 +4758,10 @@
   "equiv": false,
   "tokens": 187,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4237,8 +4775,10 @@
   "equiv": false,
   "tokens": 222,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4254,8 +4794,10 @@
   "equiv": false,
   "tokens": 174,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4271,8 +4813,10 @@
   "equiv": false,
   "tokens": 214,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4288,8 +4832,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4305,8 +4851,10 @@
   "equiv": false,
   "tokens": 136,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4322,8 +4870,10 @@
   "equiv": false,
   "tokens": 201,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4337,8 +4887,10 @@
   "equiv": false,
   "tokens": 157,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4352,8 +4904,10 @@
   "equiv": false,
   "tokens": 145,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4367,8 +4921,10 @@
   "equiv": false,
   "tokens": 152,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4382,8 +4938,10 @@
   "equiv": false,
   "tokens": 179,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4397,8 +4955,10 @@
   "equiv": true,
   "tokens": 237,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "free",
@@ -4418,8 +4978,10 @@
   "equiv": false,
   "tokens": 176,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4433,8 +4995,10 @@
   "equiv": false,
   "tokens": 215,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4450,8 +5014,10 @@
   "equiv": false,
   "tokens": 121,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4465,8 +5031,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4482,8 +5050,10 @@
   "equiv": false,
   "tokens": 130,
   "truncated": false,
+  "error": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4497,8 +5067,10 @@
   "equiv": false,
   "tokens": 173,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4512,8 +5084,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4527,8 +5101,10 @@
   "equiv": false,
   "tokens": 185,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4542,8 +5118,10 @@
   "equiv": false,
   "tokens": 279,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4557,8 +5135,10 @@
   "equiv": false,
   "tokens": 206,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4572,8 +5152,10 @@
   "equiv": false,
   "tokens": 193,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4587,8 +5169,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4602,8 +5186,10 @@
   "equiv": false,
   "tokens": 244,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4617,8 +5203,10 @@
   "equiv": false,
   "tokens": 194,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4632,8 +5220,10 @@
   "equiv": false,
   "tokens": 197,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4644,13 +5234,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4664,8 +5256,10 @@
   "equiv": false,
   "tokens": 227,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4679,8 +5273,10 @@
   "equiv": false,
   "tokens": 191,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4694,8 +5290,10 @@
   "equiv": false,
   "tokens": 148,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4709,8 +5307,10 @@
   "equiv": false,
   "tokens": 228,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4724,8 +5324,10 @@
   "equiv": false,
   "tokens": 266,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4739,8 +5341,10 @@
   "equiv": false,
   "tokens": 343,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4754,8 +5358,10 @@
   "equiv": false,
   "tokens": 261,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4769,8 +5375,10 @@
   "equiv": false,
   "tokens": 208,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4784,8 +5392,10 @@
   "equiv": true,
   "tokens": 128,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4799,8 +5409,10 @@
   "equiv": false,
   "tokens": 307,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4814,8 +5426,10 @@
   "equiv": false,
   "tokens": 333,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4829,8 +5443,10 @@
   "equiv": false,
   "tokens": 212,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4844,8 +5460,10 @@
   "equiv": false,
   "tokens": 338,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4859,8 +5477,10 @@
   "equiv": false,
   "tokens": 277,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4874,8 +5494,10 @@
   "equiv": true,
   "tokens": 296,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4886,13 +5508,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1062,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4906,8 +5530,10 @@
   "equiv": false,
   "tokens": 261,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4921,8 +5547,10 @@
   "equiv": false,
   "tokens": 387,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4936,8 +5564,10 @@
   "equiv": false,
   "tokens": 341,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4951,8 +5581,10 @@
   "equiv": false,
   "tokens": 354,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4966,8 +5598,10 @@
   "equiv": false,
   "tokens": 287,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4981,8 +5615,10 @@
   "equiv": false,
   "tokens": 337,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -4996,8 +5632,10 @@
   "equiv": false,
   "tokens": 169,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5011,8 +5649,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5026,8 +5666,10 @@
   "equiv": false,
   "tokens": 154,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5041,8 +5683,10 @@
   "equiv": false,
   "tokens": 332,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5056,8 +5700,10 @@
   "equiv": false,
   "tokens": 357,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5071,8 +5717,10 @@
   "equiv": false,
   "tokens": 259,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5086,8 +5734,10 @@
   "equiv": false,
   "tokens": 262,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5101,8 +5751,10 @@
   "equiv": false,
   "tokens": 479,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5116,8 +5768,10 @@
   "equiv": false,
   "tokens": 638,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5131,8 +5785,10 @@
   "equiv": false,
   "tokens": 325,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5146,8 +5802,10 @@
   "equiv": false,
   "tokens": 218,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5161,8 +5819,10 @@
   "equiv": false,
   "tokens": 170,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5176,8 +5836,10 @@
   "equiv": false,
   "tokens": 302,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5191,8 +5853,10 @@
   "equiv": false,
   "tokens": 119,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5206,8 +5870,10 @@
   "equiv": false,
   "tokens": 429,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5221,8 +5887,10 @@
   "equiv": false,
   "tokens": 251,
   "truncated": false,
+  "error": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5236,8 +5904,10 @@
   "equiv": false,
   "tokens": 246,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5251,8 +5921,10 @@
   "equiv": false,
   "tokens": 204,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5266,8 +5938,10 @@
   "equiv": false,
   "tokens": 293,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5281,8 +5955,10 @@
   "equiv": false,
   "tokens": 164,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5296,8 +5972,10 @@
   "equiv": false,
   "tokens": 184,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5308,13 +5986,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1066,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5328,8 +6008,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5343,8 +6025,10 @@
   "equiv": false,
   "tokens": 278,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5355,13 +6039,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1058,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5375,8 +6061,10 @@
   "equiv": false,
   "tokens": 325,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5390,8 +6078,10 @@
   "equiv": false,
   "tokens": 274,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5405,8 +6095,10 @@
   "equiv": false,
   "tokens": 218,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5420,8 +6112,10 @@
   "equiv": false,
   "tokens": 297,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5435,8 +6129,10 @@
   "equiv": false,
   "tokens": 230,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5450,8 +6146,10 @@
   "equiv": false,
   "tokens": 246,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5465,8 +6163,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5480,8 +6180,10 @@
   "equiv": false,
   "tokens": 141,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5495,8 +6197,10 @@
   "equiv": true,
   "tokens": 157,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5510,8 +6214,10 @@
   "equiv": false,
   "tokens": 143,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5525,8 +6231,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5540,8 +6248,10 @@
   "equiv": false,
   "tokens": 184,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5555,8 +6265,10 @@
   "equiv": false,
   "tokens": 171,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5570,8 +6282,10 @@
   "equiv": false,
   "tokens": 144,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5585,8 +6299,10 @@
   "equiv": true,
   "tokens": 142,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5600,8 +6316,10 @@
   "equiv": true,
   "tokens": 202,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5615,8 +6333,10 @@
   "equiv": false,
   "tokens": 188,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5630,8 +6350,10 @@
   "equiv": false,
   "tokens": 159,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5645,8 +6367,10 @@
   "equiv": false,
   "tokens": 167,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5660,8 +6384,10 @@
   "equiv": false,
   "tokens": 182,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5675,8 +6401,10 @@
   "equiv": false,
   "tokens": 272,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5690,8 +6418,10 @@
   "equiv": false,
   "tokens": 144,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5705,8 +6435,10 @@
   "equiv": false,
   "tokens": 167,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5720,8 +6452,10 @@
   "equiv": false,
   "tokens": 186,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5735,8 +6469,10 @@
   "equiv": false,
   "tokens": 224,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5750,8 +6486,10 @@
   "equiv": false,
   "tokens": 209,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5765,8 +6503,10 @@
   "equiv": false,
   "tokens": 223,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5780,8 +6520,10 @@
   "equiv": false,
   "tokens": 236,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5795,8 +6537,10 @@
   "equiv": false,
   "tokens": 175,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5810,8 +6554,10 @@
   "equiv": false,
   "tokens": 186,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5825,8 +6571,10 @@
   "equiv": false,
   "tokens": 154,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5840,8 +6588,10 @@
   "equiv": false,
   "tokens": 249,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5855,8 +6605,10 @@
   "equiv": false,
   "tokens": 142,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5870,8 +6622,10 @@
   "equiv": false,
   "tokens": 146,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5885,8 +6639,10 @@
   "equiv": false,
   "tokens": 153,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5900,8 +6656,10 @@
   "equiv": false,
   "tokens": 215,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5915,8 +6673,10 @@
   "equiv": true,
   "tokens": 252,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5930,8 +6690,10 @@
   "equiv": false,
   "tokens": 179,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5945,8 +6707,10 @@
   "equiv": false,
   "tokens": 216,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5960,8 +6724,10 @@
   "equiv": false,
   "tokens": 144,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5975,8 +6741,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -5990,8 +6758,10 @@
   "equiv": false,
   "tokens": 129,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6005,8 +6775,10 @@
   "equiv": false,
   "tokens": 174,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6020,8 +6792,10 @@
   "equiv": false,
   "tokens": 190,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6035,8 +6809,10 @@
   "equiv": false,
   "tokens": 186,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6047,13 +6823,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1073,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6067,8 +6845,10 @@
   "equiv": false,
   "tokens": 207,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6082,8 +6862,10 @@
   "equiv": false,
   "tokens": 194,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6097,8 +6879,10 @@
   "equiv": false,
   "tokens": 170,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6112,8 +6896,10 @@
   "equiv": false,
   "tokens": 249,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6127,8 +6913,10 @@
   "equiv": false,
   "tokens": 195,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6142,8 +6930,10 @@
   "equiv": false,
   "tokens": 182,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6154,13 +6944,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1076,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6174,8 +6966,10 @@
   "equiv": false,
   "tokens": 228,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6189,8 +6983,10 @@
   "equiv": false,
   "tokens": 192,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6204,8 +7000,10 @@
   "equiv": false,
   "tokens": 149,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6219,8 +7017,10 @@
   "equiv": false,
   "tokens": 246,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6234,8 +7034,10 @@
   "equiv": false,
   "tokens": 267,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6249,8 +7051,10 @@
   "equiv": false,
   "tokens": 346,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6264,8 +7068,10 @@
   "equiv": false,
   "tokens": 262,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6279,8 +7085,10 @@
   "equiv": false,
   "tokens": 209,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6294,8 +7102,10 @@
   "equiv": true,
   "tokens": 129,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6306,13 +7116,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1061,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6323,13 +7135,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6343,8 +7157,10 @@
   "equiv": false,
   "tokens": 213,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6358,8 +7174,10 @@
   "equiv": false,
   "tokens": 339,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6373,8 +7191,10 @@
   "equiv": false,
   "tokens": 278,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6388,8 +7208,10 @@
   "equiv": true,
   "tokens": 297,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6400,13 +7222,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1059,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6420,8 +7244,10 @@
   "equiv": false,
   "tokens": 262,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6435,8 +7261,10 @@
   "equiv": false,
   "tokens": 322,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6450,8 +7278,10 @@
   "equiv": false,
   "tokens": 361,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6465,8 +7295,10 @@
   "equiv": false,
   "tokens": 424,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6480,8 +7312,10 @@
   "equiv": false,
   "tokens": 262,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6495,8 +7329,10 @@
   "equiv": false,
   "tokens": 314,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6510,8 +7346,10 @@
   "equiv": false,
   "tokens": 170,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6525,8 +7363,10 @@
   "equiv": false,
   "tokens": 261,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6540,8 +7380,10 @@
   "equiv": false,
   "tokens": 163,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6555,8 +7397,10 @@
   "equiv": false,
   "tokens": 361,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6570,8 +7414,10 @@
   "equiv": false,
   "tokens": 358,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6585,8 +7431,10 @@
   "equiv": false,
   "tokens": 260,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6600,8 +7448,10 @@
   "equiv": false,
   "tokens": 263,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6612,13 +7462,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6629,13 +7481,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6646,13 +7500,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6663,13 +7519,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6680,13 +7538,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6697,13 +7557,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6714,13 +7576,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6731,13 +7595,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6748,13 +7614,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1063,
   "truncated": true,
+  "error": false,
   "interventions": 3,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6765,13 +7633,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6785,8 +7655,10 @@
   "equiv": false,
   "tokens": 172,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6797,13 +7669,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6814,13 +7688,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6831,13 +7707,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6848,13 +7726,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1063,
   "truncated": true,
+  "error": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6865,13 +7745,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6885,8 +7767,10 @@
   "equiv": false,
   "tokens": 279,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6897,13 +7781,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6914,13 +7800,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6931,13 +7819,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6948,13 +7838,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6965,13 +7857,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6982,13 +7876,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -6999,13 +7895,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7016,13 +7914,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7036,8 +7936,10 @@
   "equiv": false,
   "tokens": 142,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7051,8 +7953,10 @@
   "equiv": true,
   "tokens": 158,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7066,8 +7970,10 @@
   "equiv": false,
   "tokens": 174,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7081,8 +7987,10 @@
   "equiv": true,
   "tokens": 184,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7096,8 +8004,10 @@
   "equiv": false,
   "tokens": 161,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7111,8 +8021,10 @@
   "equiv": true,
   "tokens": 186,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7126,8 +8038,10 @@
   "equiv": false,
   "tokens": 145,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7141,8 +8055,10 @@
   "equiv": true,
   "tokens": 141,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7156,8 +8072,10 @@
   "equiv": true,
   "tokens": 203,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7171,8 +8089,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7186,8 +8106,10 @@
   "equiv": false,
   "tokens": 183,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7198,13 +8120,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7215,13 +8139,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7235,8 +8161,10 @@
   "equiv": true,
   "tokens": 220,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7247,13 +8175,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7267,8 +8197,10 @@
   "equiv": false,
   "tokens": 194,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7279,13 +8211,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7296,13 +8230,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7316,8 +8252,10 @@
   "equiv": false,
   "tokens": 184,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7331,8 +8269,10 @@
   "equiv": false,
   "tokens": 224,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7343,13 +8283,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7360,13 +8302,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7380,8 +8324,10 @@
   "equiv": false,
   "tokens": 177,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7395,8 +8341,10 @@
   "equiv": false,
   "tokens": 186,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7407,13 +8355,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7424,13 +8374,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7444,8 +8396,10 @@
   "equiv": false,
   "tokens": 193,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7456,13 +8410,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7476,8 +8432,10 @@
   "equiv": false,
   "tokens": 181,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7488,13 +8446,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7505,13 +8465,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7522,13 +8484,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7542,8 +8506,10 @@
   "equiv": true,
   "tokens": 138,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7554,13 +8520,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7571,13 +8539,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7591,8 +8561,10 @@
   "equiv": false,
   "tokens": 189,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7606,8 +8578,10 @@
   "equiv": false,
   "tokens": 195,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7618,13 +8592,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7638,8 +8614,10 @@
   "equiv": false,
   "tokens": 281,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7650,13 +8628,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7667,13 +8647,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7687,8 +8669,10 @@
   "equiv": false,
   "tokens": 178,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7699,13 +8683,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7719,8 +8705,10 @@
   "equiv": false,
   "tokens": 196,
   "truncated": false,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7731,13 +8719,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7748,13 +8738,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7765,13 +8757,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7782,13 +8776,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7799,13 +8795,15 @@
   "parse": false,
   "conform": false,
   "kinds": [
-   "syntax"
+   "truncated"
   ],
   "equiv": false,
   "tokens": 1024,
   "truncated": true,
+  "error": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -7819,8 +8817,10 @@
   "equiv": false,
   "tokens": 236,
   "truncated": false,
+  "error": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  }
 ]

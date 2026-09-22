@@ -54,19 +54,25 @@ def complete(base_url: str, key: str, body: dict, timeout: int = 600,
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 reply = json.loads(response.read())
-            message = reply["choices"][0]["message"]
-            # vLLM renamed reasoning_content to reasoning; gateways in front of an older
-            # vLLM still send the old name. Reading only one of them silently loses the thought.
-            return (message.get("content") or "",
-                    reply.get("usage", {}).get("completion_tokens", 0),
-                    reply["choices"][0].get("finish_reason") or "stop",
-                    message.get("reasoning_content") or message.get("reasoning") or "")
+            choice = reply["choices"][0]
+            message = choice["message"]
         except urllib.error.HTTPError as error:
             detail = error.read().decode(errors="replace")[:300]
             if error.code < 500 or attempt == attempts:
                 raise GatewayError(f"HTTP {error.code}: {detail}") from None
-        except OSError as error:
+        except OSError as error:  # connection trouble, timeouts
             if attempt == attempts:
                 raise GatewayError(str(error)) from None
+        except (ValueError, KeyError, IndexError, TypeError) as error:
+            # a 200 that is not the JSON we asked for: a proxy's HTML page, an error object
+            if attempt == attempts:
+                raise GatewayError(f"malformed reply: {type(error).__name__}: {error}") from None
+        else:
+            # vLLM renamed reasoning_content to reasoning; gateways in front of an older
+            # vLLM still send the old name. Reading only one of them silently loses the thought.
+            return (message.get("content") or "",
+                    (reply.get("usage") or {}).get("completion_tokens", 0),
+                    choice.get("finish_reason") or "stop",
+                    message.get("reasoning_content") or message.get("reasoning") or "")
         time.sleep(5 * attempt)
     raise AssertionError("unreachable")

@@ -96,7 +96,8 @@ def main() -> int:
         text = reply["choices"][0]["message"].get("content") or ""
         print(f"in the L2 grammar: {grammar.accepts(text)} | contains PDDL: {extract_pddl(text) is not None}")
         print(text[:600])
-        reasoning = reply["choices"][0]["message"].get("reasoning_content") or ""
+        reasoning = (reply["choices"][0]["message"].get("reasoning_content")
+                     or reply["choices"][0]["message"].get("reasoning") or "")
         if reasoning:
             print(f"(the model also returned {len(reasoning)} characters of separate reasoning)")
 

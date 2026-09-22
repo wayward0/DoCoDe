@@ -19,8 +19,8 @@ What is wrong with the 5 non-equivalent L0 outputs (an output can have several k
 | kind | outputs | lowest level that prevents it |
 |---|---|---|
 | semantic only (reads fine, conforms, wrong meaning) | 0 | none |
-| no_pddl | 5 | L1 |
+| truncated | 5 | none |
 
-Addressable share: 5/5 = 100% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+Addressable share: 0/5 = 0% of L0 failures contain an error that some constraint level rules out (truncated outputs excluded: no level prevents them).
 
 Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +2/-5 (p=0.45), L3 +1/-27 (p=2.2e-07)

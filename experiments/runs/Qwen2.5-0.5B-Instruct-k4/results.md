@@ -23,12 +23,13 @@ What is wrong with the 100 non-equivalent L0 outputs (an output can have several
 | kind | outputs | lowest level that prevents it |
 |---|---|---|
 | semantic only (reads fine, conforms, wrong meaning) | 55 | none |
-| syntax | 28 | L1 |
+| truncated | 26 | none |
 | unknown_predicate | 9 | L2 |
 | undeclared_object | 5 | L3 |
 | arity_mismatch | 4 | L2 |
+| syntax | 2 | L1 |
 
-Addressable share: 45/100 = 45% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+Addressable share: 19/100 = 19% of L0 failures contain an error that some constraint level rules out (truncated outputs excluded: no level prevents them).
 
 Most frequent mid-answer steers (model wanted -> grammar forced):
 

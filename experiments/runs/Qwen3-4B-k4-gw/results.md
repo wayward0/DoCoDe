@@ -23,9 +23,10 @@ What is wrong with the 65 non-equivalent L0 outputs (an output can have several 
 | kind | outputs | lowest level that prevents it |
 |---|---|---|
 | semantic only (reads fine, conforms, wrong meaning) | 56 | none |
-| syntax | 8 | L1 |
+| syntax | 5 | L1 |
+| truncated | 3 | none |
 | undeclared_object | 1 | L3 |
 
-Addressable share: 9/65 = 14% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+Addressable share: 6/65 = 9% of L0 failures contain an error that some constraint level rules out (truncated outputs excluded: no level prevents them).
 
 Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +0/-0 (p=1), L3 +0/-0 (p=1), L4p +13/-8 (p=0.38), L4 +10/-16 (p=0.33)

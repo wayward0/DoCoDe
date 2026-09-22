@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from evaluate_run import mcnemar  # noqa: E402
+from evaluate_run import TRUNCATED, addressable, mcnemar  # noqa: E402
 
 RUNS = ROOT / "experiments/runs"
 OUT = ROOT / "experiments/figures"
@@ -32,7 +32,7 @@ OUT = ROOT / "experiments/figures"
 # under 3:1 on the surface, so every series is also direct-labelled and has its
 # own marker shape).
 SURFACE, INK, INK2, MUTED, GRID, AXIS = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e1e0d9", "#c3c2b7"
-BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"
+BLUE, ORANGE, AQUA, YELLOW = "#2a78d6", "#eb6834", "#1baf7a", "#eda100"
 
 SIZES = [("0.5B", 0.5, "Qwen2.5-0.5B-Instruct-k4"), ("1.5B", 1.5, "Qwen2.5-1.5B-Instruct-k4"),
          ("3B", 3, "Qwen2.5-3B-Instruct-k4"), ("7B", 7, "Qwen2.5-7B-Instruct-k4"),
@@ -142,7 +142,7 @@ def fig_scale(runs: dict) -> None:
     fig, (left, right) = plt.subplots(1, 2, figsize=(12, 5.6), gridspec_kw={"wspace": 0.28})
     fig.subplots_adjust(left=0.07, right=0.9, top=0.74, bottom=0.16)
     title(fig, "约束解码的目标在 7B 就已消失；先分析再作答只在 27B 上转正",
-          "左：L0 的失败中，含有某个约束层级能按构造排除的错误的比例。右：与标准答案语义等价的比例。\n"
+          "左：L0 的失败中，含有某个约束层级能按构造排除的错误的比例（写到长度上限的不算：约束也拦不住）。右：语义等价的比例。\n"
           "Qwen2.5 与 Qwen3.8 之间不连线：那一跳同时换了模型系列，不能读作规模效应。")
 
     xs = [x for _, x, _ in present]
@@ -150,7 +150,7 @@ def fig_scale(runs: dict) -> None:
     share = []
     for _, _, name in present:
         failures = [r for r in level(runs[name], "L0") if not r["equiv"]]
-        share.append(100 * sum(1 for r in failures if r["kinds"]) / len(failures))
+        share.append(100 * sum(1 for r in failures if addressable(r)) / len(failures))
     style(left)
     size_axis(left, present)
     draw(left, xs, share, names, color=BLUE, linewidth=2, marker="o", markersize=7,
@@ -198,7 +198,8 @@ def fig_placement(gw, think) -> None:
         ("先推理，再单独约束作答 (L4)", level(gw, "L4"), BLUE),
         ("先推理，不约束", free, BLUE),
         ("先推理，单轮全程约束", level(think, "L2"), BLUE),
-        ("不推理 (L0；L1–L3 同为 74)", level(gw, "L0"), AXIS),
+        ("不推理 (L0；L1–L3 为 " + "/".join(f"{pct(level(gw, l), 'equiv'):.0f}" for l in ("L1", "L2", "L3")) + ")",
+         level(gw, "L0"), AXIS),
         ("先推理，两阶段约束 (L3)", level(think, "L3"), BLUE),
     ]
     fig, ax = plt.subplots(figsize=(11, 4.9))
@@ -298,19 +299,23 @@ def fig_cost(gw, think, critique) -> None:
 def fig_errors(runs: dict) -> None:
     """What the L0 outputs are, size by size."""
     present = [s for s in SIZES if runs.get(s[2])]
-    parts = {"正确": [], "仅语义错误（约束无能为力）": [], "含可被约束消除的错误": []}
+    # Stacked in palette-slot order, which is what the colour check validated for neighbours.
+    parts = {"正确": [], "含可被约束消除的错误": [], "仅语义错误（约束无能为力）": [],
+             "写到长度上限（约束也拦不住）": []}
     for _, _, name in present:
         rows = level(runs[name], "L0")
-        parts["正确"].append(pct(rows, "equiv"))
         wrong = [r for r in rows if not r["equiv"]]
-        parts["含可被约束消除的错误"].append(100 * sum(1 for r in wrong if r["kinds"]) / len(rows))
-        parts["仅语义错误（约束无能为力）"].append(100 * sum(1 for r in wrong if not r["kinds"]) / len(rows))
-    colors = {"正确": BLUE, "含可被约束消除的错误": ORANGE, "仅语义错误（约束无能为力）": AQUA}
+        share = lambda test: 100 * sum(1 for r in wrong if test(r)) / len(rows)
+        parts["正确"].append(pct(rows, "equiv"))
+        parts["含可被约束消除的错误"].append(share(addressable))
+        parts["仅语义错误（约束无能为力）"].append(share(lambda r: not r["kinds"]))
+        parts["写到长度上限（约束也拦不住）"].append(share(lambda r: TRUNCATED in r["kinds"]))
+    colors = dict(zip(parts, (BLUE, ORANGE, AQUA, YELLOW)))
 
     fig, ax = plt.subplots(figsize=(10, 5.4))
     fig.subplots_adjust(left=0.08, right=0.68, top=0.78, bottom=0.17)
-    title(fig, "无约束输出（L0）的构成：约束能管的部分逐级缩到零",
-          "每根柱是 100 个输出。一个输出只要含有任何一个约束层级能排除的错误，就算入橙色。")
+    title(fig, "无约束输出（L0）的构成：约束能管的部分一直很小，到 7B 归零",
+          "每根柱是 100 个输出。橙色：含有某个约束层级能按构造排除的错误。黄色：写到长度上限——加了约束的层级截断得一样多。")
     style(ax)
     xs = list(range(len(present)))
     bottom = [0.0] * len(present)
@@ -320,7 +325,7 @@ def fig_errors(runs: dict) -> None:
         for x, b, v in zip(xs, bottom, values):
             if v >= 8:
                 ax.text(x, b + v / 2, f"{v:.0f}", ha="center", va="center",
-                        color="white" if colors[name] != AQUA else INK, fontsize=10.5, weight="bold")
+                        color="white" if colors[name] in (BLUE, ORANGE) else INK, fontsize=10.5, weight="bold")
         bottom = [b + v for b, v in zip(bottom, values)]
     ax.set_xticks(xs, [label for label, _, _ in present])
     ax.set_ylim(0, 100)

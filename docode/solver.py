@@ -16,25 +16,29 @@ from __future__ import annotations
 
 import os
 import shutil
+import signal
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SEARCH = "astar(lmcut())"
+# Only existence matters, not plan length: greedy search with duplicate detection is
+# complete, and the FF heuristic prunes only states from which the goal is truly
+# unreachable, so "exhausted" is a proof of unsolvability.
+SEARCH = "eager_greedy([ff()])"
+# Fast Downward's driver exit codes (driver/returncodes.py).
+PLAN_FOUND = {0, 1, 2, 3}  # 1-3: found a plan, then ran out of memory and/or time
+PROVED_UNSOLVABLE = {10, 11}  # 10 by the translator, 11 by the search
+# 12 is an incomplete search giving up: no proof either way, like a timeout.
 
 
 def find_planner() -> list[str] | None:
-    """The command that runs Fast Downward, or None if it is not installed."""
+    """The command that runs Fast Downward's driver, or None if it is not installed."""
     override = os.environ.get("DOWNWARD")
-    candidates = ([Path(override)] if override else []) + [
-        ROOT / "tools/downward/fast-downward.py", ROOT / "tools/downward/build/bin/downward",
-    ]
-    for path in candidates:
-        if path.is_file() and os.access(path, os.X_OK):
-            return [str(path)]
-        if path.is_file():  # a .py without the executable bit
-            return ["python3", str(path)]
+    for path in ([Path(override)] if override else []) + [ROOT / "tools/downward/fast-downward.py"]:
+        if path.is_file():
+            return [sys.executable, str(path)]  # the driver is a Python script
     found = shutil.which("fast-downward.py") or shutil.which("fast-downward")
     return [found] if found else None
 
@@ -53,21 +57,23 @@ def solvable(domain_pddl: str, problem_pddl: str, seconds: int = 30) -> bool | N
         (work / "domain.pddl").write_text(domain_pddl)
         (work / "problem.pddl").write_text(problem_pddl)
         try:
-            result = subprocess.run(
+            # Its own process group: the driver starts the translator and the search as
+            # children, and killing only the driver on a timeout would orphan them.
+            process = subprocess.Popen(
                 command + ["--plan-file", str(work / "plan"), str(work / "domain.pddl"),
                            str(work / "problem.pddl"), "--search", SEARCH],
-                cwd=work, capture_output=True, text=True, timeout=seconds,
+                cwd=work, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
             )
-        except (subprocess.TimeoutExpired, OSError):
+        except OSError:
             return None
-        # Fast Downward's documented exit codes: 0 plan found, 11/12 proved unsolvable.
-        if result.returncode == 0:
+        try:
+            code = process.wait(timeout=seconds)
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
+            return None
+        if code in PLAN_FOUND:
             return True
-        if result.returncode in (11, 12):
-            return False
-        output = result.stdout
-        if "Solution found" in output:
-            return True
-        if "Completely explored state space" in output or "unsolvable" in output.lower():
+        if code in PROVED_UNSOLVABLE:
             return False
         return None

@@ -28,6 +28,6 @@ What is wrong with the 28 non-equivalent L0 outputs (an output can have several 
 |---|---|---|
 | semantic only (reads fine, conforms, wrong meaning) | 28 | none |
 
-Addressable share: 0/28 = 0% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+Addressable share: 0/28 = 0% of L0 failures contain an error that some constraint level rules out (truncated outputs excluded: no level prevents them).
 
 Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L1 +2/-0 (p=0.5), L2 +2/-0 (p=0.5), L3 +2/-0 (p=0.5), L3n +2/-1 (p=1), L4 +25/-1 (p=8e-07), L4p +17/-1 (p=0.00014)

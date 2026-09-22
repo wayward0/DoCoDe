@@ -31,7 +31,7 @@ newlines forever.
 from __future__ import annotations
 
 from ..pddl import Domain, Types, parse_problem
-from .cfg import Chars, Grammar, Node, Ref, alt, opt, plus, seq, star
+from .cfg import Chars, Grammar, Node, Ref, alt, plus, seq, star
 
 SECTION_BREAK = "\n  "
 ITEM_BREAKS = (" ", "\n    ")
@@ -87,8 +87,12 @@ def generic_problem_grammar() -> Grammar:
     name, sep = Ref("name"), Ref("sep")
     g.add("root", seq(*_header(name, name), *_body()))
     _add_shared_rules(g)
-    g.add("objgroup", seq(name, star(seq(" ", name)), opt(seq(" - ", name))))
-    g.add("objects", seq("(:objects", plus(seq(sep, Ref("objgroup"))), ")"))
+    # Each item is an object name or a "- type" annotation, told apart by its first
+    # character. Grouping names as name (" " name)* instead, between separators that
+    # may also be " ", reads k objects in 2^(k-1) ways; an engine that tracks every
+    # reading while decoding then slows down exponentially as a model lists objects.
+    g.add("objitem", alt(name, seq("- ", name)), comment="an object, or the type of those before it")
+    g.add("objects", seq("(:objects", plus(seq(sep, Ref("objitem"))), ")"))
     g.add("atom", seq("(", name, star(seq(" ", name)), ")"))
     _add_init_and_goal(g)
     return g

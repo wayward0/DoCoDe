@@ -28,6 +28,21 @@ from docode.extract import extract_pddl  # noqa: E402
 from docode.pddl import parse_domain  # noqa: E402
 
 HEAVY = 0.5  # an intervention that removed at least this much probability mass
+TRUNCATED = "truncated"
+# Kinds that are not IssueKinds, with the lowest level that rules them out.
+# Running out of tokens is prevented by no grammar: constrained levels are cut
+# off at least as often as L0.
+EXTRA_KINDS = {"no_pddl": 1, TRUNCATED: None}
+UNREADABLE = {"no_pddl", TRUNCATED, IssueKind.SYNTAX.value, IssueKind.UNSUPPORTED.value}
+
+
+def addressable(row: dict) -> bool:
+    """Does this output contain a mistake that some constraint level rules out?"""
+    return bool(row["kinds"]) and TRUNCATED not in row["kinds"]
+
+
+def lowest_level(kind: str) -> int | None:
+    return EXTRA_KINDS[kind] if kind in EXTRA_KINDS else ELIMINATED_AT_LEVEL.get(IssueKind(kind))
 
 
 def _is_format_break(wanted: str | None) -> bool:
@@ -73,14 +88,27 @@ def equivalent(gold: str, predicted: str, is_placeholder: bool, seconds: int = 3
         signal.alarm(0)
 
 
-def score(record: dict, task: dict, domain) -> dict:
-    pddl = extract_pddl(record["text"])
+def classify(text: str, finish_reason: str | None, domain) -> tuple[str | None, list[str]]:
+    """The extracted problem file, and what is wrong with it.
+
+    An output cut off by the length limit before its file closed reads as a
+    syntax error, but a grammar would not have saved it, so it is filed as
+    "truncated" instead. An output that finished its file and then rambled on
+    to the limit is judged on the file like any other.
+    """
+    pddl = extract_pddl(text)
     if pddl is None:
         kinds = ["no_pddl"]
     else:
         kinds = sorted({issue.kind.value for issue in check_problem_text(domain, pddl)})
-    unreadable = {"no_pddl", IssueKind.SYNTAX.value, IssueKind.UNSUPPORTED.value}
-    parse = not unreadable & set(kinds)
+    if finish_reason in ("length", "header_failed") and set(kinds) & UNREADABLE:
+        kinds = [TRUNCATED]
+    return pddl, kinds
+
+
+def score(record: dict, task: dict, domain) -> dict:
+    pddl, kinds = classify(record["text"], record["finish_reason"], domain)
+    parse = not UNREADABLE & set(kinds)
     heavy = [step for step in record.get("interventions", []) if step["mass_above"] >= HEAVY]
     # A grammar that merely keeps the model inside the format is doing its job; what
     # matters is a grammar that rewrites content the model was committed to.
@@ -91,6 +119,7 @@ def score(record: dict, task: dict, domain) -> dict:
         "parse": parse, "conform": not kinds, "kinds": kinds,
         "equiv": parse and equivalent(task["problem_pddl"], pddl, bool(task["is_placeholder"])),
         "tokens": record["tokens"], "truncated": record["finish_reason"] in ("length", "header_failed"),
+        "error": record["finish_reason"] == "error",
         "interventions": len(record.get("interventions", [])), "heavy": len(heavy), "derail": len(derail),
         "heavy_examples": [(s["preferred"], s["token"], round(s["mass_above"], 3)) for s in derail[:3]],
     }
@@ -107,7 +136,11 @@ def report(run: Path, tasks: dict, domains: dict) -> str:
     levels = list(dict.fromkeys(row["level"] for row in rows))
     by_level = {level: [r for r in rows if r["level"] == level] for level in levels}
 
-    lines = [f"## {run.name}  ({len(by_level[levels[0]])} tasks)", "",
+    failed = Counter(r["level"] for r in rows if r["error"])
+    warning = ([f"**WARNING: failed requests, not model answers, are scored as wrong here: "
+                f"{', '.join(f'{level} {n}' for level, n in failed.items())}. Re-run those levels.**", ""]
+               if failed else [])
+    lines = [f"## {run.name}  ({len(by_level[levels[0]])} tasks)", "", *warning,
              "| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | "
              "mean tokens | truncated | outputs the grammar kept in format | outputs the grammar "
              "steered mid-answer | equiv with / without steering |",
@@ -139,13 +172,13 @@ def report(run: Path, tasks: dict, domains: dict) -> str:
                   "| kind | outputs | lowest level that prevents it |", "|---|---|---|",
                   f"| semantic only (reads fine, conforms, wrong meaning) | {semantic} | none |"]
         for kind, count in kinds.most_common():
-            level = ELIMINATED_AT_LEVEL.get(IssueKind(kind)) if kind != "no_pddl" else 1
+            level = lowest_level(kind)
             lines.append(f"| {kind} | {count} | {'L' + str(level) if level else 'none'} |")
         if failures:
-            addressable = sum(1 for r in failures if r["kinds"])
-            lines += ["", f"Addressable share: {addressable}/{len(failures)} = "
-                          f"{100 * addressable / len(failures):.0f}% of L0 failures contain an error that some "
-                          "constraint level rules out (checkpoint 1 looks at this number)."]
+            fixable = sum(1 for r in failures if addressable(r))
+            lines += ["", f"Addressable share: {fixable}/{len(failures)} = "
+                          f"{100 * fixable / len(failures):.0f}% of L0 failures contain an error that some "
+                          "constraint level rules out (truncated outputs excluded: no level prevents them)."]
 
     moves = Counter((ex[0], ex[1]) for r in rows if r["level"] != "L0" for ex in r["heavy_examples"])
     if moves:

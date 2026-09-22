@@ -15,7 +15,7 @@ What is wrong with the 71 non-equivalent L0 outputs (an output can have several 
 | kind | outputs | lowest level that prevents it |
 |---|---|---|
 | semantic only (reads fine, conforms, wrong meaning) | 50 | none |
-| no_pddl | 14 | L1 |
-| syntax | 7 | L1 |
+| truncated | 15 | none |
+| syntax | 6 | L1 |
 
-Addressable share: 21/71 = 30% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+Addressable share: 6/71 = 8% of L0 failures contain an error that some constraint level rules out (truncated outputs excluded: no level prevents them).

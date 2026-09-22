@@ -66,6 +66,46 @@ def complaints(domain, domain_text: str, text: str, use_planner: bool) -> tuple[
     return [], "clean"
 
 
+def repair_rounds(state: list[dict], conversations: dict, domains: dict, domain_texts: dict, ask,
+                  rounds: int, critique: bool = False, use_planner: bool = False,
+                  grammars: dict | None = None) -> None:
+    """Up to ``rounds`` rounds of verify-then-repair over the whole set, in place.
+
+    Each item of ``state`` holds task_id, domain, text, tokens, finish_reason,
+    trace (list) and critiqued (bool). ``ask`` takes a list of (messages, grammar)
+    and returns one (text, tokens, finish reason) per request.
+    """
+    for round_number in range(rounds):
+        pending, requests = [], []
+        for item in state:
+            said, kind = complaints(domains[item["domain"]], domain_texts[item["domain"]],
+                                    item["text"], use_planner)
+            if said:
+                feedback = FIXABLE.format(complaints="\n".join(f"- {line}" for line in said))
+            elif critique and not item["critiqued"]:
+                item["critiqued"], kind, feedback = True, "critique", CRITIQUE
+            else:
+                continue
+            item["trace"].append({"kind": kind, "said": said})
+            pending.append(item)
+            requests.append((conversations[item["task_id"]]
+                             + [{"role": "assistant", "content": item["text"]},
+                                {"role": "user", "content": feedback}],
+                             grammars.get(item["domain"]) if grammars else None))
+        print(f"  round {round_number + 1}: {len(requests)} of {len(state)} tasks need a repair",
+              flush=True)
+        if not requests:
+            break
+        for item, (text, tokens, reason) in zip(pending, ask(requests)):
+            item["tokens"] += tokens
+            if text.strip():
+                # The new answer brings its own finish reason: a repaired output that
+                # closed its file is no longer "length", whatever the original was.
+                item["text"], item["finish_reason"] = text, reason
+            else:  # nothing came back (or the request failed); keep what we had
+                item["trace"][-1]["empty_reply" if reason != "error" else "request_failed"] = True
+
+
 class Gateway:
     """Asks the model over HTTP, a task per thread."""
 
@@ -73,15 +113,19 @@ class Gateway:
         self.base_url, self.key, self.model = base_url, key, model
         self.max_tokens, self.concurrency = max_tokens, concurrency
 
-    def __call__(self, requests: list[tuple[list[dict], str | None]]) -> list[str]:
+    def __call__(self, requests: list[tuple[list[dict], str | None]]) -> list[tuple[str, int, str]]:
         def one(request):
             messages, grammar = request
             body = {"model": self.model, "messages": messages, "temperature": 0,
                     "max_tokens": self.max_tokens, "chat_template_kwargs": {"enable_thinking": False}}
             if grammar is not None:
                 body["structured_outputs"] = {"grammar": grammar}
-            text, tokens, _, _ = complete(self.base_url, self.key, body)
-            return text, tokens
+            try:
+                text, tokens, reason, _ = complete(self.base_url, self.key, body)
+            except GatewayError as error:
+                print(f"      ! request failed: {error}", flush=True)
+                return "", 0, "error"
+            return text, tokens, reason
 
         with ThreadPoolExecutor(max_workers=self.concurrency) as pool:
             return list(pool.map(one, requests))
@@ -97,10 +141,10 @@ class Local:
                                    gpu_memory_utilization=gpu_memory_utilization)
         self.max_tokens = max_tokens
 
-    def __call__(self, requests: list[tuple[list[dict], str | None]]) -> list[str]:
+    def __call__(self, requests: list[tuple[list[dict], str | None]]) -> list[tuple[str, int, str]]:
         prompts = [self.backend.chat_prompt(messages) for messages, _ in requests]
         generations, _ = self.backend.generate(prompts, [g for _, g in requests], self.max_tokens)
-        return [(g.text, g.tokens) for g in generations]
+        return [(g.text, g.tokens, g.finish_reason or "stop") for g in generations]
 
 
 def main() -> int:
@@ -152,7 +196,7 @@ def main() -> int:
     examples = json.loads((data / "examples.json").read_text())
     domain_texts = {path.stem: path.read_text() for path in (data / "domains").glob("*.pddl")}
     domains = {name: parse_domain(text) for name, text in domain_texts.items()}
-    grammars = {name: domain_problem_grammar(domain).to_gbnf()
+    grammars = {name: domain_problem_grammar(domain).to_gbnf(comments=False)
                 for name, domain in domains.items()} if args.constrained else {}
 
     records = [json.loads(line) for line in (source / "generations.jsonl").open()
@@ -181,33 +225,9 @@ def main() -> int:
                       "trace": [], "critiqued": False})
 
     started = time.time()
-    for round_number in range(args.rounds):
-        pending, requests = [], []
-        for item in state:
-            said, kind = complaints(domains[item["domain"]], domain_texts[item["domain"]],
-                                    item["text"], use_planner)
-            if said:
-                feedback = FIXABLE.format(complaints="\n".join(f"- {line}" for line in said))
-            elif args.critique and not item["critiqued"]:
-                item["critiqued"], kind, feedback = True, "critique", CRITIQUE
-            else:
-                continue
-            item["trace"].append({"kind": kind, "said": said})
-            pending.append(item)
-            requests.append((conversations[item["task_id"]]
-                             + [{"role": "assistant", "content": item["text"]},
-                                {"role": "user", "content": feedback}],
-                             grammars.get(item["domain"]) if args.constrained else None))
-        print(f"  round {round_number + 1}: {len(requests)} of {len(state)} tasks need a repair",
-              flush=True)
-        if not requests:
-            break
-        for item, (text, tokens) in zip(pending, ask(requests)):
-            item["tokens"] += tokens
-            if text.strip():
-                item["text"] = text
-            else:  # nothing came back; keep what we had
-                item["trace"][-1]["empty_reply"] = True
+    repair_rounds(state, conversations, domains, domain_texts, ask, args.rounds,
+                  critique=args.critique, use_planner=use_planner,
+                  grammars=grammars if args.constrained else None)
     seconds = time.time() - started
 
     for item in state:

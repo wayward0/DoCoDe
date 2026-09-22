@@ -61,7 +61,8 @@ def main() -> int:
     parser.add_argument("--base-url-var", default="OPENAI_BASE_URL")
     parser.add_argument("--key-var", default="OPENAI_API_KEY")
     parser.add_argument("--model", help="default: the first chat-looking model the gateway lists")
-    parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
+    parser.add_argument("--levels", nargs="+", default=["L0", "L1", "L2", "L3", "L3n"], choices=LEVELS,
+                        help="default: the constraint ladder; L4 (needs a thinking model) and L4p on request")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shots", type=int, default=4)
     parser.add_argument("--max-tokens", type=int,
@@ -112,13 +113,24 @@ def main() -> int:
             body["add_generation_prompt"] = False
         return complete(base_url, key, body)
 
+    failures = [0]
+
     def in_parallel(jobs):
         results = [None] * len(jobs)
         done = [0]
 
         def run(index_and_job):
             index, job = index_and_job
-            results[index] = job()
+            try:
+                results[index] = job()
+            except GatewayError as error:
+                # One failed request must not cost the other tasks their answers. It is
+                # recorded as "error" - not as a wrong answer - and reported below.
+                results[index] = ("", 0, "error", "")
+                with _print_lock:
+                    failures[0] += 1
+                    if failures[0] <= 3:
+                        print(f"      ! request failed: {error}", flush=True)
             with _print_lock:
                 done[0] += 1
                 if done[0] % 20 == 0 or done[0] == len(jobs):
@@ -143,6 +155,8 @@ def main() -> int:
                                for messages, t in zip(conversations, tasks)])
 
         def body(index):
+            if headers[index][2] == "error":
+                return "", headers[index][1], "error", ""
             header_text = headers[index][0]
             try:
                 grammar = body_grammar(domains[tasks[index]["domain"]],
@@ -180,7 +194,12 @@ def main() -> int:
                     for name, domain in domains.items()}
 
         def answer(index):
-            analysis = (thoughts[index][3] or thoughts[index][0]).strip()
+            if thoughts[index][2] == "error":
+                return "", 0, "error", ""
+            # Native thinking: the analysis is the reasoning and nothing else. The
+            # visible reply of a thinking call is an answer, and handing it back as
+            # "your analysis" turns L4 into copying that answer out again.
+            analysis = thoughts[index][3].strip()
             # Thinking that runs past the budget never closes its block, and the gateway
             # then returns neither answer nor reasoning. Falling back to a plain
             # constrained answer keeps such a task at L2 instead of losing it entirely.
@@ -191,6 +210,10 @@ def main() -> int:
             return (text, thoughts[index][1] + count,
                     reason if analysis else "no_analysis", thoughts[index][3])
 
+        if not prompted and not any(t[3].strip() for t in thoughts):
+            print("!!! no reasoning came back for any task: this model or server does not think "
+                  "(or sends its reasoning under a field docode.gateway does not read). "
+                  "Every L4 answer below is a plain L2 answer.", flush=True)
         return in_parallel([(lambda i=i: answer(i)) for i in range(len(tasks))])
 
     runners = {
@@ -222,11 +245,15 @@ def main() -> int:
         for level in args.levels:
             print(f"[{time.strftime('%H:%M:%S')}] {level}: {len(tasks)} tasks ...", flush=True)
             started = time.time()
-            try:
-                results = runners[level]()
-            except GatewayError as error:
-                print(f"!!! {level} skipped: {error}", flush=True)
+            failures[0] = 0
+            results = runners[level]()
+            errors = sum(r[2] == "error" for r in results)
+            if errors == len(results):  # the gateway refuses this level outright (e.g. no continuation)
+                print(f"!!! {level} skipped: every request failed", flush=True)
                 continue
+            if errors:
+                print(f"!!! {level}: {errors} request(s) failed and are recorded as finish_reason "
+                      f"'error'; re-run this level before scoring it", flush=True)
             seconds = time.time() - started
             tokens = sum(r[1] for r in results)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens,

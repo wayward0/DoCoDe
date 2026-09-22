@@ -18,6 +18,6 @@ What is wrong with the 87 non-equivalent L0 outputs (an output can have several 
 |---|---|---|
 | semantic only (reads fine, conforms, wrong meaning) | 87 | none |
 
-Addressable share: 0/87 = 0% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+Addressable share: 0/87 = 0% of L0 failures contain an error that some constraint level rules out (truncated outputs excluded: no level prevents them).
 
 Relative to L0 (tasks fixed / tasks broken, exact McNemar p): repair +0/-0 (p=1)
