@@ -22,8 +22,8 @@
       "max_tokens": 1024
     },
     "L4": {
-      "seconds": 517.1,
-      "tokens": 418507,
+      "seconds": 592.3,
+      "tokens": 448404,
       "max_tokens": 1024
     },
     "L4p": {

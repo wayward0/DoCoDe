@@ -1,0 +1,15 @@
+{
+  "model": "Qwen3-4B",
+  "gateway": true,
+  "shots": 4,
+  "thinking": true,
+  "max_tokens": 8192,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 491.6,
+      "tokens": 396293,
+      "max_tokens": 8192
+    }
+  }
+}
