@@ -72,19 +72,27 @@ def cells(run: str, level: str, keep: set[int] | None) -> tuple[int, int, int, i
 
 def main() -> int:
     intact = {t["id"] for t in load_subset("floor-tile") if not garbled(t)}
-    settings = [("Qwen2.5-0.5B", "Qwen2.5-0.5B-Instruct-k4", None), ("Qwen2.5-1.5B", "Qwen2.5-1.5B-Instruct-k4", None),
-                ("Qwen2.5-3B", "Qwen2.5-3B-Instruct-k4", None), ("Qwen2.5-7B", "Qwen2.5-7B-Instruct-k4", None),
-                ("Qwen3-4B", "Qwen3-4B-k4-gw", None), ("Qwen3.8-27B", "Qwen3.8-27B-FP8-k4-gw", None),
+    # Run directories are written out rather than pieced together: the GPU runner puts
+    # the subset last (...-k4-floor-tile), the gateway runner before "-gw".
+    settings = [("Qwen2.5-0.5B", "Qwen2.5-0.5B-Instruct-k4", None),
+                ("Qwen2.5-1.5B", "Qwen2.5-1.5B-Instruct-k4", None),
+                ("Qwen2.5-3B", "Qwen2.5-3B-Instruct-k4", None),
+                ("Qwen2.5-7B", "Qwen2.5-7B-Instruct-k4", None),
+                ("Qwen3-4B", "Qwen3-4B-k4-gw", None),
+                ("Qwen3.8-27B", "Qwen3.8-27B-FP8-k4-gw", None),
+                ("Qwen2.5-3B floor-tile (intact)", "Qwen2.5-3B-Instruct-k4-floor-tile", intact),
+                ("Qwen2.5-7B floor-tile (intact)", "Qwen2.5-7B-Instruct-k4-floor-tile", intact),
+                ("Qwen3-4B floor-tile (intact)", "Qwen3-4B-k4-floor-tile-gw", intact),
                 ("Qwen3.8-27B floor-tile (intact)", "Qwen3.8-27B-FP8-k4-floor-tile-gw", intact)]
-    settings += [(f"{label} floor-tile (intact)", f"{run}-floor-tile", intact)
-                 for label, run in (("Qwen2.5-3B", "Qwen2.5-3B-Instruct-k4"), ("Qwen2.5-7B", "Qwen2.5-7B-Instruct-k4"),
-                                    ("Qwen3-4B", "Qwen3-4B-k4-gw"))]
+    missing = [run for _, run, _ in settings if not (ROOT / "experiments/runs" / run / "results.json").exists()]
+    if missing:
+        print("not scored yet, left out:", ", ".join(missing))
     levels = ("L1", "L2", "L3")
     lines = ["| setting | " + " | ".join(f"{l} − L0 [95% CI]" for l in levels) + " |",
              "|---|" + "---|" * len(levels)]
     pooled = {level: [0, 0, 0, 0] for level in levels}
     for label, run, keep in settings:
-        if not (ROOT / "experiments/runs" / run / "results.json").exists():
+        if run in missing:
             continue
         row = []
         for level in levels:

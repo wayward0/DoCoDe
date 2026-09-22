@@ -44,6 +44,9 @@ MODELS = [
     ("Qwen2.5-7B", "Qwen2.5-7B-Instruct-k4", [("prompted", "L4")]),
     ("Qwen3-4B", "Qwen3-4B-k4-gw", [("prompted", "L4p"), ("native", "L4")]),
     ("Qwen3.8-27B", "Qwen3.8-27B-FP8-k4-gw", [("prompted", "L4p"), ("native", "L4")]),
+    ("Qwen2.5-3B floor-tile", "Qwen2.5-3B-Instruct-k4-floor-tile", [("prompted", "L4")]),
+    ("Qwen2.5-7B floor-tile", "Qwen2.5-7B-Instruct-k4-floor-tile", [("prompted", "L4")]),
+    ("Qwen3-4B floor-tile", "Qwen3-4B-k4-floor-tile-gw", [("prompted", "L4p"), ("native", "L4")]),
     ("Qwen3.8-27B floor-tile", "Qwen3.8-27B-FP8-k4-floor-tile-gw", [("prompted", "L4p"), ("native", "L4")]),
 ]
 
