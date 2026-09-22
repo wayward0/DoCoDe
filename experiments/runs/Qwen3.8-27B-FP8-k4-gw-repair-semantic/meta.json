@@ -1,0 +1,20 @@
+{
+  "model": "Qwen3.8-27B-FP8",
+  "backend": "gateway",
+  "shots": 4,
+  "repair_of": "Qwen3.8-27B-FP8-k4-gw/L0",
+  "rounds": 2,
+  "constrained": false,
+  "critique": false,
+  "planner": false,
+  "verifier": "semantic",
+  "semantic_checks": {
+    "invariants": true,
+    "solvable (floor-tile)": true,
+    "solvable (blocksworld, gripper)": true
+  },
+  "tasks": 100,
+  "repair_calls": 40,
+  "extra_tokens": 10494,
+  "seconds": 26.6
+}

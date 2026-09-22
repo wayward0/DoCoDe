@@ -1,0 +1,1069 @@
+[
+ {
+  "task_id": 91350,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91434,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20072,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91300,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91272,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20058,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91378,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20032,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91416,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91384,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91398,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20046,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20070,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91414,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91388,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91362,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b4 is in two places at once: (on-table b4) (on b4 b1)",
+     "in :init: (clear b1) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b1) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 20076,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91376,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20034,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91312,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20030,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91454,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91422,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91346,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91306,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91391,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91455,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b10 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b8) but something is on it or it is held",
+     "in :init: nothing is on b9, but (clear b9) is missing",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: nothing is on b9, but (clear b9) is missing",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :goal: (clear b9) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91403,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b3 is in two places at once: (on-table b3) (on b3 b2)",
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :goal: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b2) but something is on it or it is held",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b3 is in two places at once: (on-table b3) (on b3 b2)",
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :goal: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "in :init: (clear b1) but something is on it or it is held",
+   "in :init: (clear b3) but something is on it or it is held",
+   "in :goal: (clear b1) but something is on it or it is held",
+   "in :goal: (clear b4) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91307,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: two blocks are on b1",
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b2 is in two places at once: (on-table b2) (on b2 b1)",
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :goal: b2 is in two places at once: (on-table b2) (on b2 b1)",
+     "in :goal: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (clear b1) but something is on it or it is held",
+   "in :goal: (clear b1) but something is on it or it is held",
+   "in :goal: (clear b4) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91283,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :init: nothing is on b2, but (clear b2) is missing",
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :goal: blocks stacked in a loop: b5 -> b4",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: nothing is on b1, but (clear b1) is missing",
+     "in :init: (clear b2) but something is on it or it is held",
+     "in :init: (clear b4) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (clear b1) but something is on it or it is held",
+   "in :init: nothing is on b2, but (clear b2) is missing",
+   "in :init: (clear b3) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91429,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b3 is in two places at once: (on-table b3) (on b3 b2)",
+     "in :init: b4 is nowhere: not on the table, on a block, or held",
+     "in :init: b5 is in two places at once: (on-table b5) (on b5 b4)",
+     "in :init: b7 is in two places at once: (on-table b7) (on b7 b6)",
+     "in :init: b8 is nowhere: not on the table, on a block, or held",
+     "in :init: b9 is nowhere: not on the table, on a block, or held",
+     "in :init: b10 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b2) but something is on it or it is held",
+     "in :init: nothing is on b3, but (clear b3) is missing",
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b8, but (clear b8) is missing",
+     "in :init: nothing is on b9, but (clear b9) is missing"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91279,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b5 is in two places at once: (on-table b5) (on b5 b4)",
+     "in :init: (clear b1) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91351,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b8 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b6) but something is on it or it is held",
+     "in :init: nothing is on b7, but (clear b7) is missing",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: nothing is on b7, but (clear b7) is missing",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 20059,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91343,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :init: nothing is on b4, but (clear b4) is missing",
+     "in :init: (clear b5) but something is on it or it is held",
+     "in :goal: (clear b4) but something is on it or it is held",
+     "in :goal: (clear b6) but something is on it or it is held",
+     "in :goal: (clear b7) but something is on it or it is held",
+     "in :goal: (clear b8) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :goal: (clear b8) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :goal: (clear b8) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 20027,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b3 is in two places at once: (on-table b3) (on b3 b1)",
+     "in :init: two blocks are on b1",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b3 is in two places at once: (on-table b3) (on b3 b1)",
+     "in :init: two blocks are on b1",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: b3 is in two places at once: (on-table b3) (on b3 b1)",
+   "in :init: two blocks are on b1",
+   "in :goal: (clear b4) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91421,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b10 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :init: nothing is on b3, but (clear b3) is missing",
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b6, but (clear b6) is missing",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :init: nothing is on b9, but (clear b9) is missing",
+     "in :goal: b1 is in two places at once: (on-table b1) (on b1 b2)",
+     "in :goal: (clear b3) but something is on it or it is held",
+     "in :goal: (clear b6) but something is on it or it is held",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b10 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :init: nothing is on b3, but (clear b3) is missing",
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b6, but (clear b6) is missing",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :init: nothing is on b9, but (clear b9) is missing",
+     "in :goal: b1 is in two places at once: (on-table b1) (on b1 b2)",
+     "in :goal: (clear b3) but something is on it or it is held",
+     "in :goal: (clear b6) but something is on it or it is held",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: b10 is nowhere: not on the table, on a block, or held",
+   "in :init: (clear b1) but something is on it or it is held",
+   "in :init: nothing is on b3, but (clear b3) is missing",
+   "in :init: (clear b4) but something is on it or it is held",
+   "in :init: nothing is on b6, but (clear b6) is missing",
+   "in :init: (clear b7) but something is on it or it is held",
+   "in :init: nothing is on b9, but (clear b9) is missing",
+   "in :goal: b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "in :goal: (clear b3) but something is on it or it is held",
+   "in :goal: (clear b6) but something is on it or it is held",
+   "in :goal: (clear b9) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91441,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b6 is in two places at once: (on-table b6) (on b6 b5)",
+     "in :init: b9 is nowhere: not on the table, on a block, or held",
+     "in :init: b10 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :init: nothing is on b4, but (clear b4) is missing",
+     "in :init: (clear b5) but something is on it or it is held",
+     "in :init: nothing is on b9, but (clear b9) is missing",
+     "in :init: nothing is on b10, but (clear b10) is missing",
+     "in :goal: b3 is in two places at once: (on-table b3) (on b3 b4)",
+     "in :goal: b6 is in two places at once: (on-table b6) (on b6 b7)",
+     "in :goal: (clear b4) but something is on it or it is held",
+     "in :goal: (clear b6) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b5, but (clear b5) is missing",
+     "in :init: (clear b6) but something is on it or it is held",
+     "in :init: (clear b9) but something is on it or it is held",
+     "in :init: nothing is on b10, but (clear b10) is missing",
+     "in :goal: b3 is in two places at once: (on-table b3) (on b3 b4)",
+     "in :goal: b5 is in two places at once: (on-table b5) (on b5 b6)",
+     "in :goal: b8 is in two places at once: (on-table b8) (on b8 b9)",
+     "in :goal: (clear b4) but something is on it or it is held",
+     "in :goal: (clear b6) but something is on it or it is held",
+     "in :goal: (clear b10) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (clear b7) but something is on it or it is held",
+   "in :init: nothing is on b10, but (clear b10) is missing",
+   "in :goal: b10 is in two places at once: (on-table b10) (on b10 b7)",
+   "in :goal: (clear b4) but something is on it or it is held",
+   "in :goal: (clear b6) but something is on it or it is held",
+   "in :goal: (clear b8) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91349,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b5, but (clear b5) is missing",
+     "in :init: (clear b6) but something is on it or it is held",
+     "in :init: nothing is on b7, but (clear b7) is missing",
+     "in :goal: (clear b5) but something is on it or it is held",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 20065,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b8 is in two places at once: (on-table b8) (on b8 b7)",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :goal: b8 is in two places at once: (on-table b8) (on b8 b7)",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b8 is in two places at once: (on-table b8) (on b8 b7)",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :goal: b8 is in two places at once: (on-table b8) (on b8 b7)",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: b8 is in two places at once: (on-table b8) (on b8 b1)",
+   "in :init: two blocks are on b1",
+   "in :goal: b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "in :goal: (clear b7) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91325,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :goal: b1 is in two places at once: (on-table b1) (on b1 b2)",
+     "in :goal: blocks stacked in a loop: b2 -> b3 -> b4 -> b5 -> b6 -> b7 -> b1",
+     "in :goal: (clear b1) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b1) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 20041,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: nothing is on b5, but (clear b5) is missing",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91301,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91431,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b10 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b2) but something is on it or it is held",
+     "in :init: nothing is on b3, but (clear b3) is missing",
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b6, but (clear b6) is missing",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :init: nothing is on b9, but (clear b9) is missing",
+     "in :goal: (clear b3) but something is on it or it is held",
+     "in :goal: (clear b6) but something is on it or it is held",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b9) but something is on it or it is held",
+     "in :goal: (clear b10) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :goal: (clear b10) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91379,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: b9 is nowhere: not on the table, on a block, or held",
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :init: nothing is on b5, but (clear b5) is missing",
+     "in :init: (clear b6) but something is on it or it is held",
+     "in :init: nothing is on b8, but (clear b8) is missing",
+     "in :goal: (clear b5) but something is on it or it is held",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :init: nothing is on b5, but (clear b5) is missing",
+     "in :init: (clear b6) but something is on it or it is held",
+     "in :goal: (clear b5) but something is on it or it is held",
+     "in :goal: (clear b9) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: nothing is on b5, but (clear b5) is missing",
+   "in :init: (clear b6) but something is on it or it is held",
+   "in :goal: (clear b5) but something is on it or it is held",
+   "in :goal: (clear b9) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91311,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :goal: (clear b4) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91417,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: nothing is on b3, but (clear b3) is missing",
+     "in :init: (clear b4) but something is on it or it is held",
+     "in :init: nothing is on b5, but (clear b5) is missing",
+     "in :init: (clear b6) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91305,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: nothing is on b3, but (clear b3) is missing",
+     "in :init: (clear b7) but something is on it or it is held",
+     "in :goal: (clear b3) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b3) but something is on it or it is held",
+     "in :init: nothing is on b7, but (clear b7) is missing",
+     "in :goal: (clear b7) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :goal: (clear b3) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91337,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :init: (clear b1) but something is on it or it is held",
+     "in :init: (clear b2) but something is on it or it is held",
+     "in :goal: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b2) but something is on it or it is held"
+    ]
+   },
+   {
+    "kind": "invariants",
+    "said": [
+     "in :goal: b5 is in two places at once: (on-table b5) (on b5 b4)",
+     "in :goal: b8 is in two places at once: (on-table b8) (on b8 b7)",
+     "in :goal: (clear b1) but something is on it or it is held",
+     "in :goal: (clear b2) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :goal: (clear b5) but something is on it or it is held",
+   "in :goal: (clear b8) but something is on it or it is held"
+  ]
+ },
+ {
+  "task_id": 91347,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "invariants",
+    "said": [
+     "in :goal: b8 is in two places at once: (on-table b8) (on b8 b7)",
+     "in :goal: (clear b6) but something is on it or it is held"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 150220,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168848,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150222,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168910,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150418,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168850,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 169054,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150130,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 169136,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168904,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150152,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150224,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150294,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109736,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150168,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150188,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150652,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150562,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150102,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 151084,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150472,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150208,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150100,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150382,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150742,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168899,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 141565,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109849,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150635,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109737,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168923,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109735,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109729,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150239,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150363,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150221,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150309,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150669,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150813,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168987,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168869,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150113,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 151443,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150189,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 169053,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168905,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150383,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109733,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109841,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150367,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ }
+]
