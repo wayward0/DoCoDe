@@ -1,0 +1,1061 @@
+[
+ {
+  "task_id": 91350,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91434,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20072,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b1): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b1): 'on' takes 2 argument(s), got 1"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b1): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b1): 'on' takes 2 argument(s), got 1"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b1): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b1): 'on' takes 2 argument(s), got 1"
+  ]
+ },
+ {
+  "task_id": 91300,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91272,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20058,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b1): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b1): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b5): 'on' takes 2 argument(s), got 1"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b1): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b1): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b3): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b4): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b5): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b6): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b7): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b8): 'on' takes 2 argument(s), got 1"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b1): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b1): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b3): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b4): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b5): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b6): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b7): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b8): 'on' takes 2 argument(s), got 1"
+  ]
+ },
+ {
+  "task_id": 91378,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20032,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91416,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91384,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91398,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 2 unclosed '(' (at character 2536)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 2 unclosed '(' (at character 2536)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 2 unclosed '(' (at character 2536)"
+  ]
+ },
+ {
+  "task_id": 20046,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20070,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b3): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b4): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b5): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b6): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b7): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b8): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b9): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b3): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b4): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b5): 'on' takes 2 argument(s), got 1"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b3): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b4): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b5): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b6): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b7): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b8): 'on' takes 2 argument(s), got 1",
+     "in :init: (on b9): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b3): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b4): 'on' takes 2 argument(s), got 1",
+     "in :goal: (on b5): 'on' takes 2 argument(s), got 1"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (on b2): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b3): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b4): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b5): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b6): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b7): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b8): 'on' takes 2 argument(s), got 1",
+   "in :init: (on b9): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b2): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b3): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b4): 'on' takes 2 argument(s), got 1",
+   "in :goal: (on b5): 'on' takes 2 argument(s), got 1"
+  ]
+ },
+ {
+  "task_id": 91414,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91388,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91362,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20076,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in :goal: (on b90 b8): 'b90' is not a declared object"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91376,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20034,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91312,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20030,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91454,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91422,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91346,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91306,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91391,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91455,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91403,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91307,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91283,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91429,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91279,
+  "rounds": 1,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 4 unclosed '(' (at character 1523)"
+    ]
+   }
+  ],
+  "still_complains": []
+ },
+ {
+  "task_id": 91351,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20059,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91343,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20027,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91421,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91441,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91349,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20065,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91325,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 20041,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91301,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91431,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91379,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91311,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91417,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2_1 b1): 'b2_1' is not a declared object"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in :init: (on b2_1 b1): 'b2_1' is not a declared object"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :init: (on b2_1 b1): 'b2_1' is not a declared object"
+  ]
+ },
+ {
+  "task_id": 91305,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91337,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 91347,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150220,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168848,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150222,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168910,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150418,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168850,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 169054,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150130,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 169136,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168904,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150152,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150224,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150294,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109736,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150168,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150188,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150652,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 2937)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 2937)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 3 unclosed '(' (at character 2937)"
+  ]
+ },
+ {
+  "task_id": 150562,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150102,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 151084,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150472,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150208,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150100,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150382,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150742,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168899,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2499)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2499)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2499)"
+  ]
+ },
+ {
+  "task_id": 141565,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109849,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150635,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2710)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2710)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2710)"
+  ]
+ },
+ {
+  "task_id": 109737,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168923,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 4 unclosed '(' (at character 2755)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 2752)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 3 unclosed '(' (at character 2752)"
+  ]
+ },
+ {
+  "task_id": 109735,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109729,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 150239,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 3003)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 3003)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 3003)"
+  ]
+ },
+ {
+  "task_id": 150363,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2788)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2788)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2788)"
+  ]
+ },
+ {
+  "task_id": 150221,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 3006)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 3006)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 3 unclosed '(' (at character 3006)"
+  ]
+ },
+ {
+  "task_id": 150309,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 3006)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 3006)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 3 unclosed '(' (at character 3006)"
+  ]
+ },
+ {
+  "task_id": 150669,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2786)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2786)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2786)"
+  ]
+ },
+ {
+  "task_id": 150813,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2949)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2949)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2949)"
+  ]
+ },
+ {
+  "task_id": 168987,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 168869,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 4 unclosed '(' (at character 2612)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 4 unclosed '(' (at character 2612)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 4 unclosed '(' (at character 2612)"
+  ]
+ },
+ {
+  "task_id": 150113,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2780)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2780)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2780)"
+  ]
+ },
+ {
+  "task_id": 151443,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 2 unclosed '(' (at character 2669)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 2 unclosed '(' (at character 2669)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 2 unclosed '(' (at character 2669)"
+  ]
+ },
+ {
+  "task_id": 150189,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2986)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 2986)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 2986)"
+  ]
+ },
+ {
+  "task_id": 169053,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 4 unclosed '(' (at character 2618)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 4 unclosed '(' (at character 2618)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 4 unclosed '(' (at character 2618)"
+  ]
+ },
+ {
+  "task_id": 168905,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 2521)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 2521)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 3 unclosed '(' (at character 2521)"
+  ]
+ },
+ {
+  "task_id": 150383,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 3008)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 5 unclosed '(' (at character 3008)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 5 unclosed '(' (at character 3008)"
+  ]
+ },
+ {
+  "task_id": 109733,
+  "rounds": 0,
+  "trace": [],
+  "still_complains": []
+ },
+ {
+  "task_id": 109841,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in :goal: (pick ball1 gripper1): the domain has no predicate 'pick'",
+     "in :goal: (drop ball1 room2): the domain has no predicate 'drop'",
+     "in :goal: (pick ball1 gripper2): the domain has no predicate 'pick'",
+     "in :goal: (drop ball1 room2): the domain has no predicate 'drop'",
+     "in :goal: (pick ball2 gripper1): the domain has no predicate 'pick'",
+     "in :goal: (drop ball2 room2): the domain has no predicate 'drop'",
+     "in :goal: (pick ball2 gripper2): the domain has no predicate 'pick'",
+     "in :goal: (drop ball2 room2): the domain has no predicate 'drop'"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in :goal: (pick ball1 gripper1): the domain has no predicate 'pick'",
+     "in :goal: (drop ball1 room2): the domain has no predicate 'drop'",
+     "in :goal: (pick ball1 gripper2): the domain has no predicate 'pick'",
+     "in :goal: (drop ball1 room2): the domain has no predicate 'drop'",
+     "in :goal: (pick ball2 gripper1): the domain has no predicate 'pick'",
+     "in :goal: (drop ball2 room2): the domain has no predicate 'drop'",
+     "in :goal: (pick ball2 gripper2): the domain has no predicate 'pick'",
+     "in :goal: (drop ball2 room2): the domain has no predicate 'drop'"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in :goal: (pick ball1 gripper1): the domain has no predicate 'pick'",
+   "in :goal: (drop ball1 room2): the domain has no predicate 'drop'",
+   "in :goal: (pick ball1 gripper2): the domain has no predicate 'pick'",
+   "in :goal: (drop ball1 room2): the domain has no predicate 'drop'",
+   "in :goal: (pick ball2 gripper1): the domain has no predicate 'pick'",
+   "in :goal: (drop ball2 room2): the domain has no predicate 'drop'",
+   "in :goal: (pick ball2 gripper2): the domain has no predicate 'pick'",
+   "in :goal: (drop ball2 room2): the domain has no predicate 'drop'"
+  ]
+ },
+ {
+  "task_id": 150367,
+  "rounds": 2,
+  "trace": [
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 3017)"
+    ]
+   },
+   {
+    "kind": "checker",
+    "said": [
+     "in problem: 3 unclosed '(' (at character 3017)"
+    ]
+   }
+  ],
+  "still_complains": [
+   "in problem: 3 unclosed '(' (at character 3017)"
+  ]
+ }
+]
