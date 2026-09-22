@@ -35,13 +35,20 @@ FIGURES = {
     "526b1e6dbd40f496ebd0fb24f73123e4": "fig7_gated.png",
 }
 
+FONT_STACKS = {
+    "'Noto Serif SC', Georgia, serif":
+        "'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', 'Source Han Serif SC', Georgia, serif",
+    "'Noto Sans SC', Arial, sans-serif":
+        "'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Source Han Sans SC', Arial, sans-serif",
+}
+
 ARROW = ('<svg width="64" height="32" viewBox="0 0 64 32" aria-hidden="true" style="flex:none">'
          '<path d="M0 10h38V0l26 16-26 16V22H0z" fill="#c3c2b7"/></svg>')
 
 CSS = """
 html, body { margin: 0; height: 100%; background: #0f1319; overflow: hidden; }
 #stage { position: fixed; left: 50%; top: 50%; width: 1920px; height: 1080px;
-         transform-origin: center; transform: translate(-50%, -50%) scale(var(--s, 1)); }
+         transform-origin: center; transform: translate(-50%, -50%) scale(0.5); }
 .slide { display: none; }
 .slide.active { display: block; }
 section { position: relative; width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidden; }
@@ -79,39 +86,53 @@ aside { display: none; }
 
 JS = """
 (function () {
-  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
-  var notes = document.getElementById('notes');
   var hud = document.getElementById('hud');
-  var i = 0;
-  function fit() {
-    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
-    document.getElementById('stage').style.setProperty('--s', s);
-  }
-  function show(n) {
-    i = Math.max(0, Math.min(slides.length - 1, n));
-    slides.forEach(function (el, k) { el.classList.toggle('active', k === i); });
-    var aside = slides[i].querySelector('aside');
-    notes.innerHTML = '<small>演讲者备注 · ' + (i + 1) + ' / ' + slides.length + '</small>' +
-      (aside ? aside.textContent : '（本页无备注）');
-    hud.innerHTML = '<b>' + (i + 1) + '</b> / ' + slides.length + ' &nbsp;·&nbsp; ← → 翻页 · N 备注 · F 全屏';
-    if (location.hash !== '#' + (i + 1)) history.replaceState(null, '', '#' + (i + 1));
-  }
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { show(i + 1); e.preventDefault(); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { show(i - 1); e.preventDefault(); }
-    else if (e.key === 'Home') show(0);
-    else if (e.key === 'End') show(slides.length - 1);
-    else if (e.key === 'n' || e.key === 'N') notes.classList.toggle('open');
-    else if (e.key === 'f' || e.key === 'F') {
-      if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen();
+  try {
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+    var notes = document.getElementById('notes');
+    var stage = document.getElementById('stage');
+    var i = 0;
+    function fit() {
+      var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+      stage.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
     }
-  });
-  document.getElementById('stage').addEventListener('click', function (e) {
-    show(e.clientX > window.innerWidth / 2 ? i + 1 : i - 1);
-  });
-  window.addEventListener('resize', fit);
-  fit();
-  show(parseInt(location.hash.slice(1), 10) - 1 || 0);
+    function show(n) {
+      i = Math.max(0, Math.min(slides.length - 1, n));
+      for (var k = 0; k < slides.length; k++) slides[k].className = k === i ? 'slide active' : 'slide';
+      var aside = slides[i].querySelector('aside');
+      notes.innerHTML = '<small>演讲者备注 · ' + (i + 1) + ' / ' + slides.length + '</small>' +
+        (aside ? aside.textContent : '（本页无备注）');
+      hud.innerHTML = '<b>' + (i + 1) + '</b> / ' + slides.length + ' &nbsp;·&nbsp; ← → 翻页 · N 备注 · F 全屏';
+      // Safari refuses history changes on file:// pages; the hash is a convenience only.
+      try { if (location.hash !== '#' + (i + 1)) history.replaceState(null, '', '#' + (i + 1)); } catch (err) {}
+    }
+    function fullscreen() {
+      var doc = document, root = doc.documentElement;
+      if (doc.fullscreenElement || doc.webkitFullscreenElement) {
+        (doc.exitFullscreen || doc.webkitExitFullscreen).call(doc);
+      } else {
+        (root.requestFullscreen || root.webkitRequestFullscreen).call(root);
+      }
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { show(i + 1); e.preventDefault(); }
+      else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { show(i - 1); e.preventDefault(); }
+      else if (e.key === 'Home') show(0);
+      else if (e.key === 'End') show(slides.length - 1);
+      else if (e.key === 'n' || e.key === 'N') notes.classList.toggle('open');
+      else if (e.key === 'f' || e.key === 'F') fullscreen();
+    });
+    stage.addEventListener('click', function (e) {
+      show(e.clientX > window.innerWidth / 2 ? i + 1 : i - 1);
+    });
+    window.addEventListener('resize', fit);
+    fit();
+    var start = parseInt(location.hash.slice(1), 10);
+    show(start > 0 ? start - 1 : 0);
+  } catch (err) {
+    hud.innerHTML = '脚本出错：' + (err && err.message ? err.message : err) + '（请把这句话发给我）';
+    hud.style.color = '#ffb4a2';
+  }
 })();
 """
 
@@ -127,15 +148,22 @@ def embed(match: re.Match) -> str:
 def main() -> int:
     deck = json.loads((SRC / "deck.json").read_text())
     faces = deck.get("faces", {}).values()
-    links = "".join(f'<link rel="stylesheet" href="{face["href"]}">' for face in faces if "href" in face)
+    # Web fonts load without blocking the first paint (media="print" until loaded): where
+    # fonts.googleapis.com is slow or unreachable the page still shows at once, in the
+    # system CJK faces named below.
+    links = "".join(f'<link rel="stylesheet" href="{face["href"]}" media="print" onload="this.media=\'all\'">'
+                    for face in faces if "href" in face)
     body = []
-    for slide_id in deck["order"]:
+    for index, slide_id in enumerate(deck["order"]):
         html = (SRC / f"{slide_id}.html").read_text()
         html = re.sub(r'src="/_blob/([0-9a-f]{32})"', embed, html)
         html = re.sub(r'<x-shape kind="arrow-right"[^>]*></x-shape>', ARROW, html)
+        for web, system in FONT_STACKS.items():
+            html = html.replace(web, system)
         if "<x-" in html:
             raise SystemExit(f"{slide_id}: an <x-…> element this build does not translate")
-        body.append(f'<div class="slide">{html}</div>')
+        # the first slide shows even before (or without) the script
+        body.append(f'<div class="slide{" active" if index == 0 else ""}">{html}</div>')
     page = (f'<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{deck["title"]}</title>{links}<style>{CSS}</style></head>'
