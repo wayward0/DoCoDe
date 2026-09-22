@@ -98,6 +98,31 @@ def size_axis(ax, present) -> None:
     ax.set_xlabel("模型参数量", color=INK2)
 
 
+def family(name: str) -> str:
+    return name.split("-")[0]
+
+
+def draw(ax, xs, ys, names, **kw) -> None:
+    """A line within each model family, never across one: the jump from Qwen2.5 to
+    Qwen3.8 is not a scaling step, and a line would say it is."""
+    start = 0
+    for end in range(1, len(xs) + 1):
+        if end == len(xs) or family(names[end]) != family(names[start]):
+            ax.plot(xs[start:end], ys[start:end], **kw)
+            kw.pop("label", None)
+            start = end
+
+
+def family_divider(ax, present, top: float) -> None:
+    names = [n for _, _, n in present]
+    for i in range(1, len(names)):
+        if family(names[i]) != family(names[i - 1]):
+            x = (present[i - 1][1] * present[i][1]) ** 0.5
+            ax.axvline(x, color=AXIS, linewidth=0.8, zorder=1)
+            ax.text(x, top, f"{family(names[i - 1])}  ", ha="right", va="top", color=MUTED, fontsize=9)
+            ax.text(x, top, f"  {family(names[i])}", ha="left", va="top", color=MUTED, fontsize=9)
+
+
 def title(fig, main: str, sub: str) -> None:
     fig.text(0.04, 0.965, main, fontsize=15, color=INK, weight="bold", va="top")
     fig.text(0.04, 0.905, sub, fontsize=10.5, color=INK2, va="top", linespacing=1.7)
@@ -114,20 +139,23 @@ def save(fig, name: str) -> None:
 def fig_scale(runs: dict) -> None:
     """Addressable share shrinks to nothing; only reasoning moves the main metric."""
     present = [s for s in SIZES if runs.get(s[2])]
-    fig, (left, right) = plt.subplots(1, 2, figsize=(12, 5.2), gridspec_kw={"wspace": 0.28})
-    fig.subplots_adjust(left=0.07, right=0.9, top=0.78, bottom=0.17)
-    title(fig, "约束解码的目标随规模消失；能动主指标的只有推理",
-          "左：L0 的失败中，含有某个约束层级能按构造排除的错误的比例。右：与标准答案语义等价的比例。")
+    fig, (left, right) = plt.subplots(1, 2, figsize=(12, 5.6), gridspec_kw={"wspace": 0.28})
+    fig.subplots_adjust(left=0.07, right=0.9, top=0.74, bottom=0.16)
+    title(fig, "约束解码的目标在 7B 就已消失；先分析再作答只在 27B 上转正",
+          "左：L0 的失败中，含有某个约束层级能按构造排除的错误的比例。右：与标准答案语义等价的比例。\n"
+          "Qwen2.5 与 Qwen3.8 之间不连线：那一跳同时换了模型系列，不能读作规模效应。")
 
     xs = [x for _, x, _ in present]
+    names = [n for _, _, n in present]
     share = []
     for _, _, name in present:
         failures = [r for r in level(runs[name], "L0") if not r["equiv"]]
         share.append(100 * sum(1 for r in failures if r["kinds"]) / len(failures))
     style(left)
     size_axis(left, present)
-    left.plot(xs, share, color=BLUE, linewidth=2, marker="o", markersize=7,
-              markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
+    draw(left, xs, share, names, color=BLUE, linewidth=2, marker="o", markersize=7,
+         markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
+    family_divider(left, present, 59)
     for i in (0, len(xs) - 1):
         left.annotate(f"{share[i]:.0f}%", (xs[i], share[i]), textcoords="offset points",
                       xytext=(0, 10), ha="center", color=INK, fontsize=11, weight="bold")
@@ -142,8 +170,8 @@ def fig_scale(runs: dict) -> None:
         # 27B has both: L4p is the same method as the small models; L4 is its own thinking mode.
         name_of = lambda n, lvl=lvl: "L4p" if (lvl == "L4" and n.startswith("Qwen3.8")) else lvl
         ys = [pct(level(runs[n], name_of(n)), "equiv") for _, _, n in present]
-        right.plot(xs, ys, color=color, linewidth=2, marker=marker, markersize=7,
-                   markeredgecolor=SURFACE, markeredgewidth=1.5, label=label, zorder=3)
+        draw(right, xs, ys, names, color=color, linewidth=2, marker=marker, markersize=7,
+             markeredgecolor=SURFACE, markeredgewidth=1.5, label=label, zorder=3)
         right.annotate(f"{ys[-1]:.0f}", (xs[-1], ys[-1]), textcoords="offset points",
                        xytext=(9, 7 if lvl == "L3" else (-7 if lvl == "L0" else 0)),
                        color=INK, fontsize=10.5, va="center")
@@ -155,8 +183,10 @@ def fig_scale(runs: dict) -> None:
         right.annotate(f"{native:.0f}  原生思考", (27, native), textcoords="offset points",
                        xytext=(9, 0), color=INK, fontsize=10.5, va="center")
     right.set_ylim(-4, 104)
+    family_divider(right, present, 103)
     right.set_ylabel("语义等价 (%)", color=INK2)
-    legend = right.legend(loc="upper left", frameon=False, fontsize=10, labelcolor=INK2)
+    legend = right.legend(loc="upper left", bbox_to_anchor=(0, 0.93), frameon=False, fontsize=10,
+                          labelcolor=INK2)
     legend.set_zorder(5)
     save(fig, "fig1_scale.png")
 
@@ -205,12 +235,13 @@ def fig_split(runs: dict) -> None:
     style(ax)
     size_axis(ax, present)
     xs = [x for _, x, _ in present]
+    names = [n for _, _, n in present]
     ends = []
     for label, lvl, color, marker in (("朴素切分：停在 (:objects …)", "L3n", ORANGE, "s"),
                                       ("对齐切分：多走到 (:init", "L3", BLUE, "o")):
         ys = [pct(level(runs[n], lvl), "truncated") for _, _, n in present]
-        ax.plot(xs, ys, color=color, linewidth=2, marker=marker, markersize=7,
-                markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
+        draw(ax, xs, ys, names, color=color, linewidth=2, marker=marker, markersize=7,
+             markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
         if lvl == "L3n":
             ax.annotate(label, (xs[0], ys[0]), textcoords="offset points", xytext=(10, 8),
                         color=INK, fontsize=10.5)
@@ -220,12 +251,13 @@ def fig_split(runs: dict) -> None:
         ends.append(ys[-1])
     if abs(ends[0] - ends[1]) < 4:
         ax.annotate(f"两者均为 {ends[1]:.0f}%", (xs[-1], ends[1]), textcoords="offset points",
-                    xytext=(-40, 12), color=INK, fontsize=10.5)
+                    xytext=(-30, 12), color=INK, fontsize=10.5)
     else:
         for value, dy in zip(ends, (6, -6)):
             ax.annotate(f"{value:.0f}%", (xs[-1], value), textcoords="offset points",
                         xytext=(9, dy), color=INK, fontsize=10.5, va="center")
     ax.set_ylim(-4, 104)
+    family_divider(ax, present, 103)
     ax.set_ylabel("失控截断 (%)", color=INK2)
     save(fig, "fig3_split.png")
 
