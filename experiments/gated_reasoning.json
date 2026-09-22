@@ -1,0 +1,128 @@
+[
+ {
+  "model": "Qwen2.5-3B",
+  "reasoning": "prompted",
+  "level": "L4",
+  "tasks": 100,
+  "flagged": 80,
+  "equiv": {
+   "L0": 17.0,
+   "always": 8.0,
+   "gated": 17.0
+  },
+  "tokens": {
+   "L0": 239.62,
+   "always": 422.54,
+   "gated": 585.41
+  },
+  "fixed": 0,
+  "broken": 0,
+  "p": 1.0,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen2.5-7B",
+  "reasoning": "prompted",
+  "level": "L4",
+  "tasks": 100,
+  "flagged": 64,
+  "equiv": {
+   "L0": 13.0,
+   "always": 7.0,
+   "gated": 17.0
+  },
+  "tokens": {
+   "L0": 239.56,
+   "always": 412.17,
+   "gated": 516.05
+  },
+  "fixed": 4,
+  "broken": 0,
+  "p": 0.125,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3-4B",
+  "reasoning": "prompted",
+  "level": "L4p",
+  "tasks": 100,
+  "flagged": 54,
+  "equiv": {
+   "L0": 35.0,
+   "always": 40.0,
+   "gated": 47.0
+  },
+  "tokens": {
+   "L0": 256.59,
+   "always": 514.95,
+   "gated": 554.41
+  },
+  "fixed": 12,
+  "broken": 0,
+  "p": 0.00048828125,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3-4B",
+  "reasoning": "native",
+  "level": "L4",
+  "tasks": 100,
+  "flagged": 54,
+  "equiv": {
+   "L0": 35.0,
+   "always": 29.0,
+   "gated": 41.0
+  },
+  "tokens": {
+   "L0": 256.59,
+   "always": 4484.04,
+   "gated": 3213.04
+  },
+  "fixed": 6,
+  "broken": 0,
+  "p": 0.03125,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3.8-27B",
+  "reasoning": "prompted",
+  "level": "L4p",
+  "tasks": 100,
+  "flagged": 24,
+  "equiv": {
+   "L0": 72.0,
+   "always": 88.0,
+   "gated": 88.0
+  },
+  "tokens": {
+   "L0": 240.4,
+   "always": 640.65,
+   "gated": 429.5
+  },
+  "fixed": 16,
+  "broken": 0,
+  "p": 3.0517578125e-05,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3.8-27B",
+  "reasoning": "native",
+  "level": "L4",
+  "tasks": 100,
+  "flagged": 24,
+  "equiv": {
+   "L0": 72.0,
+   "always": 96.0,
+   "gated": 96.0
+  },
+  "tokens": {
+   "L0": 240.4,
+   "always": 3743.52,
+   "gated": 1159.52
+  },
+  "fixed": 24,
+  "broken": 0,
+  "p": 1.1920928955078125e-07,
+  "flagged_right": 0
+ }
+]

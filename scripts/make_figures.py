@@ -386,6 +386,57 @@ def fig_reasoning() -> None:
     save(fig, "fig6_reasoning.png", "n = 100 道 Planetarium 题，4 个示例，贪心解码。思考预算 8192 token。")
 
 
+def fig_gated() -> None:
+    """Think only when the verifier objects (experiments/gated_reasoning.json)."""
+    path = ROOT / "experiments/gated_reasoning.json"
+    if not path.exists():
+        return
+    rows = json.loads(path.read_text())
+    names = {"prompted": "提示式分析", "native": "原生思考"}
+    labels = [f"{r['model']} · {names[r['reasoning']]}" for r in rows]
+    fig, (acc, cost) = plt.subplots(1, 2, figsize=(12, 5.2), sharey=True, gridspec_kw={"wspace": 0.08})
+    fig.subplots_adjust(left=0.2, right=0.97, top=0.72, bottom=0.14)
+    title(fig, "验证器门控推理：只在世界不可能时才思考",
+          "先直接作答（L0），交给不看标准答案的符号验证器；只有它报错的题才改用「先推理再作答」。\n"
+          "左：语义等价；右：每题平均生成 token（对数刻度）。门控从不替换正确答案：验证器对正确答案零误报。")
+    ys = list(range(len(rows)))[::-1]
+    series = (("L0", "直接作答 (L0)", MUTED, "o"), ("always", "每题都推理", BLUE, "s"), ("gated", "验证器门控", ORANGE, "D"))
+    for ax, key in ((acc, "equiv"), (cost, "tokens")):
+        style(ax, grid_axis="x")
+        for y, row in zip(ys, rows):
+            values = [row[key][k] for k, *_ in series]
+            ax.plot([min(values), max(values)], [y, y], color=AXIS, linewidth=2, zorder=2)
+            for (k, _, color, marker), v in zip(series, values):
+                # "always" is hollow and larger, so it still shows where gating lands on the same value
+                hollow = k == "always"
+                ax.plot([v], [y], marker=marker, markersize=13 if hollow else 9,
+                        markerfacecolor=SURFACE if hollow else color, color=color,
+                        markeredgecolor=color if hollow else SURFACE, markeredgewidth=2 if hollow else 1.5,
+                        linestyle="none", zorder=3 if hollow else 4)
+            gated = row[key]["gated"]
+            ax.annotate(f"{gated:.0f}", (gated, y), textcoords="offset points", xytext=(0, 9), ha="center",
+                        color=INK, fontsize=9.5, weight="bold")
+        ax.spines["left"].set_visible(False)
+    acc.set_xlim(0, 100)
+    acc.set_xlabel("语义等价 (%)", color=INK2)
+    cost.set_xscale("log")
+    cost.set_xticks([200, 500, 1000, 2000, 5000], ["200", "500", "1000", "2000", "5000"])
+    cost.minorticks_off()
+    cost.set_xlim(170, 6000)
+    cost.set_xlabel("每题 token（对数刻度）", color=INK2)
+    acc.set_yticks(ys, labels)
+    acc.tick_params(axis="y", labelcolor=INK, labelsize=10.5)
+    acc.set_ylim(-0.6, len(rows) - 0.4)
+    handles = [plt.Line2D([], [], marker=m, color=c, markersize=10 if k == "always" else 8, linestyle="none",
+                          markerfacecolor=SURFACE if k == "always" else c,
+                          markeredgecolor=c if k == "always" else SURFACE, markeredgewidth=2 if k == "always" else 1)
+               for k, _, c, m in series]
+    acc.legend(handles, [name for _, name, *_ in series], loc="lower left", bbox_to_anchor=(0, 1.0), ncol=3,
+               frameon=False, fontsize=10, labelcolor=INK2)
+    save(fig, "fig7_gated.png", "n = 100 道 Planetarium 题（blocksworld + gripper），4 个示例，贪心解码。"
+         "由已有的 L0 与推理运行组合而成（scripts/gated_reasoning.py）。")
+
+
 def main() -> int:
     setup_font()
     runs = {name: load(name) for _, _, name in SIZES}
@@ -398,6 +449,7 @@ def main() -> int:
     fig_split(runs)
     fig_errors(runs)
     fig_reasoning()
+    fig_gated()
     if gw and think:
         fig_placement(gw, think)
         if critique:
