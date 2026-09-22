@@ -128,8 +128,8 @@ def title(fig, main: str, sub: str) -> None:
     fig.text(0.04, 0.905, sub, fontsize=10.5, color=INK2, va="top", linespacing=1.7)
 
 
-def save(fig, name: str) -> None:
-    fig.text(0.04, 0.025, FOOT, fontsize=8.5, color=MUTED)
+def save(fig, name: str, foot: str = FOOT) -> None:
+    fig.text(0.04, 0.025, foot, fontsize=8.5, color=MUTED)
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / name, dpi=200)
     plt.close(fig)
@@ -332,6 +332,55 @@ def fig_errors(runs: dict) -> None:
     save(fig, "fig5_errors.png")
 
 
+def fig_reasoning() -> None:
+    """Does working the task out first help? Same tasks, each model against its own L0."""
+    rows = [  # label, run, prompted level, native level
+        ("Qwen2.5-3B", "Qwen2.5-3B-Instruct-k4", "L4", None),
+        ("Qwen2.5-7B", "Qwen2.5-7B-Instruct-k4", "L4", None),
+        ("Qwen3-4B", "Qwen3-4B-k4-gw", "L4p", "L4"),
+        ("Qwen3.8-27B", "Qwen3.8-27B-FP8-k4-gw", "L4p", "L4"),
+    ]
+    rows = [r for r in rows if load(r[1])]
+    fig, ax = plt.subplots(figsize=(11, 4.6))
+    fig.subplots_adjust(left=0.13, right=0.66, top=0.72, bottom=0.16)
+    title(fig, "先推理再作答：换代能抬高起点，但推理的收益只在 27B 上出现",
+          "每行是一个模型，灰点为不推理直接作答（L0）；答案都在同一语法下写出。右侧：与该模型 L0 逐题配对的精确 McNemar 检验。\n"
+          "Qwen2.5 没有思考模式，只能用提示式分析；Qwen3-4B 与 27B 同属 Qwen3 系、同样有思考开关，尺寸却与 Qwen2.5-3B/7B 相当。")
+    style(ax, grid_axis="x")
+    ys = list(range(len(rows)))[::-1]
+    for y, (label, run, prompted, native) in zip(ys, rows):
+        results = load(run)
+        base = level(results, "L0")
+        points = [(pct(base, "equiv"), MUTED, "o", "L0")]
+        notes = []
+        for name, lvl, color, marker in (("提示式", prompted, BLUE, "s"), ("原生思考", native, ORANGE, "D")):
+            if lvl is None:
+                continue
+            rows_l = level(results, lvl)
+            points.append((pct(rows_l, "equiv"), color, marker, name))
+            fixed, broken = paired(base, rows_l)
+            notes.append(f"{name} {pct(rows_l, 'equiv'):.0f}：+{fixed}/−{broken}，{show_p(mcnemar(fixed, broken))}")
+        low, high = min(v for v, *_ in points), max(v for v, *_ in points)
+        ax.plot([low, high], [y, y], color=AXIS, linewidth=2, zorder=2)
+        for value, color, marker, _ in points:
+            ax.plot([value], [y], marker=marker, markersize=9, color=color, markeredgecolor=SURFACE,
+                    markeredgewidth=1.5, linestyle="none", zorder=3)
+        ax.annotate(f"{points[0][0]:.0f}", (points[0][0], y), textcoords="offset points", xytext=(0, 9),
+                    ha="center", color=INK2, fontsize=9.5)
+        ax.text(103, y, "\n".join(notes), va="center", color=INK2, fontsize=9.5, linespacing=1.5)
+    ax.set_yticks(ys, [r[0] for r in rows])
+    ax.tick_params(axis="y", labelcolor=INK, labelsize=11)
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(0, 100)
+    ax.set_ylim(-0.6, len(rows) - 0.4)
+    ax.set_xlabel("语义等价 (%)", color=INK2)
+    handles = [plt.Line2D([], [], marker=m, color=c, markersize=8, linestyle="none", markeredgecolor=SURFACE)
+               for m, c in (("o", MUTED), ("s", BLUE), ("D", ORANGE))]
+    ax.legend(handles, ["不推理 (L0)", "提示式分析后作答", "原生思考后作答"], loc="lower center",
+              bbox_to_anchor=(0.5, 1.0), ncol=3, frameon=False, fontsize=10, labelcolor=INK2)
+    save(fig, "fig6_reasoning.png", "n = 100 道 Planetarium 题，4 个示例，贪心解码。思考预算 8192 token。")
+
+
 def main() -> int:
     setup_font()
     runs = {name: load(name) for _, _, name in SIZES}
@@ -343,6 +392,7 @@ def main() -> int:
     fig_scale(runs)
     fig_split(runs)
     fig_errors(runs)
+    fig_reasoning()
     if gw and think:
         fig_placement(gw, think)
         if critique:
