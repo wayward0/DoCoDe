@@ -46,6 +46,8 @@ from docode.grammar import domain_problem_grammar  # noqa: E402
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
 from docode.prompt import build_messages  # noqa: E402
 from docode.solver import find_planner, solvable  # noqa: E402
+from docode.verify import invariant_violations  # noqa: E402
+from docode.verify import solvable as semantically_solvable  # noqa: E402
 
 FIXABLE = ("The problem file you wrote has these problems:\n\n{complaints}\n\n"
            "Write the corrected problem file only, in the same layout.")
@@ -54,22 +56,52 @@ CRITIQUE = ("Read the task description again and check your problem file against
             "If the file is already right, write it again unchanged. Write the problem file only.")
 
 
-def complaints(domain, domain_text: str, text: str, use_planner: bool) -> tuple[list[str], str]:
-    """What a verifier with no access to the gold answer can say, and which check spoke."""
+def semantic_checks_available() -> dict[str, bool]:
+    """Invariants and floor-tile solvability are docode's own; blocksworld and gripper
+    solvability needs Planetarium's oracle, which the GPU environment lacks."""
+    try:
+        import planetarium  # noqa: F401
+        oracle = True
+    except ImportError:
+        oracle = False
+    return {"invariants": True, "solvable (floor-tile)": True, "solvable (blocksworld, gripper)": oracle}
+
+
+def complaints(domain, domain_text: str, text: str, use_planner: bool,
+               semantic: bool = False) -> tuple[list[str], str]:
+    """What a verifier with no access to the gold answer can say, and which check spoke.
+
+    ``semantic`` adds the planner-side checks of docode.verify: is the described
+    world possible, and can its goal be reached?
+    """
     pddl = extract_pddl(text)
     if pddl is None:
         return ["the reply does not contain a problem file"], "no_pddl"
     issues = check_problem_text(domain, pddl)
     if issues:
         return [f"in {issue.where}: {issue.message}" for issue in issues[:12]], "checker"
+    if semantic:
+        violations = invariant_violations(domain, parse_problem(pddl))
+        if violations:
+            return [_as_feedback(v) for v in violations[:12]], "invariants"
+        if domain.name == "floor-tile" or semantic_checks_available()["solvable (blocksworld, gripper)"]:
+            ok, _ = semantically_solvable(domain.name, domain_text, pddl)
+            if ok is False:
+                return ["no sequence of actions reaches the goal from the initial state you wrote"], "unsolvable"
     if use_planner and solvable(domain_text, pddl) is False:
         return ["no plan exists: from the initial state the goal cannot be reached"], "planner"
     return [], "clean"
 
 
+def _as_feedback(violation: str) -> str:
+    """'init: [+] b4 is in two places ...' -> 'in :init: b4 is in two places ...'"""
+    section, _, message = violation.partition(": ")
+    return f"in :{section}: {message.removeprefix('[+] ')}"
+
+
 def repair_rounds(state: list[dict], conversations: dict, domains: dict, domain_texts: dict, ask,
                   rounds: int, critique: bool = False, use_planner: bool = False,
-                  grammars: dict | None = None) -> None:
+                  grammars: dict | None = None, semantic: bool = False) -> None:
     """Up to ``rounds`` rounds of verify-then-repair over the whole set, in place.
 
     Each item of ``state`` holds task_id, domain, text, tokens, finish_reason,
@@ -80,7 +112,7 @@ def repair_rounds(state: list[dict], conversations: dict, domains: dict, domain_
         pending, requests = [], []
         for item in state:
             said, kind = complaints(domains[item["domain"]], domain_texts[item["domain"]],
-                                    item["text"], use_planner)
+                                    item["text"], use_planner, semantic)
             if said:
                 feedback = FIXABLE.format(complaints="\n".join(f"- {line}" for line in said))
             elif critique and not item["critiqued"]:
@@ -170,7 +202,11 @@ def main() -> int:
                         help="when no checker or planner complaint is left, spend one round asking "
                              "the model to re-read the description. This is the only feedback that "
                              "can reach a semantic mistake without the gold answer.")
-    parser.add_argument("--no-planner", action="store_true", help="skip the solvability check")
+    parser.add_argument("--no-planner", action="store_true", help="skip the Fast Downward check")
+    parser.add_argument("--verifier", choices=("checker", "semantic"), default="checker",
+                        help="checker: conformance only (what constrained decoding also rules out). "
+                             "semantic: also impossible worlds and unreachable goals (docode.verify), "
+                             "which no grammar can see")
     args = parser.parse_args()
 
     source = args.source if args.source.is_absolute() else ROOT / args.source
@@ -210,8 +246,11 @@ def main() -> int:
         print("Fast Downward not found: repairing on the checker's complaints only "
               "(see scripts/setup_planner.sh)")
     print(f"model: {model}   source: {source.name}/{args.level}   {len(records)} tasks   "
-          f"rounds: {args.rounds}   planner: {'yes' if use_planner else 'no'}   "
+          f"rounds: {args.rounds}   verifier: {args.verifier}   planner: {'yes' if use_planner else 'no'}   "
           f"critique: {'yes' if args.critique else 'no'}", flush=True)
+    if args.verifier == "semantic":
+        print("semantic checks: " + ", ".join(f"{name} {'on' if on else 'OFF (planetarium not installed)'}"
+                                              for name, on in semantic_checks_available().items()), flush=True)
 
     conversations, state = {}, []
     for record in records:
@@ -226,16 +265,18 @@ def main() -> int:
                       "trace": [], "critiqued": False})
 
     started = time.time()
+    semantic = args.verifier == "semantic"
     repair_rounds(state, conversations, domains, domain_texts, ask, args.rounds,
                   critique=args.critique, use_planner=use_planner,
-                  grammars=grammars if args.constrained else None)
+                  grammars=grammars if args.constrained else None, semantic=semantic)
     seconds = time.time() - started
 
     for item in state:
         item["still_complains"] = complaints(domains[item["domain"]], domain_texts[item["domain"]],
-                                             item["text"], use_planner)[0]
+                                             item["text"], use_planner, semantic)[0]
 
-    tag = "-repair" + ("-constrained" if args.constrained else "") + ("-critique" if args.critique else "")
+    tag = ("-repair" + ("-semantic" if args.verifier == "semantic" else "")
+           + ("-constrained" if args.constrained else "") + ("-critique" if args.critique else ""))
     out = ROOT / "experiments/runs" / (source.name + tag)
     out.mkdir(parents=True, exist_ok=True)
     with (out / "generations.jsonl").open("w") as handle:
@@ -261,6 +302,8 @@ def main() -> int:
         {"model": model, "backend": args.backend, "shots": shots,
          "repair_of": f"{source.name}/{args.level}", "rounds": args.rounds,
          "constrained": args.constrained, "critique": args.critique, "planner": use_planner,
+         "verifier": args.verifier,
+         "semantic_checks": semantic_checks_available() if args.verifier == "semantic" else {},
          "tasks": len(records), "repair_calls": asked, "extra_tokens": extra,
          "seconds": round(seconds, 1)}, indent=2))
 

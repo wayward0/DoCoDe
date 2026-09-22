@@ -61,3 +61,33 @@ class RepairRoundTests(unittest.TestCase):
         state = self.state()
         asked = self.run_rounds(state, lambda request: (GOOD, 1, "stop"), grammars={"blocksworld": "G"})
         self.assertEqual(asked[0][0][1], "G")
+
+
+class SemanticRepairTests(unittest.TestCase):
+    """--verifier semantic: an impossible world is fed back; a possible one is left alone."""
+
+    def test_an_impossible_world_is_fed_back_and_nothing_else_is(self):
+        from docode.pddl import parse_domain
+        from .test_verify import BLOCKS
+        domain = parse_domain(BLOCKS)
+        possible = ("(define (problem p)\n  (:domain blocksworld)\n  (:objects a b)\n  (:init\n    (on-table a)\n"
+                    "    (on-table b)\n    (clear a)\n    (clear b)\n    (arm-empty))\n  (:goal (and\n    (on a b)))\n)")
+        twice = possible.replace("(on-table a)", "(on-table a)\n    (on a b)")
+        state = [{"task_id": 1, "domain": "blocksworld", "text": twice, "tokens": 0, "finish_reason": "stop",
+                  "trace": [], "critiqued": False},
+                 {"task_id": 2, "domain": "blocksworld", "text": possible, "tokens": 0, "finish_reason": "stop",
+                  "trace": [], "critiqued": False}]
+        asked = []
+
+        def ask(requests):
+            asked.extend(requests)
+            return [(possible, 5, "stop") for _ in requests]
+
+        with contextlib.redirect_stdout(io.StringIO()):
+            repair.repair_rounds(state, {1: [], 2: []}, {"blocksworld": domain}, {"blocksworld": BLOCKS},
+                                 ask, 2, semantic=True)
+        self.assertEqual(len(asked), 1)
+        self.assertIn("in :init: a is in two places at once", asked[0][0][-1]["content"])
+        self.assertNotIn("[+]", asked[0][0][-1]["content"])
+        self.assertEqual(state[0]["trace"][0]["kind"], "invariants")
+        self.assertEqual(state[1]["trace"], [])

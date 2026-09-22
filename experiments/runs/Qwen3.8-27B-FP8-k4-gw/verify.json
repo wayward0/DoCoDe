@@ -1,0 +1,7707 @@
+[
+ {
+  "level": "L0",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b4 is in two places at once: (on-table b4) (on b4 b1)",
+   "init: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b8) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 15: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: blocks stacked in a loop: b5 -> b4",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L0",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] b4 is nowhere: not on the table, on a block, or held",
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b3)"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 5: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b1)",
+   "init: two blocks are on b1",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b4)",
+   "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b7)",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b7 b6) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: blocks stacked in a loop: b7 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L0",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 3: precondition of (unstack b5 b6) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L0",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 9: precondition of (unstack b5 b4) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b3 b4) does not hold"
+ },
+ {
+  "level": "L0",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L0",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109849,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 169053,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 168905,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b8) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L1",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b5)",
+   "goal: [+] (clear b10) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 3: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: blocks stacked in a loop: b5 -> b4",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L1",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] b4 is nowhere: not on the table, on a block, or held",
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b3)"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L1",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L1",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 5: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b1)",
+   "init: two blocks are on b1"
+  ],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L1",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "init: [+] (clear b9) but something is on it or it is held",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b10 b9) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b7 b6) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 3: precondition of (unstack b5 b6) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b9 b8) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L1",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 11: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b3 b4) does not hold"
+ },
+ {
+  "level": "L1",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L1",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109849,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 169053,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 168905,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b8) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L2",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 15: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: blocks stacked in a loop: b5 -> b4",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L2",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held",
+   "goal: [+] (clear b10) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 7: precondition of (unstack b3 b2) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L2",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 5: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b1)",
+   "init: two blocks are on b1",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L2",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "init: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 3: precondition of (unstack b7 b6) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b7 b6) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: blocks stacked in a loop: b7 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L2",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "goal: two blocks are on b1"
+  ],
+  "solvable": false,
+  "why": "step 18: precondition of (stack b2 b1) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L2",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 7: precondition of (unstack b5 b4) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 11: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L2",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b3)",
+   "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b6)",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L2",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109849,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 169053,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 168905,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b8) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 15: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] b4 is nowhere: not on the table, on a block, or held",
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b3)"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 5: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b1)",
+   "init: two blocks are on b1",
+   "goal: [+] (clear b5) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "init: [+] (clear b9) but something is on it or it is held",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b10 b9) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b7 b6) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b2 is in two places at once: (on-table b2) (on b2 b1)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b2) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "goal: two blocks are on b1"
+  ],
+  "solvable": false,
+  "why": "step 18: precondition of (stack b2 b1) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 7: precondition of (unstack b5 b4) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held",
+   "goal: [+] (clear b10) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 3: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L3",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b2) but something is on it or it is held"
+  ],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109849,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 169053,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 168905,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b6)",
+   "init: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b8) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 15: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "goal: blocks stacked in a loop: b5 -> b4",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b8)",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b10) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b10 b9) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3n",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 5: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b1)",
+   "init: two blocks are on b1",
+   "goal: [+] (clear b4) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "init: [+] nothing is on b10, but (clear b10) is missing",
+   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b4)",
+   "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b7)",
+   "goal: [+] (clear b4) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b7 b6) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: blocks stacked in a loop: b7 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6",
+   "goal: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
+ },
+ {
+  "level": "L3n",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: two blocks are on b1",
+   "goal: two blocks are on b1"
+  ],
+  "solvable": false,
+  "why": "step 18: precondition of (stack b2 b1) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b10 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b2) but something is on it or it is held",
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b4) but something is on it or it is held",
+   "init: [+] nothing is on b6, but (clear b6) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "init: [+] nothing is on b9, but (clear b9) is missing",
+   "goal: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b6) but something is on it or it is held",
+   "goal: [+] (clear b9) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b9 is nowhere: not on the table, on a block, or held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b5, but (clear b5) is missing",
+   "init: [+] (clear b6) but something is on it or it is held",
+   "init: [+] nothing is on b8, but (clear b8) is missing",
+   "goal: [+] (clear b5) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the oracle found no plan: IndexError: list index out of range"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] nothing is on b2, but (clear b2) is missing",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "init: [+] nothing is on b4, but (clear b4) is missing",
+   "init: [+] (clear b5) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 3: precondition of (unstack b2 b1) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b3, but (clear b3) is missing",
+   "init: [+] (clear b7) but something is on it or it is held",
+   "goal: [+] (clear b3) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b3 b4) does not hold"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b2) but something is on it or it is held",
+   "goal: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "goal: [+] (clear b6) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L3n",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109849,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 169053,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 168905,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held",
+   "init: [+] (clear b3) but something is on it or it is held",
+   "goal: [+] (clear b2) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L4p",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b1, but (clear b1) is missing"
+  ],
+  "solvable": false,
+  "why": "the plan ends without reaching the goal"
+ },
+ {
+  "level": "L4p",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
+   "init: [+] (clear b1) but something is on it or it is held",
+   "goal: [+] (clear b5) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+ },
+ {
+  "level": "L4p",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] nothing is on b7, but (clear b7) is missing",
+   "init: [+] (clear b8) but something is on it or it is held"
+  ],
+  "solvable": false,
+  "why": "step 1: precondition of (unstack b7 b8) does not hold"
+ },
+ {
+  "level": "L4p",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
+   "init: [+] (clear b7) but something is on it or it is held"
+  ],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [
+   "init: [+] (clear b1) but something is on it or it is held"
+  ],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150220,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168848,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150222,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168910,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150418,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168850,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 169054,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150130,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 169136,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168904,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150152,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150224,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150294,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 109736,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150168,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150188,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150652,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150562,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150102,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 151084,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150472,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150208,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150100,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150382,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150742,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168899,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 141565,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 109849,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150635,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 109737,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168923,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": null,
+  "why": "planetarium cannot read it: UnexpectedToken"
+ },
+ {
+  "level": "L4p",
+  "task_id": 109735,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 109729,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150239,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150363,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150221,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150309,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150669,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150813,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168987,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168869,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150113,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 151443,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150189,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 169053,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 168905,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150383,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 109733,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 109841,
+  "domain": "gripper",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 150367,
+  "domain": "gripper",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ }
+]
