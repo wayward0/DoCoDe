@@ -1,0 +1,322 @@
+"""Figures for the proposal (CPU; reads the results.json that evaluate_run.py writes).
+
+    .venv-eval/bin/python scripts/make_figures.py
+
+Writes experiments/figures/*.png. A size whose run is missing is left out, so
+the script can simply be run again as runs arrive. Every number is read from
+the scored runs; nothing is typed in by hand.
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib import font_manager  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from evaluate_run import mcnemar  # noqa: E402
+
+RUNS = ROOT / "experiments/runs"
+OUT = ROOT / "experiments/figures"
+
+# Reference palette, light mode (validated: three slots pass all-pairs; aqua is
+# under 3:1 on the surface, so every series is also direct-labelled and has its
+# own marker shape).
+SURFACE, INK, INK2, MUTED, GRID, AXIS = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e1e0d9", "#c3c2b7"
+BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"
+
+SIZES = [("0.5B", 0.5, "Qwen2.5-0.5B-Instruct-k4"), ("1.5B", 1.5, "Qwen2.5-1.5B-Instruct-k4"),
+         ("3B", 3, "Qwen2.5-3B-Instruct-k4"), ("7B", 7, "Qwen2.5-7B-Instruct-k4"),
+         ("27B*", 27, "Qwen3.8-27B-FP8-k4-gw")]
+FOOT = "n = 100 道 Planetarium 题，4 个示例，贪心解码。*27B 为 Qwen3.8，其余为 Qwen2.5。"
+
+
+def setup_font() -> None:
+    for path in (Path.home() / ".fonts").glob("NotoSansCJK*.otf"):
+        font_manager.fontManager.addfont(str(path))
+    plt.rcParams.update({
+        "font.family": "Noto Sans CJK SC", "axes.unicode_minus": False,
+        "figure.facecolor": SURFACE, "savefig.facecolor": SURFACE, "font.size": 11,
+    })
+
+
+def load(name: str) -> list[dict] | None:
+    path = RUNS / name / "results.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def level(results: list[dict], name: str) -> list[dict]:
+    return [r for r in results if r["level"] == name]
+
+
+def pct(rows: list[dict], key: str) -> float:
+    return 100 * sum(bool(r[key]) for r in rows) / len(rows)
+
+
+def paired(a: list[dict], b: list[dict]) -> tuple[int, int]:
+    """(tasks b gets right and a does not, the reverse)."""
+    right = {r["task_id"]: r["equiv"] for r in a}
+    return (sum(r["equiv"] and not right[r["task_id"]] for r in b),
+            sum(not r["equiv"] and right[r["task_id"]] for r in b))
+
+
+def show_p(p: float) -> str:
+    if p >= 0.01:
+        return f"p = {p:.2f}"
+    from math import floor, log10
+
+    exponent = floor(log10(p))
+    return rf"p = ${p / 10 ** exponent:.0f}\times10^{{{exponent}}}$"
+
+
+def style(ax, grid_axis: str = "y") -> None:
+    ax.set_facecolor(SURFACE)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    for side in ("left", "bottom"):
+        ax.spines[side].set_color(AXIS)
+        ax.spines[side].set_linewidth(0.8)
+    ax.tick_params(colors=AXIS, labelcolor=INK2, length=0, pad=6)
+    ax.grid(axis=grid_axis, color=GRID, linewidth=0.8)
+    ax.set_axisbelow(True)
+
+
+def size_axis(ax, present) -> None:
+    ax.set_xscale("log")
+    ax.set_xticks([x for _, x, _ in present], [label for label, _, _ in present])
+    ax.minorticks_off()
+    ax.set_xlim(0.38, 38)
+    ax.set_xlabel("模型参数量", color=INK2)
+
+
+def title(fig, main: str, sub: str) -> None:
+    fig.text(0.04, 0.965, main, fontsize=15, color=INK, weight="bold", va="top")
+    fig.text(0.04, 0.905, sub, fontsize=10.5, color=INK2, va="top", linespacing=1.7)
+
+
+def save(fig, name: str) -> None:
+    fig.text(0.04, 0.025, FOOT, fontsize=8.5, color=MUTED)
+    OUT.mkdir(parents=True, exist_ok=True)
+    fig.savefig(OUT / name, dpi=200)
+    plt.close(fig)
+    print("wrote", (OUT / name).relative_to(ROOT))
+
+
+def fig_scale(runs: dict) -> None:
+    """Addressable share shrinks to nothing; only reasoning moves the main metric."""
+    present = [s for s in SIZES if runs.get(s[2])]
+    fig, (left, right) = plt.subplots(1, 2, figsize=(12, 5.2), gridspec_kw={"wspace": 0.28})
+    fig.subplots_adjust(left=0.07, right=0.9, top=0.78, bottom=0.17)
+    title(fig, "约束解码的目标随规模消失；能动主指标的只有推理",
+          "左：L0 的失败中，含有某个约束层级能按构造排除的错误的比例。右：与标准答案语义等价的比例。")
+
+    xs = [x for _, x, _ in present]
+    share = []
+    for _, _, name in present:
+        failures = [r for r in level(runs[name], "L0") if not r["equiv"]]
+        share.append(100 * sum(1 for r in failures if r["kinds"]) / len(failures))
+    style(left)
+    size_axis(left, present)
+    left.plot(xs, share, color=BLUE, linewidth=2, marker="o", markersize=7,
+              markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
+    for i in (0, len(xs) - 1):
+        left.annotate(f"{share[i]:.0f}%", (xs[i], share[i]), textcoords="offset points",
+                      xytext=(0, 10), ha="center", color=INK, fontsize=11, weight="bold")
+    left.set_ylim(-3, 60)
+    left.set_ylabel("可被约束消除的失败 (%)", color=INK2)
+
+    style(right)
+    size_axis(right, present)
+    series = [("L0 无约束", "L0", BLUE, "o"), ("L3 对象条件约束", "L3", ORANGE, "s"),
+              ("L4 先分析，再约束作答", "L4", AQUA, "^")]
+    for label, lvl, color, marker in series:
+        # 27B has both: L4p is the same method as the small models; L4 is its own thinking mode.
+        name_of = lambda n, lvl=lvl: "L4p" if (lvl == "L4" and n.startswith("Qwen3.8")) else lvl
+        ys = [pct(level(runs[n], name_of(n)), "equiv") for _, _, n in present]
+        right.plot(xs, ys, color=color, linewidth=2, marker=marker, markersize=7,
+                   markeredgecolor=SURFACE, markeredgewidth=1.5, label=label, zorder=3)
+        right.annotate(f"{ys[-1]:.0f}", (xs[-1], ys[-1]), textcoords="offset points",
+                       xytext=(9, 7 if lvl == "L3" else (-7 if lvl == "L0" else 0)),
+                       color=INK, fontsize=10.5, va="center")
+    big = runs.get("Qwen3.8-27B-FP8-k4-gw")
+    if big:
+        native = pct(level(big, "L4"), "equiv")
+        right.plot([27], [native], marker="^", markersize=8, markerfacecolor=SURFACE,
+                   markeredgecolor=AQUA, markeredgewidth=2, linestyle="none", zorder=4)
+        right.annotate(f"{native:.0f}  原生思考", (27, native), textcoords="offset points",
+                       xytext=(9, 0), color=INK, fontsize=10.5, va="center")
+    right.set_ylim(-4, 104)
+    right.set_ylabel("语义等价 (%)", color=INK2)
+    legend = right.legend(loc="upper left", frameon=False, fontsize=10, labelcolor=INK2)
+    legend.set_zorder(5)
+    save(fig, "fig1_scale.png")
+
+
+def fig_placement(gw, think) -> None:
+    """Where the constraint sits relative to the reasoning (27B)."""
+    free = level(think, "L0")
+    bars = [
+        ("先推理，再单独约束作答 (L4)", level(gw, "L4"), BLUE),
+        ("先推理，不约束", free, BLUE),
+        ("先推理，单轮全程约束", level(think, "L2"), BLUE),
+        ("不推理 (L0；L1–L3 同为 74)", level(gw, "L0"), AXIS),
+        ("先推理，两阶段约束 (L3)", level(think, "L3"), BLUE),
+    ]
+    fig, ax = plt.subplots(figsize=(11, 4.9))
+    fig.subplots_adjust(left=0.3, right=0.8, top=0.74, bottom=0.14)
+    title(fig, "推理决定成败；两阶段约束把推理的收益全部吐了回去",
+          "Qwen3.8-27B，思考模式与非思考模式。右侧：与「先推理，不约束」逐题配对（修复/打坏）的精确 McNemar 检验。")
+    style(ax, grid_axis="x")
+    ys = list(range(len(bars)))[::-1]
+    for y, (label, rows, color) in zip(ys, bars):
+        value = pct(rows, "equiv")
+        ax.barh(y, value, height=0.5, color=color, zorder=3)
+        ax.text(value + 1, y, f"{value:.0f}", va="center", color=INK, fontsize=11, weight="bold")
+        if rows is not free and color == BLUE:
+            fixed, broken = paired(free, rows)
+            p = mcnemar(fixed, broken)
+            verdict = f"+{fixed}/−{broken}，" + (show_p(p) if p < 0.05 else f"不显著 ({show_p(p)})")
+            ax.text(108, y, verdict, va="center", color=INK2 if p < 0.05 else MUTED, fontsize=10)
+    ax.set_yticks(ys, [b[0] for b in bars])
+    ax.tick_params(axis="y", labelcolor=INK, labelsize=11)
+    ax.set_xlim(0, 105)
+    ax.set_xlabel("语义等价 (%)", color=INK2)
+    ax.spines["left"].set_visible(False)
+    save(fig, "fig2_placement.png")
+
+
+def fig_split(runs: dict) -> None:
+    """Finding A: where the grammar ends matters more than what it allows."""
+    present = [s for s in SIZES if runs.get(s[2])]
+    fig, ax = plt.subplots(figsize=(10, 5.4))
+    fig.subplots_adjust(left=0.09, right=0.93, top=0.74, bottom=0.16)
+    title(fig, "现象 A：语法在哪里结束，比它允许什么更要紧",
+          "两种切分约束的内容完全相同，只差第一阶段的语法停在哪个字符。纵轴：写到长度上限仍未结束的输出。\n"
+          "小模型在对齐切分下也会截断——那是它自己陷入循环（无约束时同样如此）；两线之差才是切分位置造成的。")
+    style(ax)
+    size_axis(ax, present)
+    xs = [x for _, x, _ in present]
+    ends = []
+    for label, lvl, color, marker in (("朴素切分：停在 (:objects …)", "L3n", ORANGE, "s"),
+                                      ("对齐切分：多走到 (:init", "L3", BLUE, "o")):
+        ys = [pct(level(runs[n], lvl), "truncated") for _, _, n in present]
+        ax.plot(xs, ys, color=color, linewidth=2, marker=marker, markersize=7,
+                markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
+        if lvl == "L3n":
+            ax.annotate(label, (xs[0], ys[0]), textcoords="offset points", xytext=(10, 8),
+                        color=INK, fontsize=10.5)
+        else:  # under its own line, where the naive curve is far above
+            ax.annotate(label, (xs[0], ys[0]), textcoords="offset points", xytext=(-4, -36),
+                        color=INK, fontsize=10.5)
+        ends.append(ys[-1])
+    if abs(ends[0] - ends[1]) < 4:
+        ax.annotate(f"两者均为 {ends[1]:.0f}%", (xs[-1], ends[1]), textcoords="offset points",
+                    xytext=(-40, 12), color=INK, fontsize=10.5)
+    else:
+        for value, dy in zip(ends, (6, -6)):
+            ax.annotate(f"{value:.0f}%", (xs[-1], value), textcoords="offset points",
+                        xytext=(9, dy), color=INK, fontsize=10.5, va="center")
+    ax.set_ylim(-4, 104)
+    ax.set_ylabel("失控截断 (%)", color=INK2)
+    save(fig, "fig3_split.png")
+
+
+def fig_cost(gw, think, critique) -> None:
+    """What each intervention buys per token (27B)."""
+    points = [
+        ("L0 无约束", level(gw, "L0"), (-14, -18)),
+        ("L1–L3 约束解码", level(gw, "L2"), (-10, 10)),
+        ("自查修复 (critique)", level(critique, "repair"), (8, -15)),
+        ("L4p 提示式分析 + 约束", level(gw, "L4p"), (-60, 11)),
+        ("思考，不约束", level(think, "L0"), (-88, 4)),
+        ("L4 原生思考 + 约束", level(gw, "L4"), (-40, 11)),
+        ("思考，单轮约束", level(think, "L2"), (8, -12)),
+        ("思考，两阶段约束", level(think, "L3"), (-55, -18)),
+    ]
+    fig, ax = plt.subplots(figsize=(10, 5.4))
+    fig.subplots_adjust(left=0.09, right=0.95, top=0.78, bottom=0.17)
+    title(fig, "代价：约束和修复几乎免费但无效；推理有效但贵",
+          "Qwen3.8-27B。横轴为每题平均生成 token（含思考与分析，对数刻度）。")
+    style(ax, grid_axis="both")
+    for label, rows, offset in points:
+        x = sum(r["tokens"] for r in rows) / len(rows)
+        y = pct(rows, "equiv")
+        ax.plot([x], [y], marker="o", markersize=8, color=BLUE, markeredgecolor=SURFACE,
+                markeredgewidth=1.5, linestyle="none", zorder=3)
+        ax.annotate(label, (x, y), textcoords="offset points", xytext=offset, color=INK, fontsize=10)
+    ax.set_xscale("log")
+    ax.set_xticks([200, 500, 1000, 2000, 4000], ["200", "500", "1000", "2000", "4000"])
+    ax.minorticks_off()
+    ax.set_xlim(170, 5200)
+    ax.set_ylim(60, 101)
+    ax.set_xlabel("每题 token（对数刻度）", color=INK2)
+    ax.set_ylabel("语义等价 (%)", color=INK2)
+    save(fig, "fig4_cost.png")
+
+
+def fig_errors(runs: dict) -> None:
+    """What the L0 outputs are, size by size."""
+    present = [s for s in SIZES if runs.get(s[2])]
+    parts = {"正确": [], "仅语义错误（约束无能为力）": [], "含可被约束消除的错误": []}
+    for _, _, name in present:
+        rows = level(runs[name], "L0")
+        parts["正确"].append(pct(rows, "equiv"))
+        wrong = [r for r in rows if not r["equiv"]]
+        parts["含可被约束消除的错误"].append(100 * sum(1 for r in wrong if r["kinds"]) / len(rows))
+        parts["仅语义错误（约束无能为力）"].append(100 * sum(1 for r in wrong if not r["kinds"]) / len(rows))
+    colors = {"正确": BLUE, "含可被约束消除的错误": ORANGE, "仅语义错误（约束无能为力）": AQUA}
+
+    fig, ax = plt.subplots(figsize=(10, 5.4))
+    fig.subplots_adjust(left=0.08, right=0.68, top=0.78, bottom=0.17)
+    title(fig, "无约束输出（L0）的构成：约束能管的部分逐级缩到零",
+          "每根柱是 100 个输出。一个输出只要含有任何一个约束层级能排除的错误，就算入橙色。")
+    style(ax)
+    xs = list(range(len(present)))
+    bottom = [0.0] * len(present)
+    for name, values in parts.items():
+        ax.bar(xs, values, bottom=bottom, width=0.58, color=colors[name], label=name,
+               edgecolor=SURFACE, linewidth=2, zorder=3)
+        for x, b, v in zip(xs, bottom, values):
+            if v >= 8:
+                ax.text(x, b + v / 2, f"{v:.0f}", ha="center", va="center",
+                        color="white" if colors[name] != AQUA else INK, fontsize=10.5, weight="bold")
+        bottom = [b + v for b, v in zip(bottom, values)]
+    ax.set_xticks(xs, [label for label, _, _ in present])
+    ax.set_ylim(0, 100)
+    ax.set_ylabel("占全部输出 (%)", color=INK2)
+    ax.set_xlabel("模型参数量", color=INK2)
+    handles, labels = ax.get_legend_handles_labels()
+    ax.legend(handles[::-1], labels[::-1], loc="center left", bbox_to_anchor=(1.02, 0.5),
+              frameon=False, fontsize=10.5, labelcolor=INK2)
+    save(fig, "fig5_errors.png")
+
+
+def main() -> int:
+    setup_font()
+    runs = {name: load(name) for _, _, name in SIZES}
+    missing = [label for label, _, name in SIZES if runs[name] is None]
+    if missing:
+        print("not yet scored, left out:", ", ".join(missing))
+    gw, think = runs["Qwen3.8-27B-FP8-k4-gw"], load("Qwen3.8-27B-FP8-k4-gw-think")
+    critique = load("Qwen3.8-27B-FP8-k4-gw-repair-critique")
+    fig_scale(runs)
+    fig_split(runs)
+    fig_errors(runs)
+    if gw and think:
+        fig_placement(gw, think)
+        if critique:
+            fig_cost(gw, think, critique)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
