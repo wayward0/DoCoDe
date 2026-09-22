@@ -1,0 +1,14 @@
+{
+  "model": "models/Qwen2.5-7B-Instruct",
+  "backend": "local",
+  "shots": 4,
+  "repair_of": "Qwen2.5-7B-Instruct-k4/L0",
+  "rounds": 2,
+  "constrained": false,
+  "critique": false,
+  "planner": false,
+  "tasks": 100,
+  "repair_calls": 0,
+  "extra_tokens": 0,
+  "seconds": 0.0
+}
