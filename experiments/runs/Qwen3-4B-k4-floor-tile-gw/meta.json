@@ -1,0 +1,36 @@
+{
+  "model": "Qwen3-4B",
+  "gateway": true,
+  "shots": 4,
+  "subset": "floor-tile",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 20.4,
+      "tokens": 18357,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 24.0,
+      "tokens": 18389,
+      "max_tokens": 1024
+    },
+    "L3": {
+      "seconds": 21.1,
+      "tokens": 18469,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 46.6,
+      "tokens": 36427,
+      "max_tokens": 1024
+    },
+    "L4": {
+      "seconds": 755.6,
+      "tokens": 544314,
+      "max_tokens": 1024
+    }
+  }
+}
