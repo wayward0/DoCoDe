@@ -1,0 +1,35 @@
+{
+  "model": "Qwen3-4B",
+  "gateway": true,
+  "shots": 4,
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 27.5,
+      "tokens": 25659,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 33.9,
+      "tokens": 28172,
+      "max_tokens": 1024
+    },
+    "L3": {
+      "seconds": 33.1,
+      "tokens": 29140,
+      "max_tokens": 1024
+    },
+    "L4": {
+      "seconds": 517.1,
+      "tokens": 418507,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 59.9,
+      "tokens": 51495,
+      "max_tokens": 1024
+    }
+  }
+}
