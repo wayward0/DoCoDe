@@ -55,10 +55,12 @@ def complete(base_url: str, key: str, body: dict, timeout: int = 600,
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 reply = json.loads(response.read())
             message = reply["choices"][0]["message"]
+            # vLLM renamed reasoning_content to reasoning; gateways in front of an older
+            # vLLM still send the old name. Reading only one of them silently loses the thought.
             return (message.get("content") or "",
                     reply.get("usage", {}).get("completion_tokens", 0),
                     reply["choices"][0].get("finish_reason") or "stop",
-                    message.get("reasoning_content") or "")
+                    message.get("reasoning_content") or message.get("reasoning") or "")
         except urllib.error.HTTPError as error:
             detail = error.read().decode(errors="replace")[:300]
             if error.code < 500 or attempt == attempts:

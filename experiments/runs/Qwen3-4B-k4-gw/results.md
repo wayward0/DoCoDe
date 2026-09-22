@@ -1,0 +1,31 @@
+## Qwen3-4B-k4-gw  (100 tasks)
+
+| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | mean tokens | truncated | outputs the grammar kept in format | outputs the grammar steered mid-answer | equiv with / without steering |
+|---|---|---|---|---|---|---|---|---|---|---|
+| L0 |  92.0 |  91.0 | ** 35.0** |  66.0 |   4.0 | 257 | 3 | 0 | 0 |     - /  35.0 |
+| L2 |  94.0 |  93.0 | ** 35.0** |  66.0 |   4.0 | 282 | 6 | 0 | 0 |     - /  35.0 |
+| L3 |  93.0 |  93.0 | ** 35.0** |  66.0 |   4.0 | 291 | 7 | 0 | 0 |     - /  35.0 |
+| L4 |  78.0 |  76.0 | ** 32.0** |  52.0 |  12.0 | 4185 | 22 | 0 | 0 |     - /  32.0 |
+| L4p |  88.0 |  88.0 | ** 40.0** |  76.0 |   4.0 | 515 | 12 | 0 | 0 |     - /  40.0 |
+
+Equivalence by domain:
+
+| level | blocksworld | gripper |
+|---|---|---|
+| L0 |  38.0 |  32.0 |
+| L2 |  38.0 |  32.0 |
+| L3 |  38.0 |  32.0 |
+| L4 |  22.0 |  42.0 |
+| L4p |  48.0 |  32.0 |
+
+What is wrong with the 65 non-equivalent L0 outputs (an output can have several kinds):
+
+| kind | outputs | lowest level that prevents it |
+|---|---|---|
+| semantic only (reads fine, conforms, wrong meaning) | 56 | none |
+| syntax | 8 | L1 |
+| undeclared_object | 1 | L3 |
+
+Addressable share: 9/65 = 14% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
+
+Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +0/-0 (p=1), L3 +0/-0 (p=1), L4 +9/-12 (p=0.66), L4p +13/-8 (p=0.38)
