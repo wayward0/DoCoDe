@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from docode.data import all_tasks  # noqa: E402
 from docode.extract import extract_pddl  # noqa: E402
 from docode.pddl import iter_atoms, parse_problem  # noqa: E402
 
@@ -36,7 +37,7 @@ def main() -> int:
     args = parser.parse_args()
 
     run = args.run if args.run.is_absolute() else ROOT / args.run
-    tasks = {t["id"]: t for t in map(json.loads, (ROOT / "data/planetarium/subset.jsonl").open())}
+    tasks = all_tasks(ROOT / "data/planetarium")
     records = [r for r in map(json.loads, (run / "generations.jsonl").open()) if r["level"] == args.level]
 
     outcome, patterns, shown = Counter(), Counter(), 0

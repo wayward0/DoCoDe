@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from docode.conformance import ELIMINATED_AT_LEVEL, IssueKind, check_problem_text  # noqa: E402
+from docode.data import all_tasks  # noqa: E402
 from docode.extract import extract_pddl  # noqa: E402
 from docode.pddl import parse_domain  # noqa: E402
 
@@ -207,7 +208,7 @@ def main() -> int:
     args = parser.parse_args()
 
     data = ROOT / "data/planetarium"
-    tasks = {task["id"]: task for task in map(json.loads, (data / "subset.jsonl").open())}
+    tasks = all_tasks(data)
     domains = {path.stem: parse_domain(path.read_text()) for path in (data / "domains").glob("*.pddl")}
     for run in args.runs:
         print(report(run if run.is_absolute() else ROOT / run, tasks, domains))

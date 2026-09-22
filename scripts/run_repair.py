@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from docode.conformance import check_problem_text  # noqa: E402
+from docode.data import all_tasks  # noqa: E402
 from docode.extract import extract_pddl  # noqa: E402
 from docode.gateway import GatewayError, complete, credentials, pick_model  # noqa: E402
 from docode.grammar import domain_problem_grammar  # noqa: E402
@@ -192,7 +193,7 @@ def main() -> int:
         ask = Gateway(base_url, key, model, args.max_tokens, args.concurrency)
 
     data = ROOT / "data/planetarium"
-    tasks = {t["id"]: t for t in map(json.loads, (data / "subset.jsonl").open())}
+    tasks = all_tasks(data)
     examples = json.loads((data / "examples.json").read_text())
     domain_texts = {path.stem: path.read_text() for path in (data / "domains").glob("*.pddl")}
     domains = {name: parse_domain(text) for name, text in domain_texts.items()}

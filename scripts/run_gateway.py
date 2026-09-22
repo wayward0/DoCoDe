@@ -48,6 +48,7 @@ from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
+from docode.data import load_subset, run_suffix  # noqa: E402
 from docode.prompt import ANALYSE, RECALL, build_messages  # noqa: E402
 
 LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4", "L4p")
@@ -63,6 +64,8 @@ def main() -> int:
     parser.add_argument("--model", help="default: the first chat-looking model the gateway lists")
     parser.add_argument("--levels", nargs="+", default=["L0", "L1", "L2", "L3", "L3n"], choices=LEVELS,
                         help="default: the constraint ladder; L4 (needs a thinking model) and L4p on request")
+    parser.add_argument("--subset", help="run on data/planetarium/subset-<name>.jsonl (e.g. floor-tile) "
+                                         "instead of subset.jsonl; the run directory is named after it")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shots", type=int, default=4)
     parser.add_argument("--max-tokens", type=int,
@@ -86,7 +89,7 @@ def main() -> int:
     print(f"model: {model}")
 
     data = ROOT / "data/planetarium"
-    tasks = [json.loads(line) for line in (data / "subset.jsonl").open()][:args.limit]
+    tasks = load_subset(args.subset, data)[:args.limit]
     examples = json.loads((data / "examples.json").read_text())
     domain_texts = {path.stem: path.read_text() for path in (data / "domains").glob("*.pddl")}
     domains = {name: parse_domain(text) for name, text in domain_texts.items()}
@@ -227,9 +230,10 @@ def main() -> int:
     }
 
     suffix = "-gw-think" if args.thinking else "-gw"
-    out = ROOT / "experiments/runs" / f"{model.replace('/', '_')}-k{args.shots}{suffix}"
+    out = ROOT / "experiments/runs" / f"{model.replace('/', '_')}-k{args.shots}{run_suffix(args.subset)}{suffix}"
     out.mkdir(parents=True, exist_ok=True)
-    meta = {"model": model, "gateway": True, "shots": args.shots, "thinking": args.thinking,
+    meta = {"model": model, "gateway": True, "shots": args.shots, "subset": args.subset or "",
+            "thinking": args.thinking,
             "max_tokens": args.max_tokens, "tasks": len(tasks), "levels": {}}
     # Re-running one level must not discard the others: keep what is already there
     # for every level this call is not about, and replace only the ones it redoes.

@@ -1,17 +1,28 @@
 """Draw a stratified, reproducible subset of Planetarium's test split.
 
     .venv-eval/bin/python scripts/make_subset.py --per-cell 25
+    .venv-eval/bin/python scripts/make_subset.py --domains floor-tile --name floor-tile
 
 Strata: domain x init abstract/explicit x goal abstract/explicit (8 cells).
 Writes data/planetarium/ (git-ignored; regenerate with the same seed instead):
-    subset.jsonl        one task per line
+    subset.jsonl        one task per line (subset-<name>.jsonl with --name)
     examples.json       per domain, a list of small training problems with distinct init/goal
-                        templates, alternating explicit and abstract descriptions (few-shot pool)
+                        templates, alternating explicit and abstract descriptions (few-shot pool);
+                        other domains already in the file are kept
     domains/<name>.pddl the domain files Planetarium evaluates against
 
 Every gold problem is checked against DoCoDe's own reader, checker and all
 three grammar levels. A gold answer the grammars reject would make constrained
 decoding unable to be right, so such tasks are reported and left out.
+
+A domain with no training problems (floor-tile: Planetarium keeps it out of
+the training split to test generalisation) takes its examples from test
+problems that are not in the subset, at the smallest sizes it has.
+
+A domain added later goes into a subset of its own (--name) instead of into
+subset.jsonl: the draw below is seeded once and walks the cells in sorted
+order, so adding a domain to the same draw would change the tasks already
+drawn for the others.
 
 If huggingface.co is slow or blocked:  HF_ENDPOINT=https://hf-mirror.com
 """
@@ -29,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from docode.conformance import check_problem  # noqa: E402
+from docode.data import subset_path  # noqa: E402
 from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
@@ -69,6 +81,7 @@ def main() -> int:
     parser.add_argument("--domains", nargs="+", default=["blocksworld", "gripper"])
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--pool", type=int, default=8, help="few-shot examples kept per domain")
+    parser.add_argument("--name", help="write subset-<name>.jsonl instead of subset.jsonl")
     args = parser.parse_args()
 
     import planetarium
@@ -116,9 +129,24 @@ def main() -> int:
     # Few-shot pool: explicit, abstract, explicit, ... each with a new (init, goal) template pair.
     examples = {name: [] for name in domains}
     seen = {name: set() for name in domains}
-    for row in dataset["train"]:
+    trained = set(dataset["train"].unique("domain"))
+    taken_ids = {task["id"] for task in chosen}
+
+    def candidates():
+        yield from ((row, 3, 6) for row in dataset["train"] if row["domain"] in trained)
+        for row in dataset["test"]:  # only for domains the training split lacks
+            if row["domain"] not in trained and row["id"] not in taken_ids:
+                yield row, 5, 8  # floor-tile: 5-7 has only one init template, 8 adds a second
+
+    # One sweep takes examples strictly in turn, so a fitting example met while the other
+    # style was due is passed over. Test-drawn domains, with few small problems to choose
+    # from, get more sweeps; training-drawn pools stay exactly as one sweep leaves them.
+    sweeps = ((sweep, row, fewest, most) for sweep in range(3) for row, fewest, most in candidates())
+    for sweep, row, fewest, most in sweeps:
         name = row["domain"]
-        if name not in domains or len(examples[name]) >= args.pool or not 3 <= row["num_objects"] <= 6:
+        if sweep and name in trained:
+            continue
+        if name not in domains or len(examples[name]) >= args.pool or not fewest <= row["num_objects"] <= most:
             continue
         want_abstract = len(examples[name]) % 2 == 1
         abstract = bool(row["init_is_abstract"] and row["goal_is_abstract"])
@@ -132,11 +160,15 @@ def main() -> int:
             seen[name] |= keys
             examples[name].append({key: row[key] for key in KEEP})
 
-    with (out / "subset.jsonl").open("w") as handle:
+    target = subset_path(args.name)
+    with target.open("w") as handle:
         for task in chosen:
             handle.write(json.dumps(task, ensure_ascii=False) + "\n")
-    (out / "examples.json").write_text(json.dumps(examples, indent=2, ensure_ascii=False))
-    print(f"\n{len(chosen)} tasks -> {out / 'subset.jsonl'};  examples per domain: { {k: len(v) for k, v in examples.items()} }")
+    pool_file = out / "examples.json"
+    pool = json.loads(pool_file.read_text()) if pool_file.exists() else {}
+    pool.update(examples)
+    pool_file.write_text(json.dumps(pool, indent=2, ensure_ascii=False))
+    print(f"\n{len(chosen)} tasks -> {target.relative_to(ROOT)};  examples per domain: { {k: len(v) for k, v in examples.items()} }")
     if rejected:
         print("gold answers DoCoDe cannot represent (left out):")
         for reason, count in rejected.most_common():

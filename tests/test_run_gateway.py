@@ -34,18 +34,19 @@ class RunGatewayTests(unittest.TestCase):
         self.module = script("run_gateway")
         self.module.ROOT = self.root
 
-    def run_levels(self, gateway_script, *levels):
+    def run_levels(self, gateway_script, *levels, subset=None):
         fake = FakeGateway(gateway_script)
         self.addCleanup(fake.close)
         out = io.StringIO()
         argv = ["run_gateway.py", "--model", "fake", "--shots", "1", "--base-url-var", "FAKE_URL",
-                "--key-var", "FAKE_KEY", "--levels", *levels]
+                "--key-var", "FAKE_KEY", "--levels", *levels, *(["--subset", subset] if subset else [])]
         with mock.patch.dict(os.environ, {"FAKE_URL": fake.url, "FAKE_KEY": "k", "no_proxy": "*"}), \
                 mock.patch("sys.argv", argv), mock.patch("time.sleep", lambda s: None), \
                 contextlib.redirect_stdout(out):
             self.module.main()
+        run = "fake-k1" + (f"-{subset}" if subset else "") + "-gw"
         records = [json.loads(line) for line in
-                   (self.root / "experiments/runs/fake-k1-gw/generations.jsonl").read_text().splitlines()]
+                   (self.root / "experiments/runs" / run / "generations.jsonl").read_text().splitlines()]
         return records, out.getvalue()
 
     def test_one_failed_request_is_recorded_not_fatal(self):
@@ -77,3 +78,12 @@ class RunGatewayTests(unittest.TestCase):
         records, printed = self.run_levels([reply("", reasoning="b sits on a")] * 2 + [reply(GOOD)], "L4")
         self.assertNotIn("no reasoning", printed)
         self.assertEqual([r["analysis"] for r in records], ["b sits on a"] * 2)
+
+    def test_another_subset_runs_into_its_own_directory(self):
+        data = self.root / "data/planetarium"
+        (data / "subset-extra.jsonl").write_text(json.dumps(
+            {"id": 9, "domain": "blocksworld", "natural_language": "Two blocks."}) + "\n")
+        self.run_levels([reply(GOOD)], "L0")
+        records, _ = self.run_levels([reply(GOOD)], "L0", subset="extra")
+        self.assertEqual([r["task_id"] for r in records], [9])
+        self.assertTrue((self.root / "experiments/runs/fake-k1-gw/generations.jsonl").exists())
