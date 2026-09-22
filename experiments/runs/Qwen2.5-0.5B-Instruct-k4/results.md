@@ -41,4 +41,4 @@ Most frequent mid-answer steers (model wanted -> grammar forced):
 - ' ball' -> '-': 9
 - ')\n' -> '0': 7
 
-Relative to L0 (tasks fixed / tasks broken): L2 +0/-0, L3 +0/-0, L3n +0/-0, L4 +2/-0
+Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +0/-0 (p=1), L3 +0/-0 (p=1), L3n +0/-0 (p=1), L4 +2/-0 (p=0.5)

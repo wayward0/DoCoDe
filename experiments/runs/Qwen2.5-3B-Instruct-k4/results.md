@@ -41,4 +41,4 @@ Most frequent mid-answer steers (model wanted -> grammar forced):
 - 'on' -> 'clear': 9
 - 'clear' -> 'on': 8
 
-Relative to L0 (tasks fixed / tasks broken): L1 +1/-1, L2 +0/-1, L3 +1/-1, L3n +1/-4, L4 +0/-9
+Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L1 +1/-1 (p=1), L2 +0/-1 (p=1), L3 +1/-1 (p=1), L3n +1/-4 (p=0.38), L4 +0/-9 (p=0.0039)

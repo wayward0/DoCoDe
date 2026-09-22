@@ -22,4 +22,4 @@ What is wrong with the 83 non-equivalent L0 outputs (an output can have several 
 
 Addressable share: 12/83 = 14% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
 
-Relative to L0 (tasks fixed / tasks broken): repair +0/-0
+Relative to L0 (tasks fixed / tasks broken, exact McNemar p): repair +0/-0 (p=1)

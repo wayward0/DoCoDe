@@ -36,6 +36,21 @@ def _is_format_break(wanted: str | None) -> bool:
     return not text or text.startswith("<|") or text in ("Human", "Assistant", "User", "```")
 
 
+def mcnemar(fixed: int, broken: int) -> float:
+    """Exact two-sided McNemar p-value from the discordant pairs.
+
+    Both levels answer the same tasks, so only the tasks where they disagree carry
+    information; under "no difference" each such task is a fair coin.
+    """
+    from math import comb
+
+    n = fixed + broken
+    if n == 0:
+        return 1.0
+    tail = sum(comb(n, k) for k in range(min(fixed, broken) + 1)) / 2 ** n
+    return min(1.0, 2 * tail)
+
+
 class _Timeout(Exception):
     pass
 
@@ -144,8 +159,8 @@ def report(run: Path, tasks: dict, domains: dict) -> str:
             fixed[level] = (sum(r["equiv"] and not l0[r["task_id"]] for r in group),
                             sum(not r["equiv"] and l0[r["task_id"]] for r in group))
     if fixed:
-        lines += ["", "Relative to L0 (tasks fixed / tasks broken): " +
-                  ", ".join(f"{level} +{f}/-{b}" for level, (f, b) in fixed.items())]
+        lines += ["", "Relative to L0 (tasks fixed / tasks broken, exact McNemar p): " +
+                  ", ".join(f"{level} +{f}/-{b} (p={mcnemar(f, b):.2g})" for level, (f, b) in fixed.items())]
 
     (run / "results.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     text = "\n".join(lines) + "\n"

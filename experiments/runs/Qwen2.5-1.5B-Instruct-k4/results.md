@@ -41,4 +41,4 @@ Most frequent mid-answer steers (model wanted -> grammar forced):
 - ')\n' -> ')': 23
 - ')\n' -> ' tower': 21
 
-Relative to L0 (tasks fixed / tasks broken): L2 +0/-0, L3 +0/-0, L3n +0/-1, L4 +1/-1
+Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +0/-0 (p=1), L3 +0/-0 (p=1), L3n +0/-1 (p=1), L4 +1/-1 (p=1)
