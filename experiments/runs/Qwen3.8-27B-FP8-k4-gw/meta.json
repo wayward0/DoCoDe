@@ -30,6 +30,11 @@
       "seconds": 462.9,
       "tokens": 374352,
       "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 97.3,
+      "tokens": 64065,
+      "max_tokens": 1024
     }
   }
 }
