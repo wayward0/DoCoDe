@@ -28,18 +28,28 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from evaluate_run import mcnemar  # noqa: E402
 
+sys.path.insert(0, str(ROOT))
+from docode.data import garbled, load_subset  # noqa: E402
+
+
+def intact_floor_tile() -> set[int]:
+    """floor-tile tasks whose description states where the robots are (docode.data.garbled)."""
+    return {t["id"] for t in load_subset("floor-tile") if not garbled(t)}
+
+
 # label, run directory, [(name, level)] - prompted analysis exists for every model,
-# native thinking only for the Qwen3 ones.
+# native thinking only for the Qwen3 ones. floor-tile is scored on its intact tasks.
 MODELS = [
     ("Qwen2.5-3B", "Qwen2.5-3B-Instruct-k4", [("prompted", "L4")]),
     ("Qwen2.5-7B", "Qwen2.5-7B-Instruct-k4", [("prompted", "L4")]),
     ("Qwen3-4B", "Qwen3-4B-k4-gw", [("prompted", "L4p"), ("native", "L4")]),
     ("Qwen3.8-27B", "Qwen3.8-27B-FP8-k4-gw", [("prompted", "L4p"), ("native", "L4")]),
+    ("Qwen3.8-27B floor-tile", "Qwen3.8-27B-FP8-k4-floor-tile-gw", [("prompted", "L4p"), ("native", "L4")]),
 ]
 
 
-def gate(run: Path, level: str) -> dict:
-    rows = json.loads((run / "results.json").read_text())
+def gate(run: Path, level: str, keep: set[int] | None = None) -> dict:
+    rows = [r for r in json.loads((run / "results.json").read_text()) if keep is None or r["task_id"] in keep]
     checked = {(v["level"], v["task_id"]): v for v in json.loads((run / "verify.json").read_text())}
     base = {r["task_id"]: r for r in rows if r["level"] == "L0"}
     think = {r["task_id"]: r for r in rows if r["level"] == level}
@@ -77,8 +87,9 @@ def main() -> int:
         if not (run / "verify.json").exists():
             print(f"{label}: no verify.json yet (run verify_run.py), left out")
             continue
+        keep = intact_floor_tile() if "floor-tile" in run_name else None
         for kind, level in variants:
-            r = gate(run, level)
+            r = gate(run, level, keep)
             results.append({"model": label, "reasoning": kind, "level": level, **r})
             e, t = r["equiv"], r["tokens"]
             lines.append(f"| {label} | {kind} ({level}) | {r['flagged']} | {e['L0']:.0f} | {e['always']:.0f} | "

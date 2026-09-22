@@ -124,5 +124,47 @@
   "broken": 0,
   "p": 1.1920928955078125e-07,
   "flagged_right": 0
+ },
+ {
+  "model": "Qwen3.8-27B floor-tile",
+  "reasoning": "prompted",
+  "level": "L4p",
+  "tasks": 50,
+  "flagged": 1,
+  "equiv": {
+   "L0": 80.0,
+   "always": 62.0,
+   "gated": 80.0
+  },
+  "tokens": {
+   "L0": 201.92,
+   "always": 437.92,
+   "gated": 213.08
+  },
+  "fixed": 0,
+  "broken": 0,
+  "p": 1.0,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3.8-27B floor-tile",
+  "reasoning": "native",
+  "level": "L4",
+  "tasks": 50,
+  "flagged": 1,
+  "equiv": {
+   "L0": 80.0,
+   "always": 96.0,
+   "gated": 82.0
+  },
+  "tokens": {
+   "L0": 201.92,
+   "always": 4938.3,
+   "gated": 351.12
+  },
+  "fixed": 1,
+  "broken": 0,
+  "p": 1.0,
+  "flagged_right": 0
  }
 ]

@@ -1,0 +1,7002 @@
+[
+ {
+  "level": "L0",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": false,
+  "why": "the goal is unreachable even if nothing is ever undone"
+ },
+ {
+  "level": "L0",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L0",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": false,
+  "why": "the goal is unreachable even if nothing is ever undone"
+ },
+ {
+  "level": "L1",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L1",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": false,
+  "why": "the goal is unreachable even if nothing is ever undone"
+ },
+ {
+  "level": "L2",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L2",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L3n",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4p",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183348,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183152,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183760,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 174560,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181624,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182424,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182496,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180948,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181052,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180960,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183768,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182780,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180952,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182512,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182432,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180896,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182428,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181048,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 174550,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182404,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180860,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181264,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183352,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182484,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182776,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181635,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181375,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181611,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180955,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182415,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182759,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182615,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182619,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182971,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180943,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181827,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183763,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182587,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183751,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182467,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182463,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180835,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181727,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183159,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182491,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182427,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180875,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181371,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182791,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183743,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181258,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180842,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183162,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180878,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182446,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182538,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181266,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181726,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181054,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182778,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182482,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181038,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180946,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182402,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183154,
+  "domain": "floor-tile",
+  "equiv": false,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180886,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183762,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182470,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182618,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182974,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180910,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181838,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181610,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180850,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182509,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182585,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181725,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183345,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182789,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182973,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 180949,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182429,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181613,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183745,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183753,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 183149,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181941,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182593,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182473,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182589,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182513,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181045,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181481,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181705,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182469,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182425,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 182493,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ },
+ {
+  "level": "L4",
+  "task_id": 181829,
+  "domain": "floor-tile",
+  "equiv": true,
+  "conform": true,
+  "violations": [],
+  "solvable": true,
+  "why": ""
+ }
+]

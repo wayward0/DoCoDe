@@ -392,10 +392,10 @@ def fig_gated() -> None:
     if not path.exists():
         return
     rows = json.loads(path.read_text())
-    names = {"prompted": "提示式分析", "native": "原生思考"}
+    names = {"prompted": "提示式", "native": "原生思考"}
     labels = [f"{r['model']} · {names[r['reasoning']]}" for r in rows]
-    fig, (acc, cost) = plt.subplots(1, 2, figsize=(12, 5.2), sharey=True, gridspec_kw={"wspace": 0.08})
-    fig.subplots_adjust(left=0.2, right=0.97, top=0.72, bottom=0.14)
+    fig, (acc, cost) = plt.subplots(1, 2, figsize=(12, 6.0), sharey=True, gridspec_kw={"wspace": 0.08})
+    fig.subplots_adjust(left=0.25, right=0.97, top=0.74, bottom=0.13)
     title(fig, "验证器门控推理：只在世界不可能时才思考",
           "先直接作答（L0），交给不看标准答案的符号验证器；只有它报错的题才改用「先推理再作答」。\n"
           "左：语义等价；右：每题平均生成 token（对数刻度）。门控从不替换正确答案：验证器对正确答案零误报。")
@@ -433,8 +433,8 @@ def fig_gated() -> None:
                for k, _, c, m in series]
     acc.legend(handles, [name for _, name, *_ in series], loc="lower left", bbox_to_anchor=(0, 1.0), ncol=3,
                frameon=False, fontsize=10, labelcolor=INK2)
-    save(fig, "fig7_gated.png", "n = 100 道 Planetarium 题（blocksworld + gripper），4 个示例，贪心解码。"
-         "由已有的 L0 与推理运行组合而成（scripts/gated_reasoning.py）。")
+    save(fig, "fig7_gated.png", "blocksworld + gripper 100 题；floor-tile 行只含描述完好的 50 题"
+         "（另 50 题的机器人位置在 Planetarium 的描述里缺失）。4 个示例，贪心解码；由已有运行组合而成。")
 
 
 def main() -> int:
