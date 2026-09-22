@@ -1,0 +1,37 @@
+<section id="problem" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">LLM 规划的可验证性取决于翻译，而翻译是瓶颈</h2>
+  <div style="display:flex; align-items:center; gap:20px">
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:12px; padding:20px 32px"><p style="font-size:28px">自然语言目标</p></div>
+    <x-shape kind="arrow-right" style="width:64px; height:32px; background:#c3c2b7"></x-shape>
+    <div style="background:#ffffff; border:2px solid #eb6834; border-radius:12px; padding:20px 32px"><p style="font-size:28px; font-weight:700; color:#eb6834">PDDL 问题文件</p></div>
+    <x-shape kind="arrow-right" style="width:64px; height:32px; background:#c3c2b7"></x-shape>
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:12px; padding:20px 32px"><p style="font-size:28px">符号规划器求解</p></div>
+    <x-shape kind="arrow-right" style="width:64px; height:32px; background:#c3c2b7"></x-shape>
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:12px; padding:20px 32px"><p style="font-size:28px">可验证的计划与解释轨迹</p></div>
+  </div>
+  <p style="font-size:28px; line-height:1.45; color:#52514e; width:1600px">直接让模型规划是黑盒；先翻译成 PDDL，计划就可以被验证。但翻译这一步本身出错：Planetarium 基准上 GPT-4o 的输出 <b>96% 可解析，语义正确只有 25%</b>。题目创新点 1 提出用语法引导解码「确保语法正确且语义完备」。</p>
+  <div style="flex:1"></div>
+  <p style="font-size:32px; font-weight:700">我们把它问成一个更一般的问题：符号系统应该在哪里介入神经模型？</p>
+  <div style="display:flex; gap:32px">
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:12px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">位置 ①　解码时</p>
+      <h3 style="font-size:32px; font-weight:700; line-height:1.2">约束它写什么</h3>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">语法引导解码：从 domain 文件生成语法，逐 token 屏蔽不合法的输出</p>
+    </div>
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:12px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">位置 ②　生成后</p>
+      <h3 style="font-size:32px; font-weight:700; line-height:1.2">检查它写了什么</h3>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">不看标准答案的符号验证：描述的世界是否可能、目标是否可达</p>
+    </div>
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:12px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">位置 ③　推理前</p>
+      <h3 style="font-size:32px; font-weight:700; line-height:1.2">决定它何时思考</h3>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">由验证器判定哪些题需要模型停下来推理，其余直接作答</p>
+    </div>
+  </div>
+  <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
+    <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
+    <p style="font-size:24px; color:#898781">2 / 8</p>
+  </div>
+  <aside>让大模型直接做规划，结果是黑盒。神经符号的路线是：让模型把自然语言翻译成 PDDL，交给符号规划器求解，计划就可以被验证。但翻译这一步本身是瓶颈——在 Planetarium 基准上，GPT-4o 的输出 96% 能解析，语义正确的只有 25%。题目的创新点一提出用语法引导解码「确保语法正确且语义完备」。我们把它变成一个更一般的问题：符号系统应该在哪里介入神经模型？三个候选位置：解码时约束它写什么；生成后检查它写了什么；由符号系统决定它什么时候需要停下来思考。（约 60 秒）</aside>
+</section>

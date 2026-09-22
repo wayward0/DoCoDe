@@ -1,0 +1,21 @@
+<section id="f1" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">约束解码消除的是形式错误，而形式错误到 7B 就不存在了</h2>
+  <div style="display:flex; gap:40px; align-items:flex-start">
+    <img src="/_blob/badd60ff3446966f0642e5f1af3fa013" alt="五个规模上无约束输出的构成：正确、含可被约束消除的错误、仅语义错误、写到长度上限" style="width:1104px; height:497px; object-fit:contain; background:#fcfcfb">
+    <div style="flex:1; display:flex; flex-direction:column; gap:14px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">10 个设置合并</p>
+      <p style="font-size:96px; font-weight:700; line-height:1; color:#0b0b0b">+0.4</p>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">约束（L2）对语义等价的平均效应，百分点；95% 置信区间 [−0.6, +1.3]。合规率则按构造达到 100%。</p>
+      <hr style="border-top:1px solid #e1e0d9; width:100%">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#eb6834">唯一显著的例外</p>
+      <p style="font-size:28px; font-weight:700; line-height:1.3">Qwen3-4B × floor-tile：+8（p = 0.008）</p>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">它把描述里的 above 照抄成谓词、漏掉收尾括号——形式错误占失败的 50%。这个「可消除占比」能事先预测约束有没有用。</p>
+    </div>
+  </div>
+  <p style="font-size:26px; line-height:1.4; color:#898781">图：无约束输出（L0）的构成。橙色 = 含可被约束消除的错误；黄色 = 写到长度上限，加了约束的层级截断得一样多。机理见备用页。</p>
+  <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
+    <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
+    <p style="font-size:24px; color:#898781">4 / 8</p>
+  </div>
+  <aside>约束解码确实保证了语法正确——合规率 100%，按构造必然。但语义等价一动不动。原因在这张图：约束能消除的是形式错误，而形式错误本来就少，到 7B 已经是零，剩下的失败全是语义错误。10 个设置合并起来，约束的效应是 +0.4 个点，95% 区间 [−0.6, +1.3]。唯一显著有效的设置是 Qwen3-4B 在一个没见过的 domain 上，+8——恰好是形式错误占到一半的那个设置。所以这个「可消除占比」能事先预测约束有没有用。（约 50 秒）</aside>
+</section>

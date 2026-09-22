@@ -1,0 +1,26 @@
+<section id="b-benchmark" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">基准本身的缺陷：floor-tile 有一半题目读不出机器人位置</h2>
+  <div style="display:flex; gap:40px; align-items:flex-start">
+    <div style="width:860px; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:12px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#eb6834">Planetarium 测试集原文</p>
+      <p style="font-size:28px; line-height:1.5; font-family:'Courier New', monospace; color:#0b0b0b">The robot robot1 has color color1.<br>The robot is at tile <b>robot1</b>.<br>The robot robot2 has color color2.<br>The robot is at tile <b>robot2</b>.</p>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">模板把机器人的名字印在了格子的位置上；标准答案里的 (robot-at robot2 tile3) 无法从文字推出。</p>
+    </div>
+    <div style="flex:1; display:flex; flex-direction:column; gap:20px">
+      <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:8px">
+        <p style="font-size:72px; font-weight:700; line-height:1">3086 / 6172</p>
+        <p style="font-size:26px; line-height:1.35; color:#52514e">测试集里受影响的 floor-tile 题：全部初始状态为直白描述的题</p>
+      </div>
+      <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:8px">
+        <p style="font-size:72px; font-weight:700; line-height:1">12 / 23</p>
+        <p style="font-size:26px; line-height:1.35; color:#52514e">27B 在 floor-tile 上的错误里，与标准答案的差别仅在机器人位置的题——全部落在残缺题上</p>
+      </div>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">处理：判定规则写入代码（docode.data.garbled），floor-tile 的结果只在完好的 50 题上报告；计划反馈给 Planetarium 作者。</p>
+    </div>
+  </div>
+  <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
+    <p style="font-size:24px; color:#898781">备用页 · 基准缺陷</p>
+    <p style="font-size:24px; color:#898781">B4</p>
+  </div>
+  <aside>备用：为什么 floor-tile 只报告 50 题。Planetarium 的模板把机器人名字印在了格子位置上，测试集里一半的 floor-tile 题都这样，标准答案无法从文字推出。</aside>
+</section>

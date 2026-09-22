@@ -1,0 +1,44 @@
+<section id="method" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">五个约束层级、两个验证器、三个 domain</h2>
+  <div style="display:flex; gap:40px; align-items:flex-start">
+    <table style="width:1000px; font-size:26px; line-height:1.35; border:1px solid #e1e0d9; background:#ffffff">
+      <tr style="background:#f3f2ee"><th style="width:14%; text-align:left">层级</th><th style="width:43%; text-align:left">约束什么</th><th style="width:43%; text-align:left">按构造保证什么</th></tr>
+      <tr><td><b>L0</b></td><td>不约束</td><td>—</td></tr>
+      <tr><td><b>L1</b></td><td>PDDL 通用语法</td><td>可解析</td></tr>
+      <tr><td><b>L2</b></td><td>从 domain 文件生成的语法</td><td>谓词、类型、参数个数正确</td></tr>
+      <tr><td><b>L3</b></td><td>两阶段：先声明对象，再限定参数</td><td>参数只能是已声明的对象</td></tr>
+      <tr><td><b>L4</b></td><td>先推理，再在 L2 语法下作答</td><td>同 L2，外加推理</td></tr>
+    </table>
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:16px">
+      <h3 style="font-size:32px; font-weight:700; line-height:1.2">两个验证器，都不看标准答案</h3>
+      <p style="font-size:26px; font-weight:700; color:#2a78d6">状态不变量</p>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">描述的世界可不可能存在：一块积木不能既在桌上又在另一块上</p>
+      <p style="font-size:26px; font-weight:700; color:#2a78d6">可解性</p>
+      <p style="font-size:26px; line-height:1.4; color:#52514e">从初始状态出发，目标能不能达到：规划器给出计划并执行验证</p>
+    </div>
+  </div>
+  <div style="flex:1"></div>
+  <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:32px">
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:8px">
+      <p style="font-size:72px; font-weight:700; line-height:1; color:#0b0b0b">3</p>
+      <p style="font-size:26px; line-height:1.35; color:#52514e">个 domain：blocksworld、gripper、floor-tile（带类型、训练集外）</p>
+    </div>
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:8px">
+      <p style="font-size:72px; font-weight:700; line-height:1; color:#0b0b0b">6</p>
+      <p style="font-size:26px; line-height:1.35; color:#52514e">个模型：0.5B–27B，Qwen2.5 与 Qwen3 两个系列</p>
+    </div>
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:8px">
+      <p style="font-size:72px; font-weight:700; line-height:1; color:#0b0b0b">100</p>
+      <p style="font-size:26px; line-height:1.35; color:#52514e">题 / 设置：Planetarium 测试集分层抽样，指标为语义等价</p>
+    </div>
+    <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:8px">
+      <p style="font-size:72px; font-weight:700; line-height:1; color:#0b0b0b">±2</p>
+      <p style="font-size:26px; line-height:1.35; color:#52514e">噪声底：所有比较逐题配对（McNemar），2 个点以内不解释</p>
+    </div>
+  </div>
+  <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
+    <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
+    <p style="font-size:24px; color:#898781">3 / 8</p>
+  </div>
+  <aside>我们实现了五个约束层级：L0 不约束；L1 只保证 PDDL 语法；L2 从 domain 文件生成语法，谓词、类型、参数个数都保证正确；L3 分两阶段，参数只能是已声明的对象；L4 先推理、再在语法下作答。另外两个不看标准答案的验证器：状态不变量——描述的世界可不可能存在；可解性——有没有计划。设置是 Planetarium 的 3 个 domain，6 个模型从 0.5B 到 27B、两个系列，每个 100 题，指标是与标准答案的语义等价，所有比较都逐题配对检验。（约 45 秒）</aside>
+</section>

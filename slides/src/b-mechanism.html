@@ -1,0 +1,18 @@
+<section id="b-mechanism" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">机理：语法在哪里结束，比它允许什么更要紧</h2>
+  <div style="display:flex; gap:40px; align-items:flex-start">
+    <div style="flex:1; display:flex; flex-direction:column; gap:16px">
+      <img src="/_blob/783ef0675e255c329bc0150ba08879e0" alt="两种切分下写到长度上限的输出比例随模型规模的变化" style="width:812px; height:438px; object-fit:contain; background:#fcfcfb">
+      <p style="font-size:26px; line-height:1.4; color:#52514e">两阶段语法停在 <b>(:objects …)</b> 的右括号处，模型想写的「) 换行 (:init」那个 token 越过了语法终点被屏蔽，唯一合法的是再写一个对象——3B 于是把 <b>init</b> 当成对象名写出来并陷入循环。语法多走到 (:init 就完全正常。</p>
+    </div>
+    <div style="flex:1; display:flex; flex-direction:column; gap:16px">
+      <img src="/_blob/e718d932988c5aaadbf74517091a6cec" alt="27B 思考模式下，约束放在推理的不同位置对语义等价率的影响" style="width:812px; height:362px; object-fit:contain; background:#fcfcfb">
+      <p style="font-size:26px; line-height:1.4; color:#52514e">同一机理的语义版：两阶段约束把推理丢在阶段边界。27B 思考模式下，两阶段约束（L3）95 → 69，逐题 +1 / −27，比完全不推理还差；单轮约束不显著；只约束作答（L4）持平。</p>
+    </div>
+  </div>
+  <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
+    <p style="font-size:24px; color:#898781">备用页 · 机理</p>
+    <p style="font-size:24px; color:#898781">B1</p>
+  </div>
+  <aside>备用：为什么约束没用、甚至有害。左图：朴素切分让 3B 和 7B 几乎全部失控，3B 把 init 当成对象名写了出来。右图：思考模式下两阶段约束把推理的收益全部吐回去。</aside>
+</section>
