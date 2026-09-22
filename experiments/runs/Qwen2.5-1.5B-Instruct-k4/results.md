@@ -7,6 +7,7 @@
 | L3 |  80.0 |  80.0 | **  1.0** |   2.0 |   0.0 | 417 | 20 | 19 | 81 |   0.0 /   5.3 |
 | L3n |  23.0 |  23.0 | **  0.0** |   0.0 |   0.0 | 852 | 77 | 0 | 100 |   0.0 /     - |
 | L4 |  88.0 |  63.0 | **  1.0** |   0.0 |   2.0 | 565 | 12 | 1 | 68 |   0.0 /   3.1 |
+| L1 |  81.0 |  72.0 | **  1.0** |   2.0 |   0.0 | 404 | 19 | 0 | 68 |   0.0 /   3.1 |
 
 Equivalence by domain:
 
@@ -17,6 +18,7 @@ Equivalence by domain:
 | L3 |   0.0 |   2.0 |
 | L3n |   0.0 |   0.0 |
 | L4 |   0.0 |   2.0 |
+| L1 |   0.0 |   2.0 |
 
 What is wrong with the 99 non-equivalent L0 outputs (an output can have several kinds):
 
@@ -33,12 +35,12 @@ Addressable share: 6/99 = 6% of L0 failures contain an error that some constrain
 Most frequent mid-answer steers (model wanted -> grammar forced):
 
 - ')\n' -> ' room': 106
-- '1' -> '2': 41
-- ')\n' -> '))\n': 40
+- '1' -> '2': 56
+- '2' -> '1': 47
+- ')\n' -> '))\n': 44
 - ')\n' -> ' b': 37
-- '2' -> '1': 36
-- '-table' -> ' b': 24
-- ')\n' -> ')': 23
-- ')\n' -> ' tower': 21
+- '-table' -> ' b': 33
+- '2' -> '3': 25
+- '6' -> '3': 23
 
-Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +0/-0 (p=1), L3 +0/-0 (p=1), L3n +0/-1 (p=1), L4 +1/-1 (p=1)
+Relative to L0 (tasks fixed / tasks broken, exact McNemar p): L2 +0/-0 (p=1), L3 +0/-0 (p=1), L3n +0/-1 (p=1), L4 +1/-1 (p=1), L1 +0/-0 (p=1)
