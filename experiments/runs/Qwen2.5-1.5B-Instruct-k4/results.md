@@ -1,11 +1,12 @@
 ## Qwen2.5-1.5B-Instruct-k4  (100 tasks)
 
-| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | mean tokens | truncated | outputs with a heavy intervention | equiv with / without one |
-|---|---|---|---|---|---|---|---|---|---|
-| L0 |  80.0 |  74.0 | **  1.0** |   2.0 |   0.0 | 405 | 20 | 0 |     - /   1.0 |
-| L2 |  80.0 |  78.0 | **  1.0** |   2.0 |   0.0 | 409 | 20 | 69 |   0.0 /   3.2 |
-| L3 |  80.0 |  80.0 | **  1.0** |   2.0 |   0.0 | 417 | 20 | 100 |   1.0 /     - |
-| L3n |  23.0 |  23.0 | **  0.0** |   0.0 |   0.0 | 852 | 77 | 100 |   0.0 /     - |
+| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | mean tokens | truncated | outputs the grammar kept in format | outputs the grammar steered mid-answer | equiv with / without steering |
+|---|---|---|---|---|---|---|---|---|---|---|
+| L0 |  80.0 |  74.0 | **  1.0** |   2.0 |   0.0 | 405 | 20 | 0 | 0 |     - /   1.0 |
+| L2 |  80.0 |  78.0 | **  1.0** |   2.0 |   0.0 | 409 | 20 | 0 | 69 |   0.0 /   3.2 |
+| L3 |  80.0 |  80.0 | **  1.0** |   2.0 |   0.0 | 417 | 20 | 19 | 81 |   0.0 /   5.3 |
+| L3n |  23.0 |  23.0 | **  0.0** |   0.0 |   0.0 | 852 | 77 | 0 | 100 |   0.0 /     - |
+| L4 |  88.0 |  63.0 | **  1.0** |   0.0 |   2.0 | 565 | 12 | 1 | 68 |   0.0 /   3.1 |
 
 Equivalence by domain:
 
@@ -15,6 +16,7 @@ Equivalence by domain:
 | L2 |   0.0 |   2.0 |
 | L3 |   0.0 |   2.0 |
 | L3n |   0.0 |   0.0 |
+| L4 |   0.0 |   2.0 |
 
 What is wrong with the 99 non-equivalent L0 outputs (an output can have several kinds):
 
@@ -28,15 +30,15 @@ What is wrong with the 99 non-equivalent L0 outputs (an output can have several 
 
 Addressable share: 26/99 = 26% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
 
-Most frequent heavy interventions (model wanted -> grammar forced):
+Most frequent mid-answer steers (model wanted -> grammar forced):
 
 - ')\n' -> ' room': 106
-- '\n' -> '<|endoftext|>': 94
-- 'Human' -> '\n': 78
-- ')\n' -> '))\n': 29
-- ')\n' -> ' b': 27
-- '1' -> '2': 23
+- '1' -> '2': 41
+- ')\n' -> '))\n': 40
+- ')\n' -> ' b': 37
+- '2' -> '1': 36
+- '-table' -> ' b': 24
 - ')\n' -> ')': 23
-- '<|endoftext|>' -> ' ': 23
+- ')\n' -> ' tower': 21
 
-Relative to L0 (tasks fixed / tasks broken): L2 +0/-0, L3 +0/-0, L3n +0/-1
+Relative to L0 (tasks fixed / tasks broken): L2 +0/-0, L3 +0/-0, L3n +0/-1, L4 +1/-1

@@ -23,7 +23,11 @@ the thinking belongs to the first stage, which decides the objects.
 
 L4 is the combination the other levels keep apart: think freely, then write
 the answer under the domain grammar, with the model's own analysis handed back
-to it as context.
+to it as context. L4p is the same with thinking off and the analysis asked for
+in a turn of its own (docode.prompt.ANALYSE) - which is how L4 has to be done
+on a model with no thinking mode, so comparing L4 with L4p on one model
+separates "the model reasons" from "the model is asked to write its reasoning
+down". The analysis is kept in the output for both.
 """
 
 from __future__ import annotations
@@ -44,9 +48,9 @@ from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
 from docode.pddl import parse_domain, parse_problem  # noqa: E402
-from docode.prompt import RECALL, build_messages  # noqa: E402
+from docode.prompt import ANALYSE, RECALL, build_messages  # noqa: E402
 
-LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4")
+LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4", "L4p")
 THINK_BUDGET = 8192  # first stage of L4: enough that the analysis is rarely cut off
 
 _print_lock = threading.Lock()
@@ -154,16 +158,24 @@ def main() -> int:
         return [(headers[i][0] + bodies[i][0], headers[i][1] + bodies[i][1], bodies[i][2],
                  headers[i][3] + bodies[i][3]) for i in range(len(tasks))]
 
-    def reason_then_constrain():
+    def reason_then_constrain(prompted: bool = False):
         """L4: think freely first, then write the answer under the domain grammar.
 
         The analysis is handed back as a user turn rather than kept in a hidden
         thinking block, because the second call has thinking off - that is what
-        makes the grammar apply to the answer itself.
+        makes the grammar apply to the answer itself. ``prompted`` (L4p) gets the
+        analysis by asking for it, with thinking off, instead.
         """
-        thoughts = in_parallel([(lambda m=messages: ask(m, None, thinking=True,
-                                                        max_tokens=max(args.max_tokens, THINK_BUDGET)))
-                                for messages in conversations])
+        if prompted:
+            thoughts = in_parallel([(lambda m=messages: ask(m + [{"role": "user", "content": ANALYSE}],
+                                                            None, thinking=False))
+                                    for messages in conversations])
+            # the analysis is the visible reply here; move it to where L4 keeps its thinking
+            thoughts = [(text, count, reason, text) for text, count, reason, _ in thoughts]
+        else:
+            thoughts = in_parallel([(lambda m=messages: ask(m, None, thinking=True,
+                                                            max_tokens=max(args.max_tokens, THINK_BUDGET)))
+                                    for messages in conversations])
         grammars = {name: domain_problem_grammar(domain).to_gbnf(comments=False)
                     for name, domain in domains.items()}
 
@@ -188,6 +200,7 @@ def main() -> int:
         "L3": lambda: two_stage(True),
         "L3n": lambda: two_stage(False),
         "L4": reason_then_constrain,
+        "L4p": lambda: reason_then_constrain(prompted=True),
     }
 
     suffix = "-gw-think" if args.thinking else "-gw"
@@ -218,10 +231,12 @@ def main() -> int:
             tokens = sum(r[1] for r in results)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens,
                                      "max_tokens": args.max_tokens}
-            for task, (text, count, reason, _) in zip(tasks, results):
-                handle.write(json.dumps({"level": level, "task_id": task["id"], "text": text,
-                                         "tokens": count, "finish_reason": reason,
-                                         "interventions": []}, ensure_ascii=False) + "\n")
+            for task, (text, count, reason, thought) in zip(tasks, results):
+                record = {"level": level, "task_id": task["id"], "text": text,
+                          "tokens": count, "finish_reason": reason, "interventions": []}
+                if level in ("L4", "L4p"):  # what the answer was written from
+                    record["analysis"] = thought
+                handle.write(json.dumps(record, ensure_ascii=False) + "\n")
             handle.flush()
             thought = sum(len(r[3]) for r in results)
             print(f"{level:<4} {tokens:>7} tok  {seconds:>6.1f}s  "

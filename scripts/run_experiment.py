@@ -102,6 +102,8 @@ def main() -> int:
             merged[i].finish_reason = "header_failed"
         return merged, seconds + seconds_2, prompts
 
+    kept_analyses: list[str] = []  # filled by L4: what each answer was written from
+
     def reason_then_constrain():
         """L4: one pass to work the task out, a second to write it under the domain grammar."""
         asked = [backend.chat_prompt(messages + [{"role": "user", "content": ANALYSE}])
@@ -115,6 +117,7 @@ def main() -> int:
         merged = [Generation(answer.text, analysis.tokens + answer.tokens,
                              answer.finish_reason, answer.token_ids)
                   for analysis, answer in zip(analyses, answers)]
+        kept_analyses[:] = [analysis.text for analysis in analyses]
         return merged, first + second, answering
 
     runners = {
@@ -147,9 +150,11 @@ def main() -> int:
                 backend.annotate_interventions(scored_against, generations, args.track)
             tokens = sum(g.tokens for g in generations)
             meta["levels"][level] = {"seconds": round(seconds, 1), "tokens": tokens}
-            for task, generation in zip(tasks, generations):
+            for index, (task, generation) in enumerate(zip(tasks, generations)):
                 record = asdict(generation)
                 record.pop("token_ids")
+                if level == "L4":
+                    record["analysis"] = kept_analyses[index]
                 handle.write(json.dumps({"level": level, "task_id": task["id"], **record},
                                         ensure_ascii=False) + "\n")
             handle.flush()

@@ -12,6 +12,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -27,6 +28,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -44,6 +46,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -59,6 +62,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -74,6 +78,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -91,6 +96,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -106,6 +112,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -121,6 +128,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -136,6 +144,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -151,6 +160,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -168,6 +178,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -183,6 +194,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -201,6 +213,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -216,6 +229,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -231,6 +245,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -246,6 +261,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -263,6 +279,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -278,6 +295,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -293,6 +311,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -308,6 +327,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -323,6 +343,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -338,6 +359,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -353,6 +375,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -368,6 +391,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -383,6 +407,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -398,6 +423,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -413,6 +439,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -428,6 +455,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -443,6 +471,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -458,6 +487,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -473,6 +503,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -490,6 +521,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -505,6 +537,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -520,6 +553,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -535,6 +569,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -550,6 +585,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -565,6 +601,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -580,6 +617,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -595,6 +633,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -610,6 +649,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -625,6 +665,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -640,6 +681,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -655,6 +697,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -670,6 +713,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -685,6 +729,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -700,6 +745,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -717,6 +763,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -732,6 +779,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -747,6 +795,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -762,6 +811,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -777,6 +827,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -792,6 +843,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -807,6 +859,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -822,6 +875,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -837,6 +891,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -852,6 +907,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -867,6 +923,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -882,6 +939,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -897,6 +955,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -912,6 +971,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -927,6 +987,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -942,6 +1003,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -957,6 +1019,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -972,6 +1035,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -987,6 +1051,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1002,6 +1067,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1019,6 +1085,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1034,6 +1101,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1049,6 +1117,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1064,6 +1133,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1079,6 +1149,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1094,6 +1165,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1109,6 +1181,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1124,6 +1197,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1139,6 +1213,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1156,6 +1231,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1171,6 +1247,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1186,6 +1263,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1203,6 +1281,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1218,6 +1297,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1235,6 +1315,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1250,6 +1331,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1265,6 +1347,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1282,6 +1365,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1299,6 +1383,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1316,6 +1401,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1333,6 +1419,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1350,6 +1437,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1367,6 +1455,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1382,6 +1471,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1399,6 +1489,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1416,6 +1507,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1433,6 +1525,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1450,6 +1543,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1467,6 +1561,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1484,6 +1579,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1501,6 +1597,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1516,6 +1613,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1533,6 +1631,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1550,6 +1649,7 @@
   "truncated": true,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1565,6 +1665,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 4,
   "heavy_examples": [
    [
     "-table",
@@ -1596,6 +1697,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "0",
@@ -1627,6 +1729,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     ")\n",
@@ -1658,6 +1761,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1673,6 +1777,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1688,6 +1793,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -1714,6 +1820,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "8",
@@ -1740,6 +1847,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1755,6 +1863,7 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 7,
+  "derail": 7,
   "heavy_examples": [
    [
     "7",
@@ -1786,6 +1895,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "2",
@@ -1807,6 +1917,7 @@
   "truncated": false,
   "interventions": 18,
   "heavy": 13,
+  "derail": 13,
   "heavy_examples": [
    [
     "4",
@@ -1838,6 +1949,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "-table",
@@ -1869,6 +1981,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
@@ -1890,6 +2003,7 @@
   "truncated": false,
   "interventions": 9,
   "heavy": 9,
+  "derail": 9,
   "heavy_examples": [
    [
     "7",
@@ -1921,6 +2035,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "clear",
@@ -1947,6 +2062,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -1964,6 +2080,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     "1",
@@ -1995,6 +2112,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "8",
@@ -2021,6 +2139,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "6",
@@ -2047,6 +2166,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2062,6 +2182,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
@@ -2083,6 +2204,7 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 4,
   "heavy_examples": [
    [
     "7",
@@ -2114,6 +2236,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "-table",
@@ -2145,6 +2268,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "8",
@@ -2166,6 +2290,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2181,6 +2306,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "8",
@@ -2212,6 +2338,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
@@ -2233,6 +2360,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2248,6 +2376,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2263,6 +2392,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2280,6 +2410,7 @@
   "truncated": false,
   "interventions": 14,
   "heavy": 10,
+  "derail": 10,
   "heavy_examples": [
    [
     " b",
@@ -2313,6 +2444,7 @@
   "truncated": true,
   "interventions": 18,
   "heavy": 12,
+  "derail": 12,
   "heavy_examples": [
    [
     ")\n",
@@ -2344,6 +2476,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "))\n",
@@ -2365,6 +2498,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2380,6 +2514,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2395,6 +2530,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "-table",
@@ -2416,6 +2552,7 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     " b",
@@ -2447,6 +2584,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "clear",
@@ -2473,6 +2611,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "-table",
@@ -2494,6 +2633,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     " b",
@@ -2515,6 +2655,7 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     " b",
@@ -2546,6 +2687,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 4,
   "heavy_examples": [
    [
     "on",
@@ -2577,6 +2719,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2592,6 +2735,7 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     " b",
@@ -2623,6 +2767,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2638,6 +2783,7 @@
   "truncated": false,
   "interventions": 8,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     "on",
@@ -2671,6 +2817,7 @@
   "truncated": true,
   "interventions": 19,
   "heavy": 14,
+  "derail": 14,
   "heavy_examples": [
    [
     " b",
@@ -2702,6 +2849,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "))\n",
@@ -2728,6 +2876,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "8",
@@ -2749,6 +2898,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2764,6 +2914,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2779,6 +2930,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "2",
@@ -2805,6 +2957,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "free",
@@ -2826,6 +2979,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     ")))\n",
@@ -2852,6 +3006,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2867,6 +3022,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2882,6 +3038,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "2",
@@ -2908,6 +3065,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "carry",
@@ -2929,6 +3087,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "4",
@@ -2960,6 +3119,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "))))\n",
@@ -2981,6 +3141,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -2996,6 +3157,7 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "))))\n",
@@ -3027,6 +3189,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3042,6 +3205,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3057,6 +3221,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3072,6 +3237,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3089,6 +3255,7 @@
   "truncated": true,
   "interventions": 9,
   "heavy": 7,
+  "derail": 7,
   "heavy_examples": [
    [
     "at",
@@ -3120,6 +3287,7 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 6,
+  "derail": 6,
   "heavy_examples": [
    [
     "3",
@@ -3151,6 +3319,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3166,6 +3335,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "))))\n",
@@ -3187,6 +3357,7 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "))))\n",
@@ -3208,6 +3379,7 @@
   "truncated": false,
   "interventions": 9,
   "heavy": 8,
+  "derail": 8,
   "heavy_examples": [
    [
     " room",
@@ -3239,6 +3411,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3254,6 +3427,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3269,6 +3443,7 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "))))\n",
@@ -3292,6 +3467,7 @@
   "truncated": true,
   "interventions": 2,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "8",
@@ -3313,6 +3489,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3328,6 +3505,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3345,6 +3523,7 @@
   "truncated": true,
   "interventions": 7,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     "1",
@@ -3376,6 +3555,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3393,6 +3573,7 @@
   "truncated": true,
   "interventions": 4,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "5",
@@ -3419,6 +3600,7 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "1",
@@ -3445,6 +3627,7 @@
   "truncated": false,
   "interventions": 0,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3462,6 +3645,7 @@
   "truncated": true,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "4",
@@ -3485,6 +3669,7 @@
   "truncated": true,
   "interventions": 2,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "1",
@@ -3508,6 +3693,7 @@
   "truncated": true,
   "interventions": 11,
   "heavy": 8,
+  "derail": 8,
   "heavy_examples": [
    [
     "1",
@@ -3541,6 +3727,7 @@
   "truncated": true,
   "interventions": 10,
   "heavy": 8,
+  "derail": 8,
   "heavy_examples": [
    [
     "1",
@@ -3574,6 +3761,7 @@
   "truncated": true,
   "interventions": 7,
   "heavy": 5,
+  "derail": 5,
   "heavy_examples": [
    [
     " ball",
@@ -3607,6 +3795,7 @@
   "truncated": true,
   "interventions": 5,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "1",
@@ -3640,6 +3829,7 @@
   "truncated": true,
   "interventions": 5,
   "heavy": 3,
+  "derail": 3,
   "heavy_examples": [
    [
     "1",
@@ -3671,6 +3861,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 4,
   "heavy_examples": [
    [
     "2",
@@ -3702,6 +3893,7 @@
   "truncated": false,
   "interventions": 1,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3719,6 +3911,7 @@
   "truncated": true,
   "interventions": 11,
   "heavy": 10,
+  "derail": 10,
   "heavy_examples": [
    [
     " room",
@@ -3752,6 +3945,7 @@
   "truncated": true,
   "interventions": 8,
   "heavy": 7,
+  "derail": 7,
   "heavy_examples": [
    [
     "1",
@@ -3785,6 +3979,7 @@
   "truncated": true,
   "interventions": 3,
   "heavy": 2,
+  "derail": 2,
   "heavy_examples": [
    [
     "1",
@@ -3813,6 +4008,7 @@
   "truncated": true,
   "interventions": 3,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "6",
@@ -3836,6 +4032,7 @@
   "truncated": true,
   "interventions": 11,
   "heavy": 8,
+  "derail": 8,
   "heavy_examples": [
    [
     "2",
@@ -3867,6 +4064,7 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 0,
+  "derail": 0,
   "heavy_examples": []
  },
  {
@@ -3884,6 +4082,7 @@
   "truncated": true,
   "interventions": 9,
   "heavy": 6,
+  "derail": 6,
   "heavy_examples": [
    [
     "2",
@@ -3917,6 +4116,7 @@
   "truncated": true,
   "interventions": 1,
   "heavy": 1,
+  "derail": 1,
   "heavy_examples": [
    [
     "4",
@@ -3938,21 +4138,22 @@
   "truncated": false,
   "interventions": 9,
   "heavy": 7,
+  "derail": 5,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.508
-   ],
    [
     "-table",
     " b",
     0.931
+   ],
+   [
+    "7",
+    "5",
+    0.659
+   ],
+   [
+    "4",
+    "7",
+    0.53
    ]
   ]
  },
@@ -3969,13 +4170,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 1,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -3990,21 +4186,22 @@
   "truncated": false,
   "interventions": 14,
   "heavy": 13,
+  "derail": 11,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.516
-   ],
    [
     ")\n",
     " b",
     0.645
+   ],
+   [
+    "3",
+    "1",
+    0.557
+   ],
+   [
+    "4",
+    "1",
+    1.0
    ]
   ]
  },
@@ -4021,12 +4218,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "-table",
     " b",
@@ -4052,12 +4245,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 2,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     ")\n",
     "))\n",
@@ -4078,21 +4267,22 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 3,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.501
-   ],
    [
     ")\n",
     " b",
     0.74
+   ],
+   [
+    "8",
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    "4",
+    0.966
    ]
   ]
  },
@@ -4109,12 +4299,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "1",
     "9",
@@ -4140,21 +4326,22 @@
   "truncated": false,
   "interventions": 8,
   "heavy": 8,
+  "derail": 6,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.544
-   ],
    [
     "-table",
     " b",
     0.552
+   ],
+   [
+    "-table",
+    " b",
+    0.555
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.656
    ]
   ]
  },
@@ -4173,12 +4360,8 @@
   "truncated": true,
   "interventions": 20,
   "heavy": 18,
+  "derail": 17,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "7",
     "1",
@@ -4188,6 +4371,11 @@
     "0",
     " b",
     0.731
+   ],
+   [
+    "1",
+    "8",
+    0.568
    ]
   ]
  },
@@ -4204,21 +4392,22 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 3,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.502
-   ],
    [
     ")\n",
     "))\n",
     0.684
+   ],
+   [
+    "7",
+    "2",
+    1.0
+   ],
+   [
+    "6",
+    "3",
+    0.963
    ]
   ]
  },
@@ -4237,12 +4426,8 @@
   "truncated": true,
   "interventions": 18,
   "heavy": 13,
+  "derail": 12,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "4",
     "7",
@@ -4252,6 +4437,11 @@
     "-table",
     " b",
     0.671
+   ],
+   [
+    "1",
+    "6",
+    0.931
    ]
   ]
  },
@@ -4268,13 +4458,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 1,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -4289,17 +4474,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.536
-   ],
    [
     ")\n",
     " b",
@@ -4320,12 +4496,8 @@
   "truncated": false,
   "interventions": 9,
   "heavy": 6,
+  "derail": 5,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "7",
     "1",
@@ -4335,6 +4507,11 @@
     "0",
     " b",
     0.864
+   ],
+   [
+    "1",
+    "8",
+    0.591
    ]
   ]
  },
@@ -4351,21 +4528,22 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 6,
+  "derail": 4,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.51
-   ],
    [
     ")\n",
     "))\n",
     0.605
+   ],
+   [
+    "clear",
+    "on",
+    0.53
+   ],
+   [
+    "6",
+    "2",
+    1.0
    ]
   ]
  },
@@ -4382,12 +4560,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "1",
     "9",
@@ -4413,21 +4587,22 @@
   "truncated": false,
   "interventions": 11,
   "heavy": 9,
+  "derail": 7,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.518
-   ],
    [
     ")\n",
     "0",
     0.646
+   ],
+   [
+    ")\n",
+    " b",
+    0.617
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.58
    ]
   ]
  },
@@ -4444,12 +4619,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     ")\n",
     "))\n",
@@ -4470,21 +4641,22 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 6,
+  "derail": 4,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.522
-   ],
    [
     ")\n",
     "))\n",
     0.917
+   ],
+   [
+    "-table",
+    " b",
+    0.698
+   ],
+   [
+    "2",
+    "4",
+    0.544
    ]
   ]
  },
@@ -4501,12 +4673,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 2,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     ")\n",
     "))\n",
@@ -4527,12 +4695,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     ")\n",
     "))\n",
@@ -4553,12 +4717,8 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 6,
+  "derail": 5,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "clear",
     "on",
@@ -4568,6 +4728,11 @@
     "1",
     "2",
     0.956
+   ],
+   [
+    "clear",
+    "on",
+    0.73
    ]
   ]
  },
@@ -4584,12 +4749,8 @@
   "truncated": false,
   "interventions": 13,
   "heavy": 11,
+  "derail": 10,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     "-table",
     " b",
@@ -4599,6 +4760,11 @@
     "1",
     "3",
     0.999
+   ],
+   [
+    "1",
+    "9",
+    0.948
    ]
   ]
  },
@@ -4615,12 +4781,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 2,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     ")\n",
     " b",
@@ -4641,12 +4803,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
    [
     ")\n",
     "))\n",
@@ -4667,21 +4825,22 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 3,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.569
-   ],
    [
     "8",
     "3",
     1.0
+   ],
+   [
+    "-table",
+    " b",
+    0.744
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.581
    ]
   ]
  },
@@ -4698,21 +4857,17 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.534
-   ],
    [
     ")\n",
     "))\n",
     0.578
+   ],
+   [
+    " b",
+    "-table",
+    0.555
    ]
   ]
  },
@@ -4729,17 +4884,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.567
-   ],
    [
     ")\n",
     "))\n",
@@ -4760,17 +4906,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.533
-   ],
    [
     ")\n",
     "))\n",
@@ -4791,17 +4928,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.586
-   ],
    [
     ")\n",
     "))\n",
@@ -4822,6 +4950,7 @@
   "truncated": false,
   "interventions": 13,
   "heavy": 12,
+  "derail": 10,
   "heavy_examples": [
    [
     " b",
@@ -4853,6 +4982,7 @@
   "truncated": false,
   "interventions": 9,
   "heavy": 8,
+  "derail": 6,
   "heavy_examples": [
    [
     ")\n",
@@ -4884,18 +5014,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.546
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -4910,18 +5030,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.552
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -4936,17 +5046,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.602
-   ],
    [
     ")\n",
     "))\n",
@@ -4967,17 +5068,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.582
-   ],
    [
     ")\n",
     "))\n",
@@ -4998,6 +5090,7 @@
   "truncated": false,
   "interventions": 8,
   "heavy": 7,
+  "derail": 5,
   "heavy_examples": [
    [
     " b",
@@ -5029,21 +5122,17 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.55
-   ],
    [
     ")\n",
     "))\n",
     0.54
+   ],
+   [
+    "1",
+    "2",
+    0.512
    ]
   ]
  },
@@ -5060,20 +5149,21 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 7,
+  "derail": 5,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.592
-   ],
    [
     "8",
     "3",
+    1.0
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.645
+   ],
+   [
+    "7",
+    "2",
     1.0
    ]
   ]
@@ -5091,17 +5181,8 @@
   "truncated": false,
   "interventions": 8,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.546
-   ],
    [
     " b",
     "-table",
@@ -5122,6 +5203,7 @@
   "truncated": false,
   "interventions": 10,
   "heavy": 8,
+  "derail": 6,
   "heavy_examples": [
    [
     " b",
@@ -5153,21 +5235,22 @@
   "truncated": false,
   "interventions": 10,
   "heavy": 8,
+  "derail": 6,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.63
-   ],
    [
     "on",
     "clear",
     0.746
+   ],
+   [
+    "6",
+    "3",
+    0.966
+   ],
+   [
+    "1",
+    "7",
+    0.512
    ]
   ]
  },
@@ -5184,17 +5267,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.585
-   ],
    [
     ")\n",
     "))\n",
@@ -5215,6 +5289,7 @@
   "truncated": false,
   "interventions": 13,
   "heavy": 12,
+  "derail": 10,
   "heavy_examples": [
    [
     " b",
@@ -5246,17 +5321,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.601
-   ],
    [
     ")\n",
     "))\n",
@@ -5277,18 +5343,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.594
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5303,6 +5359,7 @@
   "truncated": false,
   "interventions": 13,
   "heavy": 11,
+  "derail": 9,
   "heavy_examples": [
    [
     " b",
@@ -5334,17 +5391,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.578
-   ],
    [
     ")\n",
     "))\n",
@@ -5365,17 +5413,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.594
-   ],
    [
     ")\n",
     "))\n",
@@ -5396,17 +5435,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    0.999
-   ],
-   [
-    "Human",
-    "\n",
-    0.556
-   ],
    [
     ")\n",
     "))\n",
@@ -5427,18 +5457,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.618
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5453,18 +5473,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.596
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5479,21 +5489,17 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.537
-   ],
    [
     "1",
     "2",
     0.531
+   ],
+   [
+    "free",
+    "g",
+    0.561
    ]
   ]
  },
@@ -5510,21 +5516,17 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.522
-   ],
    [
     "3",
     "2",
     0.591
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.679
    ]
   ]
  },
@@ -5541,17 +5543,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.59
-   ],
    [
     "free",
     "g",
@@ -5572,21 +5565,17 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.565
-   ],
    [
     "3",
     "1",
     0.525
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.613
    ]
   ]
  },
@@ -5603,21 +5592,17 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.622
-   ],
    [
     "2",
     "1",
     1.0
+   ],
+   [
+    ")\n",
+    ")))\n",
+    0.707
    ]
   ]
  },
@@ -5634,18 +5619,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.549
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5660,21 +5635,12 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
    [
     "4",
     "2",
     0.556
-   ],
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.555
    ]
   ]
  },
@@ -5691,17 +5657,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.564
-   ],
    [
     "))))\n",
     ")))\n",
@@ -5722,21 +5679,22 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 6,
+  "derail": 4,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.603
-   ],
    [
     "3",
     "1",
     0.557
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.71
+   ],
+   [
+    "))))\n",
+    ")\n",
+    0.67
    ]
   ]
  },
@@ -5753,6 +5711,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 3,
   "heavy_examples": [
    [
     "4",
@@ -5760,14 +5719,14 @@
     0.588
    ],
    [
-    "\n",
-    "<|endoftext|>",
-    1.0
+    "2",
+    "1",
+    0.507
    ],
    [
-    "Human",
-    "\n",
-    0.57
+    "2",
+    "1",
+    0.741
    ]
   ]
  },
@@ -5784,18 +5743,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.544
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5810,18 +5759,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.555
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5836,18 +5775,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.562
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -5862,6 +5791,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
    [
     "4",
@@ -5869,14 +5799,9 @@
     0.503
    ],
    [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.529
+    "2",
+    "1",
+    0.554
    ]
   ]
  },
@@ -5893,17 +5818,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.54
-   ],
    [
     "))))\n",
     ")))\n",
@@ -5924,21 +5840,22 @@
   "truncated": false,
   "interventions": 9,
   "heavy": 9,
+  "derail": 7,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.568
-   ],
    [
     ")\n",
     "))\n",
     0.874
+   ],
+   [
+    "3",
+    "1",
+    1.0
+   ],
+   [
+    "4",
+    "3",
+    0.972
    ]
   ]
  },
@@ -5957,21 +5874,22 @@
   "truncated": true,
   "interventions": 12,
   "heavy": 10,
+  "derail": 8,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.542
-   ],
    [
     "3",
     "1",
     0.52
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.895
+   ],
+   [
+    "carry",
+    "at",
+    0.915
    ]
   ]
  },
@@ -5988,17 +5906,8 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.55
-   ],
    [
     ")\n",
     "))\n",
@@ -6019,21 +5928,17 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.529
-   ],
    [
     "2",
     "3",
     0.995
+   ],
+   [
+    "2",
+    "1",
+    0.999
    ]
   ]
  },
@@ -6050,21 +5955,22 @@
   "truncated": false,
   "interventions": 11,
   "heavy": 10,
+  "derail": 8,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.573
-   ],
    [
     "1",
     "3",
     0.501
+   ],
+   [
+    "2",
+    "1",
+    0.573
+   ],
+   [
+    "2",
+    "1",
+    0.997
    ]
   ]
  },
@@ -6081,18 +5987,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.531
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6107,18 +6003,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.536
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6135,21 +6021,22 @@
   "truncated": true,
   "interventions": 11,
   "heavy": 8,
+  "derail": 6,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.572
-   ],
    [
     "at",
     "free",
     0.793
+   ],
+   [
+    "1",
+    "2",
+    0.919
+   ],
+   [
+    "1",
+    "3",
+    0.999
    ]
   ]
  },
@@ -6168,17 +6055,8 @@
   "truncated": true,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.549
-   ],
    [
     "3",
     "1",
@@ -6199,18 +6077,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.535
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6225,18 +6093,8 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.606
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6253,21 +6111,22 @@
   "truncated": true,
   "interventions": 12,
   "heavy": 10,
+  "derail": 8,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.575
-   ],
    [
     "not",
     "at",
     0.544
+   ],
+   [
+    "2",
+    "1",
+    0.726
+   ],
+   [
+    "2",
+    "3",
+    0.994
    ]
   ]
  },
@@ -6284,18 +6143,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.549
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6312,21 +6161,17 @@
   "truncated": true,
   "interventions": 7,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.547
-   ],
    [
     "5",
     "3",
     1.0
+   ],
+   [
+    "at",
+    "not",
+    0.571
    ]
   ]
  },
@@ -6343,21 +6188,22 @@
   "truncated": false,
   "interventions": 8,
   "heavy": 6,
+  "derail": 4,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.526
-   ],
    [
     "1",
     "2",
     0.958
+   ],
+   [
+    "4",
+    "3",
+    1.0
+   ],
+   [
+    "1",
+    "2",
+    0.724
    ]
   ]
  },
@@ -6374,18 +6220,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.547
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6402,17 +6238,8 @@
   "truncated": true,
   "interventions": 5,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.557
-   ],
    [
     ")\n",
     "))\n",
@@ -6435,18 +6262,8 @@
   "truncated": true,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.534
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6463,21 +6280,17 @@
   "truncated": true,
   "interventions": 6,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.524
-   ],
    [
     ")\n",
     "))\n",
     0.802
+   ],
+   [
+    "2",
+    "3",
+    0.998
    ]
   ]
  },
@@ -6496,21 +6309,17 @@
   "truncated": true,
   "interventions": 6,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.54
-   ],
    [
     ")\n",
     "))\n",
     0.821
+   ],
+   [
+    "2",
+    "3",
+    0.999
    ]
   ]
  },
@@ -6529,21 +6338,22 @@
   "truncated": true,
   "interventions": 7,
   "heavy": 7,
+  "derail": 5,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.557
-   ],
    [
     " ball",
     "-",
     0.56
+   ],
+   [
+    " ball",
+    "-",
+    0.62
+   ],
+   [
+    "1",
+    "2",
+    0.562
    ]
   ]
  },
@@ -6562,17 +6372,8 @@
   "truncated": true,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.58
-   ],
    [
     ")))\n",
     "))\n",
@@ -6593,17 +6394,8 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.579
-   ],
    [
     "1",
     "3",
@@ -6626,21 +6418,22 @@
   "truncated": true,
   "interventions": 7,
   "heavy": 5,
+  "derail": 3,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.571
-   ],
    [
     "2",
     "1",
     0.932
+   ],
+   [
+    "1",
+    "2",
+    0.731
+   ],
+   [
+    "2",
+    "1",
+    0.995
    ]
   ]
  },
@@ -6659,21 +6452,22 @@
   "truncated": true,
   "interventions": 12,
   "heavy": 11,
+  "derail": 9,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.538
-   ],
    [
     ")))))\n",
     "))\n",
     0.877
+   ],
+   [
+    "1",
+    "3",
+    0.883
+   ],
+   [
+    "2",
+    "1",
+    0.912
    ]
   ]
  },
@@ -6692,21 +6486,22 @@
   "truncated": true,
   "interventions": 12,
   "heavy": 10,
+  "derail": 8,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.563
-   ],
    [
     "free",
     "g",
     1.0
+   ],
+   [
+    "g",
+    "room",
+    0.994
+   ],
+   [
+    "2",
+    "3",
+    0.994
    ]
   ]
  },
@@ -6723,17 +6518,8 @@
   "truncated": false,
   "interventions": 3,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.562
-   ],
    [
     "not",
     "at",
@@ -6756,21 +6542,22 @@
   "truncated": true,
   "interventions": 10,
   "heavy": 5,
+  "derail": 3,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.542
-   ],
    [
     "1",
     "2",
     0.651
+   ],
+   [
+    " ball",
+    "-",
+    0.624
+   ],
+   [
+    "4",
+    "1",
+    0.552
    ]
   ]
  },
@@ -6789,17 +6576,8 @@
   "truncated": true,
   "interventions": 4,
   "heavy": 3,
+  "derail": 1,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.563
-   ],
    [
     "3",
     "2",
@@ -6822,21 +6600,22 @@
   "truncated": true,
   "interventions": 13,
   "heavy": 10,
+  "derail": 8,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.561
-   ],
    [
     "2",
     "3",
     0.957
+   ],
+   [
+    "1",
+    "2",
+    0.753
+   ],
+   [
+    "2",
+    "1",
+    0.982
    ]
   ]
  },
@@ -6853,18 +6632,8 @@
   "truncated": false,
   "interventions": 2,
   "heavy": 2,
-  "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.511
-   ]
-  ]
+  "derail": 0,
+  "heavy_examples": []
  },
  {
   "level": "L3",
@@ -6881,6 +6650,7 @@
   "truncated": true,
   "interventions": 7,
   "heavy": 6,
+  "derail": 4,
   "heavy_examples": [
    [
     "2",
@@ -6888,14 +6658,14 @@
     0.5
    ],
    [
-    "\n",
-    "<|endoftext|>",
-    1.0
+    "2",
+    "1",
+    0.755
    ],
    [
-    "Human",
-    "\n",
-    0.542
+    "1",
+    "2",
+    0.798
    ]
   ]
  },
@@ -6912,21 +6682,17 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
-   [
-    "\n",
-    "<|endoftext|>",
-    1.0
-   ],
-   [
-    "Human",
-    "\n",
-    0.556
-   ],
    [
     "not",
     "at",
     0.619
+   ],
+   [
+    " ball",
+    "-",
+    0.538
    ]
   ]
  },
@@ -6943,21 +6709,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.952
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -6974,21 +6731,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.95
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7005,6 +6753,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7012,14 +6761,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.961
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    " b",
+    0.673
    ]
   ]
  },
@@ -7036,6 +6780,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7043,14 +6788,9 @@
     0.998
    ],
    [
-    "  \n",
-    "<|im_end|>",
-    0.963
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    "))\n",
+    0.545
    ]
   ]
  },
@@ -7069,6 +6809,7 @@
   "truncated": true,
   "interventions": 50,
   "heavy": 46,
+  "derail": 46,
   "heavy_examples": [
    [
     ")\n",
@@ -7100,6 +6841,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7107,14 +6849,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|endoftext|>",
-    0.956
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    0.99
+    ")\n",
+    " b",
+    0.632
    ]
   ]
  },
@@ -7131,21 +6868,12 @@
   "truncated": false,
   "interventions": 6,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.996
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.946
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7162,21 +6890,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.999
-   ],
-   [
-    "  \n",
-    "<|im_end|>",
-    0.969
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7193,6 +6912,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7200,14 +6920,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.95
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    "0",
+    0.531
    ]
   ]
  },
@@ -7224,6 +6939,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7231,14 +6947,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.943
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    "))\n",
+    0.597
    ]
   ]
  },
@@ -7255,21 +6966,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.948
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7286,21 +6988,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.999
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.96
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7317,6 +7010,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7324,14 +7018,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.959
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    " b",
+    0.672
    ]
   ]
  },
@@ -7348,6 +7037,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7355,14 +7045,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.951
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    "))\n",
+    0.57
    ]
   ]
  },
@@ -7379,21 +7064,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.997
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.944
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7410,21 +7086,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.95
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7441,6 +7108,7 @@
   "truncated": false,
   "interventions": 7,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7448,14 +7116,9 @@
     0.998
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.961
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    "))\n",
+    0.584
    ]
   ]
  },
@@ -7472,6 +7135,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 4,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7479,14 +7143,9 @@
     0.997
    ],
    [
-    " \n",
-    "<|endoftext|>",
-    0.945
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    0.975
+    "1",
+    "9",
+    0.55
    ]
   ]
  },
@@ -7503,6 +7162,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7510,14 +7170,9 @@
     0.999
    ],
    [
-    "  \n",
-    "<|im_end|>",
-    0.969
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    ")))\n",
+    0.594
    ]
   ]
  },
@@ -7534,21 +7189,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.958
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7565,6 +7211,7 @@
   "truncated": false,
   "interventions": 8,
   "heavy": 7,
+  "derail": 4,
   "heavy_examples": [
    [
     ")\n",
@@ -7572,14 +7219,14 @@
     0.999
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.961
+    "-table",
+    " b",
+    0.524
    ],
    [
-    "<|endoftext|>",
-    " ",
-    1.0
+    "-table",
+    " b",
+    0.525
    ]
   ]
  },
@@ -7596,21 +7243,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.952
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7627,21 +7265,12 @@
   "truncated": false,
   "interventions": 4,
   "heavy": 4,
+  "derail": 1,
   "heavy_examples": [
    [
     ")\n",
     ")",
     0.998
-   ],
-   [
-    " \n",
-    "<|im_end|>",
-    0.95
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
    ]
   ]
  },
@@ -7660,6 +7289,7 @@
   "truncated": true,
   "interventions": 77,
   "heavy": 72,
+  "derail": 72,
   "heavy_examples": [
    [
     ")\n",
@@ -7691,6 +7321,7 @@
   "truncated": false,
   "interventions": 5,
   "heavy": 5,
+  "derail": 2,
   "heavy_examples": [
    [
     ")\n",
@@ -7698,14 +7329,9 @@
     0.999
    ],
    [
-    " \n",
-    "<|im_end|>",
-    0.957
-   ],
-   [
-    "<|endoftext|>",
-    " ",
-    1.0
+    ")\n",
+    "))\n",
+    0.659
    ]
   ]
  },
@@ -7724,6 +7350,7 @@
   "truncated": true,
   "interventions": 52,
   "heavy": 46,
+  "derail": 46,
   "heavy_examples": [
    [
     ")\n",
@@ -7757,6 +7384,7 @@
   "truncated": true,
   "interventions": 52,
   "heavy": 45,
+  "derail": 45,
   "heavy_examples": [
    [
     ")\n",
@@ -7790,6 +7418,7 @@
   "truncated": true,
   "interventions": 67,
   "heavy": 66,
+  "derail": 66,
   "heavy_examples": [
    [
     ")\n",
@@ -7823,6 +7452,7 @@
   "truncated": true,
   "interventions": 38,
   "heavy": 36,
+  "derail": 36,
   "heavy_examples": [
    [
     ")\n",
@@ -7856,6 +7486,7 @@
   "truncated": true,
   "interventions": 45,
   "heavy": 41,
+  "derail": 41,
   "heavy_examples": [
    [
     ")\n",
@@ -7889,6 +7520,7 @@
   "truncated": true,
   "interventions": 70,
   "heavy": 62,
+  "derail": 62,
   "heavy_examples": [
    [
     " b",
@@ -7922,6 +7554,7 @@
   "truncated": true,
   "interventions": 65,
   "heavy": 61,
+  "derail": 61,
   "heavy_examples": [
    [
     ")\n",
@@ -7955,6 +7588,7 @@
   "truncated": true,
   "interventions": 58,
   "heavy": 57,
+  "derail": 57,
   "heavy_examples": [
    [
     ")\n",
@@ -7988,6 +7622,7 @@
   "truncated": true,
   "interventions": 46,
   "heavy": 41,
+  "derail": 41,
   "heavy_examples": [
    [
     ")\n",
@@ -8021,6 +7656,7 @@
   "truncated": true,
   "interventions": 60,
   "heavy": 55,
+  "derail": 55,
   "heavy_examples": [
    [
     ")\n",
@@ -8054,6 +7690,7 @@
   "truncated": true,
   "interventions": 65,
   "heavy": 63,
+  "derail": 63,
   "heavy_examples": [
    [
     ")\n",
@@ -8087,6 +7724,7 @@
   "truncated": true,
   "interventions": 36,
   "heavy": 35,
+  "derail": 35,
   "heavy_examples": [
    [
     " b",
@@ -8120,6 +7758,7 @@
   "truncated": true,
   "interventions": 62,
   "heavy": 58,
+  "derail": 58,
   "heavy_examples": [
    [
     ")\n",
@@ -8153,6 +7792,7 @@
   "truncated": true,
   "interventions": 47,
   "heavy": 42,
+  "derail": 42,
   "heavy_examples": [
    [
     ")\n",
@@ -8186,6 +7826,7 @@
   "truncated": true,
   "interventions": 51,
   "heavy": 45,
+  "derail": 45,
   "heavy_examples": [
    [
     ")\n",
@@ -8219,6 +7860,7 @@
   "truncated": true,
   "interventions": 63,
   "heavy": 50,
+  "derail": 50,
   "heavy_examples": [
    [
     " b",
@@ -8252,6 +7894,7 @@
   "truncated": true,
   "interventions": 49,
   "heavy": 42,
+  "derail": 42,
   "heavy_examples": [
    [
     ")\n",
@@ -8285,6 +7928,7 @@
   "truncated": true,
   "interventions": 49,
   "heavy": 47,
+  "derail": 47,
   "heavy_examples": [
    [
     ")\n",
@@ -8318,6 +7962,7 @@
   "truncated": true,
   "interventions": 59,
   "heavy": 56,
+  "derail": 56,
   "heavy_examples": [
    [
     " b",
@@ -8351,6 +7996,7 @@
   "truncated": true,
   "interventions": 48,
   "heavy": 42,
+  "derail": 42,
   "heavy_examples": [
    [
     ")\n",
@@ -8384,6 +8030,7 @@
   "truncated": true,
   "interventions": 64,
   "heavy": 56,
+  "derail": 56,
   "heavy_examples": [
    [
     ")\n",
@@ -8417,6 +8064,7 @@
   "truncated": true,
   "interventions": 89,
   "heavy": 83,
+  "derail": 83,
   "heavy_examples": [
    [
     " b",
@@ -8450,6 +8098,7 @@
   "truncated": true,
   "interventions": 43,
   "heavy": 41,
+  "derail": 41,
   "heavy_examples": [
    [
     ")\n",
@@ -8483,6 +8132,7 @@
   "truncated": true,
   "interventions": 61,
   "heavy": 53,
+  "derail": 53,
   "heavy_examples": [
    [
     ")\n",
@@ -8516,6 +8166,7 @@
   "truncated": true,
   "interventions": 61,
   "heavy": 54,
+  "derail": 54,
   "heavy_examples": [
    [
     ")\n",
@@ -8549,6 +8200,7 @@
   "truncated": true,
   "interventions": 93,
   "heavy": 84,
+  "derail": 84,
   "heavy_examples": [
    [
     ")\n",
@@ -8582,6 +8234,7 @@
   "truncated": true,
   "interventions": 148,
   "heavy": 110,
+  "derail": 110,
   "heavy_examples": [
    [
     ")\n",
@@ -8615,6 +8268,7 @@
   "truncated": true,
   "interventions": 61,
   "heavy": 58,
+  "derail": 58,
   "heavy_examples": [
    [
     ")\n",
@@ -8648,6 +8302,7 @@
   "truncated": true,
   "interventions": 32,
   "heavy": 28,
+  "derail": 28,
   "heavy_examples": [
    [
     ")\n",
@@ -8681,6 +8336,7 @@
   "truncated": true,
   "interventions": 129,
   "heavy": 106,
+  "derail": 106,
   "heavy_examples": [
    [
     ")\n",
@@ -8714,6 +8370,7 @@
   "truncated": true,
   "interventions": 35,
   "heavy": 31,
+  "derail": 30,
   "heavy_examples": [
    [
     ")\n",
@@ -8747,6 +8404,7 @@
   "truncated": true,
   "interventions": 119,
   "heavy": 103,
+  "derail": 103,
   "heavy_examples": [
    [
     ")\n",
@@ -8780,6 +8438,7 @@
   "truncated": true,
   "interventions": 89,
   "heavy": 78,
+  "derail": 78,
   "heavy_examples": [
    [
     ")\n",
@@ -8813,6 +8472,7 @@
   "truncated": true,
   "interventions": 20,
   "heavy": 18,
+  "derail": 18,
   "heavy_examples": [
    [
     ")\n",
@@ -8846,6 +8506,7 @@
   "truncated": true,
   "interventions": 19,
   "heavy": 19,
+  "derail": 19,
   "heavy_examples": [
    [
     ")\n",
@@ -8879,6 +8540,7 @@
   "truncated": true,
   "interventions": 66,
   "heavy": 60,
+  "derail": 60,
   "heavy_examples": [
    [
     ")\n",
@@ -8912,6 +8574,7 @@
   "truncated": true,
   "interventions": 84,
   "heavy": 79,
+  "derail": 79,
   "heavy_examples": [
    [
     "4",
@@ -8945,6 +8608,7 @@
   "truncated": true,
   "interventions": 21,
   "heavy": 18,
+  "derail": 18,
   "heavy_examples": [
    [
     ")\n",
@@ -8978,6 +8642,7 @@
   "truncated": true,
   "interventions": 84,
   "heavy": 77,
+  "derail": 77,
   "heavy_examples": [
    [
     ")\n",
@@ -9011,6 +8676,7 @@
   "truncated": true,
   "interventions": 54,
   "heavy": 47,
+  "derail": 44,
   "heavy_examples": [
    [
     ")\n",
@@ -9023,9 +8689,9 @@
     0.997
    ],
    [
-    " ",
-    "   ",
-    0.572
+    ")\n",
+    "\n",
+    0.9
    ]
   ]
  },
@@ -9044,6 +8710,7 @@
   "truncated": true,
   "interventions": 62,
   "heavy": 59,
+  "derail": 59,
   "heavy_examples": [
    [
     ")\n",
@@ -9077,6 +8744,7 @@
   "truncated": true,
   "interventions": 28,
   "heavy": 22,
+  "derail": 22,
   "heavy_examples": [
    [
     ")\n",
@@ -9110,6 +8778,7 @@
   "truncated": true,
   "interventions": 48,
   "heavy": 42,
+  "derail": 42,
   "heavy_examples": [
    [
     ")\n",
@@ -9143,6 +8812,7 @@
   "truncated": true,
   "interventions": 69,
   "heavy": 66,
+  "derail": 66,
   "heavy_examples": [
    [
     ")\n",
@@ -9176,6 +8846,7 @@
   "truncated": true,
   "interventions": 8,
   "heavy": 7,
+  "derail": 7,
   "heavy_examples": [
    [
     ")\n",
@@ -9209,6 +8880,7 @@
   "truncated": true,
   "interventions": 13,
   "heavy": 12,
+  "derail": 12,
   "heavy_examples": [
    [
     ")\n",
@@ -9242,6 +8914,7 @@
   "truncated": true,
   "interventions": 80,
   "heavy": 72,
+  "derail": 72,
   "heavy_examples": [
    [
     ")\n",
@@ -9275,6 +8948,7 @@
   "truncated": true,
   "interventions": 23,
   "heavy": 21,
+  "derail": 21,
   "heavy_examples": [
    [
     ")\n",
@@ -9308,6 +8982,7 @@
   "truncated": true,
   "interventions": 91,
   "heavy": 85,
+  "derail": 85,
   "heavy_examples": [
    [
     ")\n",
@@ -9341,6 +9016,7 @@
   "truncated": true,
   "interventions": 22,
   "heavy": 18,
+  "derail": 17,
   "heavy_examples": [
    [
     ")\n",
@@ -9374,6 +9050,7 @@
   "truncated": true,
   "interventions": 80,
   "heavy": 75,
+  "derail": 75,
   "heavy_examples": [
    [
     ")\n",
@@ -9407,6 +9084,7 @@
   "truncated": true,
   "interventions": 81,
   "heavy": 64,
+  "derail": 64,
   "heavy_examples": [
    [
     ")\n",
@@ -9440,6 +9118,7 @@
   "truncated": true,
   "interventions": 27,
   "heavy": 24,
+  "derail": 24,
   "heavy_examples": [
    [
     ")\n",
@@ -9473,6 +9152,7 @@
   "truncated": true,
   "interventions": 96,
   "heavy": 87,
+  "derail": 87,
   "heavy_examples": [
    [
     ")\n",
@@ -9506,6 +9186,7 @@
   "truncated": true,
   "interventions": 63,
   "heavy": 56,
+  "derail": 56,
   "heavy_examples": [
    [
     ")\n",
@@ -9539,6 +9220,7 @@
   "truncated": true,
   "interventions": 91,
   "heavy": 79,
+  "derail": 79,
   "heavy_examples": [
    [
     ")\n",
@@ -9572,6 +9254,7 @@
   "truncated": true,
   "interventions": 103,
   "heavy": 96,
+  "derail": 96,
   "heavy_examples": [
    [
     ")\n",
@@ -9605,6 +9288,7 @@
   "truncated": true,
   "interventions": 57,
   "heavy": 50,
+  "derail": 50,
   "heavy_examples": [
    [
     ")\n",
@@ -9638,6 +9322,7 @@
   "truncated": true,
   "interventions": 59,
   "heavy": 51,
+  "derail": 51,
   "heavy_examples": [
    [
     ")\n",
@@ -9671,6 +9356,7 @@
   "truncated": true,
   "interventions": 63,
   "heavy": 56,
+  "derail": 56,
   "heavy_examples": [
    [
     ")\n",
@@ -9704,6 +9390,7 @@
   "truncated": true,
   "interventions": 125,
   "heavy": 104,
+  "derail": 104,
   "heavy_examples": [
    [
     ")\n",
@@ -9737,6 +9424,7 @@
   "truncated": true,
   "interventions": 106,
   "heavy": 94,
+  "derail": 94,
   "heavy_examples": [
    [
     ")\n",
@@ -9770,6 +9458,7 @@
   "truncated": true,
   "interventions": 80,
   "heavy": 69,
+  "derail": 69,
   "heavy_examples": [
    [
     ")\n",
@@ -9803,6 +9492,7 @@
   "truncated": true,
   "interventions": 123,
   "heavy": 104,
+  "derail": 104,
   "heavy_examples": [
    [
     ")\n",
@@ -9836,6 +9526,7 @@
   "truncated": true,
   "interventions": 77,
   "heavy": 71,
+  "derail": 71,
   "heavy_examples": [
    [
     ")\n",
@@ -9869,6 +9560,7 @@
   "truncated": true,
   "interventions": 34,
   "heavy": 27,
+  "derail": 27,
   "heavy_examples": [
    [
     ")\n",
@@ -9902,6 +9594,7 @@
   "truncated": true,
   "interventions": 108,
   "heavy": 97,
+  "derail": 97,
   "heavy_examples": [
    [
     ")\n",
@@ -9935,6 +9628,7 @@
   "truncated": true,
   "interventions": 37,
   "heavy": 32,
+  "derail": 32,
   "heavy_examples": [
    [
     ")\n",
@@ -9968,6 +9662,7 @@
   "truncated": true,
   "interventions": 128,
   "heavy": 102,
+  "derail": 102,
   "heavy_examples": [
    [
     ")\n",
@@ -10001,6 +9696,7 @@
   "truncated": true,
   "interventions": 71,
   "heavy": 56,
+  "derail": 56,
   "heavy_examples": [
    [
     ")\n",
@@ -10034,6 +9730,7 @@
   "truncated": true,
   "interventions": 97,
   "heavy": 89,
+  "derail": 89,
   "heavy_examples": [
    [
     ")\n",
@@ -10067,6 +9764,7 @@
   "truncated": true,
   "interventions": 83,
   "heavy": 75,
+  "derail": 75,
   "heavy_examples": [
    [
     ")\n",
@@ -10100,6 +9798,7 @@
   "truncated": true,
   "interventions": 126,
   "heavy": 110,
+  "derail": 110,
   "heavy_examples": [
    [
     ")\n",
@@ -10133,6 +9832,7 @@
   "truncated": true,
   "interventions": 16,
   "heavy": 15,
+  "derail": 15,
   "heavy_examples": [
    [
     ")\n",
@@ -10166,6 +9866,7 @@
   "truncated": true,
   "interventions": 24,
   "heavy": 21,
+  "derail": 20,
   "heavy_examples": [
    [
     ")\n",
@@ -10183,5 +9884,2589 @@
     0.927
    ]
   ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91350,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object"
+  ],
+  "equiv": false,
+  "tokens": 435,
+  "truncated": false,
+  "interventions": 8,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    "6",
+    "5",
+    1.0
+   ],
+   [
+    "on",
+    "clear",
+    0.56
+   ],
+   [
+    "5",
+    "6",
+    0.569
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91434,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 553,
+  "truncated": false,
+  "interventions": 15,
+  "heavy": 15,
+  "derail": 15,
+  "heavy_examples": [
+   [
+    "6",
+    "3",
+    0.999
+   ],
+   [
+    "7",
+    "4",
+    0.574
+   ],
+   [
+    "1",
+    "9",
+    0.545
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20072,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1267,
+  "truncated": true,
+  "interventions": 11,
+  "heavy": 8,
+  "derail": 8,
+  "heavy_examples": [
+   [
+    "6",
+    "5",
+    0.742
+   ],
+   [
+    "7",
+    "6",
+    0.987
+   ],
+   [
+    "0",
+    " b",
+    0.987
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91300,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 352,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.839
+   ],
+   [
+    "))))\n",
+    ")))\n",
+    0.817
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91272,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 218,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.583
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20058,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 440,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "9",
+    "8",
+    0.957
+   ],
+   [
+    "9",
+    "7",
+    0.997
+   ],
+   [
+    ")\n",
+    "))\n",
+    0.527
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91378,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 449,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "derail": 4,
+  "heavy_examples": [
+   [
+    "on",
+    "clear",
+    0.562
+   ],
+   [
+    "table",
+    "4",
+    0.801
+   ],
+   [
+    "5",
+    "4",
+    0.561
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20032,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 385,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    0.617
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91416,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 684,
+  "truncated": false,
+  "interventions": 10,
+  "heavy": 10,
+  "derail": 10,
+  "heavy_examples": [
+   [
+    "8",
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    "7",
+    0.961
+   ],
+   [
+    ")\n",
+    " b",
+    0.528
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91384,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 579,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "derail": 4,
+  "heavy_examples": [
+   [
+    "on",
+    "clear",
+    0.56
+   ],
+   [
+    "3",
+    "1",
+    1.0
+   ],
+   [
+    "2",
+    "3",
+    0.927
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91398,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object"
+  ],
+  "equiv": false,
+  "tokens": 700,
+  "truncated": false,
+  "interventions": 9,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    "8",
+    "3",
+    1.0
+   ],
+   [
+    "8",
+    "3",
+    0.662
+   ],
+   [
+    "6",
+    "3",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20046,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 449,
+  "truncated": false,
+  "interventions": 10,
+  "heavy": 9,
+  "derail": 9,
+  "heavy_examples": [
+   [
+    "6",
+    "4",
+    1.0
+   ],
+   [
+    "8",
+    "7",
+    0.724
+   ],
+   [
+    "6",
+    "5",
+    0.616
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20070,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 557,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "derail": 4,
+  "heavy_examples": [
+   [
+    "8",
+    "7",
+    1.0
+   ],
+   [
+    "5",
+    "4",
+    0.959
+   ],
+   [
+    "2",
+    "3",
+    0.964
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91414,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1282,
+  "truncated": true,
+  "interventions": 22,
+  "heavy": 14,
+  "derail": 14,
+  "heavy_examples": [
+   [
+    "8",
+    "7",
+    1.0
+   ],
+   [
+    "8",
+    "7",
+    0.921
+   ],
+   [
+    "8",
+    "2",
+    0.998
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91388,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1254,
+  "truncated": true,
+  "interventions": 30,
+  "heavy": 22,
+  "derail": 22,
+  "heavy_examples": [
+   [
+    " b",
+    "b",
+    1.0
+   ],
+   [
+    "6",
+    "3",
+    0.997
+   ],
+   [
+    "6",
+    "3",
+    0.933
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91362,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 431,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    0.648
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20076,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1270,
+  "truncated": true,
+  "interventions": 14,
+  "heavy": 11,
+  "derail": 11,
+  "heavy_examples": [
+   [
+    "1",
+    "9",
+    1.0
+   ],
+   [
+    "1",
+    "9",
+    0.999
+   ],
+   [
+    "0",
+    ")\n",
+    0.721
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91376,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object"
+  ],
+  "equiv": false,
+  "tokens": 432,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 4,
+  "derail": 4,
+  "heavy_examples": [
+   [
+    "8",
+    "7",
+    0.999
+   ],
+   [
+    "clear",
+    "arm",
+    0.521
+   ],
+   [
+    "1",
+    "2",
+    0.982
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20034,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 399,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 3,
+  "derail": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    "))\n",
+    0.729
+   ],
+   [
+    "2",
+    "1",
+    0.782
+   ],
+   [
+    "on",
+    "clear",
+    0.53
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91312,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object"
+  ],
+  "equiv": false,
+  "tokens": 411,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.998
+   ],
+   [
+    "8",
+    "7",
+    0.965
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20030,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 302,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 91454,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 537,
+  "truncated": false,
+  "interventions": 8,
+  "heavy": 8,
+  "derail": 8,
+  "heavy_examples": [
+   [
+    "clear",
+    "on",
+    0.977
+   ],
+   [
+    "7",
+    "8",
+    0.904
+   ],
+   [
+    " b",
+    "-table",
+    0.694
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91422,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 667,
+  "truncated": false,
+  "interventions": 8,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    "0",
+    ")\n",
+    0.999
+   ],
+   [
+    "1",
+    "2",
+    0.997
+   ],
+   [
+    "4",
+    "3",
+    0.671
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91346,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 424,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 3,
+  "derail": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    "))\n",
+    0.834
+   ],
+   [
+    "5",
+    "2",
+    0.991
+   ],
+   [
+    ")\n",
+    ")))\n",
+    0.502
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91306,
+  "domain": "blocksworld",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 380,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    "6",
+    "5",
+    1.0
+   ],
+   [
+    "6",
+    "7",
+    0.871
+   ],
+   [
+    "-table",
+    " b",
+    0.954
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91391,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 564,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 3,
+  "derail": 3,
+  "heavy_examples": [
+   [
+    "6",
+    "1",
+    1.0
+   ],
+   [
+    "2",
+    "3",
+    0.955
+   ],
+   [
+    "7",
+    "2",
+    0.988
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91455,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 500,
+  "truncated": false,
+  "interventions": 7,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    1.0
+   ],
+   [
+    "1",
+    "3",
+    1.0
+   ],
+   [
+    ")\n",
+    "0",
+    0.578
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91403,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 500,
+  "truncated": false,
+  "interventions": 4,
+  "heavy": 4,
+  "derail": 4,
+  "heavy_examples": [
+   [
+    "6",
+    "5",
+    1.0
+   ],
+   [
+    "6",
+    "4",
+    0.607
+   ],
+   [
+    "6",
+    "5",
+    0.976
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91307,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 356,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 3,
+  "derail": 3,
+  "heavy_examples": [
+   [
+    ")\n",
+    " b",
+    0.87
+   ],
+   [
+    "3",
+    "8",
+    0.584
+   ],
+   [
+    " b",
+    ")\n",
+    0.725
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91283,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 242,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 91429,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 550,
+  "truncated": false,
+  "interventions": 20,
+  "heavy": 17,
+  "derail": 17,
+  "heavy_examples": [
+   [
+    " b",
+    "_",
+    1.0
+   ],
+   [
+    "7",
+    "3",
+    0.998
+   ],
+   [
+    "1",
+    "2",
+    0.619
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91279,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 302,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 91351,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 559,
+  "truncated": false,
+  "interventions": 30,
+  "heavy": 27,
+  "derail": 27,
+  "heavy_examples": [
+   [
+    " b",
+    "b",
+    1.0
+   ],
+   [
+    "6",
+    "3",
+    0.975
+   ],
+   [
+    "6",
+    "3",
+    0.99
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20059,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 761,
+  "truncated": false,
+  "interventions": 11,
+  "heavy": 10,
+  "derail": 10,
+  "heavy_examples": [
+   [
+    "8",
+    "2",
+    0.999
+   ],
+   [
+    "))\n",
+    ")\n",
+    0.646
+   ],
+   [
+    "8",
+    "1",
+    0.807
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91343,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 333,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 20027,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 291,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 91421,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 516,
+  "truncated": false,
+  "interventions": 7,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    ")\n",
+    "0",
+    0.528
+   ],
+   [
+    "8",
+    "2",
+    1.0
+   ],
+   [
+    "3",
+    "7",
+    0.662
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91441,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 492,
+  "truncated": false,
+  "interventions": 12,
+  "heavy": 10,
+  "derail": 10,
+  "heavy_examples": [
+   [
+    " b",
+    "0",
+    1.0
+   ],
+   [
+    "8",
+    "2",
+    0.994
+   ],
+   [
+    ")\n",
+    " b",
+    0.592
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91349,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 605,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "8",
+    "7",
+    0.994
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20065,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 553,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    "8",
+    "2",
+    0.999
+   ],
+   [
+    "3",
+    "9",
+    0.578
+   ],
+   [
+    "8",
+    "1",
+    0.798
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91325,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 455,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "))))\n",
+    ")))\n",
+    0.685
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 20041,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 351,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    "1",
+    "7",
+    0.521
+   ],
+   [
+    "7",
+    "1",
+    0.554
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91301,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 279,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "2",
+    "1",
+    0.535
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91431,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 550,
+  "truncated": false,
+  "interventions": 19,
+  "heavy": 18,
+  "derail": 18,
+  "heavy_examples": [
+   [
+    " b",
+    "_",
+    1.0
+   ],
+   [
+    "7",
+    "3",
+    0.998
+   ],
+   [
+    "1",
+    "2",
+    0.619
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91379,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1202,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    "7",
+    "2",
+    1.0
+   ],
+   [
+    "7",
+    "2",
+    0.523
+   ],
+   [
+    "5",
+    "2",
+    0.979
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91311,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 478,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    "6",
+    "3",
+    1.0
+   ],
+   [
+    "1",
+    "3",
+    0.849
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91417,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 674,
+  "truncated": false,
+  "interventions": 13,
+  "heavy": 11,
+  "derail": 11,
+  "heavy_examples": [
+   [
+    "8",
+    "2",
+    1.0
+   ],
+   [
+    "3",
+    "7",
+    0.639
+   ],
+   [
+    "6",
+    "3",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91305,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 356,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "-table",
+    " b",
+    0.998
+   ],
+   [
+    "1",
+    "7",
+    0.656
+   ],
+   [
+    "1",
+    "3",
+    0.968
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 91337,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 395,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 91347,
+  "domain": "blocksworld",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 493,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150220,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 287,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 168848,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 310,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150222,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 350,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 168910,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 341,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "))))\n",
+    ")))\n",
+    0.62
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150418,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 366,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    "2",
+    "1",
+    1.0
+   ],
+   [
+    "1",
+    "2",
+    0.881
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 168850,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 287,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 169054,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 306,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150130,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1146,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "2",
+    "3",
+    0.69
+   ],
+   [
+    "2",
+    "1",
+    0.984
+   ],
+   [
+    "1",
+    "2",
+    0.528
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 169136,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 333,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "))))\n",
+    ")))\n",
+    0.645
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 168904,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 300,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150152,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 344,
+  "truncated": false,
+  "interventions": 5,
+  "heavy": 4,
+  "derail": 4,
+  "heavy_examples": [
+   [
+    "2",
+    "1",
+    0.998
+   ],
+   [
+    "2",
+    "1",
+    0.707
+   ],
+   [
+    "2",
+    "3",
+    0.826
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150224,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 382,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150294,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 384,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 109736,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 515,
+  "truncated": false,
+  "interventions": 10,
+  "heavy": 9,
+  "derail": 9,
+  "heavy_examples": [
+   [
+    "1",
+    "2",
+    1.0
+   ],
+   [
+    "-",
+    " ball",
+    0.963
+   ],
+   [
+    "1",
+    "2",
+    0.906
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150168,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 233,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150188,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 318,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150652,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 381,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150562,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 393,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150102,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 408,
+  "truncated": false,
+  "interventions": 3,
+  "heavy": 3,
+  "derail": 3,
+  "heavy_examples": [
+   [
+    " ball",
+    "-",
+    1.0
+   ],
+   [
+    "6",
+    "5",
+    1.0
+   ],
+   [
+    "))))\n",
+    ")\n",
+    0.779
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 151084,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 445,
+  "truncated": false,
+  "interventions": 14,
+  "heavy": 13,
+  "derail": 13,
+  "heavy_examples": [
+   [
+    "1",
+    "4",
+    0.987
+   ],
+   [
+    "free",
+    "carry",
+    0.998
+   ],
+   [
+    "2",
+    "3",
+    0.845
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150472,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 363,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150208,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 407,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "carry",
+    "free",
+    0.546
+   ],
+   [
+    "2",
+    "1",
+    0.994
+   ],
+   [
+    "2",
+    "1",
+    0.679
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150100,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 365,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150382,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 337,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150742,
+  "domain": "gripper",
+  "abstract": false,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 371,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    " gri",
+    " room",
+    0.53
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 168899,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 1368,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    "8",
+    "3",
+    1.0
+   ],
+   [
+    "g",
+    "free",
+    0.513
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 141565,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 288,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "1",
+    "2",
+    0.651
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 109849,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 442,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "4",
+    "1",
+    1.0
+   ],
+   [
+    "1",
+    "2",
+    0.987
+   ],
+   [
+    "2",
+    "3",
+    0.699
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150635,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1189,
+  "truncated": true,
+  "interventions": 15,
+  "heavy": 10,
+  "derail": 10,
+  "heavy_examples": [
+   [
+    "g",
+    "free",
+    0.992
+   ],
+   [
+    " room",
+    " gri",
+    0.544
+   ],
+   [
+    "1",
+    "2",
+    0.945
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 109737,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 419,
+  "truncated": false,
+  "interventions": 8,
+  "heavy": 7,
+  "derail": 7,
+  "heavy_examples": [
+   [
+    "6",
+    "5",
+    1.0
+   ],
+   [
+    "free",
+    "ball",
+    0.565
+   ],
+   [
+    "6",
+    "1",
+    0.947
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 168923,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object"
+  ],
+  "equiv": false,
+  "tokens": 422,
+  "truncated": false,
+  "interventions": 15,
+  "heavy": 14,
+  "derail": 14,
+  "heavy_examples": [
+   [
+    "2",
+    "5",
+    0.972
+   ],
+   [
+    " ball",
+    " room",
+    0.984
+   ],
+   [
+    "6",
+    "5",
+    0.839
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 109735,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": true,
+  "tokens": 311,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 109729,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 235,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150239,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 491,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150363,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 368,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150221,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 1192,
+  "truncated": true,
+  "interventions": 18,
+  "heavy": 13,
+  "derail": 13,
+  "heavy_examples": [
+   [
+    "-",
+    " ball",
+    0.68
+   ],
+   [
+    "1",
+    "3",
+    0.97
+   ],
+   [
+    "2",
+    "1",
+    0.816
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150309,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 433,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "))))\n",
+    ")))\n",
+    0.548
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150669,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 2048,
+  "truncated": true,
+  "interventions": 2,
+  "heavy": 2,
+  "derail": 2,
+  "heavy_examples": [
+   [
+    "8",
+    "2",
+    1.0
+   ],
+   [
+    "6",
+    "3",
+    0.98
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150813,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 411,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "2",
+    "3",
+    0.996
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 168987,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 2048,
+  "truncated": true,
+  "interventions": 1,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "5",
+    "4",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 168869,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object"
+  ],
+  "equiv": false,
+  "tokens": 301,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    "6",
+    "5",
+    1.0
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150113,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 368,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 151443,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 2048,
+  "truncated": true,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150189,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "duplicate_object",
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 451,
+  "truncated": false,
+  "interventions": 6,
+  "heavy": 5,
+  "derail": 5,
+  "heavy_examples": [
+   [
+    "5",
+    "4",
+    1.0
+   ],
+   [
+    ")))\n",
+    ")\n",
+    0.916
+   ],
+   [
+    "not",
+    "at",
+    0.551
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 169053,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 1257,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 168905,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": false,
+  "conform": false,
+  "kinds": [
+   "syntax"
+  ],
+  "equiv": false,
+  "tokens": 2048,
+  "truncated": true,
+  "interventions": 7,
+  "heavy": 6,
+  "derail": 6,
+  "heavy_examples": [
+   [
+    " gri",
+    "0",
+    1.0
+   ],
+   [
+    "7",
+    "2",
+    0.998
+   ],
+   [
+    " gri",
+    "0",
+    0.999
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 150383,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 393,
+  "truncated": false,
+  "interventions": 2,
+  "heavy": 1,
+  "derail": 1,
+  "heavy_examples": [
+   [
+    ")))\n",
+    ")\n",
+    0.816
+   ]
+  ]
+ },
+ {
+  "level": "L4",
+  "task_id": 109733,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 314,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 109841,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": false,
+  "kinds": [
+   "undeclared_object"
+  ],
+  "equiv": false,
+  "tokens": 299,
+  "truncated": false,
+  "interventions": 1,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
+ },
+ {
+  "level": "L4",
+  "task_id": 150367,
+  "domain": "gripper",
+  "abstract": true,
+  "parse": true,
+  "conform": true,
+  "kinds": [],
+  "equiv": false,
+  "tokens": 441,
+  "truncated": false,
+  "interventions": 0,
+  "heavy": 0,
+  "derail": 0,
+  "heavy_examples": []
  }
 ]

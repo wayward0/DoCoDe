@@ -1,12 +1,13 @@
 ## Qwen2.5-3B-Instruct-k4  (100 tasks)
 
-| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | mean tokens | truncated | outputs with a heavy intervention | equiv with / without one |
-|---|---|---|---|---|---|---|---|---|---|
-| L0 | 100.0 |  88.0 | ** 17.0** |  24.0 |  10.0 | 240 | 0 | 0 |     - /  17.0 |
-| L1 |  99.0 |  90.0 | ** 17.0** |  24.0 |  10.0 | 245 | 1 | 18 |   0.0 /  20.7 |
-| L2 | 100.0 |  95.0 | ** 16.0** |  22.0 |  10.0 | 243 | 0 | 19 |   0.0 /  19.8 |
-| L3 | 100.0 | 100.0 | ** 17.0** |  24.0 |  10.0 | 246 | 0 | 100 |  17.0 /     - |
-| L3n |  62.0 |  62.0 | ** 14.0** |  22.0 |   6.0 | 529 | 38 | 100 |  14.0 /     - |
+| level | parse % | conform % | **equiv %** | equiv explicit | equiv abstract | mean tokens | truncated | outputs the grammar kept in format | outputs the grammar steered mid-answer | equiv with / without steering |
+|---|---|---|---|---|---|---|---|---|---|---|
+| L0 | 100.0 |  88.0 | ** 17.0** |  24.0 |  10.0 | 240 | 0 | 0 | 0 |     - /  17.0 |
+| L1 |  99.0 |  90.0 | ** 17.0** |  24.0 |  10.0 | 245 | 1 | 1 | 17 |   0.0 /  20.5 |
+| L2 | 100.0 |  95.0 | ** 16.0** |  22.0 |  10.0 | 243 | 0 | 1 | 18 |   0.0 /  19.5 |
+| L3 | 100.0 | 100.0 | ** 17.0** |  24.0 |  10.0 | 246 | 0 | 1 | 99 |  17.2 /   0.0 |
+| L3n |  62.0 |  62.0 | ** 14.0** |  22.0 |   6.0 | 529 | 38 | 0 | 100 |  14.0 /     - |
+| L4 | 100.0 |  90.0 | **  8.0** |   8.0 |   8.0 | 423 | 0 | 0 | 21 |   4.8 /   8.9 |
 
 Equivalence by domain:
 
@@ -17,6 +18,7 @@ Equivalence by domain:
 | L2 |  16.0 |  16.0 |
 | L3 |  14.0 |  20.0 |
 | L3n |  14.0 |  14.0 |
+| L4 |   6.0 |  10.0 |
 
 What is wrong with the 83 non-equivalent L0 outputs (an output can have several kinds):
 
@@ -28,15 +30,15 @@ What is wrong with the 83 non-equivalent L0 outputs (an output can have several 
 
 Addressable share: 12/83 = 14% of L0 failures contain an error that some constraint level rules out (checkpoint 1 looks at this number).
 
-Most frequent heavy interventions (model wanted -> grammar forced):
+Most frequent mid-answer steers (model wanted -> grammar forced):
 
-- '\n' -> '<|endoftext|>': 100
-- ')\n' -> '))\n': 91
-- ')\n' -> ' b': 78
+- ')\n' -> '))\n': 95
+- ')\n' -> ' b': 79
 - ')\n' -> ')': 62
-- '  \n' -> '<|endoftext|>': 49
 - ')\n' -> ' room': 27
-- '<|im_start|>' -> ' ': 16
-- '  \n' -> '<|im_end|>': 13
+- '-table' -> ' b': 13
+- ' b' -> ')\n': 12
+- 'on' -> 'clear': 9
+- 'clear' -> 'on': 8
 
-Relative to L0 (tasks fixed / tasks broken): L1 +1/-1, L2 +0/-1, L3 +1/-1, L3n +1/-4
+Relative to L0 (tasks fixed / tasks broken): L1 +1/-1, L2 +0/-1, L3 +1/-1, L3n +1/-4, L4 +0/-9
