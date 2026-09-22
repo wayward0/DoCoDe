@@ -1,0 +1,33 @@
+{
+  "model": "models/Qwen2.5-3B-Instruct",
+  "shots": 4,
+  "subset": "floor-tile",
+  "tasks": 100,
+  "started": "2026-09-22 13:12:57",
+  "levels": {
+    "L0": {
+      "seconds": 3.0,
+      "tokens": 18140
+    },
+    "L1": {
+      "seconds": 16.1,
+      "tokens": 19158
+    },
+    "L2": {
+      "seconds": 8.0,
+      "tokens": 18246
+    },
+    "L3": {
+      "seconds": 8.5,
+      "tokens": 19396
+    },
+    "L3n": {
+      "seconds": 54.0,
+      "tokens": 102400
+    },
+    "L4": {
+      "seconds": 14.0,
+      "tokens": 33677
+    }
+  }
+}
