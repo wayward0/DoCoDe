@@ -80,9 +80,41 @@ aside { display: none; }
   </div>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">2 / 8</p>
+    <p style="font-size:24px; color:#898781">2 / 9</p>
   </div>
-  <aside>让大模型直接做规划，结果是黑盒。神经符号的路线是：让模型把自然语言翻译成 PDDL，交给符号规划器求解，计划就可以被验证。但翻译这一步本身是瓶颈——在 Planetarium 基准上，GPT-4o 的输出 96% 能解析，语义正确的只有 25%。题目的创新点一提出用语法引导解码「确保语法正确且语义完备」。我们把它变成一个更一般的问题：符号系统应该在哪里介入神经模型？三个候选位置：解码时约束它写什么；生成后检查它写了什么；由符号系统决定它什么时候需要停下来思考。（约 60 秒）</aside>
+  <aside>让大模型直接做规划，结果是黑盒。神经符号的路线是：让模型把自然语言翻译成 PDDL，交给符号规划器，计划就可以被验证。但翻译这一步本身是瓶颈——Planetarium 上 GPT-4o 的输出 96% 能解析，语义正确的只有 25%。题目的创新点一提出用语法引导解码确保语法正确且语义完备。我们把它问成一个更一般的问题：符号系统应该在哪里介入？解码时约束它写什么；生成后检查它写了什么；还是由符号系统决定它什么时候该思考。（约 50 秒）</aside>
+</section>
+</div><div class="slide"><section id="related" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Source Han Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:32px">
+  <h2 style="font-family:'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', 'Source Han Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">三条路线的进展：管线成熟，约束解码悬而未决，验证才刚起步</h2>
+  <div style="display:flex; gap:32px; align-items:stretch">
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:14px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ①　翻译管线</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">LLM+P（Liu et al. 2023）建立「翻译成 PDDL，交给规划器」的管线；LLM-Modulo（Kambhampati et al., ICML 2024）：LLM 不能规划，但能帮助规划</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">Planetarium（Zuo et al., NAACL 2025）建立语义等价指标，暴露瓶颈在翻译</p>
+      <div style="flex:1"></div>
+      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　Huang et al.（ACL 2025）：弱模型死于语法错误，把约束解码列为未来方向</p>
+    </div>
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:14px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ②　解码时约束</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">Geng et al.（EMNLP 2023）奠基；类型约束（Mündler et al., PLDI 2025）、Decode-Time Grammars（2026）把约束从语法推到类型与上下文</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">但约束会扭曲分布、损害推理：GAD（NeurIPS 2024）、DOMINO（ICML 2024）、CRANE（ICML 2025）</p>
+      <div style="flex:1"></div>
+      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　PDDL 上只有 Kagitha et al.（2025）一个结果：时好时坏，没有解释</p>
+    </div>
+    <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:14px">
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ③　生成后验证与修复</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">求解器 / 环境反馈迭代修正（Mahdavi et al., NeurIPS 2024；PDDLego+，ACL 2026）；2026 年转向规划器反馈 + 微调 / 强化学习</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">Rosa et al.（2026）：可解析、可求解 ≠ 忠实于原意</p>
+      <div style="flex:1"></div>
+      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　不看标准答案的验证器能看见多少语义错误？能否决定模型何时推理？</p>
+    </div>
+  </div>
+  <p style="font-size:28px; font-weight:700; line-height:1.4">本工作的位置：走解码路线、不训练模型，把三个介入位置放进同一套设置里比较。</p>
+  <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
+    <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
+    <p style="font-size:24px; color:#898781">3 / 9</p>
+  </div>
+  <aside>这三个位置，文献里各做到哪了。翻译管线从 LLM+P 起已经成熟，Kambhampati 的立场是「LLM 不能规划，但能帮助规划」，Planetarium 建立了语义等价指标、证明瓶颈在翻译；Huang 等人发现弱模型死于语法错误，把约束解码列为未来方向。解码时约束：基础方法成熟，也已经推到类型和上下文，但在 PDDL 上只有 Kagitha 等人一个结果——时好时坏，没有解释；同时有三篇工作指出约束会扭曲分布、损害推理。生成后验证与修复：反馈修正已有不少，2026 年的工作转向训练路线；Rosa 等人指出可解析、可求解不等于忠实。空白很清楚：没有人在同一套设置下比较这三个位置，也没有人问过不看标准答案的验证器能看见多少、能不能决定何时推理。（约 50 秒）</aside>
 </section>
 </div><div class="slide"><section id="method" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Source Han Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
   <h2 style="font-family:'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', 'Source Han Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">五个约束层级、两个验证器、三个 domain</h2>
@@ -124,7 +156,7 @@ aside { display: none; }
   </div>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">3 / 8</p>
+    <p style="font-size:24px; color:#898781">4 / 9</p>
   </div>
   <aside>我们实现了五个约束层级：L0 不约束；L1 只保证 PDDL 语法；L2 从 domain 文件生成语法，谓词、类型、参数个数都保证正确；L3 分两阶段，参数只能是已声明的对象；L4 先推理、再在语法下作答。另外两个不看标准答案的验证器：状态不变量——描述的世界可不可能存在；可解性——有没有计划。设置是 Planetarium 的 3 个 domain，6 个模型从 0.5B 到 27B、两个系列，每个 100 题，指标是与标准答案的语义等价，所有比较都逐题配对检验。（约 45 秒）</aside>
 </section>
@@ -145,7 +177,7 @@ aside { display: none; }
   <p style="font-size:26px; line-height:1.4; color:#898781">图：无约束输出（L0）的构成。橙色 = 含可被约束消除的错误；黄色 = 写到长度上限，加了约束的层级截断得一样多。机理见备用页。</p>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">4 / 8</p>
+    <p style="font-size:24px; color:#898781">5 / 9</p>
   </div>
   <aside>约束解码确实保证了语法正确——合规率 100%，按构造必然。但语义等价一动不动。原因在这张图：约束能消除的是形式错误，而形式错误本来就少，到 7B 已经是零，剩下的失败全是语义错误。10 个设置合并起来，约束的效应是 +0.4 个点，95% 区间 [−0.6, +1.3]。唯一显著有效的设置是 Qwen3-4B 在一个没见过的 domain 上，+8——恰好是形式错误占到一半的那个设置。所以这个「可消除占比」能事先预测约束有没有用。（约 50 秒）</aside>
 </section>
@@ -169,9 +201,9 @@ aside { display: none; }
   <p style="font-size:26px; line-height:1.4; color:#898781">图：每行一个模型，灰点为直接作答（L0），方块为提示式分析后作答，菱形为原生思考后作答；右侧为与 L0 的配对检验。</p>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">5 / 8</p>
+    <p style="font-size:24px; color:#898781">6 / 9</p>
   </div>
-  <aside>真正能动主指标的是推理：27B 开原生思考，72 涨到 96。但它有门槛——4B 上不涨，提示式分析在小模型上反而有害；而且贵，每题 token 是原来的 15 倍。（约 35 秒）</aside>
+  <aside>真正能动主指标的是推理：27B 开原生思考，72 涨到 96。但它有门槛——4B 上不涨，提示式分析在小模型上反而有害；而且贵，每题 token 是原来的 15 倍。（约 30 秒）</aside>
 </section>
 </div><div class="slide"><section id="f3" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Source Han Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
   <h2 style="font-family:'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', 'Source Han Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">验证器看得见剩下的错误，就让它决定何时推理</h2>
@@ -201,7 +233,7 @@ aside { display: none; }
   </div>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">6 / 8</p>
+    <p style="font-size:24px; color:#898781">7 / 9</p>
   </div>
   <aside>那剩下的语义错误是什么？大多是物理上不可能的世界——一块积木同时在桌上又在另一块上。这类错误不看标准答案也能发现：我们的符号验证器看见了 74% 到 96%，对正确答案零误报。于是我们让验证器来决定什么时候推理：先直接作答，只有验证器报错的题才推理。结果 27B 拿到同样的 96%，token 只用 31%，而且 12 个组合里从没改坏过一道正确答案。这是我们理解的神经符号：符号系统不该限制模型写什么，而是检查它写出的世界是否成立，并决定它何时该思考。（约 55 秒）</aside>
 </section>
@@ -243,9 +275,9 @@ aside { display: none; }
   </div>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">7 / 8</p>
+    <p style="font-size:24px; color:#898781">8 / 9</p>
   </div>
-  <aside>局限四条：每个设置 100 题，2 个点以内的差异不解释；Planetarium 的 floor-tile 有一半题目描述残缺，我们定位并剔除了；门控目前是离线组合，还要实时跑；验证器的召回率依赖 domain，floor-tile 上只有 10%。后续按三个创新点排：创新点一已完成；创新点三在翻译环节已完成，10 月扩展到计划层、实时跑门控；创新点二——计划、执行、重规划的闭环——零件已齐，11 到 12 月搭起来；12 月成文结题。（约 45 秒）</aside>
+  <aside>局限四条：每个设置 100 题，2 个点以内的差异不解释；Planetarium 的 floor-tile 有一半题目描述残缺，我们定位并剔除了；门控目前是离线组合，还要实时跑；验证器的召回率依赖 domain，floor-tile 上只有 10%。后续按三个创新点排：创新点一已完成；创新点三在翻译环节已完成，10 月扩展到计划层、实时跑门控；创新点二——计划、执行、重规划的闭环——零件已齐，11 到 12 月搭起来；12 月成文结题。（约 40 秒）</aside>
 </section>
 </div><div class="slide"><section id="close" data-transition="fade" style="background:#2a78d6; color:#fcfcfb; font-family:'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Source Han Sans SC', Arial, sans-serif; padding:128px; display:flex; flex-direction:column; justify-content:center; gap:48px">
   <p style="font-size:24px; font-weight:500; letter-spacing:3px; color:#cde2fb">一句话总结</p>

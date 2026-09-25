@@ -26,7 +26,7 @@
   </div>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">6 / 8</p>
+    <p style="font-size:24px; color:#898781">7 / 9</p>
   </div>
   <aside>那剩下的语义错误是什么？大多是物理上不可能的世界——一块积木同时在桌上又在另一块上。这类错误不看标准答案也能发现：我们的符号验证器看见了 74% 到 96%，对正确答案零误报。于是我们让验证器来决定什么时候推理：先直接作答，只有验证器报错的题才推理。结果 27B 拿到同样的 96%，token 只用 31%，而且 12 个组合里从没改坏过一道正确答案。这是我们理解的神经符号：符号系统不该限制模型写什么，而是检查它写出的世界是否成立，并决定它何时该思考。（约 55 秒）</aside>
 </section>

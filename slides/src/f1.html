@@ -15,7 +15,7 @@
   <p style="font-size:26px; line-height:1.4; color:#898781">图：无约束输出（L0）的构成。橙色 = 含可被约束消除的错误；黄色 = 写到长度上限，加了约束的层级截断得一样多。机理见备用页。</p>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">4 / 8</p>
+    <p style="font-size:24px; color:#898781">5 / 9</p>
   </div>
   <aside>约束解码确实保证了语法正确——合规率 100%，按构造必然。但语义等价一动不动。原因在这张图：约束能消除的是形式错误，而形式错误本来就少，到 7B 已经是零，剩下的失败全是语义错误。10 个设置合并起来，约束的效应是 +0.4 个点，95% 区间 [−0.6, +1.3]。唯一显著有效的设置是 Qwen3-4B 在一个没见过的 domain 上，+8——恰好是形式错误占到一半的那个设置。所以这个「可消除占比」能事先预测约束有没有用。（约 50 秒）</aside>
 </section>
