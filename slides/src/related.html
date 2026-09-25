@@ -1,32 +1,32 @@
 <section id="related" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:32px">
-  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">三条路线的进展：管线成熟，约束解码悬而未决，验证才刚起步</h2>
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">别人做到哪了：三条路线的进展和空白</h2>
   <div style="display:flex; gap:32px; align-items:stretch">
     <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:14px">
-      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ①　翻译管线</p>
-      <p style="font-size:25px; line-height:1.4; color:#52514e">LLM+P（Liu et al. 2023）建立「翻译成 PDDL，交给规划器」的管线；LLM-Modulo（Kambhampati et al., ICML 2024）：LLM 不能规划，但能帮助规划</p>
-      <p style="font-size:25px; line-height:1.4; color:#52514e">Planetarium（Zuo et al., NAACL 2025）建立语义等价指标，暴露瓶颈在翻译</p>
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ①　先翻译、再交给规划器</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">LLM+P（2023）第一个把「大模型翻译、规划器计算」串起来；Kambhampati（ICML 2024）的立场：大模型自己不会规划，但能帮规划</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">Planetarium（NAACL 2025）给「意思对不对」定了能自动判定的标准，发现瓶颈就在翻译</p>
       <div style="flex:1"></div>
-      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　Huang et al.（ACL 2025）：弱模型死于语法错误，把约束解码列为未来方向</p>
+      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　Huang et al.（ACL 2025）：小模型主要败在格式错，把「盯着写」列为未来方向</p>
     </div>
     <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:14px">
-      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ②　解码时约束</p>
-      <p style="font-size:25px; line-height:1.4; color:#52514e">Geng et al.（EMNLP 2023）奠基；类型约束（Mündler et al., PLDI 2025）、Decode-Time Grammars（2026）把约束从语法推到类型与上下文</p>
-      <p style="font-size:25px; line-height:1.4; color:#52514e">但约束会扭曲分布、损害推理：GAD（NeurIPS 2024）、DOMINO（ICML 2024）、CRANE（ICML 2025）</p>
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ②　写的时候盯着（语法引导解码）</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">Geng et al.（EMNLP 2023）奠基：每一步只允许合法的词；后来推广到类型和上下文（PLDI 2025；2026）</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">三篇工作提醒：盯得太紧会扭曲模型、损害推理（GAD, NeurIPS 2024；DOMINO, ICML 2024；CRANE, ICML 2025）</p>
       <div style="flex:1"></div>
-      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　PDDL 上只有 Kagitha et al.（2025）一个结果：时好时坏，没有解释</p>
+      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　在 PDDL 上只有 Kagitha et al.（2025）试过：时好时坏，没人解释为什么</p>
     </div>
     <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:28px 32px; display:flex; flex-direction:column; gap:14px">
-      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ③　生成后验证与修复</p>
-      <p style="font-size:25px; line-height:1.4; color:#52514e">求解器 / 环境反馈迭代修正（Mahdavi et al., NeurIPS 2024；PDDLego+，ACL 2026）；2026 年转向规划器反馈 + 微调 / 强化学习</p>
-      <p style="font-size:25px; line-height:1.4; color:#52514e">Rosa et al.（2026）：可解析、可求解 ≠ 忠实于原意</p>
+      <p style="font-size:24px; font-weight:700; letter-spacing:2px; color:#2a78d6">路线 ③　写完检查、再改</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">用求解器或环境的报错让模型反复改（Mahdavi et al., NeurIPS 2024；PDDLego+, ACL 2026）；2026 年多篇转向用报错去训练模型</p>
+      <p style="font-size:25px; line-height:1.4; color:#52514e">Rosa et al.（2026）：格式对、能求解，不等于意思对</p>
       <div style="flex:1"></div>
-      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　不看标准答案的验证器能看见多少语义错误？能否决定模型何时推理？</p>
+      <p style="font-size:25px; line-height:1.4; border-top:1px solid #e1e0d9; padding:14px 0 0"><b>空白</b>　没人问过：不看标准答案的检查器能查出多少错？能不能决定模型什么时候该想？</p>
     </div>
   </div>
-  <p style="font-size:28px; font-weight:700; line-height:1.4">本工作的位置：走解码路线、不训练模型，把三个介入位置放进同一套设置里比较。</p>
+  <p style="font-size:28px; font-weight:700; line-height:1.4">我们的位置：不训练模型，只在它作答时介入；把三条路线放进同一套实验里比较。</p>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">3 / 9</p>
+    <p style="font-size:24px; color:#898781">4 / 10</p>
   </div>
-  <aside>这三个位置，文献里各做到哪了。翻译管线从 LLM+P 起已经成熟，Kambhampati 的立场是「LLM 不能规划，但能帮助规划」，Planetarium 建立了语义等价指标、证明瓶颈在翻译；Huang 等人发现弱模型死于语法错误，把约束解码列为未来方向。解码时约束：基础方法成熟，也已经推到类型和上下文，但在 PDDL 上只有 Kagitha 等人一个结果——时好时坏，没有解释；同时有三篇工作指出约束会扭曲分布、损害推理。生成后验证与修复：反馈修正已有不少，2026 年的工作转向训练路线；Rosa 等人指出可解析、可求解不等于忠实。空白很清楚：没有人在同一套设置下比较这三个位置，也没有人问过不看标准答案的验证器能看见多少、能不能决定何时推理。（约 50 秒）</aside>
+  <aside>这三个位置，别人各做到哪了。第一条路线，先翻译再交给规划器，从 LLM+P 起已经成熟，Planetarium 定了「意思对不对」的自动判定标准，发现瓶颈在翻译；Huang 等人发现小模型主要败在格式错，把「盯着写」列为未来方向。第二条，盯着写：基础方法成熟，但在 PDDL 上只有 Kagitha 等人试过一次，时好时坏，没人解释为什么；同时有三篇工作提醒，盯得太紧会伤害模型的推理。第三条，写完检查再改：用报错让模型反复改的工作不少，今年开始转向用报错训练模型；Rosa 等人指出格式对、能求解，不等于意思对。空白很清楚：没人在同一套实验里比较过这三个位置，也没人问过不看标准答案的检查器能查出多少错、能不能决定模型什么时候该想。（约 40 秒）</aside>
 </section>

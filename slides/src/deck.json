@@ -7,6 +7,7 @@
   "title": "DoCoDe 开题汇报",
   "order": [
     "cover",
+    "why",
     "problem",
     "related",
     "method",

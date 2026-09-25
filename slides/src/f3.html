@@ -1,32 +1,32 @@
 <section id="f3" data-transition="fade" style="background:#fcfcfb; color:#0b0b0b; font-family:'Noto Sans SC', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:40px">
-  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">验证器看得见剩下的错误，就让它决定何时推理</h2>
+  <h2 style="font-family:'Noto Serif SC', Georgia, serif; font-size:56px; font-weight:700; line-height:1.2">发现三、四：剩下的错大多「说不通」，机器查得出来，就让它决定何时该想</h2>
   <div style="display:flex; gap:40px; align-items:flex-start">
     <img src="/_blob/526b1e6dbd40f496ebd0fb24f73123e4" alt="验证器门控推理：十二个模型与推理方式组合上，直接作答、每题都推理、门控三者的语义等价率与每题 token" style="width:788px; height:620px; object-fit:contain; background:#fcfcfb">
     <div style="flex:1; display:flex; flex-direction:column; gap:28px">
       <div style="background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:12px">
-        <h3 style="font-size:32px; font-weight:700; line-height:1.2">发现三：剩下的错误大多是「不可能的世界」</h3>
-        <p style="font-size:26px; line-height:1.4; color:#52514e">一块积木同时在桌上和另一块上。不看标准答案的符号验证器看见了 74%–96% 的语义错误，对正确答案零误报。</p>
+        <h3 style="font-size:32px; font-weight:700; line-height:1.2">发现三：剩下的错误长什么样</h3>
+        <p style="font-size:26px; line-height:1.4; color:#52514e">比如一块积木同时在桌上又在另一块上——格式全对，物理上不可能。这种错不看标准答案也查得出来：我们的检查器抓住了 74%–96%，而且从没冤枉过一道正确答案。</p>
       </div>
       <div style="display:flex; gap:24px">
         <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:24px 28px; display:flex; flex-direction:column; gap:8px">
-          <p style="font-size:80px; font-weight:700; line-height:1; color:#2a78d6">96%</p>
-          <p style="font-size:24px; line-height:1.35; color:#52514e">27B 门控后的等价率，与每题都推理相同</p>
+          <p style="font-size:80px; font-weight:700; line-height:1; color:#2a78d6">96</p>
+          <p style="font-size:24px; line-height:1.35; color:#52514e">题正确，和每道题都思考一样多</p>
         </div>
         <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:24px 28px; display:flex; flex-direction:column; gap:8px">
           <p style="font-size:80px; font-weight:700; line-height:1; color:#2a78d6">31%</p>
-          <p style="font-size:24px; line-height:1.35; color:#52514e">token 用量，相对于每题都推理</p>
+          <p style="font-size:24px; line-height:1.35; color:#52514e">只用了不到三分之一的输出长度</p>
         </div>
         <div style="flex:1; background:#ffffff; border:1px solid #e1e0d9; border-radius:16px; padding:24px 28px; display:flex; flex-direction:column; gap:8px">
           <p style="font-size:80px; font-weight:700; line-height:1; color:#2a78d6">0</p>
-          <p style="font-size:24px; line-height:1.35; color:#52514e">被改坏的正确答案，12 个组合全部如此</p>
+          <p style="font-size:24px; line-height:1.35; color:#52514e">从没把对的改成错的，12 组实验都是</p>
         </div>
       </div>
-      <p style="font-size:28px; font-weight:700; line-height:1.45; color:#0b0b0b">发现四：先直接作答，只有验证器报错的题才推理。符号系统不该限制模型写什么，而是检查它写出的世界是否成立，并决定它何时该思考。</p>
+      <p style="font-size:28px; font-weight:700; line-height:1.45; color:#0b0b0b">发现四：先让模型快答，只有检查器说「这个世界说不通」的题，才让它慢慢想。符号系统的位置不是管模型怎么写，而是检查它写出的世界成不成立，并决定它什么时候该停下来想。</p>
     </div>
   </div>
   <div style="position:absolute; left:128px; right:128px; bottom:64px; display:flex; justify-content:space-between">
     <p style="font-size:24px; color:#898781">题目十三 · 自然语言到 PDDL 的鲁棒翻译 · 开题汇报</p>
-    <p style="font-size:24px; color:#898781">7 / 9</p>
+    <p style="font-size:24px; color:#898781">8 / 10</p>
   </div>
-  <aside>那剩下的语义错误是什么？大多是物理上不可能的世界——一块积木同时在桌上又在另一块上。这类错误不看标准答案也能发现：我们的符号验证器看见了 74% 到 96%，对正确答案零误报。于是我们让验证器来决定什么时候推理：先直接作答，只有验证器报错的题才推理。结果 27B 拿到同样的 96%，token 只用 31%，而且 12 个组合里从没改坏过一道正确答案。这是我们理解的神经符号：符号系统不该限制模型写什么，而是检查它写出的世界是否成立，并决定它何时该思考。（约 55 秒）</aside>
+  <aside>那剩下的错误长什么样？大多是「说不通」的世界——比如一块积木同时在桌上又在另一块上，格式全对，物理上不可能。这种错不看标准答案也查得出来：我们的检查器抓住了 74% 到 96%，而且从没冤枉过一道正确答案。既然如此，就让检查器来决定什么时候该想：先让模型快答，只有检查器说不对的题才让它慢慢想。结果 270 亿参数的模型拿到同样的 96 题正确，输出长度只用了三分之一，而且 12 组实验里从没把对的改成错的。这就是我们理解的神经符号：符号系统的位置不是管模型怎么写，而是检查它写出的世界成不成立，并决定它什么时候该停下来想。（约 50 秒）</aside>
 </section>
