@@ -52,8 +52,8 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">课程题目十三 · Beyond the Black Box · 进展汇报</div>
-  <h1>从开题到现在：<br>语法、验证、门控之后，闭环跑通了</h1>
-  <p class="lede">DoCoDe —— 自然语言到 PDDL 的鲁棒翻译与可验证规划</p>
+  <h1>进展汇报：开题后的三件事，全部有了数据</h1>
+  <p class="lede">三件事：加强验证器、实时运行门控、跑通重规划闭环。每件事讲三点：做了什么、结果数字、说明什么。</p>
   <p class="note">2026-11-24 · 汇报人：徐某某</p>
   <div class="notes">开场：今天只讲开题之后的三块进展——验证器的加强、门控的实时运行、以及计划-执行-重规划闭环。每块都有本周的实测数字。</div>
   <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
@@ -88,14 +88,14 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">进展一 · 第三个验证器</div>
-  <h2>描述核对：把 floor-tile 的召回从 4% 抬到 43%</h2>
+  <h2>新检查：对着任务描述逐条核对，27B 的错误从抓 4% 到抓 43%</h2>
   <table>
     <tr><th>floor-tile L0 错误的召回（错误且合规的答案中被抓住）</th><th>状态检查</th><th>+ 描述核对</th><th>任一</th></tr>
     <tr><td>Qwen2.5-7B</td><td class="num">52%</td><td class="num">55%</td><td class="num">59%</td></tr>
     <tr><td>Qwen3-4B</td><td class="num">14%</td><td class="num">50%</td><td class="num">54%</td></tr>
     <tr><td>Qwen3.8-27B</td><td class="num">4%</td><td><b class="good num">43%</b>（完好题上 10/10）</td><td class="num">43%</td></tr>
   </table>
-  <p class="lede">做法：读任务描述（不读答案），核对网格形状、机器人位置、同色关系。只查换名改变不了的性质——Planetarium 全部 6172 道 floor-tile 标准答案误报为 0，<b>零误报是按构造成立的</b>。</p>
+  <p class="lede">之前的检查只看答案内部有没有矛盾；新检查把任务描述里写明的东西也核对一遍：网格几行几列、每个机器人站在哪、谁和谁同色。它从不看标准答案，所以不会泄题。全部 6172 道标准答案里误报 0 次——答对的题它从不喊错。</p>
   <p class="note">细节：先按 up/right 事实把地砖放到 (行,列)，不依赖编号约定；所以"第一个机器人 = robot1"这类假设被明确排除。</p>
   <div class="notes">讲清楚思路转变：9 月的验证器只看状态本身；剩下的错误是"自洽但错误的世界"。但描述里明说了网格形状和机器人位置——输入也是运行时可得的信息，为什么不核对它？误报为零靠的是只查同构必要条件。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
@@ -103,14 +103,14 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">进展二 · 门控实时运行</div>
-  <h2>实时门控：68 → 85，标记的题全部救回</h2>
+  <h2>门控实时跑通：只让模型对 17 道题思考，答对 85 道（原 68 道）</h2>
   <table>
     <tr><th>27B · floor-tile 100 题 · 实时三阶段</th><th>被标记</th><th>L0</th><th>门控</th><th>思考救回</th><th>误报</th></tr>
     <tr><td>原生思考</td><td class="num">17</td><td class="num">68</td><td><b class="good num">85</b></td><td class="num"><b class="good">17 / 17</b></td><td class="num">0</td></tr>
     <tr><td>提示式分析</td><td class="num">17</td><td class="num">68</td><td class="num">70</td><td class="num">2 / 17</td><td class="num">0</td></tr>
     <tr><td>提示式（工作区独立重复）</td><td class="num">16</td><td class="num">69</td><td class="num">72</td><td class="num">3 / 16</td><td class="num">0</td></tr>
   </table>
-  <p class="lede">「门控由离线组合得出」这一局限已划掉。门控从不替换正确答案——18 个组合、3 个实时运行，零误报保持。</p>
+  <p class="lede">做法：模型先直接答题；程序检查每份答案（不看标准答案）；只对查出问题的题让模型先思考再答一次。结果：17 道查出问题的题全部改对，本来对的 68 道一道都没被碰。三个实时运行、18 个模型组合，没有一个对的答案被改坏。</p>
   <p class="note">意外发现：网关部署漂移。与 9 月逐题对比，L0 输出 72% 逐字节相同，不同的 28 题里 9 题由对变错、0 题反向——跨时间不可逐题比较，改为同运行内对比；两个入口的 L0 仅差 1 题，漂移在部署本身。</p>
   <div class="notes">这是开题缺口①的关闭。实时三阶段：L0 → CPU 毫秒级验证 → 只对被标记的题思考。部署漂移值得一提：它本身是评测可复现性的观察，也解释了为什么绝对数字和 9 月不可比。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
@@ -118,16 +118,16 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">进展二 · 全景图</div>
-  <h2>验证器门控推理：只在世界不可能时才思考</h2>
+  <h2>各模型全景：橙色菱形是门控后的成绩</h2>
   <img class="fig" src="fig7_gated.png" alt="门控推理全景图">
-  <p class="note">「+描述核对」行：再加一项读任务描述的检查后，27B floor-tile 达到 100——超过每题都思考的 96，token 只有 30%。</p>
+  <p class="note">最后一行：加上新检查后，27B 在 floor-tile 上 50 题全对——比每道题都思考（96）还高，花的 token 只有它的三成。</p>
   <div class="notes">这页可以停久一点。指出三点：门控从不伤害（−0 处处成立）；强验证器抬高上限（82→100）；带描述核对后 27B 完好题全对。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">进展三 · 闭环</div>
-  <h2>计划 – 执行 – 重规划：误差在执行中暴露，在现场中修正</h2>
+  <h2>闭环：让模型写的计划在真实环境里跑，跑挂了就改</h2>
   <svg viewBox="0 0 1100 150" style="width:100%; max-height:26vh">
     <style>.st{font:14px "PingFang SC",sans-serif; fill:#1F2329} .lb{font:12px "PingFang SC",sans-serif; fill:#5F6670}</style>
     <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5F6670"/></marker></defs>
@@ -147,14 +147,14 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
     <path d="M440,36 L440,43" stroke="#5F6670" stroke-width="1.2" marker-end="url(#ar)"/>
     </g>
   </svg>
-  <p class="lede">真实状态与描述只差一个事实（如"b1 其实在 b5 上"）。判定标准是<b>执行</b>：重规划后的计划要在真实状态上跑到目标，文件"看起来对"不算数。每一步写入审计日志。</p>
+  <p class="lede">测试方法：故意在真实环境里藏一个和描述不同的地方（比如描述说 b1 在桌上，实际它压在 b5 上）。模型不知道。它写的计划执行到那一步会失败，程序把失败原因告诉它，它改问题文件、重新规划、再跑。判定只看一条：重新规划的计划能不能在真实环境里跑到目标。</p>
   <div class="notes">架构页。强调三点：真实状态的注入是公平的（物理成立且目标仍可达）；信息只从失败反馈和现场一瞥进来；判定是执行而非文件比对。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">进展三 · 结果</div>
-  <h2>闭环恢复率：反馈 + 语法 22/24，无语法 23/23</h2>
+  <h2>结果：隐藏错误后，22/24 的任务靠一轮修改就跑通了</h2>
   <table>
     <tr><th>变体（27B · 50 题 · 至多 2 轮改写）</th><th>有效分母</th><th>恢复</th><th>恢复率</th><th>备注</th></tr>
     <tr><td>blocksworld · 原子反馈 + 语法</td><td class="num">24</td><td class="num">22</td><td><b class="good num">91.7%</b></td><td class="num">22 个一轮改写完成</td></tr>
@@ -173,13 +173,13 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">核心发现</div>
-  <h2>修复能力由反馈通道携带的信息量决定</h2>
+  <h2>程序告诉模型的越多，它修得越好</h2>
   <div style="max-width:900px">
-    <div class="tier"><span class="lbl">不含新信息的反馈（9 月）</span><span class="bar"><i style="width:12.5%"></i></span><span class="val num">1 / 8</span></div>
-    <div class="tier"><span class="lbl">只报"前置条件失败"（action 级）</span><span class="bar"><i style="width:2%"></i></span><span class="val num">bw 0 / 25 · gr 5 / 50</span></div>
-    <div class="tier"><span class="lbl">为假原子 + 现场一瞥（atom 级）</span><span class="bar"><i style="width:95%"></i></span><span class="val num">bw 22 / 24 · gr 49 / 50</span></div>
+    <div class="tier"><span class="lbl">反馈只说"你错了"（9 月的实验）</span><span class="bar"><i style="width:12.5%"></i></span><span class="val num">1 / 8</span></div>
+    <div class="tier"><span class="lbl">反馈只说哪一步失败</span><span class="bar"><i style="width:2%"></i></span><span class="val num">bw 0 / 25 · gr 5 / 50</span></div>
+    <div class="tier"><span class="lbl">反馈说清哪里错 + 现场看一眼</span><span class="bar"><i style="width:95%"></i></span><span class="val num">bw 22 / 24 · gr 49 / 50</span></div>
   </div>
-  <p class="lede">同一个模型、同一个闭环，只改反馈通道：模型在零信息时改写出的文件逐字节重复原文件。<b>不含新信息的反馈回路修不好语义错误</b>——这条开题时的结论，在闭环里得到了最直接的度量。</p>
+  <p class="lede">同一个模型、同一批题，只改程序反馈的内容。第一档时模型改写出的文件和原来一字不差——它没有任何改的依据。<b>要让模型修，反馈里必须有它不知道的新信息。</b></p>
   <p class="note">信息阶梯在两个 domain 上独立复刻（blocksworld 与 gripper 的隐藏事实互不可移植）；失败案例均为模型未吸收感知事实，同一前置条件反复失败。</p>
   <div class="notes">这是今天最想让人记住的一页。三档对照把"反馈要携带新信息"从定性说法变成了可度量的曲线。也回应了开题时 RQ4：反馈修复与约束解码是互补的——前者修内容，后者保格式。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
@@ -187,7 +187,7 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">可审计轨迹</div>
-  <h2>一次完整的恢复（任务 91350 · 8 块积木）</h2>
+  <h2>一个完整例子（8 块积木，从失败到跑通）</h2>
   <div class="grid g2">
     <div class="card"><h3>世界</h3><p>描述说：b1 在桌上。<br>真相：秘密把 b1 放到了 b5 上。</p></div>
     <div class="card"><h3>① 计划（8 步）在真实状态第 1 步就绊倒</h3><p><code>(unstack b5 b6)</code> —— <code>(clear b5)</code> 应为真，实为假</p></div>
@@ -208,7 +208,7 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
     <tr><td>② 混合规划循环</td><td>执行失败 → 原子级反馈 + 现场一瞥 → 语法约束下改写 → 重规划</td><td>22/24 一轮恢复（本周）</td></tr>
     <tr><td>③ 可验证的信任底座</td><td>三验证器零误报；门控决定何时思考；全程审计日志</td><td>68→85（实时）；审计 JSONL</td></tr>
   </table>
-  <p class="lede">贯穿的论点：符号系统负责「什么可能、什么为真」，神经模型负责「怎么写」；两者的接口——验证与反馈——才是设计空间。</p>
+  <p class="lede">一句话总结：程序负责查错和把关，模型负责写；两者之间传什么信息，决定了整个系统的效果。</p>
   <div class="notes">这页给老师看结构：三个创新点各有实测证据。一句话论点收尾。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
 </section>
@@ -228,11 +228,11 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
   <div class="kicker">小结</div>
   <h2>两周的三句话</h2>
   <p class="lede" style="font-size:26px; line-height:2">
-    ① 描述核对把"自洽但错误的世界"变成可见的：floor-tile 召回 4% → 43%，门控到 100。<br>
-    ② 门控实时跑通：68 → 85，标记的题全部救回，零误报在三个实时运行里保持。<br>
-    ③ 闭环跑通：22/24 一轮恢复；修复能力由反馈携带的信息量决定（1/8 → 0/24 → 22/24）。
+    ① 新检查对着任务描述核对：27B 的错误抓出率 4% → 43%，配合门控 50 题全对。<br>
+    ② 门控实时跑通：只对 17 道题思考，68 → 85，对的题零误伤。<br>
+    ③ 闭环跑通：隐藏错误后 22/24 一轮修改就跑通；反馈越多修得越好（1/8 → 0/25 → 22/24）。
   </p>
-  <p class="lede">符号系统的介入位置在生成之后：验证、门控、执行反馈——代码 github.com/wayward0/DoCoDe，104 项测试全过。</p>
+  <p class="lede">课程要求的翻译、循环、可审计轨迹三件事都有实测数据了。代码和全部实验记录：github.com/wayward0/DoCoDe，104 项自动测试全过。</p>
   <div class="notes">结束页。三句话对应三块进展。如果被问细节：部署漂移、零误报的构造性、审计日志格式都有备份。</div>
   <div class="footer"><span>DoCoDe</span><span>谢谢</span></div>
 </section>
