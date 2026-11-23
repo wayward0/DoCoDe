@@ -92,6 +92,23 @@ def _bind_atom(atom: Atom, binding: dict[str, str]) -> Atom:
     return tuple(binding.get(term, term) for term in atom)
 
 
+def false_atoms(formula: Formula, state: set[Atom]) -> list[tuple[Atom, bool]]:
+    """The atoms the formula reads that the state gets wrong, with what should hold.
+
+    ("clear", "x"), True  - the state should have (clear x) but does not;
+    ("clear", "x"), False - the state has (clear x) but should not.
+    """
+    if formula[0] == "atom":
+        return [] if formula[1] in state else [(formula[1], True)]
+    if formula[0] == "not":
+        inner = formula[1]
+        return [(inner[1], False)] if inner[0] == "atom" and inner[1] in state else []
+    found: list[tuple[Atom, bool]] = []
+    for child in formula[1:]:
+        found += false_atoms(child, state)
+    return found
+
+
 def run_plan(actions: dict[str, ActionSchema], problem: Problem,
              plan: list[tuple[str, ...]]) -> tuple[bool, str]:
     """(does the plan reach the goal, and if not, where it went wrong)."""
@@ -103,8 +120,12 @@ def run_plan(actions: dict[str, ActionSchema], problem: Problem,
         if len(args) != len(schema.params):
             return False, f"step {step}: '{name}' takes {len(schema.params)} argument(s), got {len(args)}"
         binding = dict(zip(schema.params, args))
-        if not holds(_bind(schema.precondition, binding), state):
-            return False, f"step {step}: precondition of ({name} {' '.join(args)}) does not hold"
+        precondition = _bind(schema.precondition, binding)
+        if not holds(precondition, state):
+            detail = ", ".join(f"({' '.join(a)}) should be {'true' if want else 'false'}"
+                               for a, want in false_atoms(precondition, state)) or "the condition is unreadable"
+            return False, (f"step {step}: precondition of ({name} {' '.join(args)}) does not hold "
+                           f"({detail})")
         state -= {_bind_atom(atom, binding) for atom in schema.delete}
         state |= {_bind_atom(atom, binding) for atom in schema.add}
     if not holds(problem.goal, state):

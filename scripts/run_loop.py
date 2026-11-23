@@ -114,10 +114,31 @@ def describe(place: tuple) -> str:
     return "on the table" if place[0] == "on-table" else f"on {place[1]}"
 
 
-def execution_report(step: int, why: str, plan: list[tuple[str, ...]]) -> str:
+def sense(truth: set[Atom], belief: set[Atom], plan: list[tuple[str, ...]], step: int) -> list[str]:
+    """True facts about the objects of the failed action that the belief lacked.
+
+    The only channel the true state leaks through: one local look at what the
+    failed action was touching, never the whole truth.
+    """
+    touched = {t for a in (plan[step - 1],) for t in a[1:]}
+    return [f"({' '.join(a)})" for a in sorted(truth - belief) if touched & set(a[1:])][:4]
+
+
+def execution_report(step: int, why: str, plan: list[tuple[str, ...]], revealed: list[str]) -> str:
+    """What the executor tells the model: the prefix that ran, and why step k failed.
+
+    The failure names the atoms that turned out false; `revealed` is what a look
+    at the objects the failed action touches actually shows - the only place the
+    true state leaks into the loop, one local perception at a time.
+    """
     done = "\n".join(f"  {i}: ({' '.join(args)}) - done" for i, args in enumerate(plan[:step - 1], 1))
-    return (f"Your plan had {len(plan)} steps. The steps before the failure:\n{done or '  (none ran)'}\n"
-            f"Step {step} cannot be executed: {why.replace(f'step {step}: ', '')}")
+    lines = [f"Your plan had {len(plan)} steps. The steps before the failure:",
+             done or "  (none ran)",
+             f"Step {step} cannot be executed: {why.replace(f'step {step}: ', '')}"]
+    if revealed:
+        lines.append("Looking at the situation, what is actually true:")
+        lines += [f"  - {fact}" for fact in revealed]
+    return "\n".join(lines)
 
 
 def main() -> int:
@@ -177,12 +198,14 @@ def main() -> int:
                 if plan is None:
                     audit["rounds"].append({"round": round_no, "problem": problem_text,
                                             "outcome": "the planner cannot solve it"})
+                    audit["outcome"] = "unplannable"
                     break
                 if round_no == 0:
                     hidden = hide_a_fact(problem, actions, plan)
                     if hidden is None:
                         audit["rounds"].append({"round": 0, "problem": problem_text, "plan": plan,
                                                 "outcome": "no hidden fact could trip this plan"})
+                        audit["outcome"] = ("no plan to disturb" if not plan else "no surprise found")
                         break
                     true_atoms, note = hidden
                     audit["hidden"] = note
@@ -201,14 +224,17 @@ def main() -> int:
                                         "outcome": "failed", "failure_step": step,
                                         "failure": why.replace(f"step {step}: ", "") if step else why})
                 if round_no == args.rounds:
+                    audit["outcome"] = f"not recovered after {args.rounds} revision(s)"
                     break
-                report = (execution_report(step, why, plan) if step else
+                revealed = sense(set(true_atoms), set(problem.init), plan, step) if step else []
+                report = (execution_report(step, why, plan, revealed) if step else
                           f"Your plan of {len(plan)} step(s) ran to its end but the goal still does not hold: {why}")
                 messages = messages + [{"role": "user", "content": DIAGNOSE.format(
                     report=report, description=task["natural_language"], problem=problem_text)}]
                 text, used, finish, _ = ask(messages, grammar)
                 tokens += used
                 audit["rounds"][-1]["told"] = report
+                audit["rounds"][-1]["revealed"] = revealed
                 audit["rounds"][-1]["revised"] = extract_pddl(text)
             audit.setdefault("rounds_used", 1 + args.rounds)
         except Exception as error:  # noqa: BLE001 - one broken task must not stop the rest
@@ -239,11 +265,16 @@ def main() -> int:
         for audit in audits:
             handle.write(json.dumps(audit, ensure_ascii=False) + "\n")
     recovered = sum(a["success"] for a in audits)
+    from collections import Counter
+    outcomes = Counter(a.get("outcome") or ("recovered" if a["success"] else "?") for a in audits)
+    effective = sum(n for o, n in outcomes.items() if o not in ("unplannable", "no plan to disturb", "no surprise found"))
     meta = {"model": args.model, "gateway": True, "shots": args.shots, "subset": args.subset or "",
             "domain": args.domain, "rounds": args.rounds, "grammar": not args.no_grammar,
-            "tasks": len(tasks), "recovered": recovered}
+            "tasks": len(tasks), "recovered": recovered, "outcomes": dict(outcomes),
+            "recovered_of_effective": f"{recovered}/{effective}"}
     (out / "meta.json").write_text(json.dumps(meta, indent=1))
-    print(f"recovered {recovered}/{len(tasks)}; wrote {out.relative_to(ROOT)}")
+    print(f"recovered {recovered}/{len(tasks)} ({meta['recovered_of_effective']} excluding tasks where "
+          f"no surprise could be staged); wrote {out.relative_to(ROOT)}")
     return 0
 
 

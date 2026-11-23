@@ -1,0 +1,19 @@
+{
+ "model": "Qwen3.8-27B-FP8",
+ "gateway": true,
+ "shots": 4,
+ "subset": "",
+ "domain": "blocksworld",
+ "rounds": 2,
+ "grammar": true,
+ "tasks": 50,
+ "recovered": 22,
+ "outcomes": {
+  "recovered": 22,
+  "no plan to disturb": 3,
+  "unplannable": 7,
+  "not recovered after 2 revision(s)": 2,
+  "no surprise found": 16
+ },
+ "recovered_of_effective": "22/24"
+}
