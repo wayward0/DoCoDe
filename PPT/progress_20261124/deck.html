@@ -16,34 +16,38 @@
 *{box-sizing:border-box; margin:0}
 html{scroll-snap-type:y mandatory}
 body{background:var(--bg); color:var(--ink); font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
-.slide{min-height:100vh; scroll-snap-align:start; padding:56px 64px; position:relative;
-  border-top:3px solid var(--red); display:flex; flex-direction:column; gap:20px}
+.slide{min-height:100vh; scroll-snap-align:start; padding:52px 64px; position:relative;
+  border-top:3px solid var(--red); display:flex; flex-direction:column; gap:16px}
 .kicker{font-size:14px; letter-spacing:.18em; color:var(--red); font-weight:600}
-h1{font-size:52px; line-height:1.25; font-weight:700}
-h2{font-size:32px; line-height:1.35; font-weight:700}
-.lede{font-size:20px; color:var(--ink2); line-height:1.6}
-.note{font-size:14px; color:var(--ink2)}
+h1{font-size:48px; line-height:1.3; font-weight:700}
+h2{font-size:30px; line-height:1.35; font-weight:700}
+.lede{font-size:18px; color:var(--ink2); line-height:1.65}
+.note{font-size:13.5px; color:var(--ink2); line-height:1.6}
 .notes{display:none; margin-top:auto; border-top:1px dashed var(--line); padding-top:12px;
   font-size:14px; color:var(--gold); white-space:pre-line}
 body.show-notes .notes{display:block}
-table{border-collapse:collapse; width:100%; font-size:18px}
-th{font-weight:600; color:var(--ink2); font-size:15px; text-align:left; padding:8px 12px; border-bottom:2px solid var(--ink)}
-td{padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+table{border-collapse:collapse; width:100%; font-size:17px}
+th{font-weight:600; color:var(--ink2); font-size:14px; text-align:left; padding:7px 12px; border-bottom:2px solid var(--ink)}
+td{padding:8px 12px; border-bottom:1px solid var(--line); vertical-align:top}
 b.good{color:var(--red)}
 .num{font-variant-numeric:tabular-nums}
-.grid{display:grid; gap:18px}
+.grid{display:grid; gap:16px}
 .g2{grid-template-columns:1fr 1fr}
 .g3{grid-template-columns:1fr 1fr 1fr}
-.card{background:var(--bg2); border-radius:6px; padding:16px 20px}
-.card h3{font-size:17px; color:var(--blue); margin-bottom:8px}
-.card p{font-size:16px; line-height:1.55}
-img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1px solid var(--line); border-radius:4px; background:#fff}
-.big{font-size:44px; font-weight:700; color:var(--red)}
-.tier{display:grid; grid-template-columns:150px 1fr 130px; gap:12px; align-items:center; padding:12px 0; border-bottom:1px solid var(--line)}
+.card{background:var(--bg2); border-radius:6px; padding:14px 18px}
+.card h3{font-size:16px; color:var(--blue); margin-bottom:7px}
+.card p{font-size:15.5px; line-height:1.55}
+img.fig{max-width:100%; max-height:58vh; display:block; margin:0 auto; border:1px solid var(--line); border-radius:4px; background:#fff}
+.big{font-size:42px; font-weight:700; color:var(--red)}
+.pblock{border-left:3px solid var(--red); padding:3px 0 3px 16px; margin:4px 0}
+.pblock>b{color:var(--red); font-size:14px; letter-spacing:.12em; display:block; margin-bottom:3px}
+.pblock p b{color:var(--red)}
+.pblock p{font-size:17px; line-height:1.6}
+.tier{display:grid; grid-template-columns:240px 1fr 190px; gap:12px; align-items:center; padding:11px 0; border-bottom:1px solid var(--line)}
 .tier .bar{height:14px; border-radius:3px; background:var(--muted); position:relative}
 .tier .bar i{position:absolute; inset:0 auto 0 0; background:var(--red); border-radius:3px}
-.tier .lbl{font-size:16px}
-.tier .val{font-size:18px; font-weight:700; text-align:right; color:var(--red)}
+.tier .lbl{font-size:16px; line-height:1.4}
+.tier .val{font-size:17px; font-weight:700; text-align:right; color:var(--red)}
 .footer{position:absolute; bottom:18px; left:64px; right:64px; display:flex; justify-content:space-between;
   font-size:12px; color:var(--ink2)}
 .hint{position:fixed; right:16px; bottom:44px; font-size:12px; color:var(--ink2); opacity:.7}
@@ -53,128 +57,103 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 
 <section class="slide">
   <div class="kicker">课程题目十三 · Beyond the Black Box · 进展汇报</div>
-  <h1>进展汇报：开题后的三件事，全部有了数据</h1>
-  <p class="lede">三件事：加强验证器、实时运行门控、跑通重规划闭环。每件事讲三点：做了什么、结果数字、说明什么。</p>
+  <h1>这周的工作：补上开题留下的两个缺口，<br>并把重规划闭环跑出数据</h1>
+  <p class="lede">DoCoDe —— 自然语言到 PDDL 的鲁棒翻译与可验证规划。每页固定讲四件事：<b>问题、做法、数字、结论</b>。</p>
   <p class="note">2026-11-24 · 汇报人：徐某某</p>
-  <div class="notes">开场：今天只讲开题之后的三块进展——验证器的加强、门控的实时运行、以及计划-执行-重规划闭环。每块都有本周的实测数字。</div>
+  <div class="notes">（约 30 秒）开场：这周做的事全部围绕开题时留下的两个缺口，外加把课程要求的重规划循环做成实验。每一页都会按"问题、做法、数字、结论"来讲。</div>
   <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">总览</div>
-  <h2>开题时的三件事，今天的进度</h2>
-  <table>
-    <tr><th style="width:30%">开题承诺</th><th style="width:38%">今天的证据</th><th>状态</th></tr>
-    <tr><td>① NL→PDDL 鲁棒翻译（做深）</td><td>10 个设置 × 3 domain，带效应上界；开题已成立</td><td><b class="good">已完成</b></td></tr>
-    <tr><td>③ 可验证的信任底座（做出来）</td><td>第三个验证器「描述核对」＋门控实时运行：68 → 85</td><td><b class="good">本周完成</b></td></tr>
-    <tr><td>② 混合规划循环（做通）</td><td>计划–执行–重规划闭环实时跑通：22/24 恢复</td><td><b class="good">本周完成</b></td></tr>
-  </table>
-  <div class="grid g2" style="grid-template-columns:1fr 1fr 1fr; margin-top:8px">
-    <div class="card" style="text-align:center"><div class="big">4% → 43%</div><p style="margin-top:6px">27B 的错误抓出率<br>新检查加上之后</p></div>
-    <div class="card" style="text-align:center"><div class="big">68 → 85</div><p style="margin-top:6px">门控实时运行<br>只对 17 道题思考</p></div>
-    <div class="card" style="text-align:center"><div class="big">22 / 24</div><p style="margin-top:6px">闭环恢复率<br>藏一个错误，一轮改对</p></div>
-  </div>
-  <p class="lede">开题至今两周，课程的三个要求全部有了实测支撑；剩余工作是写作。</p>
-  <div class="notes">（约 1 分钟）先给全局。表格对应开题承诺，下面三个大数字是本周新增的三个结果，后面每页展开一个。全场建议 8-10 分钟。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
-</section>
-
-<section class="slide">
-  <div class="kicker">回顾</div>
-  <h2>开题时已经知道的，和还没做的</h2>
+  <div class="kicker">基础与问题</div>
+  <h2>开题时的三个结论，和这周要解决的两个问题</h2>
   <div class="grid g2">
-    <div class="card"><h3>① 给输出加语法规则，只保证格式</h3><p>格式错误没了，但答案的意思不会因此变对：650 组对比里，意思的正确率变化不到 1 个百分点。</p></div>
-    <div class="card"><h3>② 程序能查出大部分错误，且不冤枉人</h3><p>一个不看标准答案的检查程序：积木世界里 86% 的错误能查出来；答对的题，它一次都没喊错过。</p></div>
-    <div class="card"><h3>③ 程序决定模型什么时候思考</h3><p>只对查出问题的题让模型多想一步：27B 用三成的计算量，达到每道题都思考的成绩。</p></div>
-    <div class="card"><h3>④ 开题时留下两个没做的事</h3><p>门控只是把现成的结果拼在一起，没有真正运行过；还有一种错误几乎查不出来（100 道里只抓到 4 道）。</p></div>
+    <div class="card"><h3>已知一：给输出加语法规则，只保证格式</h3><p>格式错误没了，但答案的意思不会因此变对：650 组对比里，意思的正确率变化不到 1 个百分点。</p></div>
+    <div class="card"><h3>已知二：程序能查出大部分错误，且不冤枉人</h3><p>一个不看标准答案的检查程序：积木世界里 86% 的错误能查出来；答对的题，它一次都没喊错过。</p></div>
+    <div class="card"><h3>已知三：程序决定模型什么时候思考</h3><p>只对查出问题的题让模型多想一步：27B 用三成的计算量，达到每道题都思考的成绩。</p></div>
+    <div class="card"><h3>本周的两个问题</h3><p><b>问题一：</b>有一种错误几乎查不出来（100 道只抓到 4 道）——怎么把抓出率提上去？<br><b>问题二：</b>这套"先答、再查、按需思考"只是纸面推演——真跑起来还是这个结果吗？课程要求的重规划循环也还没有数据。</p></div>
   </div>
-  <div class="notes">（约 1 分钟）前三张卡片是开题时已经有的结论，第四张是当时承认没做的两件事。今天汇报的内容就是这两件事补上了没有、补的结果如何。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <div class="notes">（约 1.5 分钟）前三张卡片是开题时已有的结论，一两句话带过；第四张是重点——两个问题对应这周的两块工作，外加课程要求的重规划循环。后面每页解决一个问题。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">进展一 · 第三个验证器</div>
-  <h2>新检查：对着任务描述逐条核对，27B 的错误从抓 4% 到抓 43%</h2>
+  <div class="kicker">本周总览</div>
+  <h2>两个问题都有了答案，闭环也跑出了数据</h2>
   <table>
-    <tr><th>floor-tile L0 错误的召回（错误且合规的答案中被抓住）</th><th>状态检查</th><th>+ 描述核对</th><th>任一</th></tr>
-    <tr><td>Qwen2.5-7B</td><td class="num">52%</td><td class="num">55%</td><td class="num">59%</td></tr>
-    <tr><td>Qwen3-4B</td><td class="num">14%</td><td class="num">50%</td><td class="num">54%</td></tr>
-    <tr><td>Qwen3.8-27B</td><td class="num">4%</td><td><b class="good num">43%</b>（完好题上 10/10）</td><td class="num">43%</td></tr>
+    <tr><th style="width:34%">本周工作</th><th style="width:40%">对应的问题</th><th>结果</th></tr>
+    <tr><td>新检查：对着任务描述逐条核对</td><td>问题一：有一类错误几乎查不出来</td><td>27B 的错误抓出率 <b class="good num">4% → 43%</b></td></tr>
+    <tr><td>门控实时运行（真跑，不再是纸面推演）</td><td>问题二：按需思考是否成立</td><td>68 → <b class="good num">85</b>，查出问题的题全部改对</td></tr>
+    <tr><td>重规划闭环（课程要求②）</td><td>课程要求：计划失败后模型能否自行恢复</td><td>藏一个错误，<b class="good num">22/24</b> 一轮改对</td></tr>
   </table>
-  <p class="lede">之前的检查只看答案内部有没有矛盾；新检查把任务描述里写明的东西也核对一遍：网格几行几列、每个机器人站在哪、谁和谁同色。它从不看标准答案，所以不会泄题。全部 6172 道标准答案里误报 0 次——答对的题它从不喊错。</p>
-  <p class="note">细节：先按 up/right 事实把地砖放到 (行,列)，不依赖编号约定；所以"第一个机器人 = robot1"这类假设被明确排除。</p>
-  <div class="notes">（约 2 分钟）这是没做的事②的前半。思路一句话：任务描述里明说的东西（几行几列、谁站在哪），答案必须和它对得上。不看标准答案，所以不会泄题；答对的题它从不喊错，这一点是设计保证的，也实测了 6172 道题零误报。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <p class="lede">三个结果本周全部实测。剩余工作是 12 月的成文与结题。</p>
+  <div class="notes">（约 1 分钟）三个数字后面各有一页展开。先说问题一的解法。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">进展一 · 新检查</div>
+  <h2>对着任务描述逐条核对，27B 的错误从抓 4% 到抓 43%</h2>
+  <div class="pblock"><b>问题</b><p>floor-tile（铺瓷砖）任务里，模型剩下的错误是"答案内部没有矛盾，但和任务描述对不上"——比如网格少了一条边、机器人站错了角。旧检查只看答案内部，这类错误 100 道里只抓到 4 道。</p></div>
+  <div class="pblock"><b>做法</b><p>新检查把任务描述里<b>明确写了的东西</b>逐条核对：网格几行几列、每个机器人站在哪、谁和谁同色。它只读任务的输入（模型本来就拿得到），从不读标准答案，所以不会泄题。核对关系时只查"改名字也改变不了"的性质——这正是它从不误报的原因。</p></div>
+  <div class="pblock"><b>数字</b><p>全部 6172 道标准答案误报 0 次；27B 的错误抓出率 4% → 43%，描述完好的题上 10 个错误全部抓住；其他模型 50–56%。</p></div>
+  <div class="pblock"><b>结论</b><p>任务描述本身就是运行时可用的核对依据。之前只检查答案内部，漏掉了"和输入对不上"这一大类错误。</p></div>
+  <div class="notes">（约 2 分钟）问题一句话：答案自己没毛病，但和题目对不上。做法一句话：把描述里明说的东西逐条核对。强调两点：不看标准答案（不泄题）、从不误报（设计保证 + 6172 道实测）。这两个性质是后面门控敢用它放心用它。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">进展二 · 门控实时运行</div>
-  <h2>门控实时跑通：只让模型对 17 道题思考，答对 85 道（原 68 道）</h2>
+  <h2>门控真跑起来：只对 17 道题思考，答对 85 道（原 68 道）</h2>
+  <div class="pblock"><b>问题</b><p>开题时的门控结论（只对查出问题的题思考，省三成计算量）是把现成的运行结果拼出来推算的，没有真正运行过。真跑起来，还是这个结果吗？</p></div>
+  <div class="pblock"><b>做法</b><p>三阶段实时运行：模型先直接答题；程序逐份检查（不看标准答案）；只对查出问题的题让模型先思考再答一次。floor-tile 100 题，27B。</p></div>
   <table>
-    <tr><th>27B · floor-tile 100 题 · 实时三阶段</th><th>被标记</th><th>L0</th><th>门控</th><th>思考救回</th><th>误报</th></tr>
+    <tr><th>运行</th><th>查出问题</th><th>直接答对</th><th>门控后</th><th>思考救回</th><th>答对的被改坏</th></tr>
     <tr><td>原生思考</td><td class="num">17</td><td class="num">68</td><td><b class="good num">85</b></td><td class="num"><b class="good">17 / 17</b></td><td class="num">0</td></tr>
     <tr><td>提示式分析</td><td class="num">17</td><td class="num">68</td><td class="num">70</td><td class="num">2 / 17</td><td class="num">0</td></tr>
     <tr><td>提示式（工作区独立重复）</td><td class="num">16</td><td class="num">69</td><td class="num">72</td><td class="num">3 / 16</td><td class="num">0</td></tr>
   </table>
-  <p class="lede">做法：模型先直接答题；程序检查每份答案（不看标准答案）；只对查出问题的题让模型先思考再答一次。结果：17 道查出问题的题全部改对，本来对的 68 道一道都没被碰。三个实时运行、18 个模型组合，没有一个对的答案被改坏。</p>
-  <p class="note">一个意外发现：9 月之后平台更换了背后的模型服务。同一批题里 72% 的答案和 9 月一字不差，其余 28 题里 9 题由对变错。所以和 9 月的数字不能直接比，今天的结论全部来自同一次运行内部的前后对比。</p>
-  <div class="notes">（约 2 分钟）这是没做的事①。流程用一句话讲：先答、再查、只对有问题的重答。脚注的发现看时间决定讲不讲：模型服务背后被换过，所以跨时间的数字不可比。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <div class="pblock"><b>结论</b><p>三个实时运行、18 个模型组合：查出问题的题全部改对（原生思考），本来对的题一道都没被碰。"按需思考"成立，纸面推演和实际运行一致。配合新检查，floor-tile 上 50 题全对，token 只有全题思考的三成。</p></div>
+  <p class="note">意外发现：9 月之后平台更换了背后的模型服务。同一批题里 72% 的答案和 9 月一字不差，其余 28 题里 9 题由对变错。所以和 9 月的数字不能直接比，今天的结论全部来自同一次运行内部的前后对比。</p>
+  <div class="notes">（约 2.5 分钟）先讲问题：纸面推演不算数。然后三个数字：17 道查出问题、17 道全部改对、68 道对的零误伤。脚注的发现看时间讲：模型服务背后被换过，所以强调同运行内对比。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">进展二 · 全景图</div>
   <h2>各模型全景：橙色菱形是门控后的成绩</h2>
   <img class="fig" src="fig7_gated.png" alt="门控推理全景图">
-  <p class="note">最后一行：加上新检查后，27B 在 floor-tile 上 50 题全对——比每道题都思考（96）还高，花的 token 只有它的三成。</p>
-  <div class="notes">（约 1 分钟，可跳过）备用细节页。看三个点就行：橙色菱形（门控）从不超过蓝色方块（全题思考）的成绩，但 token 少得多；最后一行加上新检查后 50 题全对。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <p class="note">读法：橙色菱形（门控）从不超过蓝色方块（每题都思考）的成绩，但花的 token 少得多；带"新检查"的行，27B 在 floor-tile 上 50 题全对。</p>
+  <div class="notes">（约 1 分钟，可跳过）备用细节页，时间紧就翻过去。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">进展三 · 闭环</div>
   <h2>闭环：让模型写的计划在真实环境里跑，跑挂了就改</h2>
-  <svg viewBox="0 0 1100 150" style="width:100%; max-height:26vh">
-    <style>.st{font:14px "PingFang SC",sans-serif; fill:#1F2329} .lb{font:12px "PingFang SC",sans-serif; fill:#5F6670}</style>
-    <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5F6670"/></marker></defs>
-    <g font-family="PingFang SC">
-    <rect x="5" y="45" width="150" height="46" rx="4" fill="#F6F3EE" stroke="#D9D4CC"/><text class="st" x="80" y="73" text-anchor="middle">① 生成 problem</text>
-    <rect x="195" y="45" width="130" height="46" rx="4" fill="#F6F3EE" stroke="#D9D4CC"/><text class="st" x="260" y="73" text-anchor="middle">② 规划器求解</text>
-    <rect x="365" y="45" width="150" height="46" rx="4" fill="#F6F3EE" stroke="#D9D4CC"/><text class="st" x="440" y="73" text-anchor="middle">③ 逐步执行</text>
-    <rect x="555" y="45" width="180" height="46" rx="4" fill="#F6F3EE" stroke="#D9D4CC"/><text class="st" x="645" y="66" text-anchor="middle">④ 失败：哪个原子为假</text><text class="lb" x="645" y="84" text-anchor="middle">＋对失败对象的一瞥</text>
-    <rect x="775" y="45" width="160" height="46" rx="4" fill="#F6F3EE" stroke="#D9D4CC"/><text class="st" x="855" y="66" text-anchor="middle">⑤ 模型改写 problem</text><text class="lb" x="855" y="84" text-anchor="middle">在 domain 语法约束下</text>
-    <path d="M155,68 L193,68" stroke="#5F6670" stroke-width="1.5" marker-end="url(#ar)"/>
-    <path d="M325,68 L363,68" stroke="#5F6670" stroke-width="1.5" marker-end="url(#ar)"/>
-    <path d="M515,68 L553,68" stroke="#5F6670" stroke-width="1.5" marker-end="url(#ar)"/>
-    <path d="M735,68 L773,68" stroke="#5F6670" stroke-width="1.5" marker-end="url(#ar)"/>
-    <path d="M935,68 L1000,68 L1000,120 L300,120 L300,95" stroke="#9A0001" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
-    <text class="st" x="650" y="112" text-anchor="middle" fill="#9A0001">⑥ 重规划 → 重执行（至多 2 轮）</text>
-    <text class="lb" x="440" y="28" text-anchor="middle">真实状态 = 秘密挪动一个事实（物理成立、目标可达、恰好绊倒计划）</text>
-    <path d="M440,36 L440,43" stroke="#5F6670" stroke-width="1.2" marker-end="url(#ar)"/>
-    </g>
-  </svg>
-  <p class="lede">测试方法：故意在真实环境里藏一个和描述不同的地方（比如描述说 b1 在桌上，实际它压在 b5 上）。模型不知道。它写的计划执行到那一步会失败，程序把失败原因告诉它，它改问题文件、重新规划、再跑。判定只看一条：重新规划的计划能不能在真实环境里跑到目标。</p>
-  <div class="notes">（约 1.5 分钟）这是没做的事②的后半，也是课程题目要求的"混合规划循环"。三个要点：藏的错误是公平的（真实环境仍然有解）；模型只知道失败原因和现场看一眼；判定标准是计划能不能在真实环境跑通，不是文件写得像不像。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <div class="pblock"><b>问题</b><p>课程题目要求"计划–执行–重规划"循环。开题后的教训是：9 月让模型照错误报告修答案，8 道里只修对 1 道——当时的反馈不含任何新信息。这周的问题是：把反馈做到有信息，模型能不能自行恢复？</p></div>
+  <div class="pblock"><b>做法</b><p>四步循环：① 模型从描述写题目文件，规划器求解；② 计划放到<b>真实环境</b>里执行——真实环境被故意藏了一处和描述不同的地方（如描述说 b1 在桌上，实际压在 b5 上），且保证真实环境仍有解；③ 执行到哪步失败、哪个条件不成立，程序如实告知，再附上失败处"现场看一眼"的结果（至多 4 条事实）；④ 模型在语法规则下改写题目文件，重新规划、重新执行，至多两轮。</p></div>
+  <div class="pblock"><b>判定</b><p>只有一条标准：重新规划的计划能不能在真实环境里跑到目标。文件"看起来对"不算数。每一轮写什么、被告知什么、现场看了什么，全部记进日志。</p></div>
+  <div class="notes">（约 2 分钟）先接 9 月的教训：反馈没有新信息就修不动。这周把反馈做成了两条：失败原因 + 现场一瞥。强调判定标准是执行，这是整个实验最硬的地方。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
   <div class="kicker">进展三 · 结果</div>
-  <h2>结果：隐藏错误后，22/24 的任务靠一轮修改就跑通了</h2>
+  <h2>结果：隐藏错误后，主要设置都是改一轮就跑通</h2>
   <table>
-    <tr><th>变体（27B · 50 题 · 至多 2 轮改写）</th><th>有效分母</th><th>恢复</th><th>恢复率</th><th>备注</th></tr>
-    <tr><td>blocksworld · 原子反馈 + 语法</td><td class="num">24</td><td class="num">22</td><td><b class="good num">91.7%</b></td><td class="num">22 个一轮改写完成</td></tr>
-    <tr><td>blocksworld · 原子反馈 + 无语法</td><td class="num">23</td><td class="num">23</td><td class="num">100%</td><td class="num">改写全部可解析</td></tr>
-    <tr><td>blocksworld · 仅报"前置失败"（action 级）</td><td class="num">25</td><td class="num">0</td><td class="num">0%</td><td class="num">改写逐字节重复原文件</td></tr>
-    <tr><td>gripper · 原子反馈 + 语法</td><td class="num">50</td><td class="num">49</td><td><b class="good num">98%</b></td><td class="num">49 个一轮改写完成</td></tr>
-    <tr><td>gripper · 仅报"前置失败"（action 级）</td><td class="num">50</td><td class="num">5</td><td class="num">10%</td><td class="num">偶有猜中，不可依赖</td></tr>
-    <tr><td>Qwen2.5-3B · 原子反馈 + 语法</td><td class="num">5</td><td class="num">0</td><td class="num">0%</td><td class="num">初步：瓶颈在 L0 不可解（56%），不在格式</td></tr>
-    <tr><td>Qwen2.5-3B · 原子反馈 + 无语法</td><td class="num">5</td><td class="num">3</td><td class="num">60%</td><td class="num">n=5，仅作方向性观察</td></tr>
+    <tr><th>变体（每行 50 题 · 至多 2 轮改写）</th><th>有效任务</th><th>恢复</th><th>恢复率</th><th>备注</th></tr>
+    <tr><td>积木世界 · 原子反馈 + 语法（27B）</td><td class="num">24</td><td class="num">22</td><td><b class="good num">91.7%</b></td><td class="num">22 个一轮改写完成</td></tr>
+    <tr><td>积木世界 · 原子反馈 + 无语法（27B）</td><td class="num">23</td><td class="num">23</td><td class="num">100%</td><td class="num">改写全部可解析</td></tr>
+    <tr><td>积木世界 · 只报"哪一步失败"（27B）</td><td class="num">25</td><td class="num">0</td><td class="num">0%</td><td class="num">改写和原来一字不差</td></tr>
+    <tr><td>抓取世界 · 原子反馈 + 语法（27B）</td><td class="num">50</td><td class="num">49</td><td><b class="good num">98%</b></td><td class="num">49 个一轮改写完成</td></tr>
+    <tr><td>抓取世界 · 只报"哪一步失败"（27B）</td><td class="num">50</td><td class="num">5</td><td class="num">10%</td><td class="num">偶有猜中，不可依赖</td></tr>
+    <tr><td>Qwen2.5-3B · 两种反馈（初步）</td><td class="num">5</td><td class="num">0 与 3</td><td class="num">—</td><td class="num">它的瓶颈在更前面：一半题目本身解不了</td></tr>
   </table>
-  <p class="lede">语法约束在闭环里既不救场也不添乱；3B 的初步消融进一步收窄了它的位置——3B 的改写并不犯形式错误（12/12 可解析，两臂皆然），瓶颈在 L0 的语义正确率（56% 不可解）。<b>约束何时有用：形式错误恰好是瓶颈的地方</b>——floor-tile 生成的 Qwen3-4B 是正例，3B 闭环改写是反例。两组隐藏事实 23/25 相同，贪心 L0 稳定。</p>
-  <p class="note">有效分母 = 排除"无法构造意外"（计划为空、L0 不可解）后的任务；这类任务退出循环而非计入失败。</p>
-  <div class="notes">（约 2 分钟）主表。前两行是积木世界，中间三行是抓取世界，最后两行是 3B 小模型的初步尝试。讲亮点：22/24 和 49/50 都是改一轮就跑通；讲边界：3B 的瓶颈在更前面（它写的题目本身一半解不了），数字只有 5 题，只作参考。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <div class="pblock"><b>结论</b><p>27B 上，凡是能构造出公平测试的任务（真实环境有解、错误能绊住计划），一轮修改基本都能跑通（91.7% / 98%）。2 个失败都是模型没把看到的真相写进文件。3B 是初步观察：它的瓶颈不在循环，在更前面——它写的题目一半以上本身无解。</p></div>
+  <p class="note">有效任务 = 排除"构造不出公平测试"的（模型写的题目无解、或目标本来就已满足）——这些任务退出循环，不计入失败。</p>
+  <div class="notes">（约 2 分钟）主表。讲三个数：91.7%、98%、一轮完成。讲边界：3B 只有 5 题成立，只作参考。如果被问"为什么不是 50 题都算"，答案在脚注：一半任务藏不出公平的错误。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
@@ -182,64 +161,40 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
   <h2>程序告诉模型的越多，它修得越好</h2>
   <div style="max-width:900px">
     <div class="tier"><span class="lbl">反馈只说"你错了"（9 月的实验）</span><span class="bar"><i style="width:12.5%"></i></span><span class="val num">1 / 8</span></div>
-    <div class="tier"><span class="lbl">反馈只说哪一步失败</span><span class="bar"><i style="width:2%"></i></span><span class="val num">bw 0 / 25 · gr 5 / 50</span></div>
-    <div class="tier"><span class="lbl">反馈说清哪里错 + 现场看一眼</span><span class="bar"><i style="width:95%"></i></span><span class="val num">bw 22 / 24 · gr 49 / 50</span></div>
+    <div class="tier"><span class="lbl">反馈只说哪一步失败</span><span class="bar"><i style="width:2%"></i></span><span class="val num">积木 0 / 25 · 抓取 5 / 50</span></div>
+    <div class="tier"><span class="lbl">反馈说清哪里错 + 现场看一眼</span><span class="bar"><i style="width:95%"></i></span><span class="val num">积木 22 / 24 · 抓取 49 / 50</span></div>
   </div>
-  <p class="lede">同一个模型、同一批题，只改程序反馈的内容。第一档时模型改写出的文件和原来一字不差——它没有任何改的依据。<b>要让模型修，反馈里必须有它不知道的新信息。</b></p>
-  <p class="note">信息阶梯在两个 domain 上独立复刻（blocksworld 与 gripper 的隐藏事实互不可移植）；失败案例均为模型未吸收感知事实，同一前置条件反复失败。</p>
-  <div class="notes">（约 1.5 分钟）今天最想让人记住的一页：同一批题、同一个模型，程序反馈的内容越具体，模型修得越好——从全错到基本全对。给老师留一句：这也解释了 9 月"反馈修不好错误"的结果，不是反馈没用，是当时的反馈没有信息。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <div class="pblock"><b>结论</b><p>同一个模型、同一批题、同一个循环，只改程序反馈的内容：第一档时模型改写出的文件和原来一字不差——它没有任何改的依据。这周把开题时"不含新信息的反馈修不好错误"的定性结论，变成了三个可度量的档位。</p></div>
+  <div class="notes">（约 1.5 分钟）今天最想让人记住的一页。三档对照：全错 → 接近全对，中间隔着的只有"反馈里有没有新信息"。给老师留一句：9 月"反馈修不好"不是反馈没用，是当时的反馈没有信息。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">可审计轨迹</div>
-  <h2>一个完整例子（8 块积木，从失败到跑通）</h2>
+  <div class="kicker">一个完整例子</div>
+  <h2>8 块积木，从失败到跑通</h2>
   <div class="grid g2">
-    <div class="card"><h3>世界</h3><p>描述说：b1 在桌上。<br>真相：秘密把 b1 放到了 b5 上。</p></div>
-    <div class="card"><h3>① 计划（8 步）在真实状态第 1 步就绊倒</h3><p><code>(unstack b5 b6)</code> —— <code>(clear b5)</code> 应为真，实为假</p></div>
-    <div class="card"><h3>② 反馈给模型的内容</h3><p>失败动作与为假原子；现场一瞥：实际为真的是 <code>(on b1 b5)</code>。仅此而已。</p></div>
-    <div class="card"><h3>③ 一轮改写 → 重规划（10 步）→ 跑到目标</h3><p>改写吸收了 <code>(on b1 b5)</code>；判定在真实状态上通过。</p></div>
+    <div class="card"><h3>布置</h3><p>描述说：b1 在桌上。<br>真实环境：b1 被藏在 b5 上。<br>模型不知道。</p></div>
+    <div class="card"><h3>失败</h3><p>计划共 8 步，第 1 步就碰壁：<br><code>(unstack b5 b6)</code> 要求 b5 上方是空的，实际不是。</p></div>
+    <div class="card"><h3>反馈</h3><p>程序告知：第 1 步失败，b5 上方应空实不空；现场看一眼：实际是 <code>(on b1 b5)</code>。除此之外什么都没告诉它。</p></div>
+    <div class="card"><h3>恢复</h3><p>模型改写文件（吸收了 b1 的真实位置），重算出 10 步的新计划，在真实环境里跑到目标。一轮完成。</p></div>
   </div>
-  <p class="lede">审计日志（loop.jsonl）记录每一轮：模型写的文件、计划、失败点、告知全文、感知内容、改写全文——题目要求的"可解释轨迹"落在每一步。</p>
-  <div class="notes">（约 1 分钟）走一遍具体例子：藏了"b1 其实在 b5 上"→ 计划第一步就碰壁 → 程序告诉它 b5 被占了、现场看一眼发现是 b1 → 改问题文件 → 重算 10 步 → 跑通。每一步都记在日志里，这就是课程要求的"可审计轨迹"。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
+  <p class="lede">这个过程的每一轮——写了什么、哪步失败、被告知什么、现场看了什么、改成了什么——都记录在审计日志里。课程题目要求的"可解释轨迹"落在每一步。</p>
+  <div class="notes">（约 1 分钟）走一遍具体例子。收尾一句：课程要求的可审计轨迹不是概念，是日志文件。</div>
+  <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">对齐</div>
-  <h2>与课程题目三个创新点的对应</h2>
-  <table>
-    <tr><th>题目要求</th><th>本项目的回答</th><th>证据</th></tr>
-    <tr><td>① 鲁棒翻译：语法正确且语义完备</td><td>语法保证前者、不保证后者；边界用效应上界量化</td><td>10 设置 650 配对，+0.2 [−0.7, +1.0]</td></tr>
-    <tr><td>② 混合规划循环</td><td>执行失败 → 原子级反馈 + 现场一瞥 → 语法约束下改写 → 重规划</td><td>22/24 一轮恢复（本周）</td></tr>
-    <tr><td>③ 可验证的信任底座</td><td>三验证器零误报；门控决定何时思考；全程审计日志</td><td>68→85（实时）；审计 JSONL</td></tr>
-  </table>
-  <p class="lede">一句话总结：程序负责查错和把关，模型负责写；两者之间传什么信息，决定了整个系统的效果。</p>
-  <div class="notes">（约 1 分钟）对照课程题目逐条给证据，防止"做了但不对应"。最后一句话是全场总结。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
-</section>
-
-<section class="slide">
-  <div class="kicker">边界</div>
-  <h2>局限与下一步</h2>
+  <div class="kicker">结论</div>
+  <h2>三句话结论，与下一步</h2>
+  <div class="pblock"><b>结论一</b><p>任务描述本身是可用的核对依据。对着它逐条核对后，最难抓的一类错误从 4% 到 43%，配合门控 floor-tile 50 题全对。</p></div>
+  <div class="pblock"><b>结论二</b><p>门控真跑起来成立：只对 17 道题思考，68 → 85，对的题零误伤。开题"纸面推演"的缺口关闭。</p></div>
+  <div class="pblock"><b>结论三</b><p>重规划闭环跑通：22/24 与 49/50 一轮恢复。修复能力取决于反馈里的信息量（1/8 → 0/25 → 22/24），语法规则保证改写可解析，但模型的瓶颈始终在语义，不在格式。</p></div>
   <div class="grid g2">
-    <div class="card"><h3>局限</h3><p>3B 消融为初步（有效分母仅 5）；有效分母里近半任务构造不出公平的意外（L0 不可解或计划为空）；描述核对目前覆盖 floor-tile 的模板句式；跨时间的网关运行存在部署漂移。</p></div>
-    <div class="card"><h3>下一步（12 月）</h3><p>① 把闭环的入场券做实：L0 不可解率随规模下降的曲线（0.5B/1.5B/3B/7B），把"翻译质量决定循环可用性"量化；② 课程报告与结题 PPT（素材已齐）；③ 反馈粒度对 token 成本的影响分析。</p></div>
+    <div class="card"><h3>与课程题目的对应</h3><p>① 鲁棒翻译：10 设置、650 组对比、效应上界；② 混合规划循环：本周的闭环；③ 可审计轨迹：全程审计日志。三个要求都有实测数据。</p></div>
+    <div class="card"><h3>下一步（12 月）</h3><p>① 量化"翻译质量决定循环可用性"：0.5B–7B 的无解率曲线；② 课程报告与结题 PPT（素材已齐）；③ 反馈成本分析。</p></div>
   </div>
-  <div class="notes">（约 1 分钟）主动交代边界比被问到再答好。下一步的每一条都对应一个具体实验。</div>
-  <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
-</section>
-
-<section class="slide">
-  <div class="kicker">小结</div>
-  <h2>两周的三句话</h2>
-  <p class="lede" style="font-size:26px; line-height:2">
-    ① 新检查对着任务描述核对：27B 的错误抓出率 4% → 43%，配合门控 50 题全对。<br>
-    ② 门控实时跑通：只对 17 道题思考，68 → 85，对的题零误伤。<br>
-    ③ 闭环跑通：隐藏错误后 22/24 一轮修改就跑通；反馈越多修得越好（1/8 → 0/25 → 22/24）。
-  </p>
-  <p class="lede">课程要求的翻译、循环、可审计轨迹三件事都有实测数据了。代码和全部实验记录：github.com/wayward0/DoCoDe，104 项自动测试全过。</p>
-  <div class="notes">（约 30 秒）三句话收尾，对应三块进展。可能的提问都有准备：数字细节在第 8-9 页，例子在第 10 页。</div>
+  <p class="lede">代码与全部实验记录：github.com/wayward0/DoCoDe，104 项自动测试全过。</p>
+  <div class="notes">（约 1.5 分钟）三条结论对应三块工作，然后对照课程题目逐条给证据。最后一句给代码地址。可能的提问：数字细节在结果页，例子在上一页，边界（3B 初步、部署漂移）都已在对应页面交代。</div>
   <div class="footer"><span>DoCoDe</span><span>谢谢</span></div>
 </section>
 
