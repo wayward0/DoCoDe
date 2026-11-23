@@ -1,6 +1,6 @@
-# planetarium's imports (see vendor/planetarium); versions are the ones the
-# local evaluation venv runs with - pip resolved pddl 0.4.3+ and broke
-# LenientProblemParser
-pddl==0.4.0
+# planetarium's remaining import dependencies (planetarium itself and the pddl
+# fork it needs are vendored in this directory: upstream pddl has no
+# LenientProblemParser, and the workspace cannot reach GitHub to install the
+# fork). Versions are the ones the local evaluation venv runs with.
 rustworkx==0.14.2
 networkx==3.6.1
