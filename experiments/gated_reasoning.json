@@ -3,6 +3,7 @@
   "model": "Qwen2.5-3B",
   "reasoning": "prompted",
   "level": "L4",
+  "verifier": "state",
   "tasks": 100,
   "flagged": 80,
   "equiv": {
@@ -24,6 +25,7 @@
   "model": "Qwen2.5-7B",
   "reasoning": "prompted",
   "level": "L4",
+  "verifier": "state",
   "tasks": 100,
   "flagged": 64,
   "equiv": {
@@ -45,6 +47,7 @@
   "model": "Qwen3-4B",
   "reasoning": "prompted",
   "level": "L4p",
+  "verifier": "state",
   "tasks": 100,
   "flagged": 54,
   "equiv": {
@@ -66,6 +69,7 @@
   "model": "Qwen3-4B",
   "reasoning": "native",
   "level": "L4",
+  "verifier": "state",
   "tasks": 100,
   "flagged": 54,
   "equiv": {
@@ -87,6 +91,7 @@
   "model": "Qwen3.8-27B",
   "reasoning": "prompted",
   "level": "L4p",
+  "verifier": "state",
   "tasks": 100,
   "flagged": 24,
   "equiv": {
@@ -108,6 +113,7 @@
   "model": "Qwen3.8-27B",
   "reasoning": "native",
   "level": "L4",
+  "verifier": "state",
   "tasks": 100,
   "flagged": 24,
   "equiv": {
@@ -129,6 +135,7 @@
   "model": "Qwen2.5-3B floor-tile",
   "reasoning": "prompted",
   "level": "L4",
+  "verifier": "state",
   "tasks": 50,
   "flagged": 30,
   "equiv": {
@@ -147,9 +154,32 @@
   "flagged_right": 0
  },
  {
+  "model": "Qwen2.5-3B floor-tile",
+  "reasoning": "prompted",
+  "level": "L4",
+  "verifier": "state+description",
+  "tasks": 50,
+  "flagged": 39,
+  "equiv": {
+   "L0": 22.0,
+   "always": 4.0,
+   "gated": 22.0
+  },
+  "tokens": {
+   "L0": 174.02,
+   "always": 329.84,
+   "gated": 422.4
+  },
+  "fixed": 0,
+  "broken": 0,
+  "p": 1.0,
+  "flagged_right": 0
+ },
+ {
   "model": "Qwen2.5-7B floor-tile",
   "reasoning": "prompted",
   "level": "L4",
+  "verifier": "state",
   "tasks": 50,
   "flagged": 34,
   "equiv": {
@@ -168,9 +198,32 @@
   "flagged_right": 0
  },
  {
+  "model": "Qwen2.5-7B floor-tile",
+  "reasoning": "prompted",
+  "level": "L4",
+  "verifier": "state+description",
+  "tasks": 50,
+  "flagged": 39,
+  "equiv": {
+   "L0": 20.0,
+   "always": 2.0,
+   "gated": 22.0
+  },
+  "tokens": {
+   "L0": 167.36,
+   "always": 288.78,
+   "gated": 396.74
+  },
+  "fixed": 1,
+  "broken": 0,
+  "p": 1.0,
+  "flagged_right": 0
+ },
+ {
   "model": "Qwen3-4B floor-tile",
   "reasoning": "prompted",
   "level": "L4p",
+  "verifier": "state",
   "tasks": 50,
   "flagged": 10,
   "equiv": {
@@ -190,8 +243,31 @@
  },
  {
   "model": "Qwen3-4B floor-tile",
+  "reasoning": "prompted",
+  "level": "L4p",
+  "verifier": "state+description",
+  "tasks": 50,
+  "flagged": 21,
+  "equiv": {
+   "L0": 58.0,
+   "always": 44.0,
+   "gated": 66.0
+  },
+  "tokens": {
+   "L0": 182.18,
+   "always": 372.06,
+   "gated": 348.62
+  },
+  "fixed": 4,
+  "broken": 0,
+  "p": 0.125,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3-4B floor-tile",
   "reasoning": "native",
   "level": "L4",
+  "verifier": "state",
   "tasks": 50,
   "flagged": 10,
   "equiv": {
@@ -210,9 +286,32 @@
   "flagged_right": 0
  },
  {
+  "model": "Qwen3-4B floor-tile",
+  "reasoning": "native",
+  "level": "L4",
+  "verifier": "state+description",
+  "tasks": 50,
+  "flagged": 21,
+  "equiv": {
+   "L0": 58.0,
+   "always": 66.0,
+   "gated": 78.0
+  },
+  "tokens": {
+   "L0": 182.18,
+   "always": 5962.74,
+   "gated": 2554.36
+  },
+  "fixed": 10,
+  "broken": 0,
+  "p": 0.001953125,
+  "flagged_right": 0
+ },
+ {
   "model": "Qwen3.8-27B floor-tile",
   "reasoning": "prompted",
   "level": "L4p",
+  "verifier": "state",
   "tasks": 50,
   "flagged": 1,
   "equiv": {
@@ -232,8 +331,31 @@
  },
  {
   "model": "Qwen3.8-27B floor-tile",
+  "reasoning": "prompted",
+  "level": "L4p",
+  "verifier": "state+description",
+  "tasks": 50,
+  "flagged": 10,
+  "equiv": {
+   "L0": 80.0,
+   "always": 62.0,
+   "gated": 82.0
+  },
+  "tokens": {
+   "L0": 201.92,
+   "always": 437.92,
+   "gated": 287.88
+  },
+  "fixed": 1,
+  "broken": 0,
+  "p": 1.0,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3.8-27B floor-tile",
   "reasoning": "native",
   "level": "L4",
+  "verifier": "state",
   "tasks": 50,
   "flagged": 1,
   "equiv": {
@@ -249,6 +371,28 @@
   "fixed": 1,
   "broken": 0,
   "p": 1.0,
+  "flagged_right": 0
+ },
+ {
+  "model": "Qwen3.8-27B floor-tile",
+  "reasoning": "native",
+  "level": "L4",
+  "verifier": "state+description",
+  "tasks": 50,
+  "flagged": 10,
+  "equiv": {
+   "L0": 80.0,
+   "always": 96.0,
+   "gated": 100.0
+  },
+  "tokens": {
+   "L0": 201.92,
+   "always": 4938.3,
+   "gated": 1477.84
+  },
+  "fixed": 10,
+  "broken": 0,
+  "p": 0.001953125,
   "flagged_right": 0
  }
 ]

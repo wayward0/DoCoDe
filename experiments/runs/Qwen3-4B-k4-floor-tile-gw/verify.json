@@ -6,6 +6,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -16,6 +17,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -26,6 +28,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -36,6 +39,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -46,6 +50,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -56,6 +61,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -66,6 +72,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -76,6 +83,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -86,6 +94,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -96,6 +105,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -106,6 +116,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -116,6 +127,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -126,6 +138,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -136,6 +149,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -146,6 +160,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -156,6 +171,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -166,6 +182,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -176,6 +193,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -186,6 +204,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -196,6 +215,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -206,6 +226,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -216,6 +237,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -226,6 +248,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -236,6 +259,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -246,6 +270,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -256,9 +281,10 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile2 is painted 2 colors",
+   "goal: [+] tile1 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -269,6 +295,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -279,6 +306,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -289,6 +317,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -299,6 +328,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -309,6 +339,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -319,6 +350,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -329,6 +361,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -339,6 +372,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -349,6 +383,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -359,6 +394,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -369,6 +405,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -379,6 +416,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -389,6 +427,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -399,6 +438,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -409,6 +449,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -419,6 +460,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -429,6 +471,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -439,6 +482,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -449,6 +493,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -459,6 +504,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -469,6 +515,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -479,6 +526,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -489,6 +537,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -499,6 +548,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -509,6 +559,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -519,6 +570,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -529,6 +583,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -539,6 +596,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -549,6 +609,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -559,6 +620,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -569,6 +631,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 5 x 1 grid, the up / right facts make 1 x 5"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -579,6 +644,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -589,6 +657,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -599,6 +668,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -609,6 +681,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -619,6 +692,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -629,6 +703,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -639,6 +716,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -649,6 +727,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -659,6 +738,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -669,6 +749,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -679,6 +762,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -689,6 +773,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -699,6 +784,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -709,6 +797,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -719,6 +808,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -729,6 +819,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -739,6 +832,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -749,6 +845,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -759,6 +856,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -769,6 +867,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -779,6 +878,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -789,6 +891,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 4 x 1 grid, the up / right facts make 1 x 4"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -799,6 +904,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -809,6 +917,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -819,6 +928,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -829,6 +939,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -839,6 +950,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -849,6 +961,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -859,6 +972,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -869,6 +983,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -879,6 +994,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -889,6 +1005,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -899,6 +1016,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -909,6 +1027,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -919,6 +1038,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -929,6 +1049,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -939,6 +1060,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -949,6 +1071,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -963,6 +1086,7 @@
    "init: [+] tile4 is the second argument of 2 (right ...) facts",
    "init: [+] tile5 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -973,6 +1097,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -983,6 +1108,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -993,6 +1119,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1003,6 +1130,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1013,6 +1141,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1023,6 +1152,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1033,6 +1163,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1043,6 +1174,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1053,6 +1185,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1063,6 +1196,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1073,6 +1207,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1083,6 +1218,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1093,6 +1229,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1103,6 +1240,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1113,6 +1251,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1123,6 +1262,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1133,6 +1273,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1143,6 +1284,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1153,6 +1295,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1163,6 +1306,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1173,9 +1317,10 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile2 is painted 2 colors",
+   "goal: [+] tile1 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1186,6 +1331,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1196,6 +1342,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1206,6 +1353,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1216,6 +1364,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1229,6 +1378,7 @@
    "init: [+] tile3 is the first argument of 2 (up ...) facts",
    "init: [+] tile1 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1239,6 +1389,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1249,6 +1400,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1261,6 +1413,7 @@
   "violations": [
    "init: [+] (right tile3 tile4) and (right tile4 tile3) together"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1271,6 +1424,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1281,6 +1435,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1291,6 +1446,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1301,6 +1457,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1311,6 +1468,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1321,6 +1479,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1331,6 +1490,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1341,6 +1501,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1351,6 +1512,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1361,6 +1523,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1371,6 +1534,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1384,6 +1548,7 @@
    "init: [+] tile4 is the first argument of 2 (right ...) facts",
    "init: [+] tile1 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1394,6 +1559,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1404,6 +1570,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1414,6 +1581,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1424,6 +1592,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1434,6 +1603,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1444,6 +1614,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1454,6 +1625,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1464,6 +1636,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1474,6 +1649,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1484,6 +1662,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -1494,6 +1675,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1504,6 +1686,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1514,6 +1697,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1524,6 +1710,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1534,6 +1721,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1544,6 +1732,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1554,6 +1743,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 5 x 1 grid, the up / right facts make 1 x 5"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1564,6 +1756,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -1574,6 +1769,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1584,6 +1780,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1594,6 +1793,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1604,6 +1804,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1614,6 +1815,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1624,6 +1826,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1634,6 +1837,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1644,6 +1848,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1654,6 +1859,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -1664,6 +1872,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1674,6 +1885,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1687,6 +1899,9 @@
    "init: [+] (right tile4 tile5) and (right tile5 tile4) together",
    "init: [+] tile5 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1697,6 +1912,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1707,6 +1923,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1717,6 +1936,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1727,6 +1947,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1737,6 +1958,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1747,6 +1971,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1757,6 +1982,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1767,6 +1993,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1777,6 +2004,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1787,6 +2015,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1797,6 +2028,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -1807,6 +2041,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -1817,6 +2054,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1827,6 +2065,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1837,6 +2076,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1847,6 +2087,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1857,6 +2098,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1867,6 +2109,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1877,6 +2120,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1887,6 +2131,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1897,6 +2142,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1907,6 +2153,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1917,6 +2164,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1927,6 +2175,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1937,6 +2186,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1947,6 +2197,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1957,6 +2208,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1967,6 +2219,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1981,6 +2234,7 @@
    "init: [+] tile4 is the second argument of 2 (right ...) facts",
    "init: [+] tile5 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1991,6 +2245,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2001,6 +2256,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2011,6 +2267,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2021,6 +2278,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2031,6 +2289,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2041,6 +2300,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2051,6 +2311,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2061,6 +2322,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2071,6 +2333,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2081,6 +2344,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2091,6 +2355,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2101,6 +2366,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2111,6 +2377,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2121,6 +2388,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2131,6 +2399,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2141,6 +2410,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2151,6 +2421,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2161,6 +2432,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2171,6 +2443,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2181,6 +2454,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2191,9 +2465,10 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile2 is painted 2 colors",
+   "goal: [+] tile1 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2204,6 +2479,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2214,6 +2490,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2224,6 +2501,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2234,6 +2512,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2247,6 +2526,7 @@
    "init: [+] tile3 is the first argument of 2 (up ...) facts",
    "init: [+] tile1 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2257,6 +2537,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2267,6 +2548,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2279,6 +2561,7 @@
   "violations": [
    "init: [+] (right tile3 tile4) and (right tile4 tile3) together"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2289,6 +2572,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2299,6 +2583,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2309,6 +2594,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2319,6 +2605,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2329,6 +2616,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2339,6 +2627,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2349,6 +2638,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2359,6 +2649,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2369,6 +2660,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2379,6 +2671,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2389,6 +2682,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2402,6 +2696,7 @@
    "init: [+] tile4 is the first argument of 2 (right ...) facts",
    "init: [+] tile1 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2412,6 +2707,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2422,6 +2718,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2432,6 +2729,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2442,6 +2740,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2452,6 +2751,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2462,6 +2762,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2472,6 +2773,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2482,6 +2784,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2492,6 +2797,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2502,6 +2810,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -2512,6 +2823,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2522,6 +2834,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2532,6 +2845,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2542,6 +2858,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2552,6 +2869,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2562,6 +2880,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2572,6 +2891,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2582,6 +2902,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -2592,6 +2915,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2602,6 +2926,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2612,6 +2939,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2622,6 +2950,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2632,6 +2961,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -2642,6 +2974,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2652,6 +2985,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2662,6 +2996,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2672,6 +3007,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -2682,6 +3020,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2692,6 +3033,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2705,6 +3047,9 @@
    "init: [+] (right tile4 tile5) and (right tile5 tile4) together",
    "init: [+] tile5 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2715,6 +3060,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2725,6 +3071,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2735,6 +3084,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2745,6 +3095,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2755,6 +3106,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2765,6 +3119,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2775,6 +3132,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2785,6 +3143,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2795,6 +3154,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2805,6 +3165,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2815,6 +3178,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -2825,6 +3191,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -2835,6 +3204,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2845,6 +3215,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2855,6 +3226,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2865,6 +3237,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2875,6 +3248,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2885,6 +3259,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2895,6 +3270,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2905,6 +3281,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2915,6 +3292,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2925,6 +3303,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2935,6 +3314,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2945,6 +3325,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2955,6 +3336,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2965,6 +3347,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2975,6 +3358,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2985,6 +3369,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2995,6 +3380,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3005,6 +3391,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3015,6 +3402,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3025,6 +3413,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3035,6 +3424,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3045,6 +3435,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3055,6 +3446,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3065,6 +3457,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3075,6 +3468,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3085,6 +3479,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3095,6 +3490,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3105,6 +3501,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3115,6 +3512,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3125,6 +3523,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3135,6 +3534,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3145,6 +3545,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3155,6 +3556,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3165,6 +3567,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3175,6 +3578,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3185,6 +3589,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3195,6 +3600,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3205,6 +3611,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3215,6 +3622,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3227,6 +3635,7 @@
   "violations": [
    "init: [+] tile3 is the first argument of 2 (up ...) facts"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3237,6 +3646,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3247,6 +3657,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3257,6 +3668,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3267,6 +3679,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3277,6 +3690,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3287,6 +3701,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3297,6 +3712,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3307,6 +3723,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3317,6 +3734,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3327,6 +3745,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3337,6 +3756,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3347,6 +3767,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3357,6 +3778,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3367,6 +3789,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3377,6 +3800,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3387,6 +3811,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3397,6 +3822,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3407,6 +3833,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3417,6 +3844,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3427,6 +3855,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3437,6 +3866,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3447,6 +3877,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3457,6 +3888,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3467,6 +3901,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3477,6 +3914,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3487,6 +3927,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3497,6 +3940,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 2 x 3 grid, the up / right facts make 1 x 6"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3507,6 +3953,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3517,6 +3966,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3527,6 +3977,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3537,6 +3988,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3547,6 +4001,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3557,6 +4012,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3567,6 +4023,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3577,6 +4034,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3587,6 +4047,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3597,6 +4060,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3607,6 +4071,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3617,6 +4084,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3627,6 +4097,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3637,6 +4110,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3647,6 +4123,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3657,6 +4134,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3667,6 +4145,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3677,6 +4156,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile4 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3687,6 +4169,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3697,6 +4182,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3710,6 +4196,9 @@
    "init: [+] tile2 is the second argument of 2 (right ...) facts",
    "init: [+] tile1 is the second argument of 2 (right ...) facts"
   ],
+  "mismatches": [
+   "the description has a 2 x 3 grid, the up / right facts make 1 x 3"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3720,6 +4209,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3730,6 +4222,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3740,6 +4235,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3750,6 +4246,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 3 x 1 grid, the up / right facts make 1 x 3"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3760,6 +4259,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3770,6 +4272,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3780,6 +4283,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3790,6 +4294,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3800,6 +4305,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3810,6 +4318,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3820,6 +4331,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3830,6 +4344,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3840,6 +4357,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3850,6 +4370,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3860,6 +4381,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3870,6 +4392,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3880,6 +4405,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3890,6 +4416,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 5 x 1 grid, the up / right facts make 1 x 5"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -3900,6 +4429,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3910,6 +4440,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3920,6 +4451,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3930,6 +4462,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3940,6 +4473,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -3950,6 +4484,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3960,6 +4495,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3970,6 +4506,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3980,6 +4517,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3990,6 +4528,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4000,6 +4539,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4010,6 +4550,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4020,6 +4561,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4030,6 +4572,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4040,6 +4583,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4050,6 +4594,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4060,6 +4605,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4070,6 +4616,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4080,6 +4627,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4090,6 +4638,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -4100,6 +4649,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4110,6 +4660,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4120,6 +4671,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4130,6 +4682,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4140,6 +4693,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4150,6 +4704,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4160,6 +4715,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4170,6 +4726,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4180,6 +4737,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4190,6 +4748,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4200,6 +4759,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4210,6 +4770,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4220,13 +4781,14 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile4 is painted 2 colors",
+   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile3 is painted 2 colors",
    "goal: [+] tile1 is painted 2 colors",
+   "goal: [+] tile4 is painted 2 colors",
    "goal: [+] tile5 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile6 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4237,6 +4799,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4247,6 +4810,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4257,6 +4821,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4267,6 +4832,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4277,6 +4843,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4287,11 +4854,12 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile4 is painted 2 colors",
+   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile3 is painted 2 colors",
    "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile4 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4302,6 +4870,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -4312,6 +4881,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4322,6 +4892,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4332,6 +4903,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4342,6 +4914,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4352,6 +4925,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4362,6 +4936,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4372,6 +4947,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4382,6 +4958,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4392,6 +4969,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4402,6 +4980,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4412,6 +4991,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4422,6 +5002,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4432,6 +5013,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4442,6 +5024,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4452,6 +5035,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4462,6 +5046,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4472,6 +5057,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4482,6 +5068,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4492,6 +5079,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4502,6 +5090,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4512,6 +5101,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4522,6 +5112,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4532,6 +5123,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4542,6 +5134,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4552,6 +5145,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4562,6 +5156,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description puts robots at row 1 column 1; the problem's grid puts them at row 2 column 1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4572,6 +5169,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4582,6 +5180,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description puts robots at row 1 column 1, row 2 column 1, row 3 column 1; the problem's grid puts them at row 3 column 1, row 4 column 1, row 5 column 1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4592,6 +5193,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4602,6 +5204,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4612,6 +5215,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4622,6 +5226,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4632,6 +5237,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4642,6 +5248,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4652,6 +5259,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4662,6 +5270,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4672,6 +5281,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4682,11 +5292,12 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile4 is painted 2 colors",
+   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile3 is painted 2 colors",
    "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile4 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4697,6 +5308,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "neighbouring tiles without (up tile2 tile4)"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4707,13 +5321,14 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile4 is painted 2 colors",
+   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile3 is painted 2 colors",
    "goal: [+] tile1 is painted 2 colors",
+   "goal: [+] tile4 is painted 2 colors",
    "goal: [+] tile5 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile6 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4724,6 +5339,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 2 x 3 grid, the up / right facts make 1 x 6"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4734,11 +5352,12 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile4 is painted 2 colors",
+   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile3 is painted 2 colors",
    "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile4 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4749,6 +5368,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description puts robots at row 1 column 1, row 2 column 1, row 2 column 2; the problem's grid puts them at row 1 column 2, row 2 column 1, row 2 column 2"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4759,6 +5381,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4769,6 +5392,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4779,6 +5403,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4789,6 +5416,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the up / right facts put tile2 in two places"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4799,6 +5429,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4809,6 +5440,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4819,6 +5451,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4829,6 +5462,10 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has 2 robots, the problem declares 1",
+   "the tiles are not one connected grid: tile3 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -4839,11 +5476,12 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] tile4 is painted 2 colors",
+   "goal: [+] tile2 is painted 2 colors",
    "goal: [+] tile3 is painted 2 colors",
    "goal: [+] tile1 is painted 2 colors",
-   "goal: [+] tile2 is painted 2 colors"
+   "goal: [+] tile4 is painted 2 colors"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4854,6 +5492,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4864,6 +5503,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -4874,6 +5516,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4884,6 +5527,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the description has a 1 x 7 grid, the up / right facts make 7 x 1"
+  ],
   "solvable": true,
   "why": ""
  },
@@ -4894,6 +5540,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4904,6 +5551,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4914,6 +5562,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4924,6 +5573,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [
+   "the tiles are not one connected grid: tile2 is cut off from tile1"
+  ],
   "solvable": false,
   "why": "the goal is unreachable even if nothing is ever undone"
  },
@@ -4934,6 +5586,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  }

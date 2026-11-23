@@ -396,14 +396,16 @@ def fig_gated() -> None:
     rows = json.loads(path.read_text())
     names = {"prompted": "提示式", "native": "原生思考"}
     labels = [f"{r['model'].replace(' floor-tile', '')} · {names[r['reasoning']]}"
+              + (" · +描述核对" if r.get("verifier") == "state+description" else "")
               + ("  (floor-tile)" if "floor-tile" in r["model"] else "") for r in rows]
     fig, (acc, cost) = plt.subplots(1, 2, figsize=(12, 3.2 + 0.52 * len(rows)), sharey=True,
                                     gridspec_kw={"wspace": 0.08})
     height = fig.get_figheight()
-    fig.subplots_adjust(left=0.25, right=0.97, top=1 - 1.65 / height, bottom=1.05 / height)
+    fig.subplots_adjust(left=0.33, right=0.97, top=1 - 1.65 / height, bottom=1.05 / height)
     title(fig, "验证器门控推理：只在世界不可能时才思考",
           "先直接作答（L0），交给不看标准答案的符号验证器；只有它报错的题才改用「先推理再作答」。\n"
-          "左：语义等价；右：每题平均生成 token（对数刻度）。门控从不替换正确答案：验证器对正确答案零误报。")
+          "左：语义等价；右：每题平均生成 token（对数刻度）。门控从不替换正确答案：验证器对正确答案零误报。\n"
+          "「+描述核对」：再加一项读任务描述（不读答案）的检查，核对网格形状与机器人位置。")
     ys = list(range(len(rows)))[::-1]
     series = (("L0", "直接作答 (L0)", MUTED, "o"), ("always", "每题都推理", BLUE, "s"), ("gated", "验证器门控", ORANGE, "D"))
     for ax, key in ((acc, "equiv"), (cost, "tokens")):

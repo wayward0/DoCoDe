@@ -15,6 +15,10 @@ Cost counts L0's tokens for every task plus the reasoning run's tokens for the
 flagged ones; the verifier itself costs milliseconds of CPU.
 
 Needs evaluate_run.py and verify_run.py to have been run on each run directory.
+
+floor-tile is gated twice: by the state checks alone (invariants, solvability),
+and with the description check added (docode.verify.description_mismatches),
+which reads the task's input but never its answer.
 """
 
 from __future__ import annotations
@@ -51,7 +55,7 @@ MODELS = [
 ]
 
 
-def gate(run: Path, level: str, keep: set[int] | None = None) -> dict:
+def gate(run: Path, level: str, keep: set[int] | None = None, description: bool = False) -> dict:
     rows = [r for r in json.loads((run / "results.json").read_text()) if keep is None or r["task_id"] in keep]
     checked = {(v["level"], v["task_id"]): v for v in json.loads((run / "verify.json").read_text())}
     base = {r["task_id"]: r for r in rows if r["level"] == "L0"}
@@ -62,7 +66,8 @@ def gate(run: Path, level: str, keep: set[int] | None = None) -> dict:
         if not row["parse"] or not row["conform"]:
             return True  # the checker already speaks
         found = checked[("L0", task_id)]
-        return bool(found["violations"]) or found["solvable"] is False
+        return bool(found["violations"]) or found["solvable"] is False \
+            or (description and bool(found.get("mismatches")))
 
     flagged = {t for t in base if objects(t)}
     chosen = {t: think[t] if t in flagged else base[t] for t in base}
@@ -83,19 +88,20 @@ def gate(run: Path, level: str, keep: set[int] | None = None) -> dict:
 
 
 def main() -> int:
-    results, lines = [], ["| model | reasoning | flagged | L0 | always reason | **gated** | tokens/task L0 / always / gated "
-                          "| gated vs L0 |", "|---|---|---|---|---|---|---|---|"]
+    results, lines = [], ["| model | reasoning | verifier | flagged | L0 | always reason | **gated** "
+                          "| tokens/task L0 / always / gated | gated vs L0 |", "|---|---|---|---|---|---|---|---|---|"]
     for label, run_name, variants in MODELS:
         run = ROOT / "experiments/runs" / run_name
         if not (run / "verify.json").exists():
             print(f"{label}: no verify.json yet (run verify_run.py), left out")
             continue
         keep = intact_floor_tile() if "floor-tile" in run_name else None
-        for kind, level in variants:
-            r = gate(run, level, keep)
-            results.append({"model": label, "reasoning": kind, "level": level, **r})
+        verifiers = ["state", "state+description"] if "floor-tile" in run_name else ["state"]
+        for (kind, level), verifier in ((v, w) for v in variants for w in verifiers):
+            r = gate(run, level, keep, description=verifier != "state")
+            results.append({"model": label, "reasoning": kind, "level": level, "verifier": verifier, **r})
             e, t = r["equiv"], r["tokens"]
-            lines.append(f"| {label} | {kind} ({level}) | {r['flagged']} | {e['L0']:.0f} | {e['always']:.0f} | "
+            lines.append(f"| {label} | {kind} ({level}) | {verifier} | {r['flagged']} | {e['L0']:.0f} | {e['always']:.0f} | "
                          f"**{e['gated']:.0f}** | {t['L0']:.0f} / {t['always']:.0f} / {t['gated']:.0f} | "
                          f"+{r['fixed']}/-{r['broken']}, p={r['p']:.2g} |")
     out = ROOT / "experiments/gated_reasoning.json"

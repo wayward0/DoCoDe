@@ -14,6 +14,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -27,6 +28,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -45,12 +47,13 @@
    "init: [+] nothing is on b5, but (clear b5) is missing",
    "init: [+] nothing is on b9, but (clear b9) is missing",
    "goal: [+] b5 is in two places at once: (on b5 b4) (on b5 b2)",
-   "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b8)",
-   "goal: two blocks are on b7",
+   "goal: [+] b10 is in two places at once: (on b10 b8) (on b10 b9)",
    "goal: two blocks are on b2",
-   "goal: b10 is on two blocks",
-   "goal: b5 is on two blocks"
+   "goal: two blocks are on b7",
+   "goal: b5 is on two blocks",
+   "goal: b10 is on two blocks"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -63,6 +66,7 @@
   "violations": [
    "init: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -73,6 +77,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -93,6 +98,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -103,6 +109,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -121,17 +128,18 @@
    "goal: [+] b1 is in two places at once: (on b1 b4) (on b1 b2)",
    "goal: [+] b2 is in two places at once: (on b2 b1) (on b2 b3)",
    "goal: [+] b4 is in two places at once: (on b4 b6) (on b4 b1) (on b4 b5)",
-   "goal: two blocks are on b4",
    "goal: two blocks are on b1",
    "goal: two blocks are on b2",
-   "goal: b2 is on two blocks",
+   "goal: two blocks are on b4",
    "goal: b4 is on two blocks",
+   "goal: b2 is on two blocks",
    "goal: b1 is on two blocks",
    "goal: blocks stacked in a loop: b4 -> b5",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -142,7 +150,7 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b8)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b8) (on b1 b2)",
    "init: [+] b2 is in two places at once: (on-table b2) (on b2 b3)",
    "init: [+] b3 is in two places at once: (on-table b3) (on b3 b4)",
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b5)",
@@ -164,6 +172,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -177,6 +186,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -195,8 +205,9 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 24: precondition of (stack b7 b1) does not hold"
  },
  {
   "level": "L0",
@@ -224,6 +235,7 @@
    "init: [+] nothing is on b8, but (clear b8) is missing",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -234,10 +246,9 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b8)",
+   "init: [+] b1 is in two places at once: (on b1 b8) (on b1 b2)",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b9 -> b10 -> b1 -> b8",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -248,22 +259,21 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: [+] b6 is in two places at once: (on b6 b7) (on b6 b5)",
-   "goal: [+] b7 is in two places at once: (on b7 b8) (on b7 b6)",
-   "goal: [+] b8 is in two places at once: (on b8 b9) (on b8 b7)",
-   "goal: [+] b9 is in two places at once: (on b9 b10) (on b9 b8)",
+   "goal: [+] b6 is in two places at once: (on b6 b5) (on b6 b7)",
+   "goal: [+] b7 is in two places at once: (on b7 b6) (on b7 b8)",
+   "goal: [+] b8 is in two places at once: (on b8 b7) (on b8 b9)",
+   "goal: [+] b9 is in two places at once: (on b9 b8) (on b9 b10)",
    "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b1)",
+   "goal: two blocks are on b5",
+   "goal: two blocks are on b6",
+   "goal: two blocks are on b8",
    "goal: two blocks are on b9",
    "goal: two blocks are on b7",
-   "goal: two blocks are on b8",
-   "goal: two blocks are on b6",
-   "goal: two blocks are on b5",
+   "goal: b6 is on two blocks",
+   "goal: b7 is on two blocks",
    "goal: b9 is on two blocks",
    "goal: b10 is on two blocks",
    "goal: b8 is on two blocks",
-   "goal: b6 is on two blocks",
-   "goal: b7 is on two blocks",
-   "goal: blocks stacked in a loop: b6 -> b5",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
@@ -273,6 +283,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -286,6 +297,7 @@
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -296,6 +308,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -315,6 +328,7 @@
    "goal: blocks stacked in a loop: b9 -> b10",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -325,6 +339,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -344,11 +359,12 @@
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b1)",
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
-   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b1) (on b5 b4)",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4) (on b5 b1)",
    "goal: two blocks are on b1",
    "goal: b5 is on two blocks",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -359,6 +375,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -378,6 +395,7 @@
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -400,6 +418,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -410,35 +429,36 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b9)",
-   "init: [+] b4 is in two places at once: (on b4 b8) (on b4 b5)",
+   "init: [+] b3 is in two places at once: (on b3 b9) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b5) (on b4 b8)",
    "init: [+] b5 is in two places at once: (on b5 b7) (on b5 b6)",
    "init: [+] b6 is in two places at once: (on b6 b7) (on b6 b6)",
-   "init: [+] b7 is in two places at once: (on b7 b8) (on b7 b5)",
-   "init: [+] b8 is in two places at once: (on b8 b9) (on b8 b4)",
+   "init: [+] b7 is in two places at once: (on b7 b5) (on b7 b8)",
+   "init: [+] b8 is in two places at once: (on b8 b4) (on b8 b9)",
    "init: [+] b9 is in two places at once: (on b9 b10) (on b9 b3)",
    "init: two blocks are on b4",
-   "init: two blocks are on b8",
+   "init: two blocks are on b2",
+   "init: two blocks are on b5",
    "init: two blocks are on b9",
+   "init: two blocks are on b3",
+   "init: two blocks are on b8",
    "init: two blocks are on b7",
    "init: two blocks are on b6",
-   "init: two blocks are on b5",
-   "init: two blocks are on b2",
-   "init: two blocks are on b3",
-   "init: b9 is on two blocks",
-   "init: b3 is on two blocks",
-   "init: b4 is on two blocks",
    "init: b8 is on two blocks",
+   "init: b7 is on two blocks",
+   "init: b9 is on two blocks",
+   "init: b4 is on two blocks",
+   "init: b3 is on two blocks",
    "init: b5 is on two blocks",
    "init: b6 is on two blocks",
-   "init: b7 is on two blocks",
-   "init: blocks stacked in a loop: b9 -> b3",
+   "init: blocks stacked in a loop: b8 -> b9 -> b3 -> b4",
    "goal: [+] b10 is in two places at once: (on b10 b10) (on b10 b9)",
    "goal: two blocks are on b10",
    "goal: b10 is on two blocks",
-   "goal: blocks stacked in a loop: b10 -> b9 -> b8 -> b7 -> b6 -> b5 -> b4 -> b3 -> b2 -> b1",
+   "goal: blocks stacked in a loop: b2 -> b1 -> b10 -> b9 -> b8 -> b7 -> b6 -> b5 -> b4 -> b3",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -457,8 +477,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L0",
@@ -467,6 +488,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -477,17 +499,18 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b3) (on b1 b5) (on b1 b8) (on b1 b4) (on b1 b6) (on b1 b9) (on b1 b7)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b8) (on b1 b9) (on b1 b6) (on b1 b7) (on b1 b5) (on b1 b4) (on b1 b3)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
-   "init: two blocks are on b5",
-   "init: two blocks are on b6",
    "init: two blocks are on b7",
    "init: two blocks are on b4",
+   "init: two blocks are on b5",
+   "init: two blocks are on b6",
+   "init: two blocks are on b3",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b7 -> b2",
+   "init: blocks stacked in a loop: b3 -> b6",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -503,6 +526,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -516,6 +540,7 @@
    "init: [+] b10 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -529,6 +554,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -543,6 +569,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: blocks stacked in a loop: b4 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -569,6 +596,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -587,8 +615,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L0",
@@ -606,8 +635,9 @@
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L0",
@@ -618,8 +648,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -630,6 +661,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -656,6 +688,7 @@
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -703,6 +736,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -721,8 +755,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L0",
@@ -740,13 +775,14 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8) (on b7 b9)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b9)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
-   "init: two blocks are on b9",
    "init: two blocks are on b8",
+   "init: two blocks are on b9",
    "init: b7 is on two blocks",
    "init: blocks stacked in a loop: b9 -> b8",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -773,6 +809,7 @@
    "init: [+] nothing is on b2b3, but (clear b2b3) is missing",
    "init: [+] nothing is on b3b1, but (clear b3b1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -783,43 +820,43 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b5) (on b1 b6) (on b1 b4) (on b1 b3) (on b1 b2) (on b1 b7)",
-   "init: [+] b2 is in two places at once: (on b2 b7) (on b2 b5) (on b2 b6) (on b2 b4) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on b3 b5) (on b3 b7) (on b3 b4) (on b3 b6)",
-   "init: [+] b4 is in two places at once: (on b4 b7) (on b4 b5) (on b4 b6)",
+   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b7) (on b1 b6) (on b1 b5) (on b1 b4) (on b1 b3)",
+   "init: [+] b2 is in two places at once: (on b2 b7) (on b2 b6) (on b2 b5) (on b2 b4) (on b2 b3)",
+   "init: [+] b3 is in two places at once: (on b3 b7) (on b3 b6) (on b3 b5) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b7) (on b4 b6) (on b4 b5)",
    "init: [+] b5 is in two places at once: (on b5 b7) (on b5 b6)",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b5",
    "init: two blocks are on b7",
-   "init: two blocks are on b4",
    "init: two blocks are on b6",
+   "init: two blocks are on b5",
+   "init: two blocks are on b4",
    "init: two blocks are on b3",
+   "init: b4 is on two blocks",
    "init: b1 is on two blocks",
+   "init: b2 is on two blocks",
    "init: b3 is on two blocks",
    "init: b5 is on two blocks",
-   "init: b2 is on two blocks",
-   "init: b4 is on two blocks",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] (clear b4) but something is on it or it is held",
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held",
-   "goal: [+] b1 is in two places at once: (on b1 b5) (on b1 b7) (on b1 b6) (on b1 b4) (on b1 b3) (on b1 b2)",
-   "goal: [+] b2 is in two places at once: (on b2 b7) (on b2 b5) (on b2 b6) (on b2 b4) (on b2 b3)",
-   "goal: [+] b3 is in two places at once: (on b3 b5) (on b3 b4) (on b3 b6) (on b3 b7)",
-   "goal: [+] b4 is in two places at once: (on b4 b7) (on b4 b5) (on b4 b6)",
+   "goal: [+] b1 is in two places at once: (on b1 b2) (on b1 b7) (on b1 b6) (on b1 b5) (on b1 b4) (on b1 b3)",
+   "goal: [+] b2 is in two places at once: (on b2 b7) (on b2 b6) (on b2 b5) (on b2 b4) (on b2 b3)",
+   "goal: [+] b3 is in two places at once: (on b3 b7) (on b3 b6) (on b3 b5) (on b3 b4)",
+   "goal: [+] b4 is in two places at once: (on b4 b7) (on b4 b6) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on b5 b7) (on b5 b6)",
-   "goal: two blocks are on b5",
    "goal: two blocks are on b7",
-   "goal: two blocks are on b4",
    "goal: two blocks are on b6",
+   "goal: two blocks are on b5",
+   "goal: two blocks are on b4",
    "goal: two blocks are on b3",
+   "goal: b4 is on two blocks",
    "goal: b1 is on two blocks",
+   "goal: b2 is on two blocks",
    "goal: b3 is on two blocks",
    "goal: b5 is on two blocks",
-   "goal: b2 is on two blocks",
-   "goal: b4 is on two blocks",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
@@ -827,6 +864,7 @@
    "goal: [+] (clear b6) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -838,8 +876,9 @@
   "conform": true,
   "violations": [
    "init: [+] b6 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b1 -> b5"
+   "init: blocks stacked in a loop: b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -866,6 +905,7 @@
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -879,6 +919,7 @@
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -898,6 +939,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -919,6 +961,7 @@
    "init: [+] nothing is on b4_2, but (clear b4_2) is missing",
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -937,6 +980,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -947,13 +991,15 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b3 is in two places at once: (on b3 b7) (on b3 b2)",
+   "init: [+] b3 is in two places at once: (on b3 b2) (on b3 b7)",
    "init: [+] b4 is in two places at once: (on b4 b8) (on b4 b3)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
    "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: blocks stacked in a loop: b4 -> b3 -> b7 -> b6 -> b5",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -966,8 +1012,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -981,6 +1028,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -995,6 +1043,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1008,12 +1057,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room3) (carry ball3 gripper3)",
-   "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 28: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 29: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L0",
@@ -1025,13 +1075,14 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
+   "init: [+] gripper2 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 25: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 26: precondition of (pick ball3 room3 gripper3) does not hold"
  },
  {
   "level": "L0",
@@ -1047,8 +1098,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 4: precondition of (pick ball1 room1 gripper3) does not hold"
+  "why": "step 5: precondition of (pick ball1 room1 gripper4) does not hold"
  },
  {
   "level": "L0",
@@ -1059,9 +1111,10 @@
   "violations": [
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1075,6 +1128,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1089,8 +1143,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 13: precondition of (pick ball2 room1 gripper1) does not hold"
+  "why": "step 11: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L0",
@@ -1104,6 +1159,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1117,12 +1173,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1136,6 +1193,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1150,12 +1208,13 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 36: precondition of (pick ball1 room3 gripper1) does not hold"
  },
  {
   "level": "L0",
@@ -1164,6 +1223,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1174,6 +1234,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1184,6 +1245,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1201,6 +1263,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1217,15 +1280,16 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)",
-   "goal: gripper3 holds 2 balls",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: gripper1 holds 2 balls",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: gripper2 holds 2 balls",
    "goal: [+] gripper2 is free and carries a ball",
    "goal: gripper4 holds 2 balls",
    "goal: [+] gripper4 is free and carries a ball",
-   "goal: gripper1 holds 2 balls",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: gripper3 holds 2 balls",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1244,6 +1308,7 @@
    "init: [+] ball6 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1263,6 +1328,7 @@
    "init: [+] room1 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1277,8 +1343,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 30: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 31: precondition of (pick ball1 room2 gripper2) does not hold"
  },
  {
   "level": "L0",
@@ -1292,12 +1359,13 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: [+] gripper3 is free and carries a ball",
-   "goal: gripper3 holds 3 balls",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: gripper2 holds 2 balls",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: gripper3 holds 3 balls",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1315,6 +1383,7 @@
    "init: [+] ball5 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1330,8 +1399,9 @@
    "init: [+] gripper3 is neither free nor carrying",
    "init: [+] gripper4 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 5: precondition of (pick ball2 room2 gripper3) does not hold"
+  "why": "step 5: precondition of (pick ball2 room2 gripper4) does not hold"
  },
  {
   "level": "L0",
@@ -1345,6 +1415,7 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1355,6 +1426,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1367,6 +1439,7 @@
   "violations": [
    "goal: [+] the robot is in 3 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -1377,6 +1450,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1387,6 +1461,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1397,6 +1472,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1407,6 +1483,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -1417,6 +1494,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1427,6 +1505,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -1445,6 +1524,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1458,6 +1538,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1478,6 +1559,7 @@
    "goal: [+] (clear b6) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1490,6 +1572,7 @@
   "violations": [
    "init: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1500,6 +1583,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1529,8 +1613,9 @@
    "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "goal: two blocks are on b2"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L2",
@@ -1539,6 +1624,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1554,10 +1640,10 @@
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
    "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
-   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b4) (on b1 b2)",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b4)",
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b1) (on b2 b3)",
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
-   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b5) (on b4 b6) (on b4 b1)",
+   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b6) (on b4 b1) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b4)",
    "goal: two blocks are on b4",
@@ -1566,11 +1652,12 @@
    "goal: b1 is on two blocks",
    "goal: b4 is on two blocks",
    "goal: b2 is on two blocks",
-   "goal: blocks stacked in a loop: b2 -> b3",
+   "goal: blocks stacked in a loop: b5 -> b4",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1581,25 +1668,25 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b8)",
-   "init: [+] b2 is in two places at once: (on b2 b3) (on b2 b10)",
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b10)",
+   "init: [+] b1 is in two places at once: (on b1 b8) (on b1 b2)",
+   "init: [+] b2 is in two places at once: (on b2 b10) (on b2 b3)",
+   "init: [+] b3 is in two places at once: (on b3 b10) (on b3 b4)",
    "init: [+] b4 is in two places at once: (on b4 b5) (on b4 b10)",
-   "init: [+] b5 is in two places at once: (on b5 b6) (on b5 b10)",
-   "init: [+] b6 is in two places at once: (on b6 b7) (on b6 b10)",
-   "init: [+] b8 is in two places at once: (on b8 b9) (on b8 b10)",
-   "init: [+] b10 is in two places at once: (on b10 b9) (on b10 b10)",
+   "init: [+] b5 is in two places at once: (on b5 b10) (on b5 b6)",
+   "init: [+] b6 is in two places at once: (on b6 b10) (on b6 b7)",
+   "init: [+] b8 is in two places at once: (on b8 b10) (on b8 b9)",
+   "init: [+] b10 is in two places at once: (on b10 b10) (on b10 b9)",
    "init: two blocks are on b10",
    "init: two blocks are on b9",
+   "init: b1 is on two blocks",
+   "init: b2 is on two blocks",
+   "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: b5 is on two blocks",
    "init: b10 is on two blocks",
    "init: b8 is on two blocks",
    "init: b6 is on two blocks",
-   "init: b5 is on two blocks",
-   "init: b4 is on two blocks",
-   "init: b1 is on two blocks",
-   "init: b2 is on two blocks",
-   "init: blocks stacked in a loop: b10",
+   "init: blocks stacked in a loop: b10 -> b9",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] (clear b4) but something is on it or it is held",
@@ -1609,10 +1696,10 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b10)",
+   "goal: [+] b10 is in two places at once: (on b10 b10) (on b10 b9)",
    "goal: two blocks are on b10",
    "goal: b10 is on two blocks",
-   "goal: blocks stacked in a loop: b10",
+   "goal: blocks stacked in a loop: b10 -> b9 -> b8 -> b7",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
@@ -1621,6 +1708,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1634,6 +1722,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1646,32 +1735,33 @@
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held",
    "init: [+] b2 is in two places at once: (on b2 b6) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on b3 b5) (on b3 b4) (on b3 b7)",
-   "init: [+] b4 is in two places at once: (on b4 b8) (on b4 b5) (on b4 b6)",
-   "init: [+] b5 is in two places at once: (on b5 b9) (on b5 b7) (on b5 b5) (on b5 b6)",
-   "init: [+] b6 is in two places at once: (on b6 b8) (on b6 b9) (on b6 b7) (on b6 b4) (on b6 b2)",
-   "init: [+] b7 is in two places at once: (on b7 b3) (on b7 b9) (on b7 b5) (on b7 b6) (on b7 b4)",
-   "init: [+] b8 is in two places at once: (on b8 b9) (on b8 b7) (on b8 b4) (on b8 b2)",
-   "init: [+] b9 is in two places at once: (on b9 b8) (on b9 b9) (on b9 b5) (on b9 b1)",
+   "init: [+] b3 is in two places at once: (on b3 b7) (on b3 b5) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b6) (on b4 b5) (on b4 b8)",
+   "init: [+] b5 is in two places at once: (on b5 b7) (on b5 b9) (on b5 b6) (on b5 b5)",
+   "init: [+] b6 is in two places at once: (on b6 b4) (on b6 b8) (on b6 b2) (on b6 b9) (on b6 b7)",
+   "init: [+] b7 is in two places at once: (on b7 b6) (on b7 b5) (on b7 b4) (on b7 b3) (on b7 b9)",
+   "init: [+] b8 is in two places at once: (on b8 b4) (on b8 b2) (on b8 b7) (on b8 b9)",
+   "init: [+] b9 is in two places at once: (on b9 b8) (on b9 b9) (on b9 b1) (on b9 b5)",
+   "init: two blocks are on b4",
+   "init: two blocks are on b6",
+   "init: two blocks are on b8",
    "init: two blocks are on b5",
    "init: two blocks are on b3",
-   "init: two blocks are on b4",
-   "init: two blocks are on b8",
    "init: two blocks are on b9",
    "init: two blocks are on b7",
-   "init: two blocks are on b6",
    "init: two blocks are on b2",
-   "init: b3 is on two blocks",
-   "init: b7 is on two blocks",
-   "init: b6 is on two blocks",
-   "init: b4 is on two blocks",
-   "init: b5 is on two blocks",
    "init: b8 is on two blocks",
+   "init: b6 is on two blocks",
+   "init: b7 is on two blocks",
    "init: b9 is on two blocks",
+   "init: b4 is on two blocks",
    "init: b2 is on two blocks",
-   "init: blocks stacked in a loop: b3 -> b7 -> b4 -> b6 -> b2",
+   "init: b3 is on two blocks",
+   "init: b5 is on two blocks",
+   "init: blocks stacked in a loop: b5",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1690,8 +1780,9 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 24: precondition of (stack b7 b1) does not hold"
  },
  {
   "level": "L2",
@@ -1707,6 +1798,7 @@
    "goal: two blocks are on b10",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1717,10 +1809,9 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b8)",
+   "init: [+] b1 is in two places at once: (on b1 b8) (on b1 b2)",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b9 -> b10 -> b1 -> b8",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -1731,22 +1822,21 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: [+] b6 is in two places at once: (on b6 b7) (on b6 b5)",
-   "goal: [+] b7 is in two places at once: (on b7 b8) (on b7 b6)",
-   "goal: [+] b8 is in two places at once: (on b8 b9) (on b8 b7)",
-   "goal: [+] b9 is in two places at once: (on b9 b10) (on b9 b8)",
+   "goal: [+] b6 is in two places at once: (on b6 b5) (on b6 b7)",
+   "goal: [+] b7 is in two places at once: (on b7 b6) (on b7 b8)",
+   "goal: [+] b8 is in two places at once: (on b8 b7) (on b8 b9)",
+   "goal: [+] b9 is in two places at once: (on b9 b8) (on b9 b10)",
    "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b1)",
+   "goal: two blocks are on b5",
+   "goal: two blocks are on b6",
+   "goal: two blocks are on b8",
    "goal: two blocks are on b9",
    "goal: two blocks are on b7",
-   "goal: two blocks are on b8",
-   "goal: two blocks are on b6",
-   "goal: two blocks are on b5",
+   "goal: b6 is on two blocks",
+   "goal: b7 is on two blocks",
    "goal: b9 is on two blocks",
    "goal: b10 is on two blocks",
    "goal: b8 is on two blocks",
-   "goal: b6 is on two blocks",
-   "goal: b7 is on two blocks",
-   "goal: blocks stacked in a loop: b6 -> b5",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
@@ -1756,6 +1846,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1769,6 +1860,7 @@
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1779,6 +1871,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1798,6 +1891,7 @@
    "goal: blocks stacked in a loop: b9 -> b10",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -1808,6 +1902,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1827,11 +1922,12 @@
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b1)",
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
-   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b1) (on b5 b4)",
+   "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4) (on b5 b1)",
    "goal: two blocks are on b1",
    "goal: b5 is on two blocks",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1842,6 +1938,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1861,6 +1958,7 @@
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1883,6 +1981,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1895,23 +1994,24 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b2 is in two places at once: (on-table b2) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b4) (on b3 b10)",
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b10) (on b3 b4)",
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b5) (on b4 b10)",
-   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b6) (on b5 b10)",
-   "init: [+] b6 is in two places at once: (on-table b6) (on b6 b7) (on b6 b10)",
-   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b10) (on b7 b8)",
-   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b9) (on b8 b10)",
+   "init: [+] b5 is in two places at once: (on-table b5) (on b5 b10) (on b5 b6)",
+   "init: [+] b6 is in two places at once: (on-table b6) (on b6 b10) (on b6 b7)",
+   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8) (on b7 b10)",
+   "init: [+] b8 is in two places at once: (on-table b8) (on b8 b10) (on b8 b9)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b10)",
    "init: two blocks are on b10",
+   "init: b4 is on two blocks",
    "init: b3 is on two blocks",
-   "init: b7 is on two blocks",
+   "init: b5 is on two blocks",
    "init: b8 is on two blocks",
    "init: b6 is on two blocks",
-   "init: b5 is on two blocks",
-   "init: b4 is on two blocks"
+   "init: b7 is on two blocks"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 7: precondition of (unstack b4 b10) does not hold"
+  "why": "step 3: precondition of (unstack b3 b4) does not hold"
  },
  {
   "level": "L2",
@@ -1928,8 +2028,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L2",
@@ -1938,6 +2039,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1948,17 +2050,18 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b3) (on b1 b5) (on b1 b8) (on b1 b4) (on b1 b6) (on b1 b9) (on b1 b7)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b8) (on b1 b9) (on b1 b6) (on b1 b7) (on b1 b5) (on b1 b4) (on b1 b3)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
-   "init: two blocks are on b5",
-   "init: two blocks are on b6",
    "init: two blocks are on b7",
    "init: two blocks are on b4",
+   "init: two blocks are on b5",
+   "init: two blocks are on b6",
+   "init: two blocks are on b3",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b7 -> b2",
+   "init: blocks stacked in a loop: b3 -> b6",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1974,6 +2077,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2003,8 +2107,9 @@
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
    "goal: [+] b10 is in two places at once: (on-table b10) (on b10 b9)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b3) does not hold"
+  "why": "step 3: precondition of (unstack b3 b4) does not hold"
  },
  {
   "level": "L2",
@@ -2016,6 +2121,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2030,6 +2136,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: blocks stacked in a loop: b4 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2056,6 +2163,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -2074,8 +2182,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L2",
@@ -2093,8 +2202,9 @@
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L2",
@@ -2105,8 +2215,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2117,6 +2228,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2143,6 +2255,7 @@
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2172,6 +2285,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2190,8 +2304,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L2",
@@ -2209,13 +2324,14 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8) (on b7 b9)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b9)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
-   "init: two blocks are on b9",
    "init: two blocks are on b8",
+   "init: two blocks are on b9",
    "init: b7 is on two blocks",
    "init: blocks stacked in a loop: b9 -> b8",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2242,6 +2358,7 @@
    "init: [+] nothing is on b2b3, but (clear b2b3) is missing",
    "init: [+] nothing is on b3b1, but (clear b3b1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2252,22 +2369,22 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b5) (on b1 b6) (on b1 b4) (on b1 b3) (on b1 b2) (on b1 b7)",
-   "init: [+] b2 is in two places at once: (on b2 b7) (on b2 b5) (on b2 b6) (on b2 b4) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on b3 b5) (on b3 b7) (on b3 b4) (on b3 b6)",
-   "init: [+] b4 is in two places at once: (on b4 b7) (on b4 b5) (on b4 b6)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b7) (on b1 b6) (on b1 b5) (on b1 b4) (on b1 b3)",
+   "init: [+] b2 is in two places at once: (on b2 b7) (on b2 b6) (on b2 b5) (on b2 b4) (on b2 b3)",
+   "init: [+] b3 is in two places at once: (on b3 b7) (on b3 b6) (on b3 b5) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b7) (on b4 b6) (on b4 b5)",
    "init: [+] b5 is in two places at once: (on b5 b7) (on b5 b6)",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b5",
    "init: two blocks are on b7",
-   "init: two blocks are on b4",
    "init: two blocks are on b6",
+   "init: two blocks are on b5",
+   "init: two blocks are on b4",
    "init: two blocks are on b3",
+   "init: b4 is on two blocks",
    "init: b1 is on two blocks",
+   "init: b2 is on two blocks",
    "init: b3 is on two blocks",
    "init: b5 is on two blocks",
-   "init: b2 is on two blocks",
-   "init: b4 is on two blocks",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] (clear b4) but something is on it or it is held",
@@ -2275,6 +2392,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2286,8 +2404,9 @@
   "conform": true,
   "violations": [
    "init: [+] b6 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b1 -> b5"
+   "init: blocks stacked in a loop: b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2314,6 +2433,7 @@
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2327,6 +2447,7 @@
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2346,6 +2467,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2364,6 +2486,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2374,13 +2497,15 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b3 is in two places at once: (on b3 b7) (on b3 b2)",
+   "init: [+] b3 is in two places at once: (on b3 b2) (on b3 b7)",
    "init: [+] b4 is in two places at once: (on b4 b8) (on b4 b3)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
    "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: blocks stacked in a loop: b4 -> b3 -> b7 -> b6 -> b5",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2393,8 +2518,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2408,6 +2534,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2422,6 +2549,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2435,12 +2563,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room3) (carry ball3 gripper3)",
-   "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 28: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 29: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2453,8 +2582,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 27: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 28: precondition of (pick ball3 room3 gripper3) does not hold"
  },
  {
   "level": "L2",
@@ -2466,8 +2596,9 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 19: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 20: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2478,9 +2609,10 @@
   "violations": [
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2494,6 +2626,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2508,8 +2641,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 13: precondition of (pick ball2 room1 gripper1) does not hold"
+  "why": "step 11: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2524,6 +2658,7 @@
    "goal: [+] the robot is in 2 rooms",
    "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 37: precondition of (pick ball4 room2 gripper4) does not hold"
  },
@@ -2537,12 +2672,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2553,6 +2689,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2567,12 +2704,13 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 40: precondition of (pick ball1 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2581,10 +2719,11 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2595,6 +2734,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2605,6 +2745,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2620,6 +2761,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2636,15 +2778,16 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)",
-   "goal: gripper3 holds 3 balls",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: gripper1 holds 2 balls",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: gripper2 holds 3 balls",
    "goal: [+] gripper2 is free and carries a ball",
    "goal: gripper4 holds 2 balls",
    "goal: [+] gripper4 is free and carries a ball",
-   "goal: gripper1 holds 2 balls",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: gripper3 holds 3 balls",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2663,6 +2806,7 @@
    "init: [+] ball6 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2678,6 +2822,7 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2692,8 +2837,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 30: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 31: precondition of (pick ball1 room2 gripper2) does not hold"
  },
  {
   "level": "L2",
@@ -2709,8 +2855,9 @@
    "goal: gripper1 holds 2 balls",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 36: precondition of (pick ball1 room1 gripper1) does not hold"
+  "why": "step 36: precondition of (pick ball2 room1 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2726,6 +2873,7 @@
    "init: [+] ball5 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2741,8 +2889,9 @@
    "init: [+] gripper3 is neither free nor carrying",
    "init: [+] gripper4 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 5: precondition of (pick ball2 room2 gripper3) does not hold"
+  "why": "step 5: precondition of (pick ball2 room2 gripper4) does not hold"
  },
  {
   "level": "L2",
@@ -2757,6 +2906,7 @@
    "init: [+] gripper4 is neither free nor carrying",
    "init: [+] gripper5 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2767,6 +2917,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2779,6 +2930,7 @@
   "violations": [
    "goal: [+] the robot is in 3 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -2789,6 +2941,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2799,6 +2952,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2809,6 +2963,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2819,6 +2974,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -2829,6 +2985,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2839,6 +2996,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2857,6 +3015,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2870,6 +3029,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2896,6 +3056,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2908,6 +3069,7 @@
   "violations": [
    "init: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2918,6 +3080,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2948,8 +3111,9 @@
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
    "goal: two blocks are on b2"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L3",
@@ -2958,6 +3122,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2980,16 +3145,17 @@
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4) (on b5 b6)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
    "goal: two blocks are on b1",
-   "goal: two blocks are on b4",
    "goal: two blocks are on b2",
+   "goal: two blocks are on b4",
    "goal: two blocks are on b5",
    "goal: b2 is on two blocks",
    "goal: b4 is on two blocks",
-   "goal: b1 is on two blocks",
    "goal: b5 is on two blocks",
+   "goal: b1 is on two blocks",
    "goal: blocks stacked in a loop: b2 -> b3",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3003,6 +3169,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3028,8 +3195,9 @@
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L3",
@@ -3059,6 +3227,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3069,10 +3238,9 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b8)",
+   "init: [+] b1 is in two places at once: (on b1 b8) (on b1 b2)",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b9 -> b10 -> b1 -> b8",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -3086,7 +3254,7 @@
    "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b1)",
    "goal: two blocks are on b1",
    "goal: b10 is on two blocks",
-   "goal: blocks stacked in a loop: b10 -> b1",
+   "goal: blocks stacked in a loop: b1 -> b10",
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
@@ -3098,6 +3266,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3108,6 +3277,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3118,6 +3288,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3129,7 +3300,7 @@
   "conform": true,
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held",
-   "init: [+] b7 is in two places at once: (on b7 b1) (on b7 b6)",
+   "init: [+] b7 is in two places at once: (on b7 b6) (on b7 b1)",
    "init: two blocks are on b2",
    "init: b7 is on two blocks",
    "init: blocks stacked in a loop: b2 -> b10 -> b9 -> b8",
@@ -3140,7 +3311,7 @@
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
-   "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b1) (on b7 b6)",
+   "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b6) (on b7 b1)",
    "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b2)",
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
    "goal: [+] b10 is in two places at once: (on-table b10) (on b10 b9)",
@@ -3148,6 +3319,7 @@
    "goal: two blocks are on b2",
    "goal: b7 is on two blocks"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3158,6 +3330,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3180,6 +3353,7 @@
    "goal: two blocks are on b2",
    "goal: blocks stacked in a loop: b2 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3190,6 +3364,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3209,6 +3384,7 @@
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3224,6 +3400,7 @@
    "init: [+] nothing is on b6, but (clear b6) is missing",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3235,33 +3412,34 @@
   "conform": true,
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b2) (on b3 b9)",
-   "init: [+] b4 is in two places at once: (on b4 b8) (on b4 b5) (on b4 b4) (on b4 b3)",
-   "init: [+] b5 is in two places at once: (on b5 b7) (on b5 b4) (on b5 b6) (on b5 b3)",
-   "init: [+] b6 is in two places at once: (on b6 b7) (on b6 b5) (on b6 b6) (on b6 b2)",
-   "init: [+] b7 is in two places at once: (on b7 b1) (on b7 b8) (on b7 b5) (on b7 b6)",
-   "init: [+] b8 is in two places at once: (on b8 b9) (on b8 b7) (on b8 b10)",
-   "init: [+] b9 is in two places at once: (on b9 b10) (on b9 b8) (on b9 b1)",
-   "init: two blocks are on b1",
-   "init: two blocks are on b10",
+   "init: [+] b3 is in two places at once: (on b3 b2) (on b3 b9) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b5) (on b4 b4) (on b4 b3) (on b4 b8)",
+   "init: [+] b5 is in two places at once: (on b5 b4) (on b5 b3) (on b5 b7) (on b5 b6)",
+   "init: [+] b6 is in two places at once: (on b6 b5) (on b6 b2) (on b6 b7) (on b6 b6)",
+   "init: [+] b7 is in two places at once: (on b7 b6) (on b7 b1) (on b7 b5) (on b7 b8)",
+   "init: [+] b8 is in two places at once: (on b8 b10) (on b8 b7) (on b8 b9)",
+   "init: [+] b9 is in two places at once: (on b9 b8) (on b9 b10) (on b9 b1)",
    "init: two blocks are on b4",
-   "init: two blocks are on b9",
-   "init: two blocks are on b8",
-   "init: two blocks are on b7",
-   "init: two blocks are on b2",
-   "init: two blocks are on b6",
    "init: two blocks are on b5",
    "init: two blocks are on b3",
-   "init: b7 is on two blocks",
-   "init: b9 is on two blocks",
-   "init: b3 is on two blocks",
-   "init: b4 is on two blocks",
-   "init: b8 is on two blocks",
+   "init: two blocks are on b6",
+   "init: two blocks are on b8",
+   "init: two blocks are on b2",
+   "init: two blocks are on b1",
+   "init: two blocks are on b10",
+   "init: two blocks are on b9",
+   "init: two blocks are on b7",
    "init: b5 is on two blocks",
    "init: b6 is on two blocks",
-   "init: blocks stacked in a loop: b2 -> b3 -> b9 -> b1",
+   "init: b7 is on two blocks",
+   "init: b9 is on two blocks",
+   "init: b4 is on two blocks",
+   "init: b8 is on two blocks",
+   "init: b3 is on two blocks",
+   "init: blocks stacked in a loop: b6",
    "init: [+] (clear b1) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3280,8 +3458,9 @@
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b7)",
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b3) does not hold"
+  "why": "step 3: precondition of (unstack b3 b4) does not hold"
  },
  {
   "level": "L3",
@@ -3290,6 +3469,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3300,17 +3480,18 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b3) (on b1 b5) (on b1 b8) (on b1 b4) (on b1 b6) (on b1 b9) (on b1 b7)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b8) (on b1 b9) (on b1 b6) (on b1 b7) (on b1 b5) (on b1 b4) (on b1 b3)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
-   "init: two blocks are on b5",
-   "init: two blocks are on b6",
    "init: two blocks are on b7",
    "init: two blocks are on b4",
+   "init: two blocks are on b5",
+   "init: two blocks are on b6",
+   "init: two blocks are on b3",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b7 -> b2",
+   "init: blocks stacked in a loop: b3 -> b6",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3324,6 +3505,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3337,6 +3519,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b10 b9) does not hold"
  },
@@ -3350,6 +3533,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3364,6 +3548,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: blocks stacked in a loop: b4 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3390,6 +3575,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3409,6 +3595,7 @@
    "init: [+] nothing is on b3b2, but (clear b3b2) is missing",
    "init: [+] nothing is on b4b3, but (clear b4b3) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3427,8 +3614,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L3",
@@ -3446,8 +3634,9 @@
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L3",
@@ -3458,8 +3647,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3476,6 +3666,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b4, but (clear b4) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3502,6 +3693,7 @@
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3549,6 +3741,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3567,8 +3760,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L3",
@@ -3586,13 +3780,14 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8) (on b7 b9)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b9)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
-   "init: two blocks are on b9",
    "init: two blocks are on b8",
+   "init: two blocks are on b9",
    "init: b7 is on two blocks",
    "init: blocks stacked in a loop: b9 -> b8",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3619,6 +3814,7 @@
    "init: [+] nothing is on b2b3, but (clear b2b3) is missing",
    "init: [+] nothing is on b3b1, but (clear b3b1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3629,22 +3825,22 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b5) (on b1 b6) (on b1 b4) (on b1 b3) (on b1 b2) (on b1 b7)",
-   "init: [+] b2 is in two places at once: (on b2 b7) (on b2 b5) (on b2 b6) (on b2 b4) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on b3 b5) (on b3 b7) (on b3 b4) (on b3 b6)",
-   "init: [+] b4 is in two places at once: (on b4 b7) (on b4 b5) (on b4 b6)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b7) (on b1 b6) (on b1 b5) (on b1 b4) (on b1 b3)",
+   "init: [+] b2 is in two places at once: (on b2 b7) (on b2 b6) (on b2 b5) (on b2 b4) (on b2 b3)",
+   "init: [+] b3 is in two places at once: (on b3 b7) (on b3 b6) (on b3 b5) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b7) (on b4 b6) (on b4 b5)",
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: [+] b6 is nowhere: not on the table, on a block, or held",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b5",
    "init: two blocks are on b7",
-   "init: two blocks are on b4",
    "init: two blocks are on b6",
+   "init: two blocks are on b5",
+   "init: two blocks are on b4",
    "init: two blocks are on b3",
-   "init: b1 is on two blocks",
-   "init: b3 is on two blocks",
-   "init: b2 is on two blocks",
    "init: b4 is on two blocks",
+   "init: b1 is on two blocks",
+   "init: b2 is on two blocks",
+   "init: b3 is on two blocks",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] (clear b4) but something is on it or it is held",
@@ -3652,6 +3848,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3663,8 +3860,9 @@
   "conform": true,
   "violations": [
    "init: [+] b6 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b1 -> b5"
+   "init: blocks stacked in a loop: b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3691,6 +3889,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3704,6 +3903,7 @@
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3722,6 +3922,7 @@
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b1)",
    "init: blocks stacked in a loop: b6 -> b1 -> b4 -> b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3750,6 +3951,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3768,6 +3970,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3785,6 +3988,7 @@
    "init: [+] nothing is on b6, but (clear b6) is missing",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3797,8 +4001,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3812,6 +4017,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3826,6 +4032,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3839,12 +4046,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room3) (carry ball3 gripper3)",
-   "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 28: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 29: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3857,8 +4065,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 27: precondition of (pick ball3 room1 gripper1) does not hold"
+  "why": "step 28: precondition of (pick ball3 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3874,8 +4083,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 4: precondition of (pick ball1 room1 gripper3) does not hold"
+  "why": "step 5: precondition of (pick ball1 room1 gripper4) does not hold"
  },
  {
   "level": "L3",
@@ -3886,9 +4096,10 @@
   "violations": [
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3902,6 +4113,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3916,8 +4128,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 13: precondition of (pick ball2 room1 gripper1) does not hold"
+  "why": "step 11: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3931,6 +4144,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3944,12 +4158,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3965,8 +4180,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 44: precondition of (pick ball2 room1 gripper1) does not hold"
+  "why": "step 36: precondition of (pick ball4 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3979,12 +4195,13 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 36: precondition of (pick ball1 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3993,6 +4210,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4003,6 +4221,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4013,6 +4232,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4025,9 +4245,10 @@
   "violations": [
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4044,6 +4265,7 @@
    "init: [+] gripper4 is neither free nor carrying",
    "init: [+] gripper5 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 5: precondition of (pick ball2 room2 gripper3) does not hold"
  },
@@ -4060,15 +4282,16 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)",
-   "goal: gripper3 holds 2 balls",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: gripper1 holds 2 balls",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: gripper2 holds 2 balls",
    "goal: [+] gripper2 is free and carries a ball",
    "goal: gripper4 holds 2 balls",
    "goal: [+] gripper4 is free and carries a ball",
-   "goal: gripper1 holds 2 balls",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: gripper3 holds 2 balls",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4088,6 +4311,7 @@
    "init: [+] room1 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4103,8 +4327,9 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 29: precondition of (pick ball3 room2 gripper2) does not hold"
+  "why": "step 29: precondition of (pick ball1 room2 gripper4) does not hold"
  },
  {
   "level": "L3",
@@ -4121,8 +4346,9 @@
    "goal: gripper1 holds 2 balls",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 37: precondition of (pick ball1 room2 gripper1) does not hold"
+  "why": "step 37: precondition of (pick ball2 room2 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -4138,6 +4364,7 @@
    "init: [+] ball5 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4153,8 +4380,9 @@
    "init: [+] gripper3 is neither free nor carrying",
    "init: [+] gripper4 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 5: precondition of (pick ball2 room2 gripper3) does not hold"
+  "why": "step 5: precondition of (pick ball2 room2 gripper4) does not hold"
  },
  {
   "level": "L3",
@@ -4163,6 +4391,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4175,6 +4404,7 @@
   "violations": [
    "goal: [+] the robot is in 3 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4185,6 +4415,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4195,6 +4426,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4205,6 +4437,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4215,6 +4448,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4225,6 +4459,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4235,6 +4470,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4245,6 +4481,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4255,6 +4492,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4268,6 +4506,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4299,6 +4538,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4311,6 +4551,7 @@
   "violations": [
    "init: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4340,8 +4581,9 @@
    "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "goal: two blocks are on b2"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L3n",
@@ -4350,6 +4592,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4371,16 +4614,17 @@
    "goal: [+] b5 is in two places at once: (on b5 b4) (on b5 b6)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
    "goal: two blocks are on b1",
-   "goal: two blocks are on b4",
    "goal: two blocks are on b2",
+   "goal: two blocks are on b4",
    "goal: two blocks are on b5",
    "goal: b2 is on two blocks",
    "goal: b4 is on two blocks",
-   "goal: b1 is on two blocks",
    "goal: b5 is on two blocks",
+   "goal: b1 is on two blocks",
    "goal: blocks stacked in a loop: b2 -> b3",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4410,6 +4654,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4423,6 +4668,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4433,9 +4679,10 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: blocks stacked in a loop: b6 -> b4",
+   "init: blocks stacked in a loop: b4 -> b6",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4461,8 +4708,9 @@
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "goal: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L3n",
@@ -4492,6 +4740,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4514,6 +4763,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4524,6 +4774,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4534,6 +4785,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4551,8 +4803,9 @@
    "goal: [+] b10 is in two places at once: (on-table b10) (on b10 b9)",
    "goal: two blocks are on b2"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b10 b9) does not hold"
+  "why": "step 5: precondition of (unstack b10 b9) does not hold"
  },
  {
   "level": "L3n",
@@ -4561,6 +4814,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4582,6 +4836,7 @@
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4592,6 +4847,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4611,6 +4867,7 @@
    "goal: two blocks are on b2",
    "goal: blocks stacked in a loop: b2 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4633,6 +4890,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4646,6 +4904,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4656,6 +4915,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4678,6 +4938,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -4689,27 +4950,28 @@
   "conform": true,
   "violations": [
    "init: [+] b9 is in two places at once: (on b9 b7) (on b9 b8)",
-   "init: [+] b10 is in two places at once: (on b10 b9) (on b10 b1)",
+   "init: [+] b10 is in two places at once: (on b10 b1) (on b10 b9)",
+   "init: two blocks are on b5",
    "init: two blocks are on b3",
    "init: two blocks are on b4",
-   "init: two blocks are on b5",
-   "init: b9 is on two blocks",
    "init: b10 is on two blocks",
-   "init: blocks stacked in a loop: b5 -> b3 -> b4",
+   "init: b9 is on two blocks",
+   "init: blocks stacked in a loop: b4 -> b5 -> b3",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing",
-   "goal: [+] b9 is in two places at once: (on b9 b2) (on b9 b3)",
-   "goal: [+] b10 is in two places at once: (on b10 b4) (on b10 b1) (on b10 b3) (on b10 b5)",
-   "goal: two blocks are on b3",
+   "goal: [+] b9 is in two places at once: (on b9 b3) (on b9 b2)",
+   "goal: [+] b10 is in two places at once: (on b10 b5) (on b10 b4) (on b10 b3) (on b10 b1)",
+   "goal: two blocks are on b5",
    "goal: two blocks are on b4",
+   "goal: two blocks are on b3",
    "goal: two blocks are on b10",
    "goal: two blocks are on b2",
-   "goal: two blocks are on b5",
    "goal: b10 is on two blocks",
    "goal: b9 is on two blocks",
-   "goal: blocks stacked in a loop: b5 -> b3 -> b10",
+   "goal: blocks stacked in a loop: b10 -> b1",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4725,13 +4987,14 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
-   "goal: blocks stacked in a loop: b5 -> b6",
+   "goal: blocks stacked in a loop: b6 -> b5",
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -4745,6 +5008,7 @@
    "init: two blocks are on btable",
    "goal: two blocks are on btable"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -4760,6 +5024,7 @@
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b1)",
    "goal: two blocks are on b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4777,6 +5042,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -4798,8 +5064,9 @@
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b5)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 3: precondition of (unstack b4 b3) does not hold"
+  "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L4",
@@ -4818,18 +5085,18 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: [+] b2 is in two places at once: (on b2 btable) (on b2 b1)",
-   "goal: [+] b8 is in two places at once: (on b8 b9) (on b8 b7)",
-   "goal: [+] b9 is in two places at once: (on b9 b10) (on b9 b8)",
-   "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 btable)",
-   "goal: two blocks are on b9",
+   "goal: [+] b2 is in two places at once: (on b2 b1) (on b2 btable)",
+   "goal: [+] b8 is in two places at once: (on b8 b7) (on b8 b9)",
+   "goal: [+] b9 is in two places at once: (on b9 b8) (on b9 b10)",
+   "goal: [+] b10 is in two places at once: (on b10 btable) (on b10 b9)",
    "goal: two blocks are on btable",
    "goal: two blocks are on b8",
+   "goal: two blocks are on b9",
    "goal: b9 is on two blocks",
-   "goal: b10 is on two blocks",
    "goal: b2 is on two blocks",
+   "goal: b10 is on two blocks",
    "goal: b8 is on two blocks",
-   "goal: blocks stacked in a loop: b8 -> b7",
+   "goal: blocks stacked in a loop: b9 -> b10",
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
@@ -4841,6 +5108,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -4854,6 +5122,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4864,6 +5133,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -4874,7 +5144,7 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b7 is in two places at once: (on b7 b5) (on b7 b6) (on b7 b4)",
+   "init: [+] b7 is in two places at once: (on b7 b5) (on b7 b4) (on b7 b6)",
    "init: two blocks are on b5",
    "init: two blocks are on b4",
    "init: b7 is on two blocks",
@@ -4882,17 +5152,19 @@
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b4)",
    "goal: [+] b3 is in two places at once: (on b3 b5) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on b4 b6) (on b4 b1)",
-   "goal: [+] b5 is in two places at once: (on b5 b7) (on b5 b4)",
+   "goal: [+] b5 is in two places at once: (on b5 b4) (on b5 b7)",
    "goal: [+] b6 is in two places at once: (on b6 b8) (on b6 b5)",
+   "goal: two blocks are on b6",
    "goal: two blocks are on b5",
    "goal: two blocks are on b4",
-   "goal: two blocks are on b6",
-   "goal: b3 is on two blocks",
-   "goal: b5 is on two blocks",
    "goal: b4 is on two blocks",
+   "goal: b3 is on two blocks",
    "goal: b6 is on two blocks",
+   "goal: b5 is on two blocks",
+   "goal: blocks stacked in a loop: b6 -> b5 -> b7",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4912,6 +5184,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4925,6 +5198,7 @@
    "init: blocks stacked in a loop: b8 -> b9 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6 -> b7",
    "init: [+] (clear b1) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4938,6 +5212,7 @@
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b8)",
    "goal: [+] (clear b1) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -4964,6 +5239,7 @@
    "goal: two blocks are on b2",
    "goal: blocks stacked in a loop: b2 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -4981,6 +5257,7 @@
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b6)"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -5000,6 +5277,7 @@
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
    "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5016,6 +5294,7 @@
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b10)",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5037,6 +5316,7 @@
    "init: [+] (clear b10) but something is on it or it is held",
    "goal: two blocks are on btable"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5054,6 +5334,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5071,9 +5352,10 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held",
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
-   "goal: blocks stacked in a loop: b1 -> b2 -> b7 -> b6 -> b5 -> b4 -> b3",
+   "goal: blocks stacked in a loop: b2 -> b7 -> b6 -> b5 -> b4 -> b3 -> b1",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -5084,7 +5366,7 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b3) (on b1 b2)",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b3)",
    "goal: two blocks are on b3",
    "goal: b1 is on two blocks",
    "goal: [+] (clear b2) but something is on it or it is held",
@@ -5096,6 +5378,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5106,22 +5389,23 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: [+] b3 is in two places at once: (on b3 b4) (on b3 b10)",
+   "goal: [+] b3 is in two places at once: (on b3 b10) (on b3 b4)",
    "goal: [+] b4 is in two places at once: (on b4 b10) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on b5 b10) (on b5 b6)",
-   "goal: [+] b6 is in two places at once: (on b6 b10) (on b6 b7)",
-   "goal: [+] b7 is in two places at once: (on b7 b8) (on b7 b10)",
+   "goal: [+] b6 is in two places at once: (on b6 b7) (on b6 b10)",
+   "goal: [+] b7 is in two places at once: (on b7 b10) (on b7 b8)",
    "goal: [+] b8 is in two places at once: (on b8 b9) (on b8 b10)",
    "goal: two blocks are on b10",
-   "goal: b8 is on two blocks",
-   "goal: b6 is on two blocks",
    "goal: b7 is on two blocks",
-   "goal: b3 is on two blocks",
+   "goal: b8 is on two blocks",
+   "goal: b5 is on two blocks",
+   "goal: b6 is on two blocks",
    "goal: b4 is on two blocks",
-   "goal: b5 is on two blocks"
+   "goal: b3 is on two blocks"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 26: precondition of (stack b6 b10) does not hold"
+  "why": "step 22: precondition of (stack b8 b10) does not hold"
  },
  {
   "level": "L4",
@@ -5146,6 +5430,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5161,6 +5446,7 @@
    "init: [+] nothing is on b6, but (clear b6) is missing",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5175,6 +5461,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5200,9 +5487,9 @@
    "init: [+] b8_1 is nowhere: not on the table, on a block, or held",
    "init: [+] b9_1 is nowhere: not on the table, on a block, or held",
    "init: [+] b10_1 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
-   "init: two blocks are on b5",
    "init: two blocks are on b4",
+   "init: two blocks are on b5",
+   "init: two blocks are on b3",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b7_1, but (clear b7_1) is missing",
    "init: [+] nothing is on b3_1, but (clear b3_1) is missing",
@@ -5218,19 +5505,20 @@
    "init: [+] nothing is on b8_1, but (clear b8_1) is missing",
    "init: [+] nothing is on b9_1, but (clear b9_1) is missing",
    "init: [+] nothing is on b10_1, but (clear b10_1) is missing",
-   "goal: [+] b3 is in two places at once: (on b3 b4) (on b3 b10)",
+   "goal: [+] b3 is in two places at once: (on b3 b10) (on b3 b4)",
    "goal: [+] b4 is in two places at once: (on b4 b10) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on b5 b10) (on b5 b6)",
-   "goal: [+] b6 is in two places at once: (on b6 b10) (on b6 b3) (on b6 b5)",
+   "goal: [+] b6 is in two places at once: (on b6 b10) (on b6 b5) (on b6 b3)",
    "goal: two blocks are on b10",
-   "goal: two blocks are on b3",
    "goal: two blocks are on b5",
-   "goal: b6 is on two blocks",
-   "goal: b3 is on two blocks",
-   "goal: b4 is on two blocks",
+   "goal: two blocks are on b3",
    "goal: b5 is on two blocks",
-   "goal: blocks stacked in a loop: b6 -> b5"
+   "goal: b6 is on two blocks",
+   "goal: b4 is on two blocks",
+   "goal: b3 is on two blocks",
+   "goal: blocks stacked in a loop: b5 -> b6 -> b3 -> b4"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -5248,8 +5536,9 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+  "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L4",
@@ -5275,8 +5564,8 @@
    "init: [+] b6b4 is nowhere: not on the table, on a block, or held",
    "init: [+] b7b5 is nowhere: not on the table, on a block, or held",
    "init: [+] b8b6 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b7",
    "init: two blocks are on b2",
+   "init: two blocks are on b7",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5b3, but (clear b5b3) is missing",
    "init: [+] nothing is on b3b4, but (clear b3b4) is missing",
@@ -5299,8 +5588,9 @@
    "init: [+] nothing is on b6b4, but (clear b6b4) is missing",
    "init: [+] nothing is on b7b5, but (clear b7b5) is missing",
    "init: [+] nothing is on b8b6, but (clear b8b6) is missing",
-   "goal: blocks stacked in a loop: b7"
+   "goal: blocks stacked in a loop: b3"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -5313,30 +5603,30 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b2 is in two places at once: (on b2 b9) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b1)",
-   "init: [+] b4 is in two places at once: (on b4 b2) (on b4 b5)",
+   "init: [+] b3 is in two places at once: (on b3 b1) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b5) (on b4 b2)",
    "init: [+] b5 is in two places at once: (on b5 b3) (on b5 b6)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
    "init: two blocks are on b9",
+   "init: two blocks are on b3",
    "init: two blocks are on b2",
-   "init: b5 is on two blocks",
-   "init: b3 is on two blocks",
    "init: b2 is on two blocks",
    "init: b4 is on two blocks",
-   "init: blocks stacked in a loop: b3 -> b1 -> b2",
+   "init: b5 is on two blocks",
+   "init: b3 is on two blocks",
+   "init: blocks stacked in a loop: b2 -> b3 -> b4",
    "init: [+] (clear b9) but something is on it or it is held",
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
-   "goal: [+] b5 is in two places at once: (on b5 b6) (on b5 b3)",
-   "goal: [+] b8 is in two places at once: (on b8 b9) (on b8 b7)",
+   "goal: [+] b5 is in two places at once: (on b5 b3) (on b5 b6)",
+   "goal: [+] b8 is in two places at once: (on b8 b7) (on b8 b9)",
    "goal: [+] b9 is in two places at once: (on b9 b8) (on b9 b1)",
-   "goal: two blocks are on b7",
-   "goal: two blocks are on b8",
    "goal: two blocks are on b3",
-   "goal: b8 is on two blocks",
-   "goal: b9 is on two blocks",
+   "goal: two blocks are on b8",
+   "goal: two blocks are on b7",
    "goal: b5 is on two blocks",
-   "goal: blocks stacked in a loop: b3 -> b4 -> b5",
+   "goal: b9 is on two blocks",
+   "goal: b8 is on two blocks",
+   "goal: blocks stacked in a loop: b5 -> b6 -> b7 -> b8 -> b9 -> b1 -> b2 -> b3 -> b4",
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
@@ -5347,6 +5637,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -5359,12 +5650,13 @@
   "violations": [
    "init: two blocks are on b3",
    "init: two blocks are on b4",
-   "init: blocks stacked in a loop: b7 -> b3 -> b4 -> b5 -> b6",
+   "init: blocks stacked in a loop: b6 -> b7 -> b3 -> b4 -> b5",
    "init: [+] the arm is neither empty nor holding a block",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] nothing is on b8, but (clear b8) is missing",
-   "goal: blocks stacked in a loop: b1 -> b8"
+   "goal: blocks stacked in a loop: b8 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -5382,8 +5674,9 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b4 b3) does not hold"
+  "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L4",
@@ -5396,21 +5689,21 @@
    "init: [+] b2 is in two places at once: (on b2 b1) (on b2 b7)",
    "init: [+] b3 is in two places at once: (on b3 b2) (on b3 b8)",
    "init: [+] b4 is in two places at once: (on b4 b9) (on b4 b3)",
-   "init: [+] b5 is in two places at once: (on b5 b4) (on b5 b10)",
+   "init: [+] b5 is in two places at once: (on b5 b10) (on b5 b4)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] b10 is nowhere: not on the table, on a block, or held",
    "init: two blocks are on b10",
    "init: b2 is on two blocks",
    "init: b5 is on two blocks",
-   "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: b4 is on two blocks",
    "init: [+] (clear b10) but something is on it or it is held",
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
+   "goal: two blocks are on b3",
    "goal: two blocks are on b4",
    "goal: two blocks are on b5",
-   "goal: two blocks are on b3",
-   "goal: blocks stacked in a loop: b3 -> b4 -> b5",
+   "goal: blocks stacked in a loop: b5 -> b3 -> b4",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
@@ -5418,6 +5711,7 @@
    "goal: [+] (clear b6) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -5450,16 +5744,17 @@
    "init: [+] nothing is on b31, but (clear b31) is missing",
    "init: [+] nothing is on b41, but (clear b41) is missing",
    "init: [+] (clear b101) but something is on it or it is held",
-   "goal: [+] b2 is in two places at once: (on b2 b71) (on b2 b30)",
-   "goal: [+] b3 is in two places at once: (on b3 b81) (on b3 b40)",
+   "goal: [+] b2 is in two places at once: (on b2 b30) (on b2 b71)",
+   "goal: [+] b3 is in two places at once: (on b3 b40) (on b3 b81)",
    "goal: [+] b4 is in two places at once: (on b4 b91) (on b4 b51)",
-   "goal: [+] b5 is in two places at once: (on b5 b101) (on b5 b61)",
+   "goal: [+] b5 is in two places at once: (on b5 b61) (on b5 b101)",
+   "goal: b3 is on two blocks",
    "goal: b4 is on two blocks",
    "goal: b2 is on two blocks",
-   "goal: b3 is on two blocks",
    "goal: b5 is on two blocks",
    "goal: [+] (clear b101) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -5475,7 +5770,7 @@
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
    "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
-   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8) (on b7 b6)",
+   "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6) (on b7 b8)",
    "init: b7 is on two blocks",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing",
@@ -5494,8 +5789,9 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b7 b8) does not hold"
  },
  {
   "level": "L4",
@@ -5506,20 +5802,21 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b2 is in two places at once: (on b2 b9) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b1)",
-   "init: [+] b4 is in two places at once: (on b4 b2) (on b4 b5)",
+   "init: [+] b3 is in two places at once: (on b3 b1) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on b4 b5) (on b4 b2)",
    "init: [+] b5 is in two places at once: (on b5 b3) (on b5 b6)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
    "init: two blocks are on b9",
+   "init: two blocks are on b3",
    "init: two blocks are on b2",
-   "init: b5 is on two blocks",
-   "init: b3 is on two blocks",
    "init: b2 is on two blocks",
    "init: b4 is on two blocks",
-   "init: blocks stacked in a loop: b3 -> b1 -> b2",
+   "init: b5 is on two blocks",
+   "init: b3 is on two blocks",
+   "init: blocks stacked in a loop: b2 -> b3 -> b4",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -5540,8 +5837,9 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L4",
@@ -5560,6 +5858,7 @@
    "goal: [+] (clear b6) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b1 b2) does not hold"
  },
@@ -5574,6 +5873,7 @@
    "init: [+] b6 is nowhere: not on the table, on a block, or held",
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5599,9 +5899,9 @@
    "init: [+] b8_1 is nowhere: not on the table, on a block, or held",
    "init: [+] b9_1 is nowhere: not on the table, on a block, or held",
    "init: [+] b10_1 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
-   "init: two blocks are on b5",
    "init: two blocks are on b4",
+   "init: two blocks are on b5",
+   "init: two blocks are on b3",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b7_1, but (clear b7_1) is missing",
    "init: [+] nothing is on b3_1, but (clear b3_1) is missing",
@@ -5617,19 +5917,20 @@
    "init: [+] nothing is on b8_1, but (clear b8_1) is missing",
    "init: [+] nothing is on b9_1, but (clear b9_1) is missing",
    "init: [+] nothing is on b10_1, but (clear b10_1) is missing",
-   "goal: [+] b3 is in two places at once: (on b3 b4) (on b3 b10)",
+   "goal: [+] b3 is in two places at once: (on b3 b10) (on b3 b4)",
    "goal: [+] b4 is in two places at once: (on b4 b10) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on b5 b10) (on b5 b6)",
-   "goal: [+] b6 is in two places at once: (on b6 b10) (on b6 b3) (on b6 b5)",
+   "goal: [+] b6 is in two places at once: (on b6 b10) (on b6 b5) (on b6 b3)",
    "goal: two blocks are on b10",
-   "goal: two blocks are on b3",
    "goal: two blocks are on b5",
-   "goal: b6 is on two blocks",
-   "goal: b3 is on two blocks",
-   "goal: b4 is on two blocks",
+   "goal: two blocks are on b3",
    "goal: b5 is on two blocks",
-   "goal: blocks stacked in a loop: b6 -> b5"
+   "goal: b6 is on two blocks",
+   "goal: b4 is on two blocks",
+   "goal: b3 is on two blocks",
+   "goal: blocks stacked in a loop: b5 -> b6 -> b3 -> b4"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -5656,6 +5957,7 @@
    "goal: [+] (clear b6) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5670,33 +5972,33 @@
    "init: [+] b2 is in two places at once: (on b2 b1) (on b2 b7)",
    "init: [+] b3 is in two places at once: (on b3 b2) (on b3 b8)",
    "init: [+] b4 is in two places at once: (on b4 b9) (on b4 b3)",
-   "init: [+] b5 is in two places at once: (on b5 b4) (on b5 b10)",
+   "init: [+] b5 is in two places at once: (on b5 b10) (on b5 b4)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] b10 is nowhere: not on the table, on a block, or held",
    "init: two blocks are on b10",
    "init: b2 is on two blocks",
    "init: b5 is on two blocks",
-   "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: b4 is on two blocks",
    "init: [+] (clear b10) but something is on it or it is held",
    "goal: [+] b1 is in two places at once: (on b1 b10) (on b1 b2)",
-   "goal: [+] b2 is in two places at once: (on b2 b6) (on b2 b3) (on b2 b10)",
-   "goal: [+] b3 is in two places at once: (on b3 b4) (on b3 b10) (on b3 b7)",
+   "goal: [+] b2 is in two places at once: (on b2 b10) (on b2 b6) (on b2 b3)",
+   "goal: [+] b3 is in two places at once: (on b3 b10) (on b3 b7) (on b3 b4)",
    "goal: [+] b4 is in two places at once: (on b4 b7) (on b4 b5) (on b4 b10)",
    "goal: [+] b5 is in two places at once: (on b5 b4) (on b5 b3) (on b5 b10)",
    "goal: [+] b6 is in two places at once: (on b6 b5) (on b6 b10)",
+   "goal: two blocks are on b7",
    "goal: two blocks are on b10",
    "goal: two blocks are on b4",
-   "goal: two blocks are on b7",
-   "goal: two blocks are on b5",
    "goal: two blocks are on b3",
-   "goal: b3 is on two blocks",
-   "goal: b5 is on two blocks",
-   "goal: b1 is on two blocks",
+   "goal: two blocks are on b5",
    "goal: b4 is on two blocks",
-   "goal: b6 is on two blocks",
    "goal: b2 is on two blocks",
+   "goal: b5 is on two blocks",
+   "goal: b6 is on two blocks",
+   "goal: b1 is on two blocks",
+   "goal: b3 is on two blocks",
    "goal: blocks stacked in a loop: b10",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
@@ -5706,6 +6008,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -5718,9 +6021,10 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: two blocks are on b3",
-   "init: blocks stacked in a loop: b7 -> b3 -> b4 -> b5 -> b6",
+   "init: blocks stacked in a loop: b6 -> b7 -> b3 -> b4 -> b5",
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -5739,6 +6043,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5759,8 +6064,9 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L4",
@@ -5772,6 +6078,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5786,6 +6093,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5799,10 +6107,11 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
-   "init: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper1 is free and carries a ball",
+   "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5816,11 +6125,12 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper3 is free and carries a ball",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
+   "init: [+] gripper2 is free and carries a ball",
+   "init: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5834,8 +6144,9 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 19: precondition of (pick ball1 room1 gripper3) does not hold"
+  "why": "step 24: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -5850,6 +6161,7 @@
    "init: [+] ball4 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5863,6 +6175,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5878,11 +6191,12 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] ball4 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms",
-   "init: [+] gripper3 is free and carries a ball",
+   "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper4 is free and carries a ball",
-   "init: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper3 is free and carries a ball",
+   "init: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5899,6 +6213,7 @@
    "init: [+] ball4 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5912,6 +6227,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5925,10 +6241,11 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
-   "init: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper1 is free and carries a ball",
+   "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5943,11 +6260,12 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper1)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
    "init: gripper1 holds 2 balls",
-   "init: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper1 is free and carries a ball",
+   "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5959,10 +6277,11 @@
   "conform": true,
   "violations": [
    "init: [+] gripper2 has no type (room, ball or gripper)",
-   "init: ball2 has two locations: (at ball2 room1) (at ball2 room2)",
-   "init: ball3 has two locations: (at ball3 room1) (at ball3 room2)",
-   "init: ball4 has two locations: (at ball4 room1) (at ball4 room2)"
+   "init: ball2 has two locations: (at ball2 room2) (at ball2 room1)",
+   "init: ball3 has two locations: (at ball3 room2) (at ball3 room1)",
+   "init: ball4 has two locations: (at ball4 room2) (at ball4 room1)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5978,6 +6297,7 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5993,6 +6313,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -6006,6 +6327,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 20: precondition of (pick ball1 room2 gripper2) does not hold"
  },
@@ -6021,6 +6343,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6035,8 +6358,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] ball6 is nowhere"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 23: precondition of (pick ball6 room1 gripper2) does not hold"
+  "why": "step 35: precondition of (pick ball6 room1 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -6049,14 +6373,15 @@
    "init: [+] ball2 has no type (room, ball or gripper)",
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper5 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper4 is free and carries a ball",
    "goal: gripper6 holds 2 balls",
    "goal: [+] gripper6 is free and carries a ball",
-   "goal: [+] gripper4 is free and carries a ball",
-   "goal: [+] gripper5 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -6071,6 +6396,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6081,6 +6407,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6094,6 +6421,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6107,8 +6435,9 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 20: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 21: precondition of (pick ball1 room2 gripper2) does not hold"
  },
  {
   "level": "L4",
@@ -6122,6 +6451,7 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -6132,6 +6462,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6142,10 +6473,11 @@
   "equiv": false,
   "conform": false,
   "violations": [
+   "init: [+] gripper1 is free and carries a ball",
    "init: gripper2 holds 2 balls",
-   "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -6158,6 +6490,7 @@
   "violations": [
    "goal: [+] the robot is in 4 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -6170,6 +6503,7 @@
   "violations": [
    "init: [+] gripper2 has no type (room, ball or gripper)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6180,6 +6514,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -6190,6 +6525,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6203,8 +6539,9 @@
    "init: [+] ball1 is nowhere",
    "init: [+] ball2 is nowhere"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 2: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 2: precondition of (pick ball2 room2 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -6217,6 +6554,7 @@
    "init: [+] ball2 is nowhere",
    "init: [+] ball3 is nowhere"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6227,6 +6565,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -6241,8 +6580,9 @@
    "init: [+] ball2 is nowhere",
    "init: [+] ball3 is nowhere"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 2: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -6253,6 +6593,7 @@
   "violations": [
    "init: [+] gripper5 has no type (room, ball or gripper)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6263,6 +6604,7 @@
   "equiv": false,
   "conform": false,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -6273,6 +6615,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6289,6 +6632,7 @@
    "init: [+] ball4 is nowhere",
    "init: [+] ball4 is nowhere"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: VisitError"
  },
@@ -6299,8 +6643,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 21: precondition of (pick ball2 room1 gripper3) does not hold"
+  "why": "the plan ends without reaching the goal"
  },
  {
   "level": "L4",
@@ -6309,6 +6654,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6319,6 +6665,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6331,6 +6678,7 @@
   "violations": [
    "goal: [+] the robot is in 2 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -6346,6 +6694,7 @@
    "init: [+] ball3 is nowhere",
    "init: [+] ball4 is nowhere"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6364,6 +6713,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6377,6 +6727,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b10 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6398,6 +6749,7 @@
    "goal: two blocks are on b2",
    "goal: b5 is on two blocks"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6410,6 +6762,7 @@
   "violations": [
    "init: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6420,6 +6773,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6437,6 +6791,7 @@
    "goal: [+] b4 is in two places at once: (on b4 b1) (on b4 b3)",
    "goal: b4 is on two blocks"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6447,6 +6802,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6462,10 +6818,10 @@
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
    "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
-   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b4) (on b1 b2)",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b4)",
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b1) (on b2 b3)",
    "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2)",
-   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b5) (on b4 b6) (on b4 b1)",
+   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b6) (on b4 b1) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b4)",
    "goal: two blocks are on b4",
@@ -6474,11 +6830,12 @@
    "goal: b1 is on two blocks",
    "goal: b4 is on two blocks",
    "goal: b2 is on two blocks",
-   "goal: blocks stacked in a loop: b2 -> b3",
+   "goal: blocks stacked in a loop: b5 -> b4",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6489,25 +6846,25 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b8)",
-   "init: [+] b2 is in two places at once: (on b2 b3) (on b2 b10)",
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b10)",
+   "init: [+] b1 is in two places at once: (on b1 b8) (on b1 b2)",
+   "init: [+] b2 is in two places at once: (on b2 b10) (on b2 b3)",
+   "init: [+] b3 is in two places at once: (on b3 b10) (on b3 b4)",
    "init: [+] b4 is in two places at once: (on b4 b5) (on b4 b10)",
-   "init: [+] b5 is in two places at once: (on b5 b6) (on b5 b10)",
-   "init: [+] b6 is in two places at once: (on b6 b7) (on b6 b10)",
-   "init: [+] b8 is in two places at once: (on b8 b9) (on b8 b10)",
-   "init: [+] b10 is in two places at once: (on b10 b9) (on b10 b10)",
+   "init: [+] b5 is in two places at once: (on b5 b10) (on b5 b6)",
+   "init: [+] b6 is in two places at once: (on b6 b10) (on b6 b7)",
+   "init: [+] b8 is in two places at once: (on b8 b10) (on b8 b9)",
+   "init: [+] b10 is in two places at once: (on b10 b10) (on b10 b9)",
    "init: two blocks are on b10",
    "init: two blocks are on b9",
+   "init: b1 is on two blocks",
+   "init: b2 is on two blocks",
+   "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: b5 is on two blocks",
    "init: b10 is on two blocks",
    "init: b8 is on two blocks",
    "init: b6 is on two blocks",
-   "init: b5 is on two blocks",
-   "init: b4 is on two blocks",
-   "init: b1 is on two blocks",
-   "init: b2 is on two blocks",
-   "init: blocks stacked in a loop: b10",
+   "init: blocks stacked in a loop: b10 -> b9",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] (clear b4) but something is on it or it is held",
@@ -6517,10 +6874,10 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b10)",
+   "goal: [+] b10 is in two places at once: (on b10 b10) (on b10 b9)",
    "goal: two blocks are on b10",
    "goal: b10 is on two blocks",
-   "goal: blocks stacked in a loop: b10",
+   "goal: blocks stacked in a loop: b10 -> b9 -> b8 -> b7",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held",
@@ -6529,6 +6886,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6542,6 +6900,7 @@
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6553,30 +6912,32 @@
   "conform": true,
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held",
-   "init: [+] b3 is in two places at once: (on b3 b4) (on b3 b9)",
+   "init: [+] b3 is in two places at once: (on b3 b9) (on b3 b4)",
    "init: [+] b4 is in two places at once: (on b4 b9) (on b4 b5)",
-   "init: [+] b5 is in two places at once: (on b5 b9) (on b5 b5) (on b5 b6)",
-   "init: [+] b6 is in two places at once: (on b6 b9) (on b6 b7) (on b6 b4) (on b6 b2)",
-   "init: [+] b7 is in two places at once: (on b7 b3) (on b7 b8) (on b7 b9) (on b7 b6)",
-   "init: [+] b8 is in two places at once: (on b8 b9) (on b8 b7) (on b8 b4) (on b8 b2)",
-   "init: [+] b9 is in two places at once: (on b9 b8) (on b9 b9) (on b9 b5) (on b9 b1)",
-   "init: two blocks are on b3",
-   "init: two blocks are on b4",
+   "init: [+] b5 is in two places at once: (on b5 b9) (on b5 b6) (on b5 b5)",
+   "init: [+] b6 is in two places at once: (on b6 b4) (on b6 b2) (on b6 b9) (on b6 b7)",
+   "init: [+] b7 is in two places at once: (on b7 b6) (on b7 b3) (on b7 b8) (on b7 b9)",
+   "init: [+] b8 is in two places at once: (on b8 b4) (on b8 b2) (on b8 b7) (on b8 b9)",
+   "init: [+] b9 is in two places at once: (on b9 b8) (on b9 b9) (on b9 b1) (on b9 b5)",
    "init: two blocks are on b9",
-   "init: two blocks are on b5",
-   "init: two blocks are on b7",
-   "init: two blocks are on b8",
+   "init: two blocks are on b4",
    "init: two blocks are on b6",
+   "init: two blocks are on b8",
+   "init: two blocks are on b5",
+   "init: two blocks are on b3",
    "init: two blocks are on b2",
-   "init: b7 is on two blocks",
-   "init: b3 is on two blocks",
-   "init: b5 is on two blocks",
+   "init: two blocks are on b7",
+   "init: b4 is on two blocks",
    "init: b8 is on two blocks",
    "init: b6 is on two blocks",
+   "init: b7 is on two blocks",
    "init: b9 is on two blocks",
-   "init: b4 is on two blocks",
+   "init: b3 is on two blocks",
+   "init: b5 is on two blocks",
+   "init: blocks stacked in a loop: b5",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6595,8 +6956,9 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 24: precondition of (stack b7 b1) does not hold"
  },
  {
   "level": "L1",
@@ -6624,6 +6986,7 @@
    "init: [+] nothing is on b8, but (clear b8) is missing",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6634,10 +6997,9 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on b1 b2) (on b1 b8)",
+   "init: [+] b1 is in two places at once: (on b1 b8) (on b1 b2)",
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b9 -> b10 -> b1 -> b8",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -6648,10 +7010,10 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: [+] b10 is in two places at once: (on b10 b9) (on b10 b1)",
+   "goal: [+] b10 is in two places at once: (on b10 b1) (on b10 b9)",
    "goal: two blocks are on b1",
    "goal: b10 is on two blocks",
-   "goal: blocks stacked in a loop: b1 -> b10",
+   "goal: blocks stacked in a loop: b2 -> b1 -> b10 -> b9 -> b8 -> b7 -> b6 -> b5 -> b4 -> b3",
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
@@ -6659,6 +7021,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6669,6 +7032,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6679,6 +7043,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6691,13 +7056,14 @@
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held",
    "init: [+] b2 is nowhere: not on the table, on a block, or held",
-   "init: [+] b7 is in two places at once: (on b7 b8) (on b7 b6)",
+   "init: [+] b7 is in two places at once: (on b7 b6) (on b7 b8)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
    "init: two blocks are on b8",
    "init: b7 is on two blocks",
    "init: [+] nothing is on b2, but (clear b2) is missing",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6708,6 +7074,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6723,20 +7090,21 @@
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b3)",
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b1) (on b2 b3)",
-   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b4) (on b3 b2)",
-   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b3) (on b4 b5)",
+   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b2) (on b3 b4)",
+   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b5) (on b4 b3)",
    "goal: [+] b5 is in two places at once: (on b5 b4) (on b5 b6)",
-   "goal: two blocks are on b4",
-   "goal: two blocks are on b3",
    "goal: two blocks are on b2",
+   "goal: two blocks are on b4",
    "goal: two blocks are on b5",
+   "goal: two blocks are on b3",
    "goal: b2 is on two blocks",
    "goal: b3 is on two blocks",
    "goal: b5 is on two blocks",
    "goal: b4 is on two blocks",
-   "goal: blocks stacked in a loop: b2 -> b3",
+   "goal: blocks stacked in a loop: b3 -> b4",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6747,6 +7115,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6766,6 +7135,7 @@
    "goal: two blocks are on b2",
    "goal: blocks stacked in a loop: b2 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6788,6 +7158,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6810,6 +7181,7 @@
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6820,6 +7192,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6830,17 +7203,18 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b3) (on b1 b5) (on b1 b8) (on b1 b4) (on b1 b6) (on b1 b9) (on b1 b7)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b8) (on b1 b9) (on b1 b6) (on b1 b7) (on b1 b5) (on b1 b4) (on b1 b3)",
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
-   "init: two blocks are on b3",
-   "init: two blocks are on b5",
-   "init: two blocks are on b6",
    "init: two blocks are on b7",
    "init: two blocks are on b4",
+   "init: two blocks are on b5",
+   "init: two blocks are on b6",
+   "init: two blocks are on b3",
    "init: b1 is on two blocks",
-   "init: blocks stacked in a loop: b7 -> b2",
+   "init: blocks stacked in a loop: b3 -> b6",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6863,6 +7237,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6892,6 +7267,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -6910,6 +7286,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6924,6 +7301,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: blocks stacked in a loop: b4 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -6950,6 +7328,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -6966,7 +7345,7 @@
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b1)",
    "init: [+] b5b3 is nowhere: not on the table, on a block, or held",
    "init: [+] b2b4 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b3 -> b4 -> b1 -> b2",
+   "init: blocks stacked in a loop: b4 -> b1 -> b2 -> b3",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5b3, but (clear b5b3) is missing",
    "goal: [+] b1b2 is in two places at once: (on b1b2 b1b2b3b4) (on b1b2 b1)",
@@ -6974,17 +7353,18 @@
    "goal: [+] b2b4 is in two places at once: (on b2b4 b3) (on b2b4 b1b2b3b4)",
    "goal: two blocks are on b1b2b3b4",
    "goal: two blocks are on b1b2b3",
+   "goal: b2b4 is on two blocks",
    "goal: b2b3 is on two blocks",
    "goal: b1b4 is on two blocks",
    "goal: b1b2b3b4 is on two blocks",
-   "goal: b2b4 is on two blocks",
    "goal: b1b2 is on two blocks",
-   "goal: blocks stacked in a loop: b1b2b3b4 -> b1b2b3",
+   "goal: blocks stacked in a loop: b1b2b3b4",
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -7003,8 +7383,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L1",
@@ -7022,8 +7403,9 @@
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
  {
   "level": "L1",
@@ -7034,8 +7416,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -7046,6 +7429,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7072,6 +7456,7 @@
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7119,6 +7504,7 @@
    "goal: [+] (clear b9) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7137,8 +7523,9 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b6 b5) does not hold"
+  "why": "step 3: precondition of (unstack b5 b4) does not hold"
  },
  {
   "level": "L1",
@@ -7157,6 +7544,7 @@
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7183,6 +7571,7 @@
    "init: [+] nothing is on b2b3, but (clear b2b3) is missing",
    "init: [+] nothing is on b3b1, but (clear b3b1) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7193,44 +7582,44 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b5) (on b1 b6) (on b1 b4) (on b1 b3) (on b1 b2) (on b1 b7)",
-   "init: [+] b2 is in two places at once: (on-table b2) (on b2 b7) (on b2 b5) (on b2 b6) (on b2 b4) (on b2 b3)",
-   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b5) (on b3 b7) (on b3 b4) (on b3 b6)",
-   "init: [+] b4 is in two places at once: (on-table b4) (on b4 b7) (on b4 b5) (on b4 b6)",
+   "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b7) (on b1 b6) (on b1 b5) (on b1 b4) (on b1 b3)",
+   "init: [+] b2 is in two places at once: (on-table b2) (on b2 b7) (on b2 b6) (on b2 b5) (on b2 b4) (on b2 b3)",
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b7) (on b3 b6) (on b3 b5) (on b3 b4)",
+   "init: [+] b4 is in two places at once: (on-table b4) (on b4 b7) (on b4 b6) (on b4 b5)",
    "init: [+] b5 is in two places at once: (on-table b5) (on b5 b7) (on b5 b6)",
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b7)",
-   "init: two blocks are on b5",
    "init: two blocks are on b7",
-   "init: two blocks are on b4",
    "init: two blocks are on b6",
+   "init: two blocks are on b5",
+   "init: two blocks are on b4",
    "init: two blocks are on b3",
+   "init: b4 is on two blocks",
    "init: b1 is on two blocks",
+   "init: b2 is on two blocks",
    "init: b3 is on two blocks",
    "init: b5 is on two blocks",
-   "init: b2 is on two blocks",
-   "init: b4 is on two blocks",
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] (clear b4) but something is on it or it is held",
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held",
-   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b5) (on b1 b6) (on b1 b4) (on b1 b3) (on b1 b2) (on b1 b7)",
-   "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b7) (on b2 b5) (on b2 b6) (on b2 b4) (on b2 b3)",
-   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b5) (on b3 b7) (on b3 b4) (on b3 b6)",
-   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b7) (on b4 b5) (on b4 b6)",
+   "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2) (on b1 b7) (on b1 b6) (on b1 b5) (on b1 b4) (on b1 b3)",
+   "goal: [+] b2 is in two places at once: (on-table b2) (on b2 b7) (on b2 b6) (on b2 b5) (on b2 b4) (on b2 b3)",
+   "goal: [+] b3 is in two places at once: (on-table b3) (on b3 b7) (on b3 b6) (on b3 b5) (on b3 b4)",
+   "goal: [+] b4 is in two places at once: (on-table b4) (on b4 b7) (on b4 b6) (on b4 b5)",
    "goal: [+] b5 is in two places at once: (on-table b5) (on b5 b7) (on b5 b6)",
    "goal: [+] b6 is in two places at once: (on-table b6) (on b6 b7)",
-   "goal: two blocks are on b5",
    "goal: two blocks are on b7",
-   "goal: two blocks are on b4",
    "goal: two blocks are on b6",
+   "goal: two blocks are on b5",
+   "goal: two blocks are on b4",
    "goal: two blocks are on b3",
+   "goal: b4 is on two blocks",
    "goal: b1 is on two blocks",
+   "goal: b2 is on two blocks",
    "goal: b3 is on two blocks",
    "goal: b5 is on two blocks",
-   "goal: b2 is on two blocks",
-   "goal: b4 is on two blocks",
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held",
@@ -7238,6 +7627,7 @@
    "goal: [+] (clear b6) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b1 b3) does not hold"
  },
@@ -7249,8 +7639,9 @@
   "conform": true,
   "violations": [
    "init: [+] b6 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b1 -> b5"
+   "init: blocks stacked in a loop: b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -7277,6 +7668,7 @@
    "init: [+] nothing is on b5_2, but (clear b5_2) is missing",
    "init: [+] nothing is on b6_1, but (clear b6_1) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -7290,6 +7682,7 @@
    "init: [+] b9 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7309,6 +7702,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7330,6 +7724,7 @@
    "init: [+] nothing is on b4_2, but (clear b4_2) is missing",
    "init: [+] nothing is on b5_1, but (clear b5_1) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -7348,6 +7743,7 @@
    "init: [+] b7 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7359,15 +7755,17 @@
   "conform": true,
   "violations": [
    "init: [+] b2 is in two places at once: (on-table b2) (on b2 b1)",
-   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b7) (on b3 b2)",
+   "init: [+] b3 is in two places at once: (on-table b3) (on b3 b2) (on b3 b7)",
    "init: [+] b4 is in two places at once: (on-table b4) (on b4 b8) (on b4 b3)",
    "init: [+] b5 is in two places at once: (on-table b5) (on b5 b4)",
    "init: [+] b6 is in two places at once: (on-table b6) (on b6 b5)",
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b6)",
    "init: b4 is on two blocks",
    "init: b3 is on two blocks",
+   "init: blocks stacked in a loop: b4 -> b3 -> b7 -> b6 -> b5",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -7380,8 +7778,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b7)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1"
+   "init: blocks stacked in a loop: b1 -> b7"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -7395,6 +7794,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7409,6 +7809,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7422,12 +7823,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room3) (carry ball3 gripper3)",
-   "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 28: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 29: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L1",
@@ -7440,8 +7842,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 27: precondition of (pick ball3 room1 gripper3) does not hold"
+  "why": "step 28: precondition of (pick ball3 room3 gripper3) does not hold"
  },
  {
   "level": "L1",
@@ -7453,8 +7856,9 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room2) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 19: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 20: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L1",
@@ -7469,6 +7873,7 @@
    "init: [+] ball4 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7482,6 +7887,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7496,8 +7902,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 13: precondition of (pick ball2 room1 gripper1) does not hold"
+  "why": "step 11: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L1",
@@ -7511,6 +7918,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7524,12 +7932,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "init: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7545,8 +7954,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 44: precondition of (pick ball2 room1 gripper1) does not hold"
+  "why": "step 36: precondition of (pick ball4 room3 gripper1) does not hold"
  },
  {
   "level": "L1",
@@ -7559,10 +7969,11 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -7573,6 +7984,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7583,6 +7995,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7593,6 +8006,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7608,6 +8022,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7624,6 +8039,7 @@
    "init: [+] gripper4 is neither free nor carrying",
    "init: [+] gripper5 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 5: precondition of (pick ball2 room2 gripper3) does not hold"
  },
@@ -7640,11 +8056,12 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)",
-   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper4 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball",
+   "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -7663,6 +8080,7 @@
    "init: [+] ball6 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7682,6 +8100,7 @@
    "init: [+] room1 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7698,6 +8117,7 @@
    "init: [+] gripper4 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7715,6 +8135,7 @@
    "init: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7732,6 +8153,7 @@
    "init: [+] ball5 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7747,8 +8169,9 @@
    "init: [+] gripper3 is neither free nor carrying",
    "init: [+] gripper4 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 5: precondition of (pick ball2 room2 gripper3) does not hold"
+  "why": "step 5: precondition of (pick ball2 room2 gripper4) does not hold"
  },
  {
   "level": "L1",
@@ -7762,6 +8185,7 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] the robot is in 0 rooms"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7774,6 +8198,7 @@
   "violations": [
    "goal: [+] the robot is in 2 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -7784,6 +8209,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7796,6 +8222,7 @@
   "violations": [
    "goal: [+] the robot is in 3 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -7806,6 +8233,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7816,6 +8244,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -7826,6 +8255,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -7836,6 +8266,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  }

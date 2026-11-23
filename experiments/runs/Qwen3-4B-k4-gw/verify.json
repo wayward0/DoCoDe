@@ -15,6 +15,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -25,6 +26,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -35,6 +37,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -47,6 +50,7 @@
   "violations": [
    "init: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -57,6 +61,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -67,6 +72,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -77,6 +83,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -87,6 +94,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -100,8 +108,9 @@
    "goal: two blocks are on b1",
    "goal: [+] (clear b1) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 22: precondition of (stack b7 b1) does not hold"
+  "why": "step 20: precondition of (stack b7 b1) does not hold"
  },
  {
   "level": "L0",
@@ -110,6 +119,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -120,6 +130,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -130,6 +141,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -140,6 +152,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -150,6 +163,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -169,6 +183,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -184,6 +199,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -194,6 +210,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -204,6 +221,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -214,6 +232,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -224,6 +243,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -234,6 +254,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -253,7 +274,7 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b10)",
-   "init: blocks stacked in a loop: b3 -> b4",
+   "init: blocks stacked in a loop: b6 -> b5",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -266,10 +287,11 @@
    "init: [+] (clear b10) but something is on it or it is held",
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b8)",
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b10)",
-   "goal: blocks stacked in a loop: b7 -> b8",
+   "goal: blocks stacked in a loop: b9 -> b10",
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -280,6 +302,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -290,6 +313,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -305,6 +329,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -318,6 +343,7 @@
    "init: [+] b10 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -328,6 +354,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -338,6 +365,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -357,6 +385,7 @@
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -375,6 +404,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -387,6 +417,7 @@
   "violations": [
    "init: blocks stacked in a loop: b4 -> b1 -> b2 -> b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -397,6 +428,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -412,6 +444,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -429,6 +462,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -442,6 +476,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -460,6 +495,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -484,8 +520,9 @@
    "init: [+] nothing is on b9, but (clear b9) is missing",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b10 b7) does not hold"
+  "why": "step 1: precondition of (unstack b8 b5) does not hold"
  },
  {
   "level": "L0",
@@ -511,8 +548,9 @@
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b6) does not hold"
+  "why": "step 1: precondition of (unstack b3 b7) does not hold"
  },
  {
   "level": "L0",
@@ -530,6 +568,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -542,8 +581,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6"
+   "init: blocks stacked in a loop: b6 -> b7 -> b1 -> b2 -> b3 -> b4 -> b5"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -557,6 +597,7 @@
    "init: [+] (clear b4) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b7 b6) does not hold"
  },
@@ -567,6 +608,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -585,6 +627,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -602,6 +645,7 @@
    "init: [+] nothing is on b9, but (clear b9) is missing",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -631,6 +675,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -643,6 +688,7 @@
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -658,6 +704,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -685,8 +732,9 @@
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b6) does not hold"
+  "why": "step 1: precondition of (unstack b3 b7) does not hold"
  },
  {
   "level": "L0",
@@ -695,6 +743,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -708,6 +757,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -718,6 +768,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -731,6 +782,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -741,6 +793,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -751,6 +804,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -764,6 +818,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -774,6 +829,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -788,6 +844,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -798,6 +855,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -808,6 +866,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -818,6 +877,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -828,6 +888,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -838,6 +899,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -851,8 +913,9 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 10: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 10: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L0",
@@ -861,6 +924,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -874,6 +938,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -889,6 +954,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -899,6 +965,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -913,6 +980,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -923,6 +991,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -933,6 +1002,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -943,6 +1013,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -956,6 +1027,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -970,6 +1042,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -980,6 +1053,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -990,6 +1064,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1007,6 +1082,7 @@
    "goal: gripper3 holds 2 balls",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -1017,6 +1093,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1027,6 +1104,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1037,6 +1115,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1050,15 +1129,16 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
+   "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball3 room3 gripper1) does not hold"
  },
  {
   "level": "L0",
@@ -1071,9 +1151,10 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1084,6 +1165,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1097,15 +1179,16 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
+   "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L0",
@@ -1114,6 +1197,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1124,6 +1208,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1138,6 +1223,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1152,9 +1238,10 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -1165,8 +1252,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 25: precondition of (pick ball3 room1 gripper2) does not hold"
+  "why": "step 25: precondition of (pick ball4 room1 gripper3) does not hold"
  },
  {
   "level": "L0",
@@ -1180,6 +1268,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1190,6 +1279,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1200,6 +1290,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1221,8 +1312,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball4 room1 gripper2) does not hold"
+  "why": "step 2: precondition of (pick ball2 room1 gripper4) does not hold"
  },
  {
   "level": "L2",
@@ -1240,6 +1332,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1250,6 +1343,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1260,6 +1354,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1272,6 +1367,7 @@
   "violations": [
    "init: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1282,6 +1378,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1292,6 +1389,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1302,6 +1400,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1312,6 +1411,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1325,8 +1425,9 @@
    "goal: two blocks are on b1",
    "goal: [+] (clear b1) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 22: precondition of (stack b7 b1) does not hold"
+  "why": "step 20: precondition of (stack b7 b1) does not hold"
  },
  {
   "level": "L2",
@@ -1335,6 +1436,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1345,6 +1447,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1355,6 +1458,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1365,6 +1469,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1375,6 +1480,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1394,6 +1500,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1409,6 +1516,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1419,6 +1527,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1429,6 +1538,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1439,6 +1549,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1449,6 +1560,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1459,6 +1571,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1478,7 +1591,7 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b10)",
-   "init: blocks stacked in a loop: b3 -> b4",
+   "init: blocks stacked in a loop: b6 -> b5",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -1491,10 +1604,11 @@
    "init: [+] (clear b10) but something is on it or it is held",
    "goal: [+] b7 is in two places at once: (on-table b7) (on b7 b8)",
    "goal: [+] b9 is in two places at once: (on-table b9) (on b9 b10)",
-   "goal: blocks stacked in a loop: b7 -> b8",
+   "goal: blocks stacked in a loop: b9 -> b10",
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1505,6 +1619,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1515,6 +1630,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1530,6 +1646,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1543,6 +1660,7 @@
    "init: [+] b10 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1553,6 +1671,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1563,6 +1682,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1582,6 +1702,7 @@
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -1608,6 +1729,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1622,6 +1744,7 @@
    "init: [+] b5 is nowhere: not on the table, on a block, or held",
    "init: blocks stacked in a loop: b4 -> b1 -> b2 -> b3"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1632,6 +1755,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1647,6 +1771,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1664,6 +1789,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1677,6 +1803,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -1695,6 +1822,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -1719,8 +1847,9 @@
    "init: [+] nothing is on b9, but (clear b9) is missing",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b10 b7) does not hold"
+  "why": "step 1: precondition of (unstack b8 b5) does not hold"
  },
  {
   "level": "L2",
@@ -1746,8 +1875,9 @@
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b6) does not hold"
+  "why": "step 1: precondition of (unstack b3 b7) does not hold"
  },
  {
   "level": "L2",
@@ -1765,6 +1895,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1777,8 +1908,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6"
+   "init: blocks stacked in a loop: b6 -> b7 -> b1 -> b2 -> b3 -> b4 -> b5"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -1792,6 +1924,7 @@
    "init: [+] (clear b4) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b7 b6) does not hold"
  },
@@ -1802,6 +1935,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1820,6 +1954,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1849,6 +1984,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1861,6 +1997,7 @@
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1876,6 +2013,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -1903,8 +2041,9 @@
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b6) does not hold"
+  "why": "step 1: precondition of (unstack b3 b7) does not hold"
  },
  {
   "level": "L2",
@@ -1913,6 +2052,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1926,6 +2066,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1936,6 +2077,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1949,6 +2091,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1959,6 +2102,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1969,6 +2113,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1982,6 +2127,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -1992,6 +2138,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2006,6 +2153,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2016,6 +2164,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2026,6 +2175,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2036,6 +2186,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2046,6 +2197,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2056,6 +2208,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2069,8 +2222,9 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 10: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 10: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2079,6 +2233,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2092,6 +2247,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2107,6 +2263,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2117,6 +2274,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2131,6 +2289,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2141,6 +2300,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2151,6 +2311,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2161,6 +2322,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2174,6 +2336,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2188,6 +2351,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2198,6 +2362,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2208,6 +2373,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2225,6 +2391,7 @@
    "goal: gripper3 holds 2 balls",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -2235,6 +2402,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2247,6 +2415,7 @@
   "violations": [
    "goal: [+] the robot is in 4 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -2257,6 +2426,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2267,6 +2437,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2281,12 +2452,13 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2299,9 +2471,10 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2312,6 +2485,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2326,8 +2500,9 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 29: precondition of (pick ball3 room3 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2336,6 +2511,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2346,6 +2522,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2360,6 +2537,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2377,6 +2555,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2391,9 +2570,10 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -2404,8 +2584,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 25: precondition of (pick ball3 room1 gripper2) does not hold"
+  "why": "step 25: precondition of (pick ball4 room1 gripper3) does not hold"
  },
  {
   "level": "L2",
@@ -2419,6 +2600,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2429,12 +2611,13 @@
   "equiv": false,
   "conform": true,
   "violations": [
+   "goal: [+] gripper2 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball3 room2 gripper1) does not hold"
  },
  {
   "level": "L2",
@@ -2443,6 +2626,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2453,6 +2637,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2474,8 +2659,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball4 room1 gripper2) does not hold"
+  "why": "step 2: precondition of (pick ball2 room1 gripper4) does not hold"
  },
  {
   "level": "L3",
@@ -2493,6 +2679,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2503,6 +2690,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2513,6 +2701,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2525,6 +2714,7 @@
   "violations": [
    "init: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2535,6 +2725,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2545,6 +2736,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2555,6 +2747,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2565,6 +2758,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2578,8 +2772,9 @@
    "goal: two blocks are on b1",
    "goal: [+] (clear b1) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 22: precondition of (stack b7 b1) does not hold"
+  "why": "step 20: precondition of (stack b7 b1) does not hold"
  },
  {
   "level": "L3",
@@ -2588,6 +2783,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2598,6 +2794,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2608,6 +2805,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2618,6 +2816,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2628,6 +2827,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2647,6 +2847,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2662,6 +2863,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2672,6 +2874,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2682,6 +2885,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2692,6 +2896,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2702,6 +2907,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2712,6 +2918,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2731,7 +2938,7 @@
    "init: [+] b7 is in two places at once: (on-table b7) (on b7 b8)",
    "init: [+] b8 is in two places at once: (on-table b8) (on b8 b7)",
    "init: [+] b9 is in two places at once: (on-table b9) (on b9 b10)",
-   "init: blocks stacked in a loop: b3 -> b4",
+   "init: blocks stacked in a loop: b6 -> b5",
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] (clear b3) but something is on it or it is held",
@@ -2742,10 +2949,11 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] (clear b10) but something is on it or it is held",
-   "goal: blocks stacked in a loop: b7 -> b8",
+   "goal: blocks stacked in a loop: b9 -> b10",
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b10) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2756,6 +2964,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2766,6 +2975,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2781,6 +2991,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2794,6 +3005,7 @@
    "init: [+] b10 is nowhere: not on the table, on a block, or held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2804,6 +3016,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2814,6 +3027,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2833,6 +3047,7 @@
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b3) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -2859,6 +3074,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2879,6 +3095,7 @@
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2889,6 +3106,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -2904,6 +3122,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -2921,6 +3140,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -2934,6 +3154,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -2958,8 +3179,9 @@
    "init: [+] nothing is on b9, but (clear b9) is missing",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b10 b7) does not hold"
+  "why": "step 1: precondition of (unstack b8 b5) does not hold"
  },
  {
   "level": "L3",
@@ -2985,8 +3207,9 @@
    "goal: [+] (clear b3) but something is on it or it is held",
    "goal: [+] (clear b4) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b2 b6) does not hold"
+  "why": "step 1: precondition of (unstack b3 b7) does not hold"
  },
  {
   "level": "L3",
@@ -3004,6 +3227,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3016,8 +3240,9 @@
   "violations": [
    "init: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "init: [+] b8 is nowhere: not on the table, on a block, or held",
-   "init: blocks stacked in a loop: b7 -> b1 -> b2 -> b3 -> b4 -> b5 -> b6"
+   "init: blocks stacked in a loop: b6 -> b7 -> b1 -> b2 -> b3 -> b4 -> b5"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: DAGHasCycle: Sort encountered a cycle"
  },
@@ -3031,6 +3256,7 @@
    "init: [+] (clear b4) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b7 b6) does not hold"
  },
@@ -3041,6 +3267,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3060,6 +3287,7 @@
    "init: [+] (clear b5) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3089,6 +3317,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3101,6 +3330,7 @@
   "violations": [
    "init: [+] b1 is nowhere: not on the table, on a block, or held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3116,6 +3346,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3131,6 +3362,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3141,6 +3373,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3154,6 +3387,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3164,6 +3398,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3177,6 +3412,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3187,6 +3423,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3197,6 +3434,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3210,6 +3448,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3220,6 +3459,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3234,6 +3474,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3244,6 +3485,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3254,6 +3496,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3264,6 +3507,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3274,6 +3518,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3284,6 +3529,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3297,8 +3543,9 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 10: precondition of (pick ball1 room2 gripper2) does not hold"
+  "why": "step 10: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3307,6 +3554,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3320,6 +3568,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3335,6 +3584,7 @@
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
    "init: ball4 has two locations: (at ball4 room1) (carry ball4 gripper4)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3345,6 +3595,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3359,6 +3610,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3369,6 +3621,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3379,6 +3632,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3389,6 +3643,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3402,6 +3657,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3416,6 +3672,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3426,6 +3683,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3436,6 +3694,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3453,6 +3712,7 @@
    "goal: gripper3 holds 2 balls",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -3463,6 +3723,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3473,6 +3734,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3483,6 +3745,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3496,15 +3759,16 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
+   "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball3 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3517,9 +3781,10 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3530,6 +3795,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3543,15 +3809,16 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
+   "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3560,6 +3827,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3570,6 +3838,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3584,6 +3853,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3601,6 +3871,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3615,9 +3886,10 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -3628,8 +3900,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 25: precondition of (pick ball3 room1 gripper2) does not hold"
+  "why": "step 25: precondition of (pick ball4 room1 gripper3) does not hold"
  },
  {
   "level": "L3",
@@ -3638,6 +3911,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -3653,6 +3927,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3663,12 +3938,13 @@
   "equiv": false,
   "conform": true,
   "violations": [
+   "goal: [+] gripper2 is free and carries a ball",
    "goal: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 26: precondition of (pick ball3 room2 gripper1) does not hold"
  },
  {
   "level": "L3",
@@ -3677,6 +3953,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3687,6 +3964,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3708,8 +3986,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball4 room1 gripper2) does not hold"
+  "why": "step 2: precondition of (pick ball2 room1 gripper4) does not hold"
  },
  {
   "level": "L4p",
@@ -3718,6 +3997,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3728,6 +4008,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3738,6 +4019,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3748,6 +4030,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3758,6 +4041,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3768,6 +4052,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3778,6 +4063,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3788,6 +4074,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3798,6 +4085,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3808,6 +4096,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3818,6 +4107,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3828,6 +4118,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3838,6 +4129,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3848,6 +4140,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3858,6 +4151,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3868,6 +4162,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3878,6 +4173,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3888,6 +4184,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3898,6 +4195,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3908,6 +4206,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3918,6 +4217,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3937,6 +4237,7 @@
    "init: [+] (clear b9) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -3947,6 +4248,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3957,6 +4259,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3967,6 +4270,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3977,6 +4281,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -3987,6 +4292,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4000,6 +4306,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -4026,6 +4333,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4039,6 +4347,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b1 b2) does not hold"
  },
@@ -4054,6 +4363,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4064,6 +4374,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4081,6 +4392,7 @@
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b2)",
    "goal: blocks stacked in a loop: b2 -> b1"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4101,6 +4413,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4120,8 +4433,9 @@
    "init: [+] nothing is on b7, but (clear b7) is missing",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b8 b4) does not hold"
+  "why": "step 1: precondition of (unstack b6 b2) does not hold"
  },
  {
   "level": "L4p",
@@ -4133,6 +4447,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
@@ -4146,6 +4461,7 @@
    "init: [+] (clear b4) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b7 b6) does not hold"
  },
@@ -4178,6 +4494,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4193,6 +4510,7 @@
    "init: [+] nothing is on b1, but (clear b1) is missing",
    "init: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4209,6 +4527,7 @@
    "goal: [+] b1 is in two places at once: (on-table b1) (on b1 b6)",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4219,6 +4538,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4229,6 +4549,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4242,6 +4563,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4255,6 +4577,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4265,6 +4588,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4278,6 +4602,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4288,6 +4613,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4298,6 +4624,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4312,6 +4639,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4325,6 +4653,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4335,6 +4664,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4348,6 +4678,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4358,6 +4689,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4368,6 +4700,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4383,6 +4716,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4396,6 +4730,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4406,6 +4741,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4416,6 +4752,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4426,6 +4763,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4440,6 +4778,7 @@
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4450,6 +4789,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4463,6 +4803,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4476,6 +4817,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4486,6 +4828,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4496,6 +4839,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4506,6 +4850,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4516,6 +4861,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4526,6 +4872,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4539,8 +4886,9 @@
    "goal: [+] gripper2 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 9: precondition of (pick ball2 room1 gripper3) does not hold"
  },
  {
   "level": "L4p",
@@ -4549,6 +4897,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4562,6 +4911,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4572,6 +4922,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4582,6 +4933,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4594,11 +4946,12 @@
   "violations": [
    "init: [+] gripper2 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
-   "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball2 room1 gripper2) does not hold"
+  "why": "step 10: precondition of (pick ball3 room3 gripper3) does not hold"
  },
  {
   "level": "L4p",
@@ -4610,8 +4963,9 @@
    "goal: [+] gripper2 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 1: precondition of (pick ball2 room1 gripper3) does not hold"
  },
  {
   "level": "L4p",
@@ -4623,8 +4977,9 @@
    "init: [+] ball2 is nowhere",
    "init: [+] ball3 is nowhere"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball3 room1 gripper1) does not hold"
+  "why": "step 10: precondition of (pick ball3 room3 gripper1) does not hold"
  },
  {
   "level": "L4p",
@@ -4636,12 +4991,13 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
-   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "the plan ends without reaching the goal"
+  "why": "step 29: precondition of (pick ball3 room3 gripper1) does not hold"
  },
  {
   "level": "L4p",
@@ -4650,6 +5006,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4660,8 +5017,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (pick ball4 room1 gripper1) does not hold"
+  "why": "step 1: precondition of (pick ball2 room1 gripper3) does not hold"
  },
  {
   "level": "L4p",
@@ -4673,11 +5031,12 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
+   "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper3 is free and carries a ball",
    "goal: [+] the robot is in 3 rooms"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4695,6 +5054,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4710,6 +5070,7 @@
    "goal: gripper2 holds 2 balls",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4720,8 +5081,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 1: precondition of (pick ball2 room1 gripper3) does not hold"
  },
  {
   "level": "L4p",
@@ -4733,6 +5095,7 @@
    "goal: [+] gripper2 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4743,6 +5106,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4753,14 +5117,15 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: gripper1 holds 2 balls",
-   "goal: [+] gripper1 is free and carries a ball",
    "goal: gripper2 holds 3 balls",
    "goal: [+] gripper2 is free and carries a ball",
+   "goal: gripper1 holds 2 balls",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: gripper3 holds 2 balls",
    "goal: [+] gripper3 is free and carries a ball",
    "goal: [+] gripper4 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: AttributeError"
  },
@@ -4771,6 +5136,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4781,12 +5147,13 @@
   "equiv": false,
   "conform": true,
   "violations": [
-   "goal: room1 holds 2 balls",
    "goal: [+] gripper2 is free and carries a ball",
+   "goal: room1 holds 2 balls",
    "goal: [+] gripper3 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 17: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 17: precondition of (pick ball2 room1 gripper3) does not hold"
  },
  {
   "level": "L4",
@@ -4802,6 +5169,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4815,6 +5183,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b2) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4827,6 +5196,7 @@
   "violations": [
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b6) does not hold"
  },
@@ -4837,6 +5207,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4847,6 +5218,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4862,6 +5234,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4875,6 +5248,7 @@
    "goal: [+] (clear b1) but something is on it or it is held",
    "goal: [+] (clear b2) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4885,6 +5259,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4895,6 +5270,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4905,6 +5281,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4915,6 +5292,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4925,6 +5303,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4956,6 +5335,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -4969,6 +5349,7 @@
    "goal: [+] (clear b2) but something is on it or it is held",
    "goal: [+] (clear b5) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -4979,6 +5360,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -4996,6 +5378,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b6) does not hold"
  },
@@ -5008,8 +5391,9 @@
   "violations": [
    "init: [+] nothing is on b6, but (clear b6) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 5: precondition of (unstack b6 b5) does not hold"
+  "why": "step 1: precondition of (unstack b6 b5) does not hold"
  },
  {
   "level": "L4",
@@ -5022,6 +5406,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b6) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5037,6 +5422,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5058,6 +5444,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5075,6 +5462,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5090,6 +5478,7 @@
    "init: [+] (clear b3) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5103,6 +5492,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5123,6 +5513,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5136,6 +5527,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b7, but (clear b7) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b7 b6) does not hold"
  },
@@ -5149,6 +5541,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -5162,6 +5555,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b5, but (clear b5) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b5 b4) does not hold"
  },
@@ -5180,6 +5574,7 @@
    "init: [+] (clear b7) but something is on it or it is held",
    "init: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5197,6 +5592,7 @@
    "goal: [+] (clear b5) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5211,6 +5607,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5231,6 +5628,7 @@
    "goal: [+] (clear b8) but something is on it or it is held",
    "goal: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5267,6 +5665,7 @@
    "goal: [+] (clear b7) but something is on it or it is held",
    "goal: [+] (clear b8) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": null,
   "why": "planetarium cannot read it: ValueError"
  },
@@ -5280,6 +5679,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
@@ -5290,6 +5690,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5303,6 +5704,7 @@
    "init: [+] (clear b2) but something is on it or it is held",
    "init: [+] nothing is on b10, but (clear b10) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b10 b9) does not hold"
  },
@@ -5316,8 +5718,9 @@
    "init: [+] nothing is on b6, but (clear b6) is missing",
    "init: [+] nothing is on b9, but (clear b9) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (unstack b9 b8) does not hold"
+  "why": "step 1: precondition of (unstack b6 b5) does not hold"
  },
  {
   "level": "L4",
@@ -5329,6 +5732,7 @@
    "init: [+] (clear b1) but something is on it or it is held",
    "init: [+] nothing is on b4, but (clear b4) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b4 b3) does not hold"
  },
@@ -5349,6 +5753,7 @@
    "init: [+] (clear b8) but something is on it or it is held",
    "init: [+] (clear b9) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5363,6 +5768,7 @@
    "init: [+] nothing is on b7, but (clear b7) is missing",
    "goal: [+] (clear b7) but something is on it or it is held"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b7 b6) does not hold"
  },
@@ -5380,6 +5786,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5393,6 +5800,7 @@
    "init: [+] (clear b6) but something is on it or it is held",
    "init: [+] nothing is on b8, but (clear b8) is missing"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "step 1: precondition of (unstack b8 b7) does not hold"
  },
@@ -5403,6 +5811,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5413,6 +5822,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5423,6 +5833,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5433,6 +5844,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5446,6 +5858,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5456,6 +5869,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5466,6 +5880,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5476,6 +5891,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5486,6 +5902,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5501,6 +5918,7 @@
    "init: [+] ball3 has no type (room, ball or gripper)",
    "init: [+] ball4 has no type (room, ball or gripper)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5514,8 +5932,9 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 17: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 18: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -5524,6 +5943,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5534,6 +5954,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5544,6 +5965,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5554,6 +5976,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5573,6 +5996,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  },
@@ -5589,6 +6013,7 @@
    "init: [+] gripper4 has no type (room, ball or gripper)",
    "init: [+] gripper5 has no type (room, ball or gripper)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5599,6 +6024,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5612,6 +6038,7 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5625,13 +6052,14 @@
    "init: ball1 has two locations: (at ball1 room1) (carry ball1 gripper1)",
    "init: ball2 has two locations: (at ball2 room1) (carry ball2 gripper2)",
    "init: ball3 has two locations: (at ball3 room1) (carry ball3 gripper3)",
+   "init: [+] gripper3 is free and carries a ball",
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball",
-   "init: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper2 is free and carries a ball",
+   "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper3 is free and carries a ball",
-   "goal: [+] gripper1 is free and carries a ball"
+   "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5642,6 +6070,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5652,6 +6081,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5668,8 +6098,9 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 1: precondition of (pick ball4 room1 gripper2) does not hold"
+  "why": "step 1: precondition of (pick ball3 room1 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -5678,6 +6109,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5696,6 +6128,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5706,6 +6139,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5716,6 +6150,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5730,6 +6165,7 @@
    "init: ball2 has two locations: (at ball2 gripper2) (carry ball2 gripper2)",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5740,6 +6176,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5753,8 +6190,9 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 2: precondition of (pick ball2 room2 gripper2) does not hold"
+  "why": "step 2: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -5763,6 +6201,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5773,6 +6212,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5783,8 +6223,9 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 10: precondition of (pick ball2 room3 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -5796,6 +6237,7 @@
    "init: [+] gripper3 is neither free nor carrying",
    "init: [+] gripper4 is neither free nor carrying"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5813,6 +6255,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5827,6 +6270,7 @@
    "init: [+] ball2 has no type (room, ball or gripper)",
    "init: [+] ball3 has no type (room, ball or gripper)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5847,6 +6291,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5862,6 +6307,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5880,6 +6326,7 @@
    "init: [+] gripper6 has no type (room, ball or gripper)",
    "init: [+] gripper7 has no type (room, ball or gripper)"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5895,6 +6342,7 @@
    "init: [+] gripper1 is free and carries a ball",
    "init: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the plan ends without reaching the goal"
  },
@@ -5912,8 +6360,9 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
-  "why": "step 9: precondition of (pick ball1 room1 gripper2) does not hold"
+  "why": "step 10: precondition of (pick ball2 room2 gripper1) does not hold"
  },
  {
   "level": "L4",
@@ -5922,6 +6371,7 @@
   "equiv": true,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5932,6 +6382,7 @@
   "equiv": false,
   "conform": true,
   "violations": [],
+  "mismatches": [],
   "solvable": true,
   "why": ""
  },
@@ -5951,6 +6402,7 @@
    "goal: [+] gripper1 is free and carries a ball",
    "goal: [+] gripper2 is free and carries a ball"
   ],
+  "mismatches": [],
   "solvable": false,
   "why": "the oracle found no plan: IndexError: list index out of range"
  }
