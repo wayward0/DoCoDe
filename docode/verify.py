@@ -24,6 +24,7 @@ many wrong answers they catch is the question scripts/verify_run.py answers.
 
 from __future__ import annotations
 
+import re
 from collections import Counter, defaultdict
 
 from .pddl import Atom, Domain, Problem, iter_atoms
@@ -168,6 +169,162 @@ def invariant_violations(domain: Domain | str, problem: Problem) -> list[str]:
         return []
     return ([f"init: {m}" for m in rule(objects, set(problem.init), True)]
             + [f"goal: {m}" for m in rule(objects, goal, False)])
+
+
+_ORDINALS = {w: i for i, w in enumerate(
+    "first second third fourth fifth sixth seventh eighth ninth tenth".split())}
+
+
+def _natural(name: str) -> tuple:
+    """robot2 before robot10: "the second robot" is the one numbered second."""
+    return tuple(int(part) if part.isdigit() else part for part in re.split(r"(\d+)", name))
+
+
+def _grid(tiles: list[str], atoms: set[Atom]) -> tuple[dict[str, tuple[int, int]] | None, list[str]]:
+    """Place every tile at (row, column) from the up / right facts; row 0 is the top.
+
+    (up y x): y is directly above x. (right y x): y is directly right of x. Those
+    are the meanings the domain's move and paint actions give them.
+    """
+    steps = defaultdict(list)  # tile -> [(neighbour, d_row, d_col)]
+    for atom in atoms:
+        if atom[0] in ("up", "right") and len(atom) == 3:
+            y, x = atom[1], atom[2]
+            d = (-1, 0) if atom[0] == "up" else (0, 1)  # where y is, seen from x
+            steps[x].append((y, *d))
+            steps[y].append((x, -d[0], -d[1]))
+    place: dict[str, tuple[int, int]] = {}
+    for start in tiles:
+        if start in place:
+            continue
+        if place:
+            return None, [f"the tiles are not one connected grid: {start} is cut off from {next(iter(place))}"]
+        place[start], queue = (0, 0), [start]
+        while queue:
+            tile = queue.pop()
+            for other, dr, dc in steps[tile]:
+                where = (place[tile][0] + dr, place[tile][1] + dc)
+                if other not in place:
+                    place[other] = where
+                    queue.append(other)
+                elif place[other] != where:
+                    return None, [f"the up / right facts put {other} in two places"]
+    top, left = min(r for r, _ in place.values()), min(c for _, c in place.values())
+    return {t: (r - top, c - left) for t, (r, c) in place.items()}, []
+
+
+def _floor_tile_description(problem: Problem, text: str) -> list[str]:
+    start = text.split("Your goal")[0]
+    typed = defaultdict(list)
+    for name, types in problem.objects:
+        typed[types[0]].append(name)
+    robots, colors, tiles = (sorted(typed[k], key=_natural) for k in ("robot", "color", "tile"))
+    init = set(problem.init)
+    issues = []
+
+    counts = re.search(r"You have (\d+) robots?, (\d+) colors?, and (\d+) unpainted tiles", start)
+    if counts:
+        for said, have, what in zip(map(int, counts.groups()), (robots, colors, tiles), ("robots", "colors", "tiles")):
+            if said != len(have):
+                issues.append(f"the description has {said} {what}, the problem declares {len(have)}")
+        painted = sorted(a[1] for a in init if a[0] == "painted")
+        if painted:
+            issues.append(f"the tiles start unpainted, but the problem paints {', '.join(painted)}")
+    if "All colors are available" in start:
+        missing = [c for c in colors if ("available-color", c) not in init]
+        if missing:
+            issues.append(f"all colors are available, but (available-color ...) is missing for {', '.join(missing)}")
+
+    place = None
+    shape = re.search(r"arranged in a grid with (\d+) rows? and (\d+) columns?", start)
+    if shape:
+        rows, cols = map(int, shape.groups())
+        place, problems = _grid(tiles, init)
+        issues += problems
+        if place is not None:
+            height = 1 + max((r for r, _ in place.values()), default=-1)
+            width = 1 + max((c for _, c in place.values()), default=-1)
+            cells = defaultdict(list)
+            for tile, cell in place.items():
+                cells[cell].append(tile)
+            stacked = [ts for ts in cells.values() if len(ts) > 1]
+            if (height, width) != (rows, cols):
+                issues.append(f"the description has a {rows} x {cols} grid, the up / right facts make {height} x {width}")
+                place = None
+            elif stacked:
+                issues.append(f"{' and '.join(stacked[0])} are placed on the same square")
+                place = None
+            else:
+                at = {cell: tile for tile, cell in place.items()}
+                for (r, c), tile in sorted(at.items()):
+                    for (r2, c2), name, fact in (((r, c + 1), "right", lambda o: ("right", o, tile)),
+                                                 ((r + 1, c), "up", lambda o: ("up", tile, o))):
+                        other = at.get((r2, c2))
+                        if other is None and r2 < rows and c2 < cols:
+                            issues.append(f"the {rows} x {cols} grid has no tile at row {r2 + 1}, column {c2 + 1}")
+                        elif other is not None and fact(other) not in init:
+                            issues.append(f"neighbouring tiles without ({' '.join(fact(other))})")
+
+    # Robots, read up to renaming. Planetarium matches problems up to a renaming of
+    # objects (and, for placeholder tasks, matches :init on its own), so "the first
+    # robot" need not be robot1, nor "the first color" color1: a row written mirrored
+    # with its two colors swapped is the same world. What no renaming changes: which
+    # squares hold a robot, and which robots share a color. Only those are checked,
+    # so an answer Planetarium accepts can never be flagged here.
+    if place is None:
+        return issues
+    corners = {"top-left": (0, 0), "top-right": (0, cols - 1),
+               "bottom-left": (rows - 1, 0), "bottom-right": (rows - 1, cols - 1)}
+    said = []  # (square, color label)
+    for _, where, colour in re.findall(
+            r"The (\w+) robot is at the ([\w-]+ corner|\w+ row and \w+ column), and has the (\w+) color", start):
+        if where.endswith("corner"):
+            cell = corners.get(where.split()[0])
+        else:
+            r, c = re.match(r"(\w+) row and (\w+) column", where).groups()
+            cell = (_ORDINALS[r], _ORDINALS[c]) if r in _ORDINALS and c in _ORDINALS else None
+        if cell is None:
+            return issues  # a phrase this reader does not know: no opinion on robots
+        said.append((cell, colour))
+    if not said or len(said) != len(robots):
+        return issues  # the count check above already speaks
+    at = {a[1]: a[2] for a in init if a[0] == "robot-at" and len(a) == 3}
+    has = {a[1]: a[2] for a in init if a[0] == "robot-has" and len(a) == 3}
+    if any(_count(init, name, 1)[r] != 1 for r in robots for name in ("robot-at", "robot-has")) \
+            or any(at[r] not in place for r in robots):
+        return issues  # the invariants already speak
+    found = [(place[at[r]], has[r]) for r in robots]
+    square = lambda cell: f"row {cell[0] + 1} column {cell[1] + 1}"
+    if sorted(c for c, _ in said) != sorted(c for c, _ in found):
+        issues.append(f"the description puts robots at {', '.join(square(c) for c, _ in sorted(said))}; "
+                      f"the problem's grid puts them at {', '.join(square(c) for c, _ in sorted(found))}")
+    elif len({c for c, _ in said}) == len(said):  # one robot per square: pair them by square
+        label = dict(said)
+        pairs = {(label[cell], colour) for cell, colour in found}
+        if len({a for a, _ in pairs}) != len(pairs) or len({b for _, b in pairs}) != len(pairs):
+            issues.append("robots the description gives the same color have different colors in the problem, "
+                          "or the other way round")
+    return issues
+
+
+def description_mismatches(domain: Domain | str, problem: Problem, description: str) -> list[str]:
+    """Where the problem contradicts what the task description states outright. [] if nowhere.
+
+    A third gold-free check, beside invariants and solvability: it reads the
+    input, which an agent has at run time, never the answer. Written against
+    the sentences of Planetarium's floor-tile template (counts, "a grid with R
+    rows and C columns", each robot's corner or row and column, its color), so
+    it measures how much an input-consistency check could catch, not a parser
+    for free text. For the grid it needs no tile numbering convention: tiles
+    are placed by the up / right facts, then compared with the stated shape
+    and robot positions. Other domains get no opinion yet.
+    """
+    domain_name = domain if isinstance(domain, str) else domain.name
+    if not isinstance(domain, str) and not _PREDICATES.get(domain_name, set()) <= set(domain.predicates):
+        return []
+    if domain_name == "floor-tile":
+        return _floor_tile_description(problem, description)
+    return []
 
 
 def solvable(domain_name: str, domain_text: str, problem_text: str) -> tuple[bool | None, str]:

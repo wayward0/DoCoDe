@@ -108,3 +108,58 @@ class InvariantTests(unittest.TestCase):
         classic, _ = load("blocksworld")  # ontable / handempty, not on-table / arm-empty
         self.assertEqual(invariant_violations(classic, problem("a", "(ontable a) (clear a) (handempty)", "")), [])
         self.assertTrue(invariant_violations(parse_domain(BLOCKS), problem("a", "(clear a)", "")))
+
+
+class DescriptionTests(unittest.TestCase):
+    """docode.verify.description_mismatches on floor-tile's template."""
+
+    TEXT = ("You have 2 robots, 2 colors, and 4 unpainted tiles arranged in a grid with 2 rows and 2 columns. "
+            "The first robot is at the top-left corner, and has the first color. The second robot is at the "
+            "bottom-left corner, and has the second color. All colors are available.\nYour goal is ...")
+    OBJECTS = "color1 color2 - color robot1 robot2 - robot tile1 tile2 tile3 tile4 - tile"
+    # tile1 tile2 / tile3 tile4, row by row: (right y x) y right of x, (up y x) y above x
+    GRID = "(right tile2 tile1) (right tile4 tile3) (up tile1 tile3) (up tile2 tile4)"
+    ROBOTS = "(robot-at robot1 tile1) (robot-has robot1 color1) (robot-at robot2 tile3) (robot-has robot2 color2)"
+    COLORS = "(available-color color1) (available-color color2)"
+
+    def found(self, init: str, objects: str = OBJECTS, text: str = TEXT):
+        from docode.verify import description_mismatches
+        return description_mismatches("floor-tile", problem(objects, init, "(painted tile1 color1)", "floor-tile"), text)
+
+    def test_the_described_world_passes(self):
+        self.assertEqual(self.found(f"{self.COLORS} {self.GRID} {self.ROBOTS}"), [])
+
+    def test_a_renamed_world_passes(self):
+        # mirrored left to right, robots and colors renamed: Planetarium's isomorphism accepts it, so must we
+        mirrored = "(right tile1 tile2) (right tile3 tile4) (up tile1 tile3) (up tile2 tile4)"
+        robots = "(robot-at robot2 tile2) (robot-has robot2 color2) (robot-at robot1 tile4) (robot-has robot1 color1)"
+        self.assertEqual(self.found(f"{self.COLORS} {mirrored} {robots}"), [])
+
+    def test_what_contradicts_the_description_is_reported(self):
+        cases = {
+            "missing edge": (self.GRID.replace(" (up tile2 tile4)", ""), "without (up tile2 tile4)"),
+            "right written backwards": (self.GRID.replace("(right tile2 tile1) (right tile4 tile3)",
+                                                          "(right tile1 tile2) (right tile3 tile4)"),
+                                        "puts robots at"),
+            "a row, not a square": ("(right tile2 tile1) (right tile3 tile2) (right tile4 tile3)", "1 x 4"),
+            "tiles cut apart": ("(right tile2 tile1) (right tile4 tile3)", "not one connected grid"),
+            "contradictory facts": (self.GRID + " (right tile3 tile2)", "two places"),
+        }
+        for name, (grid, expected) in cases.items():
+            with self.subTest(name):
+                found = self.found(f"{self.COLORS} {grid} {self.ROBOTS}")
+                self.assertTrue(any(expected in m for m in found), found)
+
+    def test_colors_and_counts(self):
+        same = self.ROBOTS.replace("(robot-has robot2 color2)", "(robot-has robot2 color1)")
+        self.assertTrue(any("same color" in m for m in self.found(f"{self.COLORS} {self.GRID} {same}")))
+        self.assertTrue(any("available" in m for m in self.found(f"(available-color color1) {self.GRID} {self.ROBOTS}")))
+        self.assertTrue(any("unpainted" in m for m in self.found(f"{self.COLORS} {self.GRID} {self.ROBOTS} (painted tile1 color1)")))
+        extra = self.OBJECTS.replace("tile4 -", "tile4 tile5 -")
+        self.assertTrue(any("5" in m and "tiles" in m for m in self.found(f"{self.COLORS} {self.GRID} {self.ROBOTS}", extra)))
+
+    def test_other_domains_and_other_wording_get_no_opinion(self):
+        from docode.verify import description_mismatches
+        blocks = problem("a", "(on-table a) (clear a) (arm-empty)", "")
+        self.assertEqual(description_mismatches("blocksworld", blocks, self.TEXT), [])
+        self.assertEqual(self.found(f"{self.COLORS} (right tile2 tile1) {self.ROBOTS}", text="Some free text."), [])
