@@ -7,10 +7,14 @@
  "rounds": 2,
  "grammar": false,
  "tasks": 50,
- "recovered": 0,
+ "recovered": 3,
  "outcomes": {
-  "?": 50
+  "unplannable": 29,
+  "recovered": 3,
+  "no surprise found": 14,
+  "no plan to disturb": 2,
+  "not recovered after 2 revision(s)": 2
  },
  "feedback": "atoms",
- "recovered_of_effective": "0/50"
+ "recovered_of_effective": "3/5"
 }
