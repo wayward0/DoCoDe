@@ -1,0 +1,16 @@
+{
+ "model": "Qwen2.5-3B-Instruct",
+ "gateway": true,
+ "shots": 4,
+ "subset": "",
+ "domain": "blocksworld",
+ "rounds": 2,
+ "grammar": false,
+ "tasks": 50,
+ "recovered": 0,
+ "outcomes": {
+  "?": 50
+ },
+ "feedback": "atoms",
+ "recovered_of_effective": "0/50"
+}
