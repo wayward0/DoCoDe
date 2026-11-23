@@ -70,13 +70,15 @@ def oracle_plan(domain_name: str, problem_text: str) -> list[tuple[str, ...]] | 
     return [(str(step.name), *(str(p) for p in step.parameters)) for step in steps]
 
 
-def hide_a_fact(problem: Problem, actions, plan: list[tuple[str, ...]]):
+def hide_a_fact(problem: Problem, actions, plan: list[tuple[str, ...]], domain: str = "blocksworld"):
     """A true state that contradicts the plan's assumption, in one relocation.
 
     Deterministic: the first candidate in sorted order that is physical, makes
     the plan fail somewhere, and (checked by the caller) stays solvable.
     Returns (true atoms, what was hidden) or None.
     """
+    if domain == "gripper":
+        return hide_a_ball(problem, actions, plan)
     belief = list(problem.init)
     blocks = sorted(name for name, _ in problem.objects)
     held = {a[1] for a in belief if a[0] == "holding"}
@@ -104,9 +106,49 @@ def hide_a_fact(problem: Problem, actions, plan: list[tuple[str, ...]]):
             ok, why = run_plan(actions, true_problem, plan)
             if ok or "precondition" not in why:
                 continue  # the surprise must actually trip the plan mid-execution
-            if invariant_violations("blocksworld", true_problem):
+            if invariant_violations(domain, true_problem):
                 continue  # relocated onto something held, or a loop the belief implies
             return truth, (f"{moved} is not {describe(place_of[moved])} but {describe(new)}")
+    return None
+
+
+def hide_a_ball(problem: Problem, actions, plan: list[tuple[str, ...]]):
+    """The gripper variant: a ball secretly in another room, in a gripper the belief
+    says is free, or on the floor where the belief says it is carried. Objects come
+    untyped in these problems, so rooms and grippers are read from the facts."""
+    belief = list(problem.init)
+    rooms = sorted(a[1] for a in belief if a[0] == "room")
+    grippers = sorted(a[1] for a in belief if a[0] == "gripper")
+    at_room = {a[1]: a[2] for a in belief if a[0] == "at" and len(a) == 3}
+    carried = {a[1]: a[2] for a in belief if a[0] == "carry" and len(a) == 3}
+    for moved in sorted(set(at_room) | set(carried)):
+        candidates = ([("at", r) for r in rooms if r != at_room[moved]] if moved in at_room
+                      else [("at", r) for r in rooms])
+        free = [g for g in grippers if ("free", g) in belief]
+        candidates += [("carry", g) for g in free]
+        for kind, other in candidates:
+            truth = [a for a in belief if not (a[0] == "at" and a[1] == moved)]
+            truth = [a for a in truth if not (a[0] == "carry" and a[1] == moved)]
+            if kind == "at":
+                if moved in carried:  # back on the floor: the gripper is free again
+                    truth.append(("free", carried[moved]))
+                truth.append(("at", moved, other))
+            else:  # into a gripper: that gripper is no longer free
+                truth = [a for a in truth if not (a[0] == "free" and a[1] == other)]
+                truth.append(("carry", moved, other))
+            true_problem = Problem(problem.name, problem.domain_name, problem.objects,
+                                   truth, problem.goal)
+            ok, why = run_plan(actions, true_problem, plan)
+            if ok or "precondition" not in why:
+                continue
+            if invariant_violations("gripper", true_problem):
+                continue
+            if kind == "at":
+                note = (f"{moved} is not in {at_room[moved]} but in {other}" if moved in at_room
+                        else f"{moved} is not carried by {carried[moved]} but in {other}")
+            else:
+                note = f"{moved} is not in {at_room[moved]} but already carried by {other}"
+            return truth, note
     return None
 
 
@@ -152,6 +194,9 @@ def main() -> int:
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shots", type=int, default=4)
     parser.add_argument("--rounds", type=int, default=2, help="revision rounds after the failure")
+    parser.add_argument("--feedback", choices=("atoms", "action"), default="atoms",
+                        help="what a failed step reports: the false precondition atoms, or "
+                             "merely that the precondition failed (the ablation tier)")
     parser.add_argument("--no-grammar", action="store_true",
                         help="revise without the domain grammar (the ablation: does the "
                              "constraint help when the feedback channel already does the work?)")
@@ -201,7 +246,7 @@ def main() -> int:
                     audit["outcome"] = "unplannable"
                     break
                 if round_no == 0:
-                    hidden = hide_a_fact(problem, actions, plan)
+                    hidden = hide_a_fact(problem, actions, plan, args.domain)
                     if hidden is None:
                         audit["rounds"].append({"round": 0, "problem": problem_text, "plan": plan,
                                                 "outcome": "no hidden fact could trip this plan"})
@@ -226,7 +271,11 @@ def main() -> int:
                 if round_no == args.rounds:
                     audit["outcome"] = f"not recovered after {args.rounds} revision(s)"
                     break
-                revealed = sense(set(true_atoms), set(problem.init), plan, step) if step else []
+                # the ablation tier: an unnamed failure, and no look at the scene
+                if args.feedback == "action":
+                    why = why.split(" does not hold")[0] + " does not hold" if " does not hold" in why else why
+                revealed = sense(set(true_atoms), set(problem.init), plan, step) \
+                    if step and args.feedback == "atoms" else []
                 report = (execution_report(step, why, plan, revealed) if step else
                           f"Your plan of {len(plan)} step(s) ran to its end but the goal still does not hold: {why}")
                 messages = messages + [{"role": "user", "content": DIAGNOSE.format(
@@ -259,6 +308,8 @@ def main() -> int:
         audits = list(pool.map(tracked, tasks))
 
     suffix = "-loop" if not args.no_grammar else "-loop-nogrammar"
+    if args.feedback == "action":
+        suffix += "-actiononly"
     out = ROOT / "experiments/runs" / f"{args.model}-k{args.shots}{('-' + args.subset) if args.subset else ''}{suffix}"
     out.mkdir(parents=True, exist_ok=True)
     with (out / "loop.jsonl").open("w") as handle:
@@ -271,6 +322,7 @@ def main() -> int:
     meta = {"model": args.model, "gateway": True, "shots": args.shots, "subset": args.subset or "",
             "domain": args.domain, "rounds": args.rounds, "grammar": not args.no_grammar,
             "tasks": len(tasks), "recovered": recovered, "outcomes": dict(outcomes),
+            "feedback": args.feedback,
             "recovered_of_effective": f"{recovered}/{effective}"}
     (out / "meta.json").write_text(json.dumps(meta, indent=1))
     print(f"recovered {recovered}/{len(tasks)} ({meta['recovered_of_effective']} excluding tasks where "
