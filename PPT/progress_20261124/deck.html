@@ -39,6 +39,10 @@ b.good{color:var(--red)}
 .card p{font-size:15.5px; line-height:1.55}
 img.fig{max-width:100%; max-height:58vh; display:block; margin:0 auto; border:1px solid var(--line); border-radius:4px; background:#fff}
 .big{font-size:42px; font-weight:700; color:var(--red)}
+.zlabel{font-size:13px; letter-spacing:.16em; font-weight:700; color:var(--blue); margin:4px 0 -8px}
+.zlabel.task{color:var(--red)}
+.taskzone{background:var(--bg2); border:1.5px solid var(--red); border-radius:6px; padding:14px 20px}
+.taskzone p{font-size:16.5px; line-height:1.7}
 .pblock{border-left:3px solid var(--red); padding:3px 0 3px 16px; margin:4px 0}
 .pblock>b{color:var(--red); font-size:14px; letter-spacing:.12em; display:block; margin-bottom:3px}
 .pblock p b{color:var(--red)}
@@ -67,13 +71,18 @@ img.fig{max-width:100%; max-height:58vh; display:block; margin:0 auto; border:1p
 <section class="slide">
   <div class="kicker">基础与问题</div>
   <h2>开题时的三个结论，和这周要解决的两个问题</h2>
-  <div class="grid g2">
-    <div class="card"><h3>已知一：给输出加语法规则，只保证格式</h3><p>格式错误没了，但答案的意思不会因此变对：650 组对比里，意思的正确率变化不到 1 个百分点。</p></div>
-    <div class="card"><h3>已知二：程序能查出大部分错误，且不冤枉人</h3><p>一个不看标准答案的检查程序：积木世界里 86% 的错误能查出来；答对的题，它一次都没喊错过。</p></div>
-    <div class="card"><h3>已知三：程序决定模型什么时候思考</h3><p>只对查出问题的题让模型多想一步：27B 用三成的计算量，达到每道题都思考的成绩。</p></div>
-    <div class="card"><h3>本周的两个问题</h3><p><b>问题一：</b>有一种错误几乎查不出来（100 道只抓到 4 道）——怎么把抓出率提上去？<br><b>问题二：</b>这套"先答、再查、按需思考"只是纸面推演——真跑起来还是这个结果吗？课程要求的重规划循环也还没有数据。</p></div>
+  <div class="zlabel">开题时的结论</div>
+  <div class="grid g3">
+    <div class="card"><h3>一：语法规则只保证格式</h3><p>格式错误没了，但答案的意思不会因此变对：650 组对比里，正确率变化不到 1 个百分点。</p></div>
+    <div class="card"><h3>二：程序能查出大部分错误</h3><p>不看标准答案的检查：积木世界 86% 的错误能查出来；答对的题，一次都没喊错过。</p></div>
+    <div class="card"><h3>三：程序决定模型何时思考</h3><p>只对查出问题的题多想一步：27B 用三成计算量，达到每题都思考的成绩。</p></div>
   </div>
-  <div class="notes">（约 1.5 分钟）前三张卡片是开题时已有的结论，一两句话带过；第四张是重点——两个问题对应这周的两块工作，外加课程要求的重规划循环。后面每页解决一个问题。</div>
+  <div class="zlabel task">这次的任务</div>
+  <div class="taskzone">
+    <p><b>问题一：</b>还有一种错误几乎查不出来（100 道只抓到 4 道）——怎么把抓出率提上去？<br>
+       <b>问题二：</b>"先答、再查、按需思考"还只是纸面推演——真跑起来还是这个结果吗？课程要求的重规划循环也还没有数据。</p>
+  </div>
+  <div class="notes">（约 1.5 分钟）上半区是开题时的结论，一两句话带过；下半区红框是这次的任务：两个问题对应两块工作，外加课程要求的重规划循环。后面每页解决一个问题。</div>
   <div class="footer"><span>DoCoDe</span><span>2026-11-24</span></div>
 </section>
 
