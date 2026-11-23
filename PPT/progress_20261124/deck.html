@@ -45,7 +45,7 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
 .tier .val{font-size:18px; font-weight:700; text-align:right; color:var(--red)}
 .footer{position:absolute; bottom:18px; left:64px; right:64px; display:flex; justify-content:space-between;
   font-size:12px; color:var(--ink2)}
-.hint{position:fixed; right:16px; bottom:14px; font-size:12px; color:var(--ink2); opacity:.7}
+.hint{position:fixed; right:16px; bottom:44px; font-size:12px; color:var(--ink2); opacity:.7}
 </style>
 </head>
 <body>
@@ -159,10 +159,13 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
     <tr><th>变体（27B · 50 题 · 至多 2 轮改写）</th><th>有效分母</th><th>恢复</th><th>恢复率</th><th>备注</th></tr>
     <tr><td>blocksworld · 原子反馈 + 语法</td><td class="num">24</td><td class="num">22</td><td><b class="good num">91.7%</b></td><td class="num">22 个一轮改写完成</td></tr>
     <tr><td>blocksworld · 原子反馈 + 无语法</td><td class="num">23</td><td class="num">23</td><td class="num">100%</td><td class="num">改写全部可解析</td></tr>
-    <tr><td>gripper · 原子反馈 + 语法</td><td class="num">⟪GR_ATOM_DENOM⟫</td><td class="num">⟪GR_ATOM_REC⟫</td><td class="num"><b>⟪GR_ATOM_PCT⟫</b></td><td class="num">⟪GR_ATOM_NOTE⟫</td></tr>
-    <tr><td>gripper · 原子反馈 + 无语法</td><td class="num">⟪GR_ACT_DENOM⟫</td><td class="num">⟪GR_ACT_REC⟫</td><td class="num">⟪GR_ACT_PCT⟫</td><td class="num">⟪GR_ACT_NOTE⟫</td></tr>
+    <tr><td>blocksworld · 仅报"前置失败"（action 级）</td><td class="num">25</td><td class="num">0</td><td class="num">0%</td><td class="num">改写逐字节重复原文件</td></tr>
+    <tr><td>gripper · 原子反馈 + 语法</td><td class="num">50</td><td class="num">49</td><td><b class="good num">98%</b></td><td class="num">49 个一轮改写完成</td></tr>
+    <tr><td>gripper · 仅报"前置失败"（action 级）</td><td class="num">50</td><td class="num">5</td><td class="num">10%</td><td class="num">偶有猜中，不可依赖</td></tr>
+    <tr><td>Qwen2.5-3B · 原子反馈 + 语法</td><td class="num">5</td><td class="num">0</td><td class="num">0%</td><td class="num">初步：瓶颈在 L0 不可解（56%），不在格式</td></tr>
+    <tr><td>Qwen2.5-3B · 原子反馈 + 无语法</td><td class="num">5</td><td class="num">3</td><td class="num">60%</td><td class="num">n=5，仅作方向性观察</td></tr>
   </table>
-  <p class="lede">语法约束在闭环里既不救场也不添乱（27B 的改写本来就全部可解析）——它的用武之地要等形式错误多的小模型，列进下一步。两组隐藏事实 23/25 相同，贪心 L0 稳定。</p>
+  <p class="lede">语法约束在闭环里既不救场也不添乱；3B 的初步消融进一步收窄了它的位置——3B 的改写并不犯形式错误（12/12 可解析，两臂皆然），瓶颈在 L0 的语义正确率（56% 不可解）。<b>约束何时有用：形式错误恰好是瓶颈的地方</b>——floor-tile 生成的 Qwen3-4B 是正例，3B 闭环改写是反例。两组隐藏事实 23/25 相同，贪心 L0 稳定。</p>
   <p class="note">有效分母 = 排除"无法构造意外"（计划为空、L0 不可解）后的任务；这类任务退出循环而非计入失败。</p>
   <div class="notes">数字页。亮点：恢复全部在一轮改写内完成；2 个失败是模型没吸收感知事实。无语法组说明 27B 上形式不是瓶颈——结论的边界要讲清楚。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
@@ -173,11 +176,11 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
   <h2>修复能力由反馈通道携带的信息量决定</h2>
   <div style="max-width:900px">
     <div class="tier"><span class="lbl">不含新信息的反馈（9 月）</span><span class="bar"><i style="width:12.5%"></i></span><span class="val num">1 / 8</span></div>
-    <div class="tier"><span class="lbl">只报"前置条件失败"（action 级）</span><span class="bar"><i style="width:1%"></i></span><span class="val num">0 / 24</span></div>
-    <div class="tier"><span class="lbl">为假原子 + 现场一瞥（atom 级）</span><span class="bar"><i style="width:91.7%"></i></span><span class="val num">22 / 24</span></div>
+    <div class="tier"><span class="lbl">只报"前置条件失败"（action 级）</span><span class="bar"><i style="width:2%"></i></span><span class="val num">bw 0 / 25 · gr 5 / 50</span></div>
+    <div class="tier"><span class="lbl">为假原子 + 现场一瞥（atom 级）</span><span class="bar"><i style="width:95%"></i></span><span class="val num">bw 22 / 24 · gr 49 / 50</span></div>
   </div>
   <p class="lede">同一个模型、同一个闭环，只改反馈通道：模型在零信息时改写出的文件逐字节重复原文件。<b>不含新信息的反馈回路修不好语义错误</b>——这条开题时的结论，在闭环里得到了最直接的度量。</p>
-  <p class="note">⟪BW_ACTION_DENOM⟫；gripper 的对照：⟪GR_TIERS⟫</p>
+  <p class="note">信息阶梯在两个 domain 上独立复刻（blocksworld 与 gripper 的隐藏事实互不可移植）；失败案例均为模型未吸收感知事实，同一前置条件反复失败。</p>
   <div class="notes">这是今天最想让人记住的一页。三档对照把"反馈要携带新信息"从定性说法变成了可度量的曲线。也回应了开题时 RQ4：反馈修复与约束解码是互补的——前者修内容，后者保格式。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
 </section>
@@ -214,8 +217,8 @@ img.fig{max-width:100%; max-height:62vh; display:block; margin:0 auto; border:1p
   <div class="kicker">边界</div>
   <h2>局限与下一步</h2>
   <div class="grid g2">
-    <div class="card"><h3>局限</h3><p>闭环只在 27B 上实时运行（小模型需 GPU 工作区跑本地权重）；有效分母里 26/50 的任务构造不出公平的意外（L0 不可解或计划为空）；描述核对目前覆盖 floor-tile 的模板句式；跨时间的网关运行存在部署漂移。</p></div>
-    <div class="card"><h3>下一步（12 月）</h3><p>① 小模型的闭环消融：形式错误真实存在时，语法约束应能防止改写不可解析——闭环是约束解码"有用的地方"的第二处；② 课程报告与结题 PPT（素材已齐）；③ 反馈粒度对 token 成本的影响分析。</p></div>
+    <div class="card"><h3>局限</h3><p>3B 消融为初步（有效分母仅 5）；有效分母里近半任务构造不出公平的意外（L0 不可解或计划为空）；描述核对目前覆盖 floor-tile 的模板句式；跨时间的网关运行存在部署漂移。</p></div>
+    <div class="card"><h3>下一步（12 月）</h3><p>① 把闭环的入场券做实：L0 不可解率随规模下降的曲线（0.5B/1.5B/3B/7B），把"翻译质量决定循环可用性"量化；② 课程报告与结题 PPT（素材已齐）；③ 反馈粒度对 token 成本的影响分析。</p></div>
   </div>
   <div class="notes">诚实交代边界，同时把"下一步"说成有假设的实验而不是泛泛的计划。</div>
   <div class="footer"><span>DoCoDe</span><span>进展汇报</span></div>
