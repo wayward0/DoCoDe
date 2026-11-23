@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">附录</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 76">
+    <text x="64" y="106" font-size="16" font-weight="bold" fill="#9A0001">附录 · 发现三</text>
+    <text x="64" y="148" font-size="36" font-weight="bold" fill="#1F2329">推理的完整结果：收益只在 27B 上成立，且代价高</text>
+  </g>
+
+  <g id="reasoning-caption" data-pptx-bounds="64 194 560 30">
+    <text x="64" y="214" font-size="16" fill="#5F6670">语义等价题数（blocksworld + gripper，每模型 100 题）</text>
+  </g>
+
+  <g id="reasoning-matrix" data-pptx-bounds="64 230 560 284" data-pptx-replace-with="table" data-pptx-fallback-sha256="7c6d1e37bb161b025cb38089148b787f0078cebaf795706fd18f73292b41d5fb">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "reasoning-matrix",
+        "x": 64, "y": 232, "width": 560, "height": 280,
+        "strict_grid": true,
+        "column_widths": [176, 128, 128, 128],
+        "row_heights": [56, 56, 56, 56, 56],
+        "style": {
+          "font_family": "PingFang SC",
+          "font_size": 22,
+          "header_font_size": 18,
+          "header_text": "#5F6670",
+          "body_text": "#1F2329",
+          "band_row": false,
+          "padding": {"left": 12, "right": 12, "top": 4, "bottom": 4},
+          "valign": "middle"
+        },
+        "cell_styles": {
+          "head": {"bold": true, "borders": {"top": {"style": "solid", "color": "#1F2329", "width": 1.5}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "body": {"borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#D9D4CC", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "hl": {"fill": "#F5E9E9", "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}}
+        },
+        "columns": [
+          {"text": "模型", "cell_style": "head", "align": "l"},
+          {"text": "直接生成", "cell_style": "head", "align": "ctr"},
+          {"text": "提示式分析", "cell_style": "head", "align": "ctr"},
+          {"text": "原生思考", "cell_style": "head", "align": "ctr"}
+        ],
+        "rows": [
+          [{"text": "Qwen2.5-3B", "cell_style": "body", "align": "l"}, {"text": "17", "cell_style": "body", "align": "ctr"}, {"text": "8", "cell_style": "body", "align": "ctr"}, {"text": "—", "cell_style": "body", "align": "ctr"}],
+          [{"text": "Qwen2.5-7B", "cell_style": "body", "align": "l"}, {"text": "13", "cell_style": "body", "align": "ctr"}, {"text": "7", "cell_style": "body", "align": "ctr"}, {"text": "—", "cell_style": "body", "align": "ctr"}],
+          [{"text": "Qwen3-4B", "cell_style": "body", "align": "l"}, {"text": "35", "cell_style": "body", "align": "ctr"}, {"text": "40", "cell_style": "body", "align": "ctr"}, {"text": "29", "cell_style": "body", "align": "ctr"}],
+          [{"text": "Qwen3.8-27B", "cell_style": "hl", "align": "l", "bold": true}, {"text": "72", "cell_style": "hl", "align": "ctr"}, {"text": "88", "cell_style": "hl", "align": "ctr"}, {"text": "96", "cell_style": "hl", "align": "ctr", "bold": true, "color": "#9A0001"}]
+        ]
+      }
+    </metadata>
+    <rect x="64" y="456" width="560" height="56" fill="#F5E9E9"/>
+    <line x1="64" y1="232" x2="624" y2="232" stroke="#1F2329" stroke-width="1.5"/>
+    <line x1="64" y1="288" x2="624" y2="288" stroke="#1F2329" stroke-width="1"/>
+    <line x1="64" y1="344" x2="624" y2="344" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="64" y1="400" x2="624" y2="400" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="64" y1="456" x2="624" y2="456" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="64" y1="512" x2="624" y2="512" stroke="#1F2329" stroke-width="1.5"/>
+    <g font-size="18" font-weight="bold" fill="#5F6670">
+      <text x="76" y="266">模型</text>
+      <g text-anchor="middle">
+        <text x="304" y="266">直接生成</text>
+        <text x="432" y="266">提示式分析</text>
+        <text x="560" y="266">原生思考</text>
+      </g>
+    </g>
+    <g font-size="22" fill="#1F2329">
+      <text x="76" y="324">Qwen2.5-3B</text>
+      <text x="76" y="380">Qwen2.5-7B</text>
+      <text x="76" y="436">Qwen3-4B</text>
+      <text x="76" y="492" font-weight="bold">Qwen3.8-27B</text>
+      <g text-anchor="middle">
+        <text x="304" y="324">17</text>
+        <text x="432" y="324">8</text>
+        <text x="560" y="324">—</text>
+        <text x="304" y="380">13</text>
+        <text x="432" y="380">7</text>
+        <text x="560" y="380">—</text>
+        <text x="304" y="436">35</text>
+        <text x="432" y="436">40</text>
+        <text x="560" y="436">29</text>
+        <text x="304" y="492">72</text>
+        <text x="432" y="492">88</text>
+        <text x="560" y="492" font-weight="bold" fill="#9A0001">96</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="reasoning-note" data-pptx-bounds="64 524 560 30">
+    <text x="64" y="544" font-size="16" fill="#5F6670">—：该模型没有原生思考模式，只能用提示式分析。</text>
+  </g>
+
+  <g id="significance" data-pptx-bounds="668 194 548 88">
+    <text x="668" y="214" font-size="16" font-weight="bold" fill="#1F2329">显著性</text>
+    <text x="668" y="242" font-size="18" fill="#1F2329">27B 原生思考：改对 25、改错 1（p = 8×10<tspan baseline-shift="super" font-size="12">−7</tspan>）；<tspan x="668" dy="26">提示式分析：改对 17、改错 1。</tspan></text>
+  </g>
+
+  <g id="threshold" data-pptx-bounds="668 288 548 98">
+    <line x1="668" y1="290" x2="1216" y2="290" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="668" y="318" font-size="16" font-weight="bold" fill="#1F2329">规模门槛</text>
+    <text x="668" y="346" font-size="18" fill="#1F2329">Qwen3-4B 开启原生思考无提升；提示式分析在<tspan x="668" dy="26">Qwen2.5 上有害（3B：p = 0.004）。</tspan></text>
+  </g>
+
+  <g id="cost" data-pptx-bounds="668 392 548 98">
+    <line x1="668" y1="394" x2="1216" y2="394" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="668" y="422" font-size="16" font-weight="bold" fill="#1F2329">代价</text>
+    <text x="668" y="450" font-size="18" fill="#1F2329">每题平均生成 token 由 240 增至 641（提示式）<tspan x="668" dy="26">或 3744（原生思考，约 15 倍）。</tspan></text>
+  </g>
+
+  <g id="floortile-reasoning" data-pptx-bounds="668 496 548 98">
+    <line x1="668" y1="498" x2="1216" y2="498" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="668" y="526" font-size="16" font-weight="bold" fill="#1F2329">floor-tile（描述完好的 50 题）</text>
+    <text x="668" y="554" font-size="18" fill="#1F2329">27B 原生思考 40 → 48（p = 0.04）；<tspan x="668" dy="26">提示式分析 40 → 31（p = 0.01，有害）。</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">附录 A2</text>
+  </g>
+</svg>

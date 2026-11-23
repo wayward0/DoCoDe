@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">局限与计划</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 96">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">局限与后续计划</text>
+    <text x="64" y="180" font-size="20" fill="#5F6670">结论只在已测的 domain 与模型范围内成立；结题前完成实时门控、计划验证与「计划–执行–重规划」闭环。</text>
+  </g>
+
+  <g id="limitations" data-pptx-bounds="64 206 448 330">
+    <rect x="64" y="210" width="448" height="3" fill="#1F2329"/>
+    <text x="64" y="244" font-size="22" font-weight="bold" fill="#1F2329">局限</text>
+    <g id="limit-1">
+      <circle cx="76" cy="279" r="12" fill="#F6F3EE"/>
+      <text x="76" y="285" font-size="16" font-weight="bold" fill="#1F2329" text-anchor="middle">1</text>
+      <text x="100" y="286" font-size="20" fill="#1F2329">每个设置 100 题，2 个百分点以内<tspan x="100" dy="28">的差异不作结论。</tspan></text>
+    </g>
+    <g id="limit-2">
+      <circle cx="76" cy="355" r="12" fill="#F6F3EE"/>
+      <text x="76" y="361" font-size="16" font-weight="bold" fill="#1F2329" text-anchor="middle">2</text>
+      <text x="100" y="362" font-size="20" fill="#1F2329">门控由已有输出离线组合得出，<tspan x="100" dy="28">尚未实时运行。</tspan></text>
+    </g>
+    <g id="limit-3">
+      <circle cx="76" cy="431" r="12" fill="#F6F3EE"/>
+      <text x="76" y="437" font-size="16" font-weight="bold" fill="#1F2329" text-anchor="middle">3</text>
+      <text x="100" y="438" font-size="20" fill="#1F2329">验证器的召回率依赖 domain，<tspan x="100" dy="28">floor-tile 上仅 10%。</tspan></text>
+    </g>
+    <g id="limit-4">
+      <circle cx="76" cy="507" r="12" fill="#F6F3EE"/>
+      <text x="76" y="513" font-size="16" font-weight="bold" fill="#1F2329" text-anchor="middle">4</text>
+      <text x="100" y="514" font-size="20" fill="#1F2329">只覆盖 3 个 domain 与 2 个模型系列。</text>
+    </g>
+  </g>
+
+  <g id="plan" data-pptx-bounds="560 206 656 440">
+    <rect x="560" y="210" width="656" height="3" fill="#9A0001"/>
+    <text x="560" y="244" font-size="22" font-weight="bold" fill="#1F2329">后续计划（按题目的三个创新点）</text>
+    <line x1="572" y1="282" x2="572" y2="590" stroke="#D9D4CC" stroke-width="2"/>
+    <g id="plan-done">
+      <circle cx="572" cy="282" r="10" fill="#9A0001"/>
+      <text x="600" y="289" font-size="20" font-weight="bold" fill="#9A0001">已完成 · 创新点 1（鲁棒翻译）</text>
+      <text x="600" y="317" font-size="18" fill="#1F2329">语法引导解码保证语法正确，不保证语义完备；<tspan x="600" dy="26">10 个设置、3 个 domain，带效应上界。</tspan></text>
+    </g>
+    <g id="plan-oct">
+      <circle cx="572" cy="392" r="10" fill="#FFFFFF" stroke="#9A0001" stroke-width="2"/>
+      <text x="600" y="399" font-size="20" font-weight="bold" fill="#1F2329">10 月 · 创新点 3（可验证的信任底座）</text>
+      <text x="600" y="427" font-size="18" fill="#1F2329">实时运行门控；把验证扩展到规划器给出的计划本身。</text>
+    </g>
+    <g id="plan-novdec">
+      <circle cx="572" cy="476" r="10" fill="#FFFFFF" stroke="#9A0001" stroke-width="2"/>
+      <text x="600" y="483" font-size="20" font-weight="bold" fill="#1F2329">11–12 月 · 创新点 2（混合规划循环）</text>
+      <text x="600" y="511" font-size="18" fill="#1F2329">用已有的计划模拟器、验证器与反馈回路，<tspan x="600" dy="26">搭建「计划–执行–重规划」闭环。</tspan></text>
+    </g>
+    <g id="plan-dec">
+      <circle cx="572" cy="590" r="10" fill="#FFFFFF" stroke="#9A0001" stroke-width="2"/>
+      <text x="600" y="597" font-size="20" font-weight="bold" fill="#1F2329">12 月 · 撰写报告，结题</text>
+    </g>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">9 / 10</text>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">附录</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 76">
+    <text x="64" y="106" font-size="16" font-weight="bold" fill="#5F6670">附录 · 方法</text>
+    <text x="64" y="148" font-size="36" font-weight="bold" fill="#1F2329">统计方法与实验细节</text>
+  </g>
+
+  <g id="method-record" data-pptx-bounds="64 194 1152 420" data-pptx-replace-with="table" data-pptx-fallback-sha256="35449ee82cb1f86e51f20ad1f8853100e7c58f6171669fe8afb387131cf36c1e">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "method-record",
+        "x": 64, "y": 196, "width": 1152, "height": 416,
+        "strict_grid": true,
+        "column_widths": [180, 972],
+        "row_heights": [52, 56, 56, 56, 56, 56, 84],
+        "style": {
+          "font_family": "PingFang SC",
+          "font_size": 20,
+          "header_font_size": 16,
+          "header_text": "#5F6670",
+          "body_text": "#1F2329",
+          "band_row": false,
+          "padding": {"left": 12, "right": 12, "top": 4, "bottom": 4},
+          "valign": "middle"
+        },
+        "cell_styles": {
+          "head": {"bold": true, "align": "l", "borders": {"top": {"style": "solid", "color": "#1F2329", "width": 1.5}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "k": {"bold": true, "align": "l", "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#D9D4CC", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "v": {"align": "l", "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#D9D4CC", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "k-end": {"bold": true, "align": "l", "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "v-end": {"align": "l", "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}}
+        },
+        "columns": [
+          {"text": "项目", "cell_style": "head"},
+          {"text": "设定", "cell_style": "head"}
+        ],
+        "rows": [
+          [{"text": "抽样", "cell_style": "k"}, {"text": "Planetarium 测试集分层抽样，每设置 100 题；floor-tile 另报描述完好的 50 题", "cell_style": "v"}],
+          [{"text": "检验", "cell_style": "k"}, {"text": "逐题配对，McNemar 精确检验", "cell_style": "v"}],
+          [{"text": "合并效应", "cell_style": "k"}, {"text": "Newcombe 配对区间（含连续性校正），经覆盖率模拟验证", "cell_style": "v"}],
+          [{"text": "噪声", "cell_style": "k"}, {"text": "同一配置重跑两次差异达 2 个百分点，±2 以内视为噪声", "cell_style": "v"}],
+          [{"text": "解码", "cell_style": "k"}, {"text": "贪心解码；原生思考的生成上限 8192 token", "cell_style": "v"}],
+          [{"text": "验证器", "cell_style": "k-end"}, {"text": "状态不变量以 Planetarium 自身声明的前提为准；可解性：标准答案的计划在生成问题上模拟执行（floor-tile 用删除松弛精确判定）；300 道标准答案全部通过（零误报）", "cell_style": "v-end"}]
+        ]
+      }
+    </metadata>
+    <line x1="64" y1="196" x2="1216" y2="196" stroke="#1F2329" stroke-width="1.5"/>
+    <line x1="64" y1="248" x2="1216" y2="248" stroke="#1F2329" stroke-width="1"/>
+    <g stroke="#D9D4CC" stroke-width="1">
+      <line x1="64" y1="304" x2="1216" y2="304"/>
+      <line x1="64" y1="360" x2="1216" y2="360"/>
+      <line x1="64" y1="416" x2="1216" y2="416"/>
+      <line x1="64" y1="472" x2="1216" y2="472"/>
+      <line x1="64" y1="528" x2="1216" y2="528"/>
+    </g>
+    <line x1="64" y1="612" x2="1216" y2="612" stroke="#1F2329" stroke-width="1.5"/>
+    <g font-size="16" font-weight="bold" fill="#5F6670">
+      <text x="76" y="228">项目</text>
+      <text x="256" y="228">设定</text>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#1F2329">
+      <text x="76" y="283">抽样</text>
+      <text x="76" y="339">检验</text>
+      <text x="76" y="395">合并效应</text>
+      <text x="76" y="451">噪声</text>
+      <text x="76" y="507">解码</text>
+      <text x="76" y="577">验证器</text>
+    </g>
+    <g font-size="20" fill="#1F2329">
+      <text x="256" y="283">Planetarium 测试集分层抽样，每设置 100 题；floor-tile 另报描述完好的 50 题</text>
+      <text x="256" y="339">逐题配对，McNemar 精确检验</text>
+      <text x="256" y="395">Newcombe 配对区间（含连续性校正），经覆盖率模拟验证</text>
+      <text x="256" y="451">同一配置重跑两次差异达 2 个百分点，±2 以内视为噪声</text>
+      <text x="256" y="507">贪心解码；原生思考的生成上限 8192 token</text>
+      <text x="256" y="563">状态不变量以 Planetarium 自身声明的前提为准；可解性：标准答案的计划在生成问题上模拟<tspan x="256" dy="28">执行（floor-tile 用删除松弛精确判定）；300 道标准答案全部通过（零误报）</tspan></text>
+    </g>
+  </g>
+
+  <g id="code-link" data-pptx-bounds="64 630 1152 34">
+    <text x="64" y="652" font-size="20" fill="#1F2329"><tspan font-weight="bold">代码与数据：</tspan><a href="https://github.com/wayward0/DoCoDe"><tspan fill="#063771">github.com/wayward0/DoCoDe</tspan></a>（95 项自动测试）</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">附录 A5</text>
+  </g>
+</svg>

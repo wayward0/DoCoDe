@@ -1,0 +1,1373 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "/home/iah_public/xuyuhang/NLP_coursework/PPT/docode_kaiti_20260928",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "faa55956c690008ed8fb06f96c476a7738b3a0351aa0a3ae8756365b03365d18",
+    "file_count": 18,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "0ced567f9cf0a1ff2dc908cdc9017dab059cfaafb9e451e16cc168e923f7b8f2"
+      },
+      {
+        "file": "02_what_is_nsp.svg",
+        "sha256": "94bcd7ceace498a0017ae6d030c4bc5b828e80fb4f41e4050fbc1b4ae3cf6931"
+      },
+      {
+        "file": "03_background.svg",
+        "sha256": "619acef2f0f34a17c08808db75ee65bcab4de89a7439e96e050a94cc560876be"
+      },
+      {
+        "file": "04_problem.svg",
+        "sha256": "881a13ddccc2d02ddd4c9024add97042f094d13ec6d42f94ff30cf318baab266"
+      },
+      {
+        "file": "05_related_work.svg",
+        "sha256": "45f0fcb53be2749e27e49b2df347e88966166ee66f572c738c9c134a5d68f3ae"
+      },
+      {
+        "file": "06_design.svg",
+        "sha256": "8e4ecdbee7deacbc08905a9490d922d47a998da1d10aced0655efdd980406298"
+      },
+      {
+        "file": "07_finding_constraints.svg",
+        "sha256": "6861b184b1388fbdc7805fc582110a425ff0184464f6dfc2d093083f08cad668"
+      },
+      {
+        "file": "08_finding_verifiers.svg",
+        "sha256": "d24b1a2e6fed5ba1e32d41551e8c34e6dc416302208cb4620c5caf19585071cd"
+      },
+      {
+        "file": "09_finding_gating.svg",
+        "sha256": "e75e1be802da41095122b7932333d05f6618445aacdd1fc23e0b198135e5cb11"
+      },
+      {
+        "file": "10_conclusion.svg",
+        "sha256": "0ef00cd89933b8181cff37d29cd5c45fc02a61ee2f8c3538f75a79a423416378"
+      },
+      {
+        "file": "11_limits_plan.svg",
+        "sha256": "bba4720bd384a30565830871d9f5f6a072fea62ac690c2c7b9faa14c3f7b9627"
+      },
+      {
+        "file": "12_thanks.svg",
+        "sha256": "3577a22f75620e3a2b41e44dee3f2066de0f338d5789f73c6b4b26289ee33589"
+      },
+      {
+        "file": "13_references.svg",
+        "sha256": "93381dfa0c12ea22f9d6db0dd83e7a9d633a1c523b6ec8e2b34339eb47755129"
+      },
+      {
+        "file": "14_appendix_mechanism.svg",
+        "sha256": "f6aef56be875194d5c62f33702d228bfdf6dffa0d32c5acbb2a6154790055ddd"
+      },
+      {
+        "file": "15_appendix_reasoning.svg",
+        "sha256": "c2bd4bfe63a9afb7b9ac0bea6174ee0a03ae203cc33ee6df53b870aabb206e26"
+      },
+      {
+        "file": "16_appendix_gating_table.svg",
+        "sha256": "ca8155059345b028a6185cddc4c0ba6b84506188e60f0098ef1e01330227a0f3"
+      },
+      {
+        "file": "17_appendix_benchmark_defect.svg",
+        "sha256": "32479cdb57c7759b5215727cd7028a9a9fc774503a0069ee79ae823514e651d4"
+      },
+      {
+        "file": "18_appendix_statistics.svg",
+        "sha256": "01cc0c3b0d11eb037174081cf10ad5b34ea3da2c453a59346cfa247f200c94d5"
+      }
+    ]
+  },
+  "summary": {
+    "total": 18,
+    "passed": 8,
+    "warnings": 10,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 10,
+      "issues": [
+        {
+          "file": "06_design.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"rq-verify\"> x=114.0, y=402.0..430.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "08_finding_verifiers.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): detection-header:fill None -> '#5F6670'; text[20]:fill '#5F6670' -> None; text[21]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "09_finding_gating.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): other-settings:fill None -> '#5F6670'; other-settings:font-size None -> '16'; text[47]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "10_conclusion.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#5F6670'; footer:font-size None -> '14'; text[35]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "13_references.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "14_appendix_mechanism.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "15_appendix_reasoning.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "16_appendix_gating_table.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "17_appendix_benchmark_defect.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "18_appendix_statistics.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#E6E2DB": [
+        "07_finding_constraints.svg"
+      ],
+      "#E8D3A6": [
+        "01_cover.svg"
+      ],
+      "#ECE8E1": [
+        "04_problem.svg"
+      ],
+      "#F5E9E9": [
+        "15_appendix_reasoning.svg",
+        "16_appendix_gating_table.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {
+      "46": [
+        "01_cover.svg"
+      ]
+    }
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 18,
+    "totals": {
+      "text_elements": 464,
+      "image_placements": 20,
+      "icons": 14,
+      "svg_geometry_elements": 181,
+      "preset_shapes": 0,
+      "page_frame_elements": 16,
+      "marker_uses": 7,
+      "inline_emphasis_runs": 28,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 18,
+      "icons": 7,
+      "presets": 0,
+      "charts": 4,
+      "tables": 4,
+      "formulas": 0,
+      "inline_emphasis_runs": 10,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 17,
+    "geometry_elements": {
+      "circle": 7,
+      "ellipse": 0,
+      "line": 80,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 94
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 5,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 4
+    },
+    "image_page_max_frame_share_range": [
+      0.0039,
+      1.0
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "svg_output/01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 2,
+            "files": [
+              "ruc_logo_white.png",
+              "ruc_magnolia_red.jpg"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "'Songti SC', 'Times New Roman', serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#E8D3A6"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "46": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "0ced567f9cf0a1ff2dc908cdc9017dab059cfaafb9e451e16cc168e923f7b8f2"
+    },
+    {
+      "file": "02_what_is_nsp.svg",
+      "path": "svg_output/02_what_is_nsp.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 8,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 11,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 13
+      },
+      "passed": true,
+      "source_sha256": "94bcd7ceace498a0017ae6d030c4bc5b828e80fb4f41e4050fbc1b4ae3cf6931"
+    },
+    {
+      "file": "03_background.svg",
+      "path": "svg_output/03_background.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 26,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 6,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 7
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "Menlo, monospace"
+        ],
+        "text_elements": 26,
+        "tspan_elements": 10
+      },
+      "passed": true,
+      "source_sha256": "619acef2f0f34a17c08808db75ee65bcab4de89a7439e96e050a94cc560876be"
+    },
+    {
+      "file": "04_problem.svg",
+      "path": "svg_output/04_problem.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 28,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 28,
+        "tspan_elements": 13,
+        "contextual_values": {
+          "colors": [
+            "#ECE8E1"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "881a13ddccc2d02ddd4c9024add97042f094d13ec6d42f94ff30cf318baab266"
+    },
+    {
+      "file": "05_related_work.svg",
+      "path": "svg_output/05_related_work.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 20
+      },
+      "passed": true,
+      "source_sha256": "45f0fcb53be2749e27e49b2df347e88966166ee66f572c738c9c134a5d68f3ae"
+    },
+    {
+      "file": "06_design.svg",
+      "path": "svg_output/06_design.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"rq-verify\"> x=114.0, y=402.0..430.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 33,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 33,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "8e4ecdbee7deacbc08905a9490d922d47a998da1d10aced0655efdd980406298"
+    },
+    {
+      "file": "07_finding_constraints.svg",
+      "path": "svg_output/07_finding_constraints.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 41,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 21,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 41,
+        "tspan_elements": 7,
+        "contextual_values": {
+          "colors": [
+            "#E6E2DB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "6861b184b1388fbdc7805fc582110a425ff0184464f6dfc2d093083f08cad668"
+    },
+    {
+      "file": "08_finding_verifiers.svg",
+      "path": "svg_output/08_finding_verifiers.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): detection-header:fill None -> '#5F6670'; text[20]:fill '#5F6670' -> None; text[21]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 36,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "Menlo, monospace"
+        ],
+        "text_elements": 36,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "d24b1a2e6fed5ba1e32d41551e8c34e6dc416302208cb4620c5caf19585071cd"
+    },
+    {
+      "file": "09_finding_gating.svg",
+      "path": "svg_output/09_finding_gating.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): other-settings:fill None -> '#5F6670'; other-settings:font-size None -> '16'; text[47]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 31,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 6,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 2,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 31,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "e75e1be802da41095122b7932333d05f6618445aacdd1fc23e0b198135e5cb11"
+    },
+    {
+      "file": "10_conclusion.svg",
+      "path": "svg_output/10_conclusion.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#5F6670'; footer:font-size None -> '14'; text[35]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "'Songti SC', 'Times New Roman', serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "0ef00cd89933b8181cff37d29cd5c45fc02a61ee2f8c3538f75a79a423416378"
+    },
+    {
+      "file": "11_limits_plan.svg",
+      "path": "svg_output/11_limits_plan.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 7,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "bba4720bd384a30565830871d9f5f6a072fea62ac690c2c7b9faa14c3f7b9627"
+    },
+    {
+      "file": "12_thanks.svg",
+      "path": "svg_output/12_thanks.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 1,
+          "images": {
+            "placements": 2,
+            "files": [
+              "ruc_logo_white.png",
+              "ruc_magnolia_red.jpg"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 0,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "'Songti SC', 'Times New Roman', serif"
+        ],
+        "text_elements": 1,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "3577a22f75620e3a2b41e44dee3f2066de0f338d5789f73c6b4b26289ee33589"
+    },
+    {
+      "file": "13_references.svg",
+      "path": "svg_output/13_references.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 26,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 26,
+        "tspan_elements": 17
+      },
+      "passed": true,
+      "source_sha256": "93381dfa0c12ea22f9d6db0dd83e7a9d633a1c523b6ec8e2b34339eb47755129"
+    },
+    {
+      "file": "14_appendix_mechanism.svg",
+      "path": "svg_output/14_appendix_mechanism.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "f6aef56be875194d5c62f33702d228bfdf6dffa0d32c5acbb2a6154790055ddd"
+    },
+    {
+      "file": "15_appendix_reasoning.svg",
+      "path": "svg_output/15_appendix_reasoning.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 34,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 10,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 34,
+        "tspan_elements": 5,
+        "contextual_values": {
+          "colors": [
+            "#F5E9E9"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "c2bd4bfe63a9afb7b9ac0bea6174ee0a03ae203cc33ee6df53b870aabb206e26"
+    },
+    {
+      "file": "16_appendix_gating_table.svg",
+      "path": "svg_output/16_appendix_gating_table.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 59,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 11,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 59,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F5E9E9"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "ca8155059345b028a6185cddc4c0ba6b84506188e60f0098ef1e01330227a0f3"
+    },
+    {
+      "file": "17_appendix_benchmark_defect.svg",
+      "path": "svg_output/17_appendix_benchmark_defect.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "Menlo, monospace"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 4
+      },
+      "passed": true,
+      "source_sha256": "32479cdb57c7759b5215727cd7028a9a9fc774503a0069ee79ae823514e651d4"
+    },
+    {
+      "file": "18_appendix_statistics.svg",
+      "path": "svg_output/18_appendix_statistics.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 9,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 3,
+        "hyperlinks": 1
+      },
+      "passed": true,
+      "source_sha256": "01cc0c3b0d11eb037174081cf10ad5b34ea3da2c453a59346cfa247f200c94d5"
+    }
+  ]
+}

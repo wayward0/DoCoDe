@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">研究进展</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 96">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">研究进展：三条路线各有方法，关键问题仍空着</text>
+    <text x="64" y="180" font-size="20" fill="#5F6670">本项目定位：不训练模型，只在推理时介入；把约束、验证与门控三种做法放在同一设置下比较。</text>
+  </g>
+
+  <g id="route-pipeline" data-pptx-bounds="64 200 362 466">
+    <rect x="64" y="204" width="362" height="3" fill="#1F2329"/>
+    <text x="64" y="238" font-size="22" font-weight="bold" fill="#1F2329">形式化管线</text>
+    <text x="64" y="272" font-size="15" font-weight="bold" fill="#5F6670">进展</text>
+    <text x="64" y="300" font-size="18" fill="#1F2329">整条管线的原型已经建立：大模型<tspan x="64" dy="25">把任务写成 PDDL、交由规划器求解</tspan><tspan x="64" dy="25">（LLM+P，2023）；Planetarium</tspan><tspan x="64" dy="25">（2025）确认瓶颈在形式化这一环。</tspan></text>
+    <rect x="64" y="488" width="362" height="178" rx="4" fill="#F6F3EE"/>
+    <text x="80" y="516" font-size="15" font-weight="bold" fill="#9A0001">空白</text>
+    <text x="80" y="544" font-size="18" fill="#1F2329">Huang 等（ACL 2025）：小模型的失败<tspan x="80" dy="25">多为语法错误，约束解码被列为未来</tspan><tspan x="80" dy="25">方向。但消除错误的方法，</tspan><tspan x="80" dy="25">至今没有系统研究。</tspan></text>
+    <text x="80" y="648" font-size="15" font-weight="bold" fill="#9A0001">→ 引出研究问题</text>
+  </g>
+
+  <g id="route-decode" data-pptx-bounds="458 200 362 466">
+    <rect x="458" y="204" width="362" height="3" fill="#063771"/>
+    <use data-icon="tabler-outline/filter" x="458" y="216" width="30" height="30" fill="#063771" stroke-width="2"/>
+    <text x="500" y="238" font-size="22" font-weight="bold" fill="#063771">解码时约束</text>
+    <text x="458" y="272" font-size="15" font-weight="bold" fill="#5F6670">进展</text>
+    <text x="458" y="300" font-size="18" fill="#1F2329">方法成熟：解码时屏蔽不合法的 token，<tspan x="458" dy="25">无需微调即可保证输出合法（EMNLP</tspan><tspan x="458" dy="25">2023）；也有工作警告：约束会扭曲</tspan><tspan x="458" dy="25">模型原有的分布，反而损害推理。</tspan></text>
+    <rect x="458" y="488" width="362" height="178" rx="4" fill="#F6F3EE"/>
+    <text x="474" y="516" font-size="15" font-weight="bold" fill="#9A0001">空白</text>
+    <text x="474" y="544" font-size="18" fill="#1F2329">在 PDDL 上只有一项实测（Kagitha<tspan x="474" dy="25">等，2025）：积木世界不变、物流任务</tspan><tspan x="474" dy="25">归零，原因没有解释。何时有效、</tspan><tspan x="474" dy="25">何时失效？</tspan></text>
+    <text x="474" y="648" font-size="15" font-weight="bold" fill="#9A0001">→ 子问题 ①</text>
+  </g>
+
+  <g id="route-verify" data-pptx-bounds="852 200 364 466">
+    <rect x="852" y="204" width="364" height="3" fill="#9A0001"/>
+    <use data-icon="tabler-outline/list-check" x="852" y="216" width="30" height="30" fill="#9A0001" stroke-width="2"/>
+    <text x="894" y="238" font-size="22" font-weight="bold" fill="#9A0001">生成后验证与修复</text>
+    <text x="852" y="272" font-size="15" font-weight="bold" fill="#5F6670">进展</text>
+    <text x="852" y="300" font-size="18" fill="#1F2329">验证已被广泛使用：以求解器或环境<tspan x="852" dy="25">的报错驱动模型修复，或用反馈训练</tspan><tspan x="852" dy="25">模型（2024–2026）；但「可求解」</tspan><tspan x="852" dy="25">不等于「忠实于任务」（2026）。</tspan></text>
+    <rect x="852" y="488" width="364" height="178" rx="4" fill="#F6F3EE"/>
+    <text x="868" y="516" font-size="15" font-weight="bold" fill="#9A0001">空白</text>
+    <text x="868" y="544" font-size="18" fill="#1F2329">现有验证以「能否求解」为准。不看<tspan x="868" dy="25">标准答案的检查能发现多少错误、</tspan><tspan x="868" dy="25">误报多少、能否用来决定何时推理？</tspan></text>
+    <text x="868" y="648" font-size="15" font-weight="bold" fill="#9A0001">→ 子问题 ②③</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">完整题名与出处见第 13 页「参考文献」</text>
+    <text x="1216" y="705" text-anchor="end">5 / 13</text>
+  </g>
+</svg>

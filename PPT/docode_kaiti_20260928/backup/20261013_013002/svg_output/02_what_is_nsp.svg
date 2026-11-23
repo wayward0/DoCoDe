@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">研究背景</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 52">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">神经符号规划：用大模型理解任务，用规划器求出可核查的计划</text>
+  </g>
+
+  <g id="planning-definition" data-pptx-bounds="64 168 1152 72">
+    <rect x="64" y="172" width="1152" height="64" rx="4" fill="#F6F3EE"/>
+    <text x="88" y="212" font-size="20" font-weight="bold" fill="#9A0001">自动规划</text>
+    <text x="196" y="212" font-size="22" fill="#1F2329">已知每个动作的前提与效果、当前状态和目标，找出一串从当前状态到达目标的动作。</text>
+  </g>
+
+  <g id="approach-llm" data-pptx-bounds="64 262 362 334">
+    <rect x="64" y="266" width="362" height="326" rx="4" fill="#F6F3EE"/>
+    <rect x="64" y="266" width="362" height="4" fill="#5F6670"/>
+    <text x="88" y="314" font-size="24" font-weight="bold" fill="#1F2329">只用大模型</text>
+    <text x="88" y="356" font-size="16" font-weight="bold" fill="#5F6670">能做到</text>
+    <text x="88" y="386" font-size="20" fill="#1F2329">直接读懂自然语言任务</text>
+    <text x="88" y="462" font-size="16" font-weight="bold" fill="#5F6670">做不到</text>
+    <text x="88" y="492" font-size="20" fill="#1F2329">直接生成的动作序列不保证<tspan x="88" dy="30">每步可执行，也难以核查</tspan></text>
+  </g>
+
+  <g id="approach-planner" data-pptx-bounds="458 262 362 334">
+    <rect x="458" y="266" width="362" height="326" rx="4" fill="#F6F3EE"/>
+    <rect x="458" y="266" width="362" height="4" fill="#5F6670"/>
+    <text x="482" y="314" font-size="24" font-weight="bold" fill="#1F2329">只用符号规划器</text>
+    <text x="482" y="356" font-size="16" font-weight="bold" fill="#5F6670">能做到</text>
+    <text x="482" y="386" font-size="20" fill="#1F2329">系统搜索，计划的每一步<tspan x="482" dy="30">都能按动作定义核对</tspan></text>
+    <text x="482" y="462" font-size="16" font-weight="bold" fill="#5F6670">做不到</text>
+    <text x="482" y="492" font-size="20" fill="#1F2329">只接受 PDDL 这类形式语言，<tspan x="482" dy="30">读不懂自然语言</tspan></text>
+  </g>
+
+  <g id="approach-nsp" data-pptx-bounds="852 262 364 334">
+    <rect x="852" y="266" width="364" height="326" rx="4" fill="#FFFFFF" stroke="#9A0001" stroke-width="2"/>
+    <rect x="852" y="266" width="364" height="6" fill="#9A0001"/>
+    <text x="876" y="314" font-size="24" font-weight="bold" fill="#9A0001">神经符号规划</text>
+    <text x="876" y="356" font-size="16" font-weight="bold" fill="#9A0001">分工</text>
+    <text x="876" y="386" font-size="20" fill="#1F2329">大模型把自然语言任务写成 PDDL<tspan x="876" dy="30">（即形式化），规划器负责求解</tspan></text>
+    <text x="876" y="462" font-size="16" font-weight="bold" fill="#9A0001">结果</text>
+    <text x="876" y="492" font-size="20" fill="#1F2329">计划既能从自然语言得到，<tspan x="876" dy="30">又可解释、可验证；</tspan><tspan x="876" dy="30">这正是题目十三的出发点</tspan></text>
+  </g>
+
+  <g id="bridge" data-pptx-bounds="64 614 1152 36">
+    <text x="64" y="640" font-size="20" fill="#5F6670">下一页以积木世界为例，看这条流程如何运行。本项目研究的是其中<tspan font-weight="bold" fill="#9A0001">「形式化」</tspan>这一步。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">「只用大模型」一栏参见 Kambhampati 等，LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks，ICML 2024</text>
+    <text x="1216" y="705" text-anchor="end">2 / 13</text>
+  </g>
+</svg>

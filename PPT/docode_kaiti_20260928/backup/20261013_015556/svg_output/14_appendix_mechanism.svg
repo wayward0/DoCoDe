@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">附录</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 76">
+    <text x="64" y="106" font-size="16" font-weight="bold" fill="#063771">附录 · 发现一</text>
+    <text x="64" y="148" font-size="36" font-weight="bold" fill="#1F2329">机理：语法在哪里结束，比它允许什么更要紧</text>
+  </g>
+
+  <g id="mechanism" data-pptx-bounds="64 190 576 130">
+    <text x="64" y="214" font-size="20" fill="#1F2329">两阶段约束若在 (:objects …) 的右括号处结束<tspan x="64" dy="30">第一阶段（朴素切分），模型想写的「右括号 + 换行」</tspan><tspan x="64" dy="30">这个 token 越过了语法终点而被屏蔽，唯一合法的</tspan><tspan x="64" dy="30">续写是再写一个对象名。</tspan></text>
+  </g>
+
+  <g id="masked-mass" data-pptx-bounds="64 330 576 120">
+    <text x="64" y="408" font-size="72" font-weight="bold" fill="#063771">94%–100%</text>
+    <text x="64" y="442" font-size="18" fill="#5F6670">该位置被屏蔽的概率质量（探针测得）</text>
+  </g>
+
+  <g id="consequence" data-pptx-bounds="64 462 576 110">
+    <text x="64" y="488" font-size="16" font-weight="bold" fill="#1F2329">后果</text>
+    <text x="64" y="518" font-size="20" fill="#1F2329">Qwen2.5-3B 在 floor-tile 上把 init 当作对象名<tspan x="64" dy="30">写出并陷入循环；把第一阶段延伸到 (:init 即恢复正常。</tspan></text>
+  </g>
+
+  <g id="runaway-caption" data-pptx-bounds="668 190 548 34">
+    <text x="668" y="212" font-size="16" fill="#5F6670">朴素切分导致的失控截断率（Qwen2.5-0.5B～7B、Qwen3.8-27B）</text>
+  </g>
+
+  <g id="runaway-truncation" data-pptx-bounds="668 232 548 356" data-pptx-replace-with="chart" data-pptx-fallback-sha256="e7916d8b5593eed7c8d16f3816c2da79a6bc13f634c79276c0de291b2dba0d72">
+    <metadata type="application/json">
+      {
+        "name": "runaway-truncation",
+        "x": 668, "y": 232, "width": 548, "height": 356,
+        "type": "column",
+        "grouping": "clustered",
+        "plot_area": {"x": 700, "y": 250, "width": 500, "height": 300},
+        "gap_width": 79,
+        "categories": ["0.5B", "1.5B", "3B", "7B", "27B"],
+        "series": [
+          {"name": "失控截断率", "values": [93, 77, 38, 45, 0]}
+        ],
+        "data_labels": {"show_value": true, "position": "outside_end", "number_format": "0\"%\"", "color": "#1F2329", "font_size": 18, "bold": true},
+        "show_legend": false,
+        "axes": {
+          "category": {"position": "bottom", "tick_marks": "none", "font_size": 18, "color": "#1F2329"},
+          "value": {"position": "left", "minimum": 0, "maximum": 100, "visible": false, "major_gridlines": false}
+        },
+        "style": {"colors": ["#063771"], "font_family": "PingFang SC", "text_color": "#1F2329", "axis_color": "#5F6670", "chart_area_fill": "none", "plot_area_fill": "none"}
+      }
+    </metadata>
+    <g id="runaway-truncation-chartArea">
+      <line id="runaway-axis" x1="700" y1="550" x2="1200" y2="550" stroke="#5F6670" stroke-width="1"/>
+      <!-- chart-plot-area: object=runaway-truncation | 700,250,1200,550 -->
+      <g fill="#063771">
+        <rect x="722" y="271" width="56" height="279"/>
+        <rect x="822" y="319" width="56" height="231"/>
+        <rect x="922" y="436" width="56" height="114"/>
+        <rect x="1022" y="415" width="56" height="135"/>
+      </g>
+      <g font-size="18" font-weight="bold" fill="#1F2329" text-anchor="middle">
+        <text x="750" y="261">93%</text>
+        <text x="850" y="309">77%</text>
+        <text x="950" y="426">38%</text>
+        <text x="1050" y="405">45%</text>
+        <text x="1150" y="540">0%</text>
+      </g>
+      <g font-size="18" fill="#1F2329" text-anchor="middle">
+        <text x="750" y="576">0.5B</text>
+        <text x="850" y="576">1.5B</text>
+        <text x="950" y="576">3B</text>
+        <text x="1050" y="576">7B</text>
+        <text x="1150" y="576">27B</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="semantic-analogue" data-pptx-bounds="64 600 1152 76">
+    <rect x="64" y="602" width="1152" height="72" fill="#063771" fill-opacity="0.06"/>
+    <rect x="64" y="602" width="4" height="72" fill="#063771"/>
+    <text x="88" y="632" font-size="18" fill="#1F2329"><tspan font-weight="bold" fill="#063771">语义层面的同类现象：</tspan>27B 思考模式下，两阶段约束（L3）使语义等价 95 → 69（改对 1、改错 27，<tspan x="88" dy="28">p = 2×10<tspan baseline-shift="super" font-size="12">−7</tspan>）——推理在阶段边界被丢弃。</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">附录 A1</text>
+  </g>
+</svg>

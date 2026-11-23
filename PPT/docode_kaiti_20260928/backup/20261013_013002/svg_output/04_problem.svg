@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">问题与研究问题</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 52">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">形式化是当前瓶颈：语法合法不等于语义正确</text>
+  </g>
+
+  <g id="innovation-points" data-pptx-bounds="64 156 1152 52">
+    <rect x="64" y="160" width="1152" height="44" rx="4" fill="#F6F3EE"/>
+    <line x1="448" y1="168" x2="448" y2="196" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="832" y1="168" x2="832" y2="196" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="84" y="188" font-size="18" fill="#1F2329"><tspan font-size="16" font-weight="bold" fill="#9A0001">创新点 1　</tspan>自然语言到 PDDL 的鲁棒翻译</text>
+    <text x="468" y="188" font-size="18" fill="#1F2329"><tspan font-size="16" font-weight="bold" fill="#9A0001">创新点 2　</tspan>计划–执行–重规划的混合循环</text>
+    <text x="852" y="188" font-size="18" fill="#1F2329"><tspan font-size="16" font-weight="bold" fill="#9A0001">创新点 3　</tspan>可验证的信任底座</text>
+  </g>
+
+  <g id="benchmark" data-pptx-bounds="64 228 544 128">
+    <text x="64" y="246" font-size="16" font-weight="bold" fill="#063771">Planetarium 基准（Zuo et al., NAACL 2025）</text>
+    <text x="64" y="282" font-size="22" fill="#1F2329">专门评测自然语言到 PDDL 的翻译：把生成的<tspan x="64" dy="32">问题文件与标准答案各自转换为图，以图同构</tspan><tspan x="64" dy="32">判定二者是否语义等价。</tspan></text>
+  </g>
+
+  <g id="gpt4o-result" data-pptx-bounds="64 378 544 222">
+    <text x="64" y="396" font-size="16" fill="#5F6670">GPT-4o 在该基准上的结果</text>
+    <g id="result-parse">
+      <text x="64" y="474" font-size="72" font-weight="bold" fill="#063771">96%</text>
+      <text x="236" y="440" font-size="20" fill="#1F2329">语法合法、可被规划器解析</text>
+      <rect x="236" y="454" width="364" height="16" fill="#ECE8E1"/>
+      <rect x="236" y="454" width="349" height="16" fill="#063771"/>
+    </g>
+    <g id="result-equiv">
+      <text x="64" y="566" font-size="72" font-weight="bold" fill="#9A0001">25%</text>
+      <text x="236" y="532" font-size="20" fill="#1F2329">与标准答案语义等价</text>
+      <rect x="236" y="546" width="364" height="16" fill="#ECE8E1"/>
+      <rect x="236" y="546" width="91" height="16" fill="#9A0001"/>
+    </g>
+  </g>
+
+  <g id="equiv-gloss" data-pptx-bounds="64 610 544 30">
+    <text x="64" y="630" font-size="18" fill="#5F6670">语义等价：对象、初始状态、目标三者全部与标准答案一致。</text>
+  </g>
+
+  <g id="divider" data-pptx-bounds="620 230 8 436">
+    <line x1="624" y1="234" x2="624" y2="660" stroke="#D9D4CC" stroke-width="1"/>
+  </g>
+
+  <g id="hypothesis" data-pptx-bounds="648 228 568 92">
+    <text x="648" y="246" font-size="16" font-weight="bold" fill="#9A0001">研究问题</text>
+    <text x="648" y="280" font-size="20" fill="#5F6670">创新点 1 假设：语法引导解码能同时保证语法正确<tspan x="648" dy="30">与语义完备。前者可由构造保证，后者尚未被检验。</tspan></text>
+  </g>
+
+  <g id="research-question" data-pptx-bounds="648 330 568 78">
+    <text x="648" y="362" font-size="26" font-weight="bold" fill="#1F2329">语法约束能否带来语义正确？<tspan x="648" dy="36">若不能，剩下的错误如何发现、如何处理？</tspan></text>
+  </g>
+
+  <g id="subq-decode" data-pptx-bounds="648 420 568 84">
+    <use data-icon="tabler-outline/filter" x="648" y="424" width="32" height="32" fill="#063771" stroke-width="2"/>
+    <text x="696" y="448" font-size="20" fill="#1F2329"><tspan font-weight="bold" fill="#063771">① </tspan>解码时约束能消除哪一类错误？</text>
+    <text x="696" y="476" font-size="16" fill="#5F6670">模型逐个 token 写出答案；约束解码在每一步<tspan x="696" dy="22">屏蔽语法不允许的 token，只从合法的 token 中选。</tspan></text>
+  </g>
+
+  <g id="subq-verify" data-pptx-bounds="648 516 568 64">
+    <use data-icon="tabler-outline/list-check" x="648" y="522" width="32" height="32" fill="#9A0001" stroke-width="2"/>
+    <text x="696" y="544" font-size="20" fill="#1F2329"><tspan font-weight="bold" fill="#9A0001">② </tspan>约束消除不了的错误，能否由不看标准答案的<tspan x="696" dy="28">符号验证发现？</tspan></text>
+  </g>
+
+  <g id="subq-gate" data-pptx-bounds="648 596 568 66">
+    <use data-icon="tabler-outline/arrows-split-2" x="648" y="602" width="32" height="32" fill="#9A0001" stroke-width="2"/>
+    <text x="696" y="624" font-size="20" fill="#1F2329"><tspan font-weight="bold" fill="#9A0001">③ </tspan>能否用验证结果决定何时启用推理，<tspan x="696" dy="28">且不改错原本正确的答案？</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">来源：Zuo et al. Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages. NAACL 2025</text>
+    <text x="1216" y="705" text-anchor="end">4 / 13</text>
+  </g>
+</svg>

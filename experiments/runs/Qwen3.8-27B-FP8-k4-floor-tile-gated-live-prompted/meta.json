@@ -1,0 +1,13 @@
+{
+ "model": "Qwen3.8-27B-FP8",
+ "gateway": true,
+ "shots": 4,
+ "subset": "floor-tile",
+ "gated": true,
+ "reasoning": "prompted",
+ "max_tokens": 1024,
+ "tasks": 100,
+ "flagged": 17,
+ "tokens_gated_total": 23959,
+ "levels": {}
+}

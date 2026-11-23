@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="ending" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <image id="thanks-bg" data-pptx-role="background" href="../images/ruc_magnolia_red.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <image id="thanks-logo" data-pptx-role="logo" href="../images/ruc_logo_white.png" x="1054" y="48" width="162" height="40" preserveAspectRatio="xMidYMid meet"/>
+
+  <g id="thanks-text" data-pptx-bounds="340 318 600 90">
+    <text x="640" y="382" font-family="'Songti SC', 'Times New Roman', serif" font-size="56" font-weight="bold" fill="#FFFFFF" text-anchor="middle">感谢各位老师</text>
+  </g>
+</svg>

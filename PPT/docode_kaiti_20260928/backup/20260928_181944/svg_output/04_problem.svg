@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">问题与研究问题</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 52">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">形式化是当前瓶颈：语法合法不等于语义正确</text>
+  </g>
+
+  <g id="benchmark" data-pptx-bounds="64 196 544 136">
+    <text x="64" y="214" font-size="16" font-weight="bold" fill="#063771">Planetarium 基准（Zuo et al., NAACL 2025）</text>
+    <text x="64" y="252" font-size="22" fill="#1F2329">专门评测自然语言到 PDDL 的翻译：把生成的<tspan x="64" dy="34">问题文件与标准答案各自转换为图，以图同构</tspan><tspan x="64" dy="34">判定二者是否语义等价。</tspan></text>
+  </g>
+
+  <g id="gpt4o-result" data-pptx-bounds="64 360 544 234">
+    <text x="64" y="380" font-size="16" fill="#5F6670">GPT-4o 在该基准上的结果</text>
+    <g id="result-parse">
+      <text x="64" y="462" font-size="72" font-weight="bold" fill="#063771">96%</text>
+      <text x="236" y="428" font-size="20" fill="#1F2329">语法合法、可被规划器解析</text>
+      <rect x="236" y="442" width="364" height="16" fill="#ECE8E1"/>
+      <rect x="236" y="442" width="349" height="16" fill="#063771"/>
+    </g>
+    <g id="result-equiv">
+      <text x="64" y="562" font-size="72" font-weight="bold" fill="#9A0001">25%</text>
+      <text x="236" y="528" font-size="20" fill="#1F2329">与标准答案语义等价</text>
+      <rect x="236" y="542" width="364" height="16" fill="#ECE8E1"/>
+      <rect x="236" y="542" width="91" height="16" fill="#9A0001"/>
+    </g>
+  </g>
+
+  <g id="equiv-gloss" data-pptx-bounds="64 606 544 30">
+    <text x="64" y="626" font-size="18" fill="#5F6670">语义等价：对象、初始状态、目标三者全部与标准答案一致。</text>
+  </g>
+
+  <g id="divider" data-pptx-bounds="620 200 8 440">
+    <line x1="624" y1="204" x2="624" y2="636" stroke="#D9D4CC" stroke-width="1"/>
+  </g>
+
+  <g id="hypothesis" data-pptx-bounds="648 196 568 124">
+    <text x="648" y="214" font-size="16" font-weight="bold" fill="#9A0001">研究问题</text>
+    <text x="648" y="250" font-size="20" fill="#5F6670">题目创新点 1 假设：语法引导解码能同时保证语法<tspan x="648" dy="30">正确与语义完备。前者可由构造保证，后者是本项目</tspan><tspan x="648" dy="30">首先检验的命题。</tspan></text>
+  </g>
+
+  <g id="research-question" data-pptx-bounds="648 326 568 42">
+    <text x="648" y="358" font-size="28" font-weight="bold" fill="#1F2329">符号系统应在形式化的哪个环节介入？</text>
+  </g>
+
+  <g id="position-decode" data-pptx-bounds="648 388 568 72">
+    <use data-icon="tabler-outline/filter" x="648" y="396" width="40" height="40" fill="#063771" stroke-width="2"/>
+    <text x="704" y="418" font-size="22" font-weight="bold" fill="#063771">① 解码时约束</text>
+    <text x="704" y="448" font-size="18" fill="#5F6670">生成过程中只允许语法合法的 token</text>
+  </g>
+
+  <g id="position-verify" data-pptx-bounds="648 476 568 72">
+    <use data-icon="tabler-outline/list-check" x="648" y="484" width="40" height="40" fill="#9A0001" stroke-width="2"/>
+    <text x="704" y="506" font-size="22" font-weight="bold" fill="#9A0001">② 生成后验证</text>
+    <text x="704" y="536" font-size="18" fill="#5F6670">不看标准答案，检查所述状态是否可能、目标是否可达</text>
+  </g>
+
+  <g id="position-gate" data-pptx-bounds="648 564 568 72">
+    <use data-icon="tabler-outline/arrows-split-2" x="648" y="572" width="40" height="40" fill="#9A0001" stroke-width="2"/>
+    <text x="704" y="594" font-size="22" font-weight="bold" fill="#9A0001">③ 推理前门控</text>
+    <rect x="862" y="576" width="92" height="24" rx="4" fill="#FFFFFF" stroke="#9A0001" stroke-width="1"/>
+    <text x="908" y="593" font-size="14" fill="#9A0001" text-anchor="middle">本项目提出</text>
+    <text x="704" y="624" font-size="18" fill="#5F6670">先直接生成并验证，只对未通过验证的实例启用推理</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">来源：Zuo et al. Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages. NAACL 2025</text>
+    <text x="1216" y="705" text-anchor="end">4 / 11</text>
+  </g>
+</svg>

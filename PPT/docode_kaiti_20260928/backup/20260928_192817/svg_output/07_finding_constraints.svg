@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">初步结果</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 76">
+    <use data-icon="tabler-outline/filter" x="64" y="90" width="20" height="20" fill="#063771" stroke-width="2"/>
+    <text x="92" y="106" font-size="16" font-weight="bold" fill="#063771">发现一 · 解码时约束</text>
+    <text x="64" y="148" font-size="34" font-weight="bold" fill="#1F2329">语法约束只能纠正格式错误，而大模型的错误几乎都不在格式上</text>
+  </g>
+
+  <g id="chart-legend" data-pptx-bounds="64 190 656 52">
+    <text x="64" y="206" font-size="16" fill="#5F6670">读图：每一条是一个模型的 100 道题（blocksworld + gripper，无约束 L0）</text>
+    <rect x="64" y="222" width="12" height="12" fill="#1F2329"/>
+    <text x="82" y="234" font-size="16" fill="#1F2329">答对</text>
+    <rect x="132" y="222" width="12" height="12" fill="#063771"/>
+    <text x="150" y="234" font-size="16" fill="#1F2329">格式错误（约束可纠正）</text>
+    <rect x="353" y="222" width="12" height="12" fill="#9A0001"/>
+    <text x="371" y="234" font-size="16" fill="#1F2329">格式正确、内容错误</text>
+    <rect x="540" y="222" width="12" height="12" fill="#D5D8DC"/>
+    <text x="558" y="234" font-size="16" fill="#1F2329">未写完（长度上限）</text>
+  </g>
+
+  <g id="error-composition" data-pptx-bounds="40 248 680 364" data-pptx-replace-with="chart" data-pptx-fallback-sha256="a5dda11485519b395c7372364a997c0f229ee3e9ae676a1961a1b55ac2e0749c">
+    <metadata type="application/json">
+      {
+        "name": "error-composition",
+        "x": 64, "y": 248, "width": 656, "height": 364,
+        "type": "bar",
+        "grouping": "stacked",
+        "plot_area": {"x": 196, "y": 252, "width": 504, "height": 330},
+        "gap_width": 57,
+        "overlap": 100,
+        "categories": ["Qwen2.5-0.5B", "Qwen2.5-1.5B", "Qwen2.5-3B", "Qwen2.5-7B", "Qwen3.8-27B"],
+        "series": [
+          {"name": "答对", "values": [0, 1, 17, 13, 72],
+           "data_labels": {"show_value": true, "position": "center", "color": "#FFFFFF", "font_size": 16, "bold": true, "points": [{"idx": 0, "delete": true}, {"idx": 1, "delete": true}]}},
+          {"name": "格式错误（约束可纠正）", "values": [19, 6, 12, 0, 0],
+           "data_labels": {"show_value": true, "position": "center", "color": "#FFFFFF", "font_size": 16, "bold": true, "points": [{"idx": 3, "delete": true}, {"idx": 4, "delete": true}]}},
+          {"name": "格式正确、内容错误", "values": [55, 73, 71, 87, 28],
+           "data_labels": {"show_value": true, "position": "center", "color": "#FFFFFF", "font_size": 16, "bold": true}},
+          {"name": "未写完（长度上限）", "values": [26, 20, 0, 0, 0],
+           "data_labels": {"show_value": true, "position": "center", "color": "#1F2329", "font_size": 16, "bold": true, "points": [{"idx": 2, "delete": true}, {"idx": 3, "delete": true}, {"idx": 4, "delete": true}]}}
+        ],
+        "show_legend": false,
+        "axes": {
+          "category": {"position": "left", "tick_marks": "none", "font_size": 18, "color": "#1F2329"},
+          "value": {"position": "bottom", "minimum": 0, "maximum": 100, "major_unit": 25, "major_gridlines": true, "tick_marks": "none", "font_size": 16, "color": "#5F6670"}
+        },
+        "style": {"colors": ["#1F2329", "#063771", "#9A0001", "#D5D8DC"], "font_family": "PingFang SC", "text_color": "#FFFFFF", "axis_color": "#5F6670", "grid_color": "#E6E2DB", "chart_area_fill": "none", "plot_area_fill": "none"}
+      }
+    </metadata>
+    <g id="error-composition-chartArea">
+      <g id="grid" stroke="#E6E2DB" stroke-width="1">
+        <line x1="322" y1="252" x2="322" y2="582"/>
+        <line x1="448" y1="252" x2="448" y2="582"/>
+        <line x1="574" y1="252" x2="574" y2="582"/>
+        <line x1="700" y1="252" x2="700" y2="582"/>
+      </g>
+      <line id="axis-category" x1="196" y1="252" x2="196" y2="582" stroke="#5F6670" stroke-width="1"/>
+      <!-- chart-plot-area: object=error-composition | 196,252,700,582 -->
+      <g id="bars-05b">
+        <rect x="196" y="264" width="95.76" height="42" fill="#063771"/>
+        <rect x="291.76" y="264" width="277.2" height="42" fill="#9A0001"/>
+        <rect x="568.96" y="264" width="131.04" height="42" fill="#D5D8DC"/>
+      </g>
+      <g id="bars-15b">
+        <rect x="196" y="330" width="5.04" height="42" fill="#1F2329"/>
+        <rect x="201.04" y="330" width="30.24" height="42" fill="#063771"/>
+        <rect x="231.28" y="330" width="367.92" height="42" fill="#9A0001"/>
+        <rect x="599.2" y="330" width="100.8" height="42" fill="#D5D8DC"/>
+      </g>
+      <g id="bars-3b">
+        <rect x="196" y="396" width="85.68" height="42" fill="#1F2329"/>
+        <rect x="281.68" y="396" width="60.48" height="42" fill="#063771"/>
+        <rect x="342.16" y="396" width="357.84" height="42" fill="#9A0001"/>
+      </g>
+      <g id="bars-7b">
+        <rect x="196" y="462" width="65.52" height="42" fill="#1F2329"/>
+        <rect x="261.52" y="462" width="438.48" height="42" fill="#9A0001"/>
+      </g>
+      <g id="bars-27b">
+        <rect x="196" y="528" width="362.88" height="42" fill="#1F2329"/>
+        <rect x="558.88" y="528" width="141.12" height="42" fill="#9A0001"/>
+      </g>
+      <g id="data-labels" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+        <text x="243.88" y="291">19</text>
+        <text x="430.36" y="291">55</text>
+        <text x="634.48" y="291" fill="#1F2329">26</text>
+        <text x="216.16" y="357">6</text>
+        <text x="415.24" y="357">73</text>
+        <text x="649.6" y="357" fill="#1F2329">20</text>
+        <text x="238.84" y="423">17</text>
+        <text x="311.92" y="423">12</text>
+        <text x="521.08" y="423">71</text>
+        <text x="228.76" y="489">13</text>
+        <text x="480.76" y="489">87</text>
+        <text x="377.44" y="555">72</text>
+        <text x="629.44" y="555">28</text>
+      </g>
+      <g id="category-labels" font-size="18" fill="#1F2329" text-anchor="end">
+        <text x="184" y="291">Qwen2.5-0.5B</text>
+        <text x="184" y="357">Qwen2.5-1.5B</text>
+        <text x="184" y="423">Qwen2.5-3B</text>
+        <text x="184" y="489">Qwen2.5-7B</text>
+        <text x="184" y="555">Qwen3.8-27B</text>
+      </g>
+      <g id="value-labels" font-size="16" fill="#5F6670" text-anchor="middle">
+        <text x="196" y="604">0</text>
+        <text x="322" y="604">25</text>
+        <text x="448" y="604">50</text>
+        <text x="574" y="604">75</text>
+        <text x="700" y="604">100</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="finding-guard" data-pptx-bounds="752 196 464 64">
+    <text x="752" y="220" font-size="20" font-weight="bold" fill="#063771">约束确实能挡住格式错误。</text>
+    <text x="752" y="250" font-size="18" fill="#1F2329">加约束（L1–L3）后，输出百分之百是合法的 PDDL。</text>
+  </g>
+
+  <g id="finding-content" data-pptx-bounds="752 266 464 196">
+    <line x1="752" y1="270" x2="1216" y2="270" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="302" font-size="20" font-weight="bold" fill="#063771">但大模型本来就很少犯格式错误，<tspan x="752" dy="30">它们错在内容。</tspan></text>
+    <text x="752" y="364" font-size="18" fill="#1F2329">7B 及以上模型的格式错误为零，失败几乎都是<tspan x="752" dy="26">「格式正确、内容错误」，所以加约束后正确率</tspan><tspan x="752" dy="26">基本不变。</tspan></text>
+    <text x="752" y="446" font-size="16" fill="#5F6670">合并 10 个设置：+0.4 个百分点，95% CI [−0.6, +1.3]</text>
+  </g>
+
+  <g id="finding-when" data-pptx-bounds="752 466 464 150">
+    <line x1="752" y1="470" x2="1216" y2="470" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="502" font-size="20" font-weight="bold" fill="#063771">只有格式错误多的时候，约束才有用。</text>
+    <text x="752" y="532" font-size="18" fill="#1F2329">唯一的例外是 Qwen3-4B 在 floor-tile 上：它一半<tspan x="752" dy="26">的失败是格式错误（把 above 直接写成谓词、</tspan><tspan x="752" dy="26">漏写括号），加约束后从 <tspan font-weight="bold" fill="#9A0001">44 提到 52</tspan>（p = 0.008）。</tspan></text>
+  </g>
+
+  <g id="takeaway" data-pptx-bounds="64 626 1152 52">
+    <rect x="64" y="628" width="1152" height="48" fill="#9A0001" fill-opacity="0.06"/>
+    <rect x="64" y="628" width="4" height="48" fill="#9A0001"/>
+    <text x="88" y="660" font-size="22" fill="#1F2329"><tspan font-weight="bold" fill="#9A0001">结论：</tspan>约束能不能帮上忙，取决于模型犯的是不是格式错误。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">数据：本项目实验；Planetarium 测试集分层抽样，逐题配对比较（McNemar 精确检验）</text>
+    <text x="1216" y="705" text-anchor="end">7 / 12</text>
+  </g>
+</svg>

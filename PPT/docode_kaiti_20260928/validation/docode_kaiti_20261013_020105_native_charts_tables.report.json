@@ -1,0 +1,313 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "/home/iah_public/xuyuhang/NLP_coursework/PPT/docode_kaiti_20260928/exports/docode_kaiti_20261013_020105_native_charts_tables.pptx",
+    "bytes": 506998
+  },
+  "source": {
+    "svg_slide_count": 18,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3cc990b34a24eeea407f8f163427fe4d31260fe952757d265dda475c1eed23fc",
+      "file_count": 18,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "f707927175a046e84454de9195eedabb8511e36030c8aae248b4631f49d157ff"
+        },
+        {
+          "file": "02_what_is_nsp.svg",
+          "sha256": "94bcd7ceace498a0017ae6d030c4bc5b828e80fb4f41e4050fbc1b4ae3cf6931"
+        },
+        {
+          "file": "03_background.svg",
+          "sha256": "619acef2f0f34a17c08808db75ee65bcab4de89a7439e96e050a94cc560876be"
+        },
+        {
+          "file": "04_problem.svg",
+          "sha256": "b493041ca3058a0d2c1bf9fb6f1e133763a5b6adb182df21948205bccc8bf7cc"
+        },
+        {
+          "file": "05_related_work.svg",
+          "sha256": "6231debda2c4215f77382da7e53328e551b23e1c4072189ff8680c4a51bdb3fd"
+        },
+        {
+          "file": "06_design.svg",
+          "sha256": "72bad3c1bc8e181d54805b950797beb77949bebbe28dcc50284c3e2b4451ac81"
+        },
+        {
+          "file": "07_finding_constraints.svg",
+          "sha256": "60fb05cfffecb8cdc348d1d43ee419d7aece8ef7a51fe41953018946d63486f2"
+        },
+        {
+          "file": "08_finding_verifiers.svg",
+          "sha256": "43885675e9482af614ed5af17c7f37c3d484eacfdb422ad32e87f88a7e1a3772"
+        },
+        {
+          "file": "09_finding_gating.svg",
+          "sha256": "f5bf8c98cd9e4f5176395a36f6876fc3649bbe58406a2af619a24643721c910b"
+        },
+        {
+          "file": "10_conclusion.svg",
+          "sha256": "b9fce916763dc1f481f88d3e044541416b75599c5b84e103fbccd6dd4ee8c4db"
+        },
+        {
+          "file": "11_limits_plan.svg",
+          "sha256": "b42588535bdad36a6c7288ee477bc4ea5fe59c83582121bf11b1cdc1101596e4"
+        },
+        {
+          "file": "12_thanks.svg",
+          "sha256": "3577a22f75620e3a2b41e44dee3f2066de0f338d5789f73c6b4b26289ee33589"
+        },
+        {
+          "file": "13_references.svg",
+          "sha256": "69e50a39b064a6f8747e28cbd8de3f46fc15281528960bac4dfee0cf43f9ced1"
+        },
+        {
+          "file": "14_appendix_mechanism.svg",
+          "sha256": "f6aef56be875194d5c62f33702d228bfdf6dffa0d32c5acbb2a6154790055ddd"
+        },
+        {
+          "file": "15_appendix_reasoning.svg",
+          "sha256": "c2bd4bfe63a9afb7b9ac0bea6174ee0a03ae203cc33ee6df53b870aabb206e26"
+        },
+        {
+          "file": "16_appendix_gating_table.svg",
+          "sha256": "8eb91d5dd02d6c744f85905fa75d341e619125def2164b6d305a92fd817ea052"
+        },
+        {
+          "file": "17_appendix_benchmark_defect.svg",
+          "sha256": "32479cdb57c7759b5215727cd7028a9a9fc774503a0069ee79ae823514e651d4"
+        },
+        {
+          "file": "18_appendix_statistics.svg",
+          "sha256": "11c44712dc080ee1d4b6a2c808c51362ab947c3c1bd399127300fed28abfd0e2"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 18,
+    "notes": 18,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3cc990b34a24eeea407f8f163427fe4d31260fe952757d265dda475c1eed23fc",
+      "file_count": 18,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "f707927175a046e84454de9195eedabb8511e36030c8aae248b4631f49d157ff"
+        },
+        {
+          "file": "02_what_is_nsp.svg",
+          "sha256": "94bcd7ceace498a0017ae6d030c4bc5b828e80fb4f41e4050fbc1b4ae3cf6931"
+        },
+        {
+          "file": "03_background.svg",
+          "sha256": "619acef2f0f34a17c08808db75ee65bcab4de89a7439e96e050a94cc560876be"
+        },
+        {
+          "file": "04_problem.svg",
+          "sha256": "b493041ca3058a0d2c1bf9fb6f1e133763a5b6adb182df21948205bccc8bf7cc"
+        },
+        {
+          "file": "05_related_work.svg",
+          "sha256": "6231debda2c4215f77382da7e53328e551b23e1c4072189ff8680c4a51bdb3fd"
+        },
+        {
+          "file": "06_design.svg",
+          "sha256": "72bad3c1bc8e181d54805b950797beb77949bebbe28dcc50284c3e2b4451ac81"
+        },
+        {
+          "file": "07_finding_constraints.svg",
+          "sha256": "60fb05cfffecb8cdc348d1d43ee419d7aece8ef7a51fe41953018946d63486f2"
+        },
+        {
+          "file": "08_finding_verifiers.svg",
+          "sha256": "43885675e9482af614ed5af17c7f37c3d484eacfdb422ad32e87f88a7e1a3772"
+        },
+        {
+          "file": "09_finding_gating.svg",
+          "sha256": "f5bf8c98cd9e4f5176395a36f6876fc3649bbe58406a2af619a24643721c910b"
+        },
+        {
+          "file": "10_conclusion.svg",
+          "sha256": "b9fce916763dc1f481f88d3e044541416b75599c5b84e103fbccd6dd4ee8c4db"
+        },
+        {
+          "file": "11_limits_plan.svg",
+          "sha256": "b42588535bdad36a6c7288ee477bc4ea5fe59c83582121bf11b1cdc1101596e4"
+        },
+        {
+          "file": "12_thanks.svg",
+          "sha256": "3577a22f75620e3a2b41e44dee3f2066de0f338d5789f73c6b4b26289ee33589"
+        },
+        {
+          "file": "13_references.svg",
+          "sha256": "69e50a39b064a6f8747e28cbd8de3f46fc15281528960bac4dfee0cf43f9ced1"
+        },
+        {
+          "file": "14_appendix_mechanism.svg",
+          "sha256": "f6aef56be875194d5c62f33702d228bfdf6dffa0d32c5acbb2a6154790055ddd"
+        },
+        {
+          "file": "15_appendix_reasoning.svg",
+          "sha256": "c2bd4bfe63a9afb7b9ac0bea6174ee0a03ae203cc33ee6df53b870aabb206e26"
+        },
+        {
+          "file": "16_appendix_gating_table.svg",
+          "sha256": "8eb91d5dd02d6c744f85905fa75d341e619125def2164b6d305a92fd817ea052"
+        },
+        {
+          "file": "17_appendix_benchmark_defect.svg",
+          "sha256": "32479cdb57c7759b5215727cd7028a9a9fc774503a0069ee79ae823514e651d4"
+        },
+        {
+          "file": "18_appendix_statistics.svg",
+          "sha256": "11c44712dc080ee1d4b6a2c808c51362ab947c3c1bd399127300fed28abfd0e2"
+        }
+      ]
+    },
+    "summary": {
+      "total": 18,
+      "passed": 10,
+      "warnings": 8,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 8,
+        "issues": [
+          {
+            "file": "08_finding_verifiers.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): detection-header:fill None -> '#5F6670'; text[20]:fill '#5F6670' -> None; text[21]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "09_finding_gating.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): other-settings:fill None -> '#5F6670'; other-settings:font-size None -> '16'; text[47]:fill '#5F6670' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "13_references.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "14_appendix_mechanism.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "15_appendix_reasoning.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "16_appendix_gating_table.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "17_appendix_benchmark_defect.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "18_appendix_statistics.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): title:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "'PingFang SC', 'Helvetica Neue', sans-serif",
+        "'Songti SC', 'Times New Roman', serif",
+        "Menlo, monospace"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 20,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "/home/iah_public/xuyuhang/NLP_coursework/PPT/docode_kaiti_20260928/backup/20261013_020105/svg_output",
+  "conversion_trace_path": null
+}

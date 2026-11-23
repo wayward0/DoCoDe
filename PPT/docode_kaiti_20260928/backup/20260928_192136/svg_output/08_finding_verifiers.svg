@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">初步结果</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 76">
+    <use data-icon="tabler-outline/list-check" x="64" y="90" width="20" height="20" fill="#9A0001" stroke-width="2"/>
+    <text x="92" y="106" font-size="16" font-weight="bold" fill="#9A0001">发现二 · 生成后验证</text>
+    <text x="64" y="148" font-size="34" font-weight="bold" fill="#1F2329">内容错误大多描述了一个不可能的世界，不看答案也能查出来</text>
+  </g>
+
+  <g id="impossible-state" data-pptx-bounds="64 190 656 162">
+    <text x="64" y="208" font-size="16" font-weight="bold" fill="#1F2329">典型错误：格式完全合法，物理上不可能</text>
+    <rect x="64" y="222" width="636" height="92" rx="4" fill="#F6F3EE"/>
+    <text x="88" y="258" font-family="Menlo, monospace" font-size="18" fill="#5F6670">(:init … <tspan fill="#9A0001" font-weight="bold">(on-table b1)</tspan> … <tspan fill="#9A0001" font-weight="bold">(on b1 b2)</tspan> …)</text>
+    <text x="88" y="294" font-size="18" fill="#1F2329">违反状态不变量：b1 不能同时在桌面上和 b2 上。</text>
+    <text x="64" y="344" font-size="18" fill="#5F6670">同类错误还有：一块积木没有任何位置；目标要求一块积木上放两块。</text>
+  </g>
+
+  <g id="detection-header" data-pptx-bounds="64 362 656 56">
+    <text x="64" y="376" font-size="16" fill="#5F6670">读图：每个模型「格式正确、内容错误」的输出中，被两个验证器查出的比例</text>
+    <text x="568" y="396" font-size="14" fill="#5F6670">查出 /<tspan x="568" dy="16">内容错误数</tspan></text>
+    <text x="656" y="396" font-size="14" fill="#5F6670">误判 /<tspan x="656" dy="16">答对题数</tspan></text>
+  </g>
+
+  <g id="detection-rate" data-pptx-bounds="40 418 524 216" data-pptx-replace-with="chart" data-pptx-fallback-sha256="b554cbb43f979b34e75d92e5768128dafa7facd0a57c6e3d42f7860ea59df06e">
+    <metadata type="application/json">
+      {
+        "name": "detection-rate",
+        "x": 64, "y": 418, "width": 500, "height": 216,
+        "type": "bar",
+        "grouping": "clustered",
+        "plot_area": {"x": 196, "y": 418, "width": 360, "height": 216},
+        "gap_width": 59,
+        "categories": ["Qwen2.5-3B", "Qwen2.5-7B", "Qwen3-4B", "Qwen3.8-27B"],
+        "series": [
+          {"name": "被发现的比例", "values": [96, 74, 80, 86]}
+        ],
+        "data_labels": {"show_value": true, "position": "inside_end", "number_format": "0\"%\"", "color": "#FFFFFF", "font_size": 16, "bold": true},
+        "show_legend": false,
+        "axes": {
+          "category": {"position": "left", "tick_marks": "none", "font_size": 18, "color": "#1F2329"},
+          "value": {"position": "bottom", "minimum": 0, "maximum": 100, "visible": false, "major_gridlines": false}
+        },
+        "style": {"colors": ["#9A0001"], "font_family": "PingFang SC", "text_color": "#FFFFFF", "axis_color": "#5F6670", "chart_area_fill": "none", "plot_area_fill": "none"}
+      }
+    </metadata>
+    <g id="detection-rate-chartArea">
+      <line id="axis-category" x1="196" y1="418" x2="196" y2="634" stroke="#5F6670" stroke-width="1"/>
+      <!-- chart-plot-area: object=detection-rate | 196,418,556,634 -->
+      <g id="detection-bars" fill="#9A0001">
+        <rect x="196" y="428" width="345.6" height="34"/>
+        <rect x="196" y="482" width="266.4" height="34"/>
+        <rect x="196" y="536" width="288.0" height="34"/>
+        <rect x="196" y="590" width="309.6" height="34"/>
+      </g>
+      <g id="detection-values" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="end">
+        <text x="531.6" y="451">96%</text>
+        <text x="452.4" y="505">74%</text>
+        <text x="474.0" y="559">80%</text>
+        <text x="495.6" y="613">86%</text>
+      </g>
+      <g id="detection-categories" font-size="18" fill="#1F2329" text-anchor="end">
+        <text x="184" y="451">Qwen2.5-3B</text>
+        <text x="184" y="505">Qwen2.5-7B</text>
+        <text x="184" y="559">Qwen3-4B</text>
+        <text x="184" y="613">Qwen3.8-27B</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="detection-counts" data-pptx-bounds="566 422 154 212" font-size="16" fill="#1F2329">
+    <text x="568" y="451">68/71</text>
+    <text x="568" y="505">64/87</text>
+    <text x="568" y="559">45/56</text>
+    <text x="568" y="613">24/28</text>
+    <g fill="#9A0001" font-weight="bold">
+      <text x="656" y="451">0/17</text>
+      <text x="656" y="505">0/13</text>
+      <text x="656" y="559">0/35</text>
+      <text x="656" y="613">0/72</text>
+    </g>
+  </g>
+
+  <g id="detection-example" data-pptx-bounds="64 640 656 46">
+    <text x="64" y="658" font-size="16" fill="#5F6670">例：Qwen2.5-3B 有 71 道格式正确、内容错误，验证器查出<tspan x="64" dy="22">68 道（96%）；它答对的 17 道，没有一道被判为错误。</tspan></text>
+  </g>
+
+  <g id="finding-where" data-pptx-bounds="752 196 464 62">
+    <text x="752" y="220" font-size="20" font-weight="bold" fill="#9A0001">错在哪里：描述的世界在物理上不可能。</text>
+    <text x="752" y="250" font-size="18" fill="#1F2329">格式完全合法，所以语法约束拦不住（左侧示例）。</text>
+  </g>
+
+  <g id="finding-how" data-pptx-bounds="752 264 464 98">
+    <line x1="752" y1="268" x2="1216" y2="268" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="298" font-size="20" font-weight="bold" fill="#9A0001">怎么查：不需要标准答案，只查两件事。</text>
+    <text x="752" y="328" font-size="18" fill="#1F2329">这个世界是否可能（状态不变量）；<tspan x="752" dy="26">目标能否到达（可解性）。</tspan></text>
+  </g>
+
+  <g id="finding-accuracy" data-pptx-bounds="752 368 464 108">
+    <line x1="752" y1="372" x2="1216" y2="372" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="402" font-size="20" font-weight="bold" fill="#9A0001">查得准：找出 74%–96% 的内容错误，<tspan x="752" dy="30">从不把正确答案误判为错误。</tspan></text>
+    <text x="752" y="462" font-size="18" fill="#1F2329">4 个模型的误判都是 0（左图「误判」一列）。</text>
+  </g>
+
+  <g id="verify-boundaries" data-pptx-bounds="752 482 464 160">
+    <line x1="752" y1="486" x2="1216" y2="486" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="512" font-size="16" font-weight="bold" fill="#1F2329">边界</text>
+    <text x="752" y="540" font-size="16" fill="#1F2329">· 错误的世界本身自洽时查不出：floor-tile 上把<tspan x="752" dy="22">  「右下角」对应错了格子，只查出 10%。</tspan></text>
+    <text x="752" y="592" font-size="16" fill="#1F2329">· 查出来不等于能改好：把违规告诉模型，27B 只从<tspan x="752" dy="22">  72 提到 75（不显著）；违规只说明「这不可能」，</tspan><tspan x="752" dy="22">  不说明「正确的是什么」。</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">验证器健全性：300 道标准答案全部通过两项检查。状态不变量以 Planetarium 自身声明的前提为准；可解性由规划器实际求解</text>
+    <text x="1216" y="705" text-anchor="end">8 / 11</text>
+  </g>
+</svg>

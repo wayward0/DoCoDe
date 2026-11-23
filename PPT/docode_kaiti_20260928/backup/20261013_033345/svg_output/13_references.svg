@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">参考文献</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 76">
+    <text x="64" y="106" font-size="16" font-weight="bold" fill="#5F6670">出处</text>
+    <text x="64" y="148" font-size="36" font-weight="bold" fill="#1F2329">参考文献</text>
+  </g>
+
+  <g id="refs-pipeline" data-pptx-bounds="64 178 552 208">
+    <text x="64" y="197" font-size="18" font-weight="bold" fill="#1F2329">形式化管线</text>
+    <text x="64" y="222" font-size="14" fill="#1F2329">Liu et al. LLM+P: Empowering Large Language Models with Optimal Planning <tspan x="64" dy="19">Proficiency. arXiv 2023.</tspan></text>
+    <text x="64" y="267" font-size="14" fill="#1F2329">Kambhampati et al. LLMs Can't Plan, But Can Help Planning in LLM-Modulo <tspan x="64" dy="19">Frameworks. ICML 2024.</tspan></text>
+    <text x="64" y="312" font-size="14" fill="#1F2329">Zuo et al. Planetarium: A Rigorous Benchmark for Translating Text to <tspan x="64" dy="19">Structured Planning Languages. NAACL 2025.</tspan></text>
+    <text x="64" y="357" font-size="14" fill="#1F2329">Huang et al. On the Limit of Language Models as Planning Formalizers. ACL <tspan x="64" dy="19">2025.</tspan></text>
+  </g>
+  <g id="refs-verify" data-pptx-bounds="64 398 552 253">
+    <text x="64" y="417" font-size="18" font-weight="bold" fill="#9A0001">生成后验证与修复</text>
+    <text x="64" y="442" font-size="14" fill="#1F2329">Mahdavi et al. Leveraging Environment Interaction for Automated PDDL <tspan x="64" dy="19">Translation and Planning with Large Language Models. NeurIPS 2024.</tspan></text>
+    <text x="64" y="487" font-size="14" fill="#1F2329">Gong et al. Iterative Formalization and Planning in Partially Observable <tspan x="64" dy="19">Environments (PDDLego+). Findings of ACL 2026.</tspan></text>
+    <text x="64" y="532" font-size="14" fill="#1F2329">Jiang et al. Toward Secure and Reliable PDDL Formalization of Large <tspan x="64" dy="19">Language Models with Planner-in-the-Loop Feedback. arXiv 2026.</tspan></text>
+    <text x="64" y="577" font-size="14" fill="#1F2329">Zhang et al. From Solver Feedback to Faithful Plans: Multi-Role <tspan x="64" dy="19">Reinforcement Learning for Symbolic Planning. arXiv 2026.</tspan></text>
+    <text x="64" y="622" font-size="14" fill="#1F2329">Rosa et al. Grounded Evaluation and Repair for NL-to-PDDL Problem <tspan x="64" dy="19">Generation. arXiv 2026.</tspan></text>
+  </g>
+  <g id="refs-decode" data-pptx-bounds="664 178 552 324">
+    <text x="664" y="197" font-size="18" font-weight="bold" fill="#063771">解码时约束</text>
+    <text x="664" y="222" font-size="14" fill="#1F2329">Geng et al. Grammar-Constrained Decoding for Structured NLP Tasks <tspan x="664" dy="19">without Finetuning. EMNLP 2023.</tspan></text>
+    <text x="664" y="267" font-size="14" fill="#1F2329">Mündler et al. Type-Constrained Code Generation with Language Models. <tspan x="664" dy="19">PLDI 2025.</tspan></text>
+    <text x="664" y="312" font-size="14" fill="#1F2329">Zhang et al. Decode-Time Grammars: Constrained LLM Generation over a <tspan x="664" dy="19">Refinement Order of Grammar Fragments. arXiv 2026.</tspan></text>
+    <text x="664" y="357" font-size="14" fill="#1F2329">Park et al. Grammar-Aligned Decoding. NeurIPS 2024.</text>
+    <text x="664" y="383" font-size="14" fill="#1F2329">Beurer-Kellner et al. Guiding LLMs The Right Way: Fast, Non-Invasive <tspan x="664" dy="19">Constrained Generation. ICML 2024.</tspan></text>
+    <text x="664" y="428" font-size="14" fill="#1F2329">Banerjee et al. CRANE: Reasoning with Constrained LLM Generation. ICML <tspan x="664" dy="19">2025.</tspan></text>
+    <text x="664" y="473" font-size="14" fill="#1F2329">Kagitha et al. Unifying Inference-Time Planning Language Generation. <tspan x="664" dy="19">arXiv 2025.</tspan></text>
+  </g>
+
+  <g id="refs-adaptive" data-pptx-bounds="664 516 552 118">
+    <text x="664" y="535" font-size="18" font-weight="bold" fill="#86662A">按需推理（第 9 页的相关工作）</text>
+    <text x="664" y="560" font-size="14" fill="#1F2329">Yue et al. Large Language Model Cascades with Mixture of Thoughts <tspan x="664" dy="19">Representations for Cost-efficient Reasoning. ICLR 2024.</tspan></text>
+    <text x="664" y="605" font-size="14" fill="#1F2329">Tu et al. Learning When to Think: Shaping Adaptive Reasoning in <tspan x="664" dy="19">R1-Style Models via Multi-Stage RL. NeurIPS 2025.</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">13 / 13</text>
+  </g>
+</svg>

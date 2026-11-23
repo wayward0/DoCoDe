@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">研究进展</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 96">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">研究进展：三条路线已解决的问题与尚存的空白</text>
+    <text x="64" y="180" font-size="24" fill="#5F6670">本项目定位：不训练模型，只在推理时介入；把三个介入位置放在同一套实验设置下比较。</text>
+  </g>
+
+  <g id="route-pipeline" data-pptx-bounds="64 200 362 466">
+    <rect x="64" y="204" width="362" height="3" fill="#1F2329"/>
+    <text x="64" y="236" font-size="22" font-weight="bold" fill="#1F2329">形式化管线</text>
+    <text x="64" y="266" font-size="16" font-weight="bold" fill="#5F6670">进展</text>
+    <text x="64" y="294" font-size="18" fill="#1F2329">LLM+P（Liu 等，2023）提出由 LLM<tspan x="64" dy="26">生成 PDDL 问题文件，交由经典规划器</tspan><tspan x="64" dy="26">求解；Kambhampati 等（ICML 2024）</tspan><tspan x="64" dy="26">论证 LLM 不能独立规划，但可以承担</tspan><tspan x="64" dy="26">形式化；Planetarium（NAACL 2025）把</tspan><tspan x="64" dy="26">瓶颈定位在形式化环节。</tspan></text>
+    <rect x="64" y="492" width="362" height="170" rx="4" fill="#F6F3EE"/>
+    <text x="80" y="518" font-size="16" font-weight="bold" fill="#9A0001">空白</text>
+    <text x="80" y="546" font-size="18" fill="#1F2329">Huang 等（ACL 2025）发现小模型的<tspan x="80" dy="26">失败多为语法错误，并把约束解码</tspan><tspan x="80" dy="26">列为未来方向，但没有实施。</tspan><tspan x="80" dy="26">约束解码能否消除形式化错误，</tspan><tspan x="80" dy="26">仍是未经检验的假设。</tspan></text>
+  </g>
+
+  <g id="route-decode" data-pptx-bounds="458 200 362 466">
+    <rect x="458" y="204" width="362" height="3" fill="#063771"/>
+    <text x="458" y="236" font-size="22" font-weight="bold" fill="#063771">解码时约束</text>
+    <text x="458" y="266" font-size="16" font-weight="bold" fill="#5F6670">进展</text>
+    <text x="458" y="294" font-size="18" fill="#1F2329">Geng 等（EMNLP 2023）确立语法约束<tspan x="458" dy="26">解码，无需微调即可保证输出合法；</tspan><tspan x="458" dy="26">后续推广到类型约束（Mündler 等，</tspan><tspan x="458" dy="26">PLDI 2025）和依赖上下文的语法</tspan><tspan x="458" dy="26">（Zhang 等，2026）；GAD（NeurIPS</tspan><tspan x="458" dy="26">2024）、DOMINO（ICML 2024）、CRANE</tspan><tspan x="458" dy="26">（ICML 2025）指出约束会扭曲模型的</tspan><tspan x="458" dy="26">输出分布、损害推理。</tspan></text>
+    <rect x="458" y="492" width="362" height="170" rx="4" fill="#F6F3EE"/>
+    <text x="474" y="518" font-size="16" font-weight="bold" fill="#9A0001">空白</text>
+    <text x="474" y="546" font-size="18" fill="#1F2329">在 PDDL 上仅有一项实测（Kagitha<tspan x="474" dy="26">等，2025）：积木世界准确率不变，</tspan><tspan x="474" dy="26">物流任务降为零，原因没有解释。</tspan><tspan x="474" dy="26">约束解码何时有效、何时失效，</tspan><tspan x="474" dy="26">尚无答案。</tspan></text>
+  </g>
+
+  <g id="route-verify" data-pptx-bounds="852 200 364 466">
+    <rect x="852" y="204" width="364" height="3" fill="#9A0001"/>
+    <text x="852" y="236" font-size="22" font-weight="bold" fill="#9A0001">生成后验证与修复</text>
+    <text x="852" y="266" font-size="16" font-weight="bold" fill="#5F6670">进展</text>
+    <text x="852" y="294" font-size="18" fill="#1F2329">Mahdavi 等（NeurIPS 2024）与<tspan x="852" dy="26">PDDLego+（Findings of ACL 2026）</tspan><tspan x="852" dy="26">以求解器或环境的报错驱动迭代修正；</tspan><tspan x="852" dy="26">2026 年的工作进一步用规划器反馈做</tspan><tspan x="852" dy="26">微调或强化学习；Rosa 等（2026）</tspan><tspan x="852" dy="26">指出：可解析、可求解不等于忠实于</tspan><tspan x="852" dy="26">原任务。</tspan></text>
+    <rect x="852" y="492" width="364" height="170" rx="4" fill="#F6F3EE"/>
+    <text x="868" y="518" font-size="16" font-weight="bold" fill="#9A0001">空白</text>
+    <text x="868" y="546" font-size="18" fill="#1F2329">现有验证以「求解器能否给出计划」<tspan x="868" dy="26">为准。不依赖标准答案的检查能发现</tspan><tspan x="868" dy="26">多少语义错误、误报多少、能否用来</tspan><tspan x="868" dy="26">决定哪些实例值得推理，</tspan><tspan x="868" dy="26">尚无系统研究。</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">完整题名与出处见备用页「参考文献」</text>
+    <text x="1216" y="705" text-anchor="end">5 / 11</text>
+  </g>
+</svg>

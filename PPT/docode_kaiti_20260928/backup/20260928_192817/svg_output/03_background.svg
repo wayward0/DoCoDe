@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 Z" fill="#5F6670"/>
+    </marker>
+  </defs>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">研究背景</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 96">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">以积木世界为例：大模型负责形式化，规划器负责求解</text>
+    <text x="64" y="180" font-size="24" fill="#5F6670">本项目研究其中的形式化环节：由大语言模型把自然语言任务描述写成 PDDL 问题文件。</text>
+  </g>
+
+  <g id="pipeline" data-pptx-bounds="64 206 1152 150">
+    <g id="node-text">
+      <rect x="64" y="214" width="208" height="72" rx="4" fill="#F6F3EE"/>
+      <text x="168" y="246" font-size="22" font-weight="bold" fill="#1F2329" text-anchor="middle">自然语言描述</text>
+      <text x="168" y="272" font-size="16" fill="#5F6670" text-anchor="middle">任务的文字说明</text>
+    </g>
+    <g id="node-llm">
+      <rect x="300" y="214" width="208" height="72" rx="4" fill="#9A0001"/>
+      <text x="404" y="246" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">大语言模型</text>
+      <text x="404" y="272" font-size="16" fill="#FFFFFF" text-anchor="middle">形式化（研究对象）</text>
+    </g>
+    <g id="node-problem">
+      <rect x="536" y="214" width="208" height="72" rx="4" fill="#FFFFFF" stroke="#9A0001" stroke-width="2"/>
+      <text x="640" y="246" font-size="22" font-weight="bold" fill="#9A0001" text-anchor="middle">PDDL 问题文件</text>
+      <text x="640" y="272" font-size="16" fill="#5F6670" text-anchor="middle">对象 · 初始状态 · 目标</text>
+    </g>
+    <g id="node-planner">
+      <rect x="772" y="214" width="208" height="72" rx="4" fill="#063771"/>
+      <text x="876" y="246" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">符号规划器</text>
+      <text x="876" y="272" font-size="16" fill="#FFFFFF" text-anchor="middle">搜索动作序列</text>
+    </g>
+    <g id="node-plan">
+      <rect x="1008" y="214" width="208" height="72" rx="4" fill="#F6F3EE"/>
+      <text x="1112" y="246" font-size="22" font-weight="bold" fill="#1F2329" text-anchor="middle">动作序列</text>
+      <text x="1112" y="272" font-size="16" fill="#5F6670" text-anchor="middle">每步可按 domain 核对</text>
+    </g>
+    <g id="node-domain">
+      <rect x="772" y="312" width="208" height="40" rx="4" fill="#FFFFFF" stroke="#063771" stroke-width="1.5" stroke-dasharray="4,4"/>
+      <text x="876" y="338" font-size="16" fill="#063771" text-anchor="middle">domain 文件（动作定义）</text>
+    </g>
+    <g id="pipeline-edges" stroke="#5F6670" stroke-width="2">
+      <line x1="276" y1="250" x2="294" y2="250" marker-end="url(#arrowGray)"/>
+      <line x1="512" y1="250" x2="530" y2="250" marker-end="url(#arrowGray)"/>
+      <line x1="748" y1="250" x2="766" y2="250" marker-end="url(#arrowGray)"/>
+      <line x1="984" y1="250" x2="1002" y2="250" marker-end="url(#arrowGray)"/>
+      <line x1="876" y1="310" x2="876" y2="294" marker-end="url(#arrowGray)"/>
+    </g>
+  </g>
+
+  <g id="example" data-pptx-bounds="64 374 1152 246">
+    <rect x="64" y="376" width="1152" height="240" rx="4" fill="#F6F3EE"/>
+    <text x="88" y="410" font-size="18" font-weight="bold" fill="#063771">示例 · 积木世界（blocksworld）</text>
+    <g id="example-nl">
+      <text x="88" y="448" font-size="16" fill="#5F6670">自然语言描述</text>
+      <text x="88" y="486" font-size="22" fill="#1F2329">桌上有三块积木 a、b、c，<tspan x="88" dy="32">机械臂空闲。</tspan><tspan x="88" dy="32">目标：将 a 置于 b 之上。</tspan></text>
+    </g>
+    <g id="example-pddl" font-family="Menlo, monospace" font-size="18" fill="#1F2329">
+      <text x="432" y="448" font-size="16" font-family="'PingFang SC', 'Helvetica Neue', sans-serif" fill="#5F6670">PDDL 问题文件（由 LLM 生成）</text>
+      <text x="432" y="484">(<tspan fill="#9A0001">:objects</tspan> a b c)</text>
+      <text x="432" y="514">(<tspan fill="#9A0001">:init</tspan> (on-table a) (on-table b) (on-table c)<tspan x="432" dy="26">(clear a) (clear b) (clear c) (arm-empty))</tspan></text>
+      <text x="432" y="572">(<tspan fill="#9A0001">:goal</tspan> (on a b))</text>
+    </g>
+    <g id="example-plan">
+      <text x="1048" y="448" font-size="16" fill="#5F6670">规划器输出</text>
+      <text x="1048" y="484" font-family="Menlo, monospace" font-size="18" fill="#063771">pickup a<tspan x="1048" dy="28">stack a b</tspan></text>
+    </g>
+    <g id="example-edges" stroke="#5F6670" stroke-width="2">
+      <line x1="372" y1="500" x2="414" y2="500" marker-end="url(#arrowGray)"/>
+      <line x1="992" y1="500" x2="1032" y2="500" marker-end="url(#arrowGray)"/>
+    </g>
+  </g>
+
+  <g id="glossary" data-pptx-bounds="64 628 1152 52" font-size="18" fill="#5F6670">
+    <text x="64" y="648"><tspan font-weight="bold" fill="#1F2329">PDDL</tspan>（Planning Domain Definition Language）：自动规划领域的标准形式语言。</text>
+    <text x="64" y="674"><tspan font-weight="bold" fill="#1F2329">domain 文件</tspan>定义动作及其前提与效果；<tspan font-weight="bold" fill="#1F2329">problem 文件</tspan>声明对象、初始状态与目标。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">3 / 12</text>
+  </g>
+</svg>

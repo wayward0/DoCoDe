@@ -154,7 +154,10 @@ def main() -> int:
             analysis = thought[3].strip()  # the reasoning, kept out of the visible reply
             messages = messages + ([{"role": "user", "content": RECALL.format(analysis=analysis)}] if analysis else [])
         text, count, reason, _ = ask(messages, grammars[tasks[index]["domain"]], thinking=False)
-        return (text, thought[1] + count, reason if analysis else "no_analysis", thought[3])
+        # prompted analysis lives in the visible reply (thought[0]); native in the
+        # hidden reasoning (thought[3]). Either way it belongs in the "reasoning" field.
+        return (text, thought[1] + count, reason if analysis else "no_analysis",
+                analysis if args.reasoning == "prompted" else thought[3])
 
     rethink = {}
     if flagged:
@@ -162,7 +165,9 @@ def main() -> int:
         for index, result in zip(flagged, in_parallel([(lambda i=i: reconsider(i)) for i in flagged])):
             rethink[index] = result
 
-    suffix = "-gated-live"
+    # native and prompted must not share a directory: the prompted run of this pair
+    # overwrote the native one before this suffix distinguished them
+    suffix = "-gated-live-prompted" if args.reasoning == "prompted" else "-gated-live"
     out = ROOT / "experiments/runs" / f"{model.replace('/', '_')}-k{args.shots}{run_suffix(args.subset)}{suffix}"
     out.mkdir(parents=True, exist_ok=True)
     with (out / "generations.jsonl").open("w") as handle:

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">研究设计</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 96 1152 96">
+    <text x="64" y="136" font-size="36" font-weight="bold" fill="#1F2329">研究设计：用同一套设置回答三个子问题</text>
+    <text x="64" y="180" font-size="24" fill="#5F6670">目的：在同一套题目与模型上，量出每种做法能消除什么错误、代价多少。</text>
+  </g>
+
+  <g id="rq-decode" data-pptx-bounds="64 202 576 104">
+    <use data-icon="tabler-outline/filter" x="64" y="208" width="34" height="34" fill="#063771" stroke-width="2"/>
+    <text x="114" y="226" font-size="20" font-weight="bold" fill="#063771">问题一 · 解码时约束</text>
+    <text x="114" y="256" font-size="20" fill="#1F2329">方法：约束层级 L0–L4（右表），逐级收紧</text>
+    <text x="114" y="288" font-size="18" fill="#5F6670">从只管格式到管到对象；与不加约束（L0）逐题配对比较</text>
+  </g>
+
+  <g id="rq-verify" data-pptx-bounds="64 318 576 130">
+    <use data-icon="tabler-outline/list-check" x="64" y="324" width="34" height="34" fill="#9A0001" stroke-width="2"/>
+    <text x="114" y="342" font-size="20" font-weight="bold" fill="#9A0001">问题二 · 生成后验证</text>
+    <text x="114" y="372" font-size="20" fill="#1F2329">方法：两个验证器，都不看标准答案</text>
+    <text x="114" y="402" font-size="18" fill="#5F6670">状态不变量——描述的世界是否可能；可解性——目标能否到达</text>
+    <text x="114" y="430" font-size="18" fill="#5F6670">在 300 道标准答案上零误报</text>
+  </g>
+
+  <g id="rq-gate" data-pptx-bounds="64 460 576 110">
+    <use data-icon="tabler-outline/arrows-split-2" x="64" y="466" width="34" height="34" fill="#9A0001" stroke-width="2"/>
+    <text x="114" y="484" font-size="20" font-weight="bold" fill="#9A0001">问题三 · 验证器门控推理</text>
+    <text x="114" y="514" font-size="20" fill="#1F2329">方法：组合分析——先直接生成并验证，只对报错的题<tspan x="114" dy="30">改用「先推理、后作答」（L4）的结果</tspan></text>
+  </g>
+
+  <g id="constraint-levels" data-pptx-bounds="652 206 564 352" data-pptx-replace-with="table" data-pptx-fallback-sha256="43a6db590932d8579ddfd570970a3fbfdccd48a673f5a7ac16febde565852b97">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "constraint-levels",
+        "x": 652, "y": 214, "width": 564, "height": 336,
+        "strict_grid": true,
+        "column_widths": [170, 240, 154],
+        "row_heights": [40, 40, 40, 64, 64, 88],
+        "style": {
+          "font_family": "PingFang SC",
+          "font_size": 18,
+          "header_fill": "#F6F3EE",
+          "header_text": "#1F2329",
+          "body_text": "#1F2329",
+          "band_row": false,
+          "padding": {"left": 12, "right": 12, "top": 4, "bottom": 4},
+          "valign": "middle"
+        },
+        "cell_styles": {
+          "head": {"bold": true, "align": "l", "borders": {"top": {"style": "solid", "color": "#1F2329", "width": 1.5}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "body": {"borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#D9D4CC", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "body-name": {"bold": true, "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#D9D4CC", "width": 1}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "last": {"borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          "last-name": {"bold": true, "borders": {"top": {"style": "none"}, "bottom": {"style": "solid", "color": "#1F2329", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}}
+        },
+        "columns": [
+          {"text": "层级", "cell_style": "head"},
+          {"text": "解码时允许的输出", "cell_style": "head"},
+          {"text": "由构造保证", "cell_style": "head"}
+        ],
+        "rows": [
+          [{"text": "L0 无约束", "cell_style": "body-name"}, {"text": "任意文本", "cell_style": "body"}, {"text": "—", "cell_style": "body"}],
+          [{"text": "L1 通用语法", "cell_style": "body-name"}, {"text": "合法的 PDDL 结构", "cell_style": "body"}, {"text": "可解析", "cell_style": "body"}],
+          [{"text": "L2 领域条件语法", "cell_style": "body-name"}, {"text": "仅 domain 中声明的谓词、类型与参数个数", "cell_style": "body"}, {"text": "谓词、类型、参数个数正确", "cell_style": "body"}],
+          [{"text": "L3 对象条件语法", "cell_style": "body-name"}, {"text": "先声明对象，再把参数限定为已声明对象", "cell_style": "body"}, {"text": "参数均为已声明对象", "cell_style": "body"}],
+          [{"text": "L4 先推理后约束", "cell_style": "last-name"}, {"text": "先自由推理，再在 L2 下作答（原生思考 / 提示式分析）", "cell_style": "last"}, {"text": "同 L2", "cell_style": "last"}]
+        ]
+      }
+    </metadata>
+    <rect x="652" y="214" width="564" height="40" fill="#F6F3EE"/>
+    <line x1="652" y1="214" x2="1216" y2="214" stroke="#1F2329" stroke-width="1.5"/>
+    <line x1="652" y1="254" x2="1216" y2="254" stroke="#1F2329" stroke-width="1"/>
+    <line x1="652" y1="294" x2="1216" y2="294" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="652" y1="334" x2="1216" y2="334" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="652" y1="398" x2="1216" y2="398" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="652" y1="462" x2="1216" y2="462" stroke="#D9D4CC" stroke-width="1"/>
+    <line x1="652" y1="550" x2="1216" y2="550" stroke="#1F2329" stroke-width="1.5"/>
+    <g font-size="18" fill="#1F2329">
+      <g font-weight="bold">
+        <text x="664" y="240">层级</text>
+        <text x="834" y="240">解码时允许的输出</text>
+        <text x="1074" y="240">由构造保证</text>
+        <text x="664" y="280">L0 无约束</text>
+        <text x="664" y="320">L1 通用语法</text>
+        <text x="664" y="372">L2 领域条件语法</text>
+        <text x="664" y="436">L3 对象条件语法</text>
+        <text x="664" y="512">L4 先推理后约束</text>
+      </g>
+      <text x="834" y="280">任意文本</text>
+      <text x="1074" y="280">—</text>
+      <text x="834" y="320">合法的 PDDL 结构</text>
+      <text x="1074" y="320">可解析</text>
+      <text x="834" y="359">仅 domain 中声明的<tspan x="834" dy="26">谓词、类型与参数个数</tspan></text>
+      <text x="1074" y="359">谓词、类型、<tspan x="1074" dy="26">参数个数正确</tspan></text>
+      <text x="834" y="423">先声明对象，再把参数<tspan x="834" dy="26">限定为已声明对象</tspan></text>
+      <text x="1074" y="423">参数均为<tspan x="1074" dy="26">已声明对象</tspan></text>
+      <text x="834" y="486">先自由推理，再在 L2 <tspan x="834" dy="26">下作答（原生思考 / </tspan><tspan x="834" dy="26">提示式分析）</tspan></text>
+      <text x="1074" y="512">同 L2</text>
+    </g>
+  </g>
+
+  <g id="settings" data-pptx-bounds="64 594 1152 80">
+    <rect x="64" y="596" width="1152" height="74" rx="4" fill="#F6F3EE"/>
+    <text x="88" y="626" font-size="18" font-weight="bold" fill="#1F2329">设置</text>
+    <text x="136" y="626" font-size="18" fill="#1F2329">3 个 domain：blocksworld、gripper、floor-tile · 6 个模型：Qwen2.5-0.5B/1.5B/3B/7B、Qwen3-4B、Qwen3.8-27B<tspan x="136" dy="28">每设置 100 题 · 指标：语义等价 · 逐题配对检验，±2 个百分点以内视为噪声（统计细节见附录 A5）</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1100 690 116 20">
+    <text x="1216" y="705" font-size="14" fill="#5F6670" text-anchor="end">6 / 13</text>
+  </g>
+</svg>

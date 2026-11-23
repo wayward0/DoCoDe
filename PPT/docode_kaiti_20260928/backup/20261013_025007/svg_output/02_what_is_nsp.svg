@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">研究背景</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 80 1152 56">
+    <text x="64" y="122" font-size="36" font-weight="bold" fill="#1F2329">神经符号规划：用大模型理解任务，用规划器求出可核查的计划</text>
+  </g>
+
+  <g id="term-strip" data-pptx-bounds="64 138 1152 96">
+    <rect x="64" y="142" width="4" height="88" fill="#9A0001"/>
+    <rect x="64" y="186" width="4" height="44" fill="#063771"/>
+    <text x="88" y="166" font-size="20" fill="#1F2329"><tspan font-weight="bold" fill="#9A0001">神经</tspan>＝ 神经网络（大模型）：从大量文本中学会理解语言</text>
+    <text x="88" y="196" font-size="20" fill="#1F2329"><tspan font-weight="bold" fill="#063771">符号</tspan>＝ 符号系统（规划器）：按明确规则搜索推理，每一步可机械核对</text>
+    <text x="88" y="226" font-size="20" fill="#1F2329"><tspan font-weight="bold">神经符号规划</tspan>＝ 两者结合：大模型负责理解，符号系统负责求解与核查</text>
+  </g>
+
+  <g id="planning-definition" data-pptx-bounds="64 244 1152 64">
+    <rect x="64" y="248" width="1152" height="56" rx="4" fill="#F6F3EE"/>
+    <text x="88" y="284" font-size="20" font-weight="bold" fill="#063771">自动规划</text>
+    <text x="196" y="284" font-size="22" fill="#1F2329">已知每个动作的前提与效果、当前状态和目标，找出一串从当前状态到达目标的动作。</text>
+  </g>
+
+  <g id="approach-neural" data-pptx-bounds="64 322 362 314">
+    <rect x="64" y="326" width="362" height="306" rx="4" fill="#F6F3EE"/>
+    <rect x="64" y="326" width="362" height="4" fill="#9A0001"/>
+    <text x="88" y="372" font-size="24" font-weight="bold" fill="#1F2329">只用<tspan fill="#9A0001">神经</tspan></text>
+    <text x="88" y="412" font-size="16" font-weight="bold" fill="#5F6670">能做到</text>
+    <text x="88" y="442" font-size="20" fill="#1F2329">直接读懂自然语言任务</text>
+    <text x="88" y="512" font-size="16" font-weight="bold" fill="#5F6670">做不到</text>
+    <text x="88" y="542" font-size="20" fill="#1F2329">直接生成的动作序列不保证<tspan x="88" dy="30">每步可执行，也难以核查</tspan></text>
+  </g>
+
+  <g id="approach-symbolic" data-pptx-bounds="458 322 362 314">
+    <rect x="458" y="326" width="362" height="306" rx="4" fill="#F6F3EE"/>
+    <rect x="458" y="326" width="362" height="4" fill="#063771"/>
+    <text x="482" y="372" font-size="24" font-weight="bold" fill="#1F2329">只用<tspan fill="#063771">符号</tspan></text>
+    <text x="482" y="412" font-size="16" font-weight="bold" fill="#5F6670">能做到</text>
+    <text x="482" y="442" font-size="20" fill="#1F2329">系统搜索，计划的每一步<tspan x="482" dy="30">都能按动作定义核对</tspan></text>
+    <text x="482" y="512" font-size="16" font-weight="bold" fill="#5F6670">做不到</text>
+    <text x="482" y="542" font-size="20" fill="#1F2329">只接受 PDDL 这类形式语言，<tspan x="482" dy="30">读不懂自然语言</tspan></text>
+  </g>
+
+  <g id="approach-hybrid" data-pptx-bounds="852 322 364 314">
+    <rect x="852" y="326" width="364" height="306" rx="4" fill="#FFFFFF" stroke="#1F2329" stroke-width="2"/>
+    <rect x="852" y="326" width="182" height="6" fill="#9A0001"/>
+    <rect x="1034" y="326" width="182" height="6" fill="#063771"/>
+    <text x="876" y="372" font-size="24" font-weight="bold" fill="#1F2329"><tspan fill="#9A0001">神经</tspan> + <tspan fill="#063771">符号</tspan></text>
+    <text x="876" y="412" font-size="16" font-weight="bold" fill="#5F6670">分工</text>
+    <text x="876" y="442" font-size="20" fill="#1F2329">大模型把自然语言任务写成 PDDL<tspan x="876" dy="30">（即形式化），规划器负责求解</tspan></text>
+    <text x="876" y="512" font-size="16" font-weight="bold" fill="#5F6670">结果</text>
+    <text x="876" y="542" font-size="20" fill="#1F2329">计划既来自自然语言，又可解释、<tspan x="876" dy="30">可验证——这正是题目十三的出发点</tspan></text>
+  </g>
+
+  <g id="bridge" data-pptx-bounds="64 646 1152 36">
+    <text x="64" y="670" font-size="20" fill="#5F6670">下一页以积木世界为例，看这条流程如何运行。本项目研究的是其中<tspan font-weight="bold" fill="#9A0001">「形式化」</tspan>这一步。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">「只用神经」一栏参见 Kambhampati 等，LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks，ICML 2024</text>
+    <text x="1216" y="705" text-anchor="end">2 / 13</text>
+  </g>
+</svg>

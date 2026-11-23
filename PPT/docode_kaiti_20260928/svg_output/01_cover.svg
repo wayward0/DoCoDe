@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="cover" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <image id="cover-bg" data-pptx-role="background" href="../images/ruc_magnolia_red.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <image id="cover-logo" data-pptx-role="logo" href="../images/ruc_logo_white.png" x="1054" y="48" width="162" height="40" preserveAspectRatio="xMidYMid meet"/>
+
+  <g id="topic-line" data-pptx-bounds="112 280 1000 32">
+    <text x="120" y="300" font-size="16" fill="#E8D3A6">题目十三 · Beyond the Black Box: Neuro-Symbolic Planning as the Path to Explainable and Verifiable LLM Agents</text>
+  </g>
+
+  <g id="cover-title" data-pptx-bounds="112 326 900 160">
+    <text x="120" y="384" font-family="'Songti SC', 'Times New Roman', serif" font-size="56" font-weight="bold" fill="#FFFFFF">走出黑箱<tspan x="120" dy="70" font-size="46">神经符号规划与可验证的 LLM 智能体</tspan></text>
+  </g>
+
+  <g id="cover-subtitle" data-pptx-bounds="112 494 760 36">
+    <text x="120" y="520" font-size="28" fill="#FFFFFF">自然语言规划问题的生成、验证与执行 · 开题汇报</text>
+  </g>
+
+  <g id="cover-rule" data-pptx-bounds="112 548 124 8">
+    <rect x="120" y="550" width="108" height="3" fill="#CEAB6E"/>
+  </g>
+
+  <g id="cover-meta" data-pptx-bounds="112 572 520 72">
+    <text x="120" y="596" font-size="20" fill="#FFFFFF">汇报人：徐宇航<tspan x="120" dy="34">2026 年 10 月 13 日 · 项目代号 DoCoDe</tspan></text>
+  </g>
+</svg>

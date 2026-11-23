@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header-chrome" data-pptx-role="header" data-pptx-bounds="64 20 1152 56">
+    <image href="../images/ruc_logo_red.png" x="64" y="26" width="121" height="30" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1216" y="47" font-size="16" fill="#5F6670" text-anchor="end">初步结果</text>
+    <line x1="64" y1="72" x2="1216" y2="72" stroke="#9A0001" stroke-width="1.5"/>
+  </g>
+
+  <g id="title" data-pptx-bounds="64 88 1152 112">
+    <use data-icon="tabler-outline/arrows-split-2" x="64" y="90" width="20" height="20" fill="#9A0001" stroke-width="2"/>
+    <text x="92" y="106" font-size="16" font-weight="bold" fill="#9A0001">发现三 · 推理前门控</text>
+    <text x="64" y="148" font-size="34" font-weight="bold" fill="#1F2329">由验证器决定何时推理：以约三分之一的计算量达到同等准确率</text>
+    <text x="64" y="190" font-size="20" fill="#5F6670">做法：先直接生成并验证，只对验证器报错的实例改用「先推理、后作答」（L4）的结果。</text>
+  </g>
+
+  <g id="chart-titles" data-pptx-bounds="64 204 656 48">
+    <text x="64" y="222" font-size="16" fill="#5F6670">Qwen3.8-27B · 原生思考 · blocksworld + gripper</text>
+    <text x="64" y="244" font-size="18" font-weight="bold" fill="#1F2329">语义等价率</text>
+    <text x="420" y="244" font-size="18" font-weight="bold" fill="#1F2329">每题生成 token</text>
+  </g>
+
+  <g id="gating-accuracy" data-pptx-bounds="64 252 324 348" data-pptx-replace-with="chart" data-pptx-fallback-sha256="ccf4935b3541cef1d063617216523fc1f18779ff2d1a8d79b68acf1ad6f6c22e">
+    <metadata type="application/json">
+      {
+        "name": "gating-accuracy",
+        "x": 64, "y": 252, "width": 324, "height": 348,
+        "type": "column",
+        "grouping": "clustered",
+        "plot_area": {"x": 96, "y": 270, "width": 284, "height": 292},
+        "gap_width": 58,
+        "categories": ["直接生成", "每题都推理", "门控"],
+        "series": [
+          {"name": "语义等价率", "values": [72, 96, 96], "point_colors": ["#8E949C", "#CEAB6E", "#9A0001"]}
+        ],
+        "data_labels": {"show_value": true, "position": "outside_end", "number_format": "0\"%\"", "color": "#1F2329", "font_size": 18, "bold": true},
+        "show_legend": false,
+        "axes": {
+          "category": {"position": "bottom", "tick_marks": "none", "font_size": 16, "color": "#1F2329"},
+          "value": {"position": "left", "minimum": 0, "maximum": 100, "visible": false, "major_gridlines": false}
+        },
+        "style": {"colors": ["#8E949C"], "font_family": "PingFang SC", "text_color": "#1F2329", "axis_color": "#5F6670", "chart_area_fill": "none", "plot_area_fill": "none"}
+      }
+    </metadata>
+    <g id="gating-accuracy-chartArea">
+      <line id="accuracy-axis" x1="96" y1="562" x2="380" y2="562" stroke="#5F6670" stroke-width="1"/>
+      <!-- chart-plot-area: object=gating-accuracy | 96,270,380,562 -->
+      <rect x="113.33" y="351.76" width="60" height="210.24" fill="#8E949C"/>
+      <rect x="208" y="281.68" width="60" height="280.32" fill="#CEAB6E"/>
+      <rect x="302.67" y="281.68" width="60" height="280.32" fill="#9A0001"/>
+      <g font-size="18" font-weight="bold" fill="#1F2329" text-anchor="middle">
+        <text x="143.33" y="342">72%</text>
+        <text x="238" y="272">96%</text>
+        <text x="332.67" y="272">96%</text>
+      </g>
+      <g font-size="16" fill="#1F2329" text-anchor="middle">
+        <text x="143.33" y="588">直接生成</text>
+        <text x="238" y="588">每题都推理</text>
+        <text x="332.67" y="588">门控</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="gating-cost" data-pptx-bounds="404 252 316 348" data-pptx-replace-with="chart" data-pptx-fallback-sha256="8e126dc1c02c3fc19150b3261376eb965936d4f25063f51371ef4912ee12b188">
+    <metadata type="application/json">
+      {
+        "name": "gating-cost",
+        "x": 404, "y": 252, "width": 316, "height": 348,
+        "type": "column",
+        "grouping": "clustered",
+        "plot_area": {"x": 436, "y": 270, "width": 280, "height": 292},
+        "gap_width": 56,
+        "categories": ["直接生成", "每题都推理", "门控"],
+        "series": [
+          {"name": "每题生成 token", "values": [240, 3744, 1160], "point_colors": ["#8E949C", "#CEAB6E", "#9A0001"]}
+        ],
+        "data_labels": {"show_value": true, "position": "outside_end", "color": "#1F2329", "font_size": 18, "bold": true},
+        "show_legend": false,
+        "axes": {
+          "category": {"position": "bottom", "tick_marks": "none", "font_size": 16, "color": "#1F2329"},
+          "value": {"position": "left", "minimum": 0, "maximum": 4000, "visible": false, "major_gridlines": false}
+        },
+        "style": {"colors": ["#8E949C"], "font_family": "PingFang SC", "text_color": "#1F2329", "axis_color": "#5F6670", "chart_area_fill": "none", "plot_area_fill": "none"}
+      }
+    </metadata>
+    <g id="gating-cost-chartArea">
+      <line id="cost-axis" x1="436" y1="562" x2="716" y2="562" stroke="#5F6670" stroke-width="1"/>
+      <!-- chart-plot-area: object=gating-cost | 436,270,716,562 -->
+      <rect x="452.67" y="544.48" width="60" height="17.52" fill="#8E949C"/>
+      <rect x="546" y="288.69" width="60" height="273.31" fill="#CEAB6E"/>
+      <rect x="639.33" y="477.32" width="60" height="84.68" fill="#9A0001"/>
+      <g font-size="18" font-weight="bold" fill="#1F2329" text-anchor="middle">
+        <text x="482.67" y="534">240</text>
+        <text x="576" y="279">3744</text>
+        <text x="669.33" y="467">1160</text>
+      </g>
+      <g font-size="16" fill="#1F2329" text-anchor="middle">
+        <text x="482.67" y="588">直接生成</text>
+        <text x="576" y="588">每题都推理</text>
+        <text x="669.33" y="588">门控</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="other-settings" data-pptx-bounds="64 614 684 30">
+    <text x="64" y="634" font-size="16" fill="#5F6670">其余 7 个设置（提示式分析、Qwen2.5、Qwen3-4B、floor-tile）的完整结果见备用页。</text>
+  </g>
+
+  <g id="gating-summary" data-pptx-bounds="752 206 464 162">
+    <text x="752" y="224" font-size="16" fill="#5F6670">门控的计算量（相对每题都推理）</text>
+    <text x="752" y="298" font-size="72" font-weight="bold" fill="#9A0001">31%</text>
+    <text x="920" y="298" font-size="24" fill="#9A0001">的 token</text>
+    <text x="752" y="332" font-size="18" fill="#1F2329">27B 门控达到 96%，与每题都推理相同；<tspan x="752" dy="26">改对 24、改错 0（p = 1×10<tspan baseline-shift="super" font-size="12">−7</tspan>）。</tspan></text>
+  </g>
+
+  <g id="scale-threshold" data-pptx-bounds="752 372 464 94">
+    <line x1="752" y1="374" x2="1216" y2="374" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="402" font-size="16" font-weight="bold" fill="#1F2329">推理本身只对 27B 有效；门控后不再有害</text>
+    <text x="752" y="430" font-size="18" fill="#1F2329">Qwen3-4B 原生思考 35 → 29，门控后 35 → 41<tspan x="752" dy="26">Qwen2.5-3B 提示式分析 17 → 8，门控后 17 → 17</tspan></text>
+  </g>
+
+  <g id="no-regression" data-pptx-bounds="752 476 464 72">
+    <line x1="752" y1="478" x2="1216" y2="478" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="506" font-size="16" font-weight="bold" fill="#1F2329">零改错</text>
+    <text x="752" y="534" font-size="18" fill="#1F2329">全部 12 个组合中，门控从未改错一道原本正确的题。</text>
+  </g>
+
+  <g id="gating-limit" data-pptx-bounds="752 558 464 120">
+    <line x1="752" y1="560" x2="1216" y2="560" stroke="#D9D4CC" stroke-width="1"/>
+    <text x="752" y="588" font-size="16" font-weight="bold" fill="#9A0001">限制</text>
+    <text x="752" y="616" font-size="18" fill="#1F2329">门控的上限取决于验证器能发现多少错误：<tspan x="752" dy="26">floor-tile 上 27B 门控为 82%，</tspan><tspan x="752" dy="26">低于每题都推理的 96%。</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 690 1152 20" font-size="14" fill="#5F6670">
+    <text x="64" y="705">注：门控结果由已有的 L0 与 L4 输出离线组合得出；解码为贪心，实时运行应得到相同输出（±2 个百分点内）</text>
+    <text x="1216" y="705" text-anchor="end">8 / 10</text>
+  </g>
+</svg>

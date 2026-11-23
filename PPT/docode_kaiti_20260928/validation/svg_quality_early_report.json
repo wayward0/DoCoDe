@@ -1,0 +1,445 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "target": "/home/iah_public/xuyuhang/NLP_coursework/PPT/docode_kaiti_20260928",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "ce655cf7173db52cc617378c96960e6c2783ee5c0d654b277857191b6699eb40",
+    "file_count": 5,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "ce6bf7c6933530d1812cb6cf3ce55e4ae453b15c5e1883d21a572a475d4f1448"
+      },
+      {
+        "file": "02_background.svg",
+        "sha256": "3fbd6a268a214f02a86c727ea9d3a89b6692654f29982dbd1de74aa794a1856b"
+      },
+      {
+        "file": "03_problem.svg",
+        "sha256": "4455d30a920ba121cd6933a5a99dbab12bc03e93a0af1c42d865cd4aa26b3578"
+      },
+      {
+        "file": "04_related_work.svg",
+        "sha256": "e16b1f7d873dc41738505cc31124fc56cf6be7ff429816b9b8a8199588fa1348"
+      },
+      {
+        "file": "05_design.svg",
+        "sha256": "0f26f83d74977e48e41432126a97ceeda1d304cc5204efd6b31be8745c01560c"
+      }
+    ]
+  },
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#E8D3A6": [
+        "01_cover.svg"
+      ],
+      "#ECE8E1": [
+        "03_problem.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 5,
+    "totals": {
+      "text_elements": 105,
+      "image_placements": 6,
+      "icons": 6,
+      "svg_geometry_elements": 44,
+      "preset_shapes": 0,
+      "page_frame_elements": 4,
+      "marker_uses": 7,
+      "inline_emphasis_runs": 6,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 5,
+      "icons": 2,
+      "presets": 0,
+      "charts": 0,
+      "tables": 1,
+      "formulas": 0,
+      "inline_emphasis_runs": 1,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 16,
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 19,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 25
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 1
+    },
+    "image_page_max_frame_share_range": [
+      0.0039,
+      1.0
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "svg_output/01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 2,
+            "files": [
+              "ruc_logo_white.png",
+              "ruc_magnolia_red.jpg"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "'Songti SC', 'Times New Roman', serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#E8D3A6"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "ce6bf7c6933530d1812cb6cf3ce55e4ae453b15c5e1883d21a572a475d4f1448"
+    },
+    {
+      "file": "02_background.svg",
+      "path": "svg_output/02_background.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 26,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 6,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 7
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif",
+          "Menlo, monospace"
+        ],
+        "text_elements": 26,
+        "tspan_elements": 10
+      },
+      "passed": true,
+      "source_sha256": "3fbd6a268a214f02a86c727ea9d3a89b6692654f29982dbd1de74aa794a1856b"
+    },
+    {
+      "file": "03_problem.svg",
+      "path": "svg_output/03_problem.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "colors": [
+            "#ECE8E1"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "4455d30a920ba121cd6933a5a99dbab12bc03e93a0af1c42d865cd4aa26b3578"
+    },
+    {
+      "file": "04_related_work.svg",
+      "path": "svg_output/04_related_work.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 20,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 30
+      },
+      "passed": true,
+      "source_sha256": "e16b1f7d873dc41738505cc31124fc56cf6be7ff429816b9b8a8199588fa1348"
+    },
+    {
+      "file": "05_design.svg",
+      "path": "svg_output/05_design.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 33,
+          "images": {
+            "placements": 1,
+            "files": [
+              "ruc_logo_red.png"
+            ],
+            "max_frame_share": 0.0039
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "'PingFang SC', 'Helvetica Neue', sans-serif"
+        ],
+        "text_elements": 33,
+        "tspan_elements": 10
+      },
+      "passed": true,
+      "source_sha256": "0f26f83d74977e48e41432126a97ceeda1d304cc5204efd6b31be8745c01560c"
+    }
+  ]
+}
