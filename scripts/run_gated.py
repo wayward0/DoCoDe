@@ -87,9 +87,11 @@ def main() -> int:
         conversations.append(build_messages(domain_texts[task["domain"]], domains[task["domain"]], None, None,
                                             task["natural_language"], shots))
 
-    def ask(messages, grammar: str | None, thinking: bool | None = None, max_tokens: int | None = None):
+    def ask(messages, grammar: str | None = None, thinking: bool = False, max_tokens: int | None = None):
+        # Thinking off by default, exactly as the offline runs were made (run_gateway.py
+        # without --thinking): a live run must answer with the same L0 the composition used.
         body = {"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens or args.max_tokens}
-        if thinking is False:  # default: leave the model's own default, as run_gateway.py does for plain levels
+        if not thinking:
             body["chat_template_kwargs"] = {"enable_thinking": False}
         if grammar is not None:
             body["structured_outputs"] = {"grammar": grammar}
