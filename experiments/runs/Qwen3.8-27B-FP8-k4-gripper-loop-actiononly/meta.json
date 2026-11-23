@@ -1,0 +1,17 @@
+{
+ "model": "Qwen3.8-27B-FP8",
+ "gateway": true,
+ "shots": 4,
+ "subset": "",
+ "domain": "gripper",
+ "rounds": 2,
+ "grammar": true,
+ "tasks": 50,
+ "recovered": 5,
+ "outcomes": {
+  "not recovered after 2 revision(s)": 45,
+  "recovered": 5
+ },
+ "feedback": "action",
+ "recovered_of_effective": "5/50"
+}

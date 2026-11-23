@@ -307,7 +307,10 @@ def main() -> int:
     with ThreadPoolExecutor(max_workers=args.concurrency) as pool:
         audits = list(pool.map(tracked, tasks))
 
-    suffix = "-loop" if not args.no_grammar else "-loop-nogrammar"
+    # the domain belongs in the name: the gripper run once overwrote the
+    # blocksworld results because both mapped to the same directory
+    prefix = "" if args.domain == "blocksworld" else f"-{args.domain}"
+    suffix = f"{prefix}-loop" if not args.no_grammar else f"{prefix}-loop-nogrammar"
     if args.feedback == "action":
         suffix += "-actiononly"
     out = ROOT / "experiments/runs" / f"{args.model}-k{args.shots}{('-' + args.subset) if args.subset else ''}{suffix}"
