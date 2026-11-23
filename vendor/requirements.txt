@@ -1,0 +1,6 @@
+# planetarium's imports (see vendor/planetarium); versions are the ones the
+# local evaluation venv runs with - pip resolved pddl 0.4.3+ and broke
+# LenientProblemParser
+pddl==0.4.0
+rustworkx==0.14.2
+networkx==3.6.1
