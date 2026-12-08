@@ -1,0 +1,23 @@
+{
+ "model": "Qwen3.8-27B-FP8",
+ "tasks": 100,
+ "success": 65,
+ "outcomes": {
+  "第 1 轮改写后恢复": 52,
+  "2 轮改写后仍未恢复": 15,
+  "一次成功": 2,
+  "第 2 轮改写后恢复": 11,
+  "翻译无法规划": 6,
+  "改写后无法规划": 5,
+  "目标理解错误": 9
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "native",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "planner": "astar(lmcut())",
+ "seconds": 127.2
+}

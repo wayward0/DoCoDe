@@ -1,0 +1,18 @@
+{
+ "model": "Qwen3.8-27B-FP8",
+ "tasks": 50,
+ "success": 50,
+ "outcomes": {
+  "第 1 轮改写后恢复": 6,
+  "一次成功": 44
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "floor-tile",
+ "cell": "all",
+ "planner": "astar(lmcut())",
+ "seconds": 16.1
+}

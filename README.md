@@ -16,7 +16,7 @@
 | `docode/grammar/problem_grammar.py` | 三个约束层级的语法：L1 通用、L2 domain 条件、L3 对象条件（两阶段） |
 | `docode/serialize.py` | 把 problem 写成语法所接受的固定排版 |
 
-尚未实现：模型推理后端、求解与等价性评测、基线方法、重规划循环。
+此后又加入了推理后端（vLLM / 网关）、Planetarium 评测、反馈修复与门控推理、重规划循环，以及端到端 Agent（见下文“端到端 Agent”）。实验记录见 [PLAN.md](PLAN.md) 第 11 节。
 
 ## 用法
 
@@ -60,6 +60,21 @@ bash scripts/setup_eval.sh                                   # 一次性：评�
 生成和评测分成两步、两个环境：Planetarium 的依赖不会影响 vLLM，评测也不占 GPU。主指标是 Planetarium 的语义等价性；同时报告可解析率、domain 符合率、L0 失败样本的错误类型分布，以及约束解码的“重干预”（语法屏蔽掉模型 ≥50% 概率质量的步骤）统计。
 
 `scripts/gateway_check.py` 用来探测一个 OpenAI 兼容的模型网关是否支持语法约束参数（只用标准库，不需要 GPU）。
+
+## 端到端 Agent（自然语言 → 验证 → 最优规划 → 执行 → 重规划，带可审计轨迹）
+
+```bash
+bash scripts/setup_eval.sh && bash scripts/setup_planner.sh   # 一次性：评测环境 + Fast Downward（需 cmake）
+# 实时：调用网关上的模型
+.venv-eval/bin/python scripts/run_agent.py --base-url-var IAH_BASE_URL --key-var IAH_API_KEY \
+    --domain blocksworld --cell explicit --limit 5 [--gate native]
+# 离线：回放 run_loop.py 记录下的模型输出（不需要密钥）
+.venv-eval/bin/python scripts/run_agent.py --replay experiments/runs/Qwen3.8-27B-FP8-k4-loop
+```
+
+每道题依次经过：LLM 翻译 → 不看答案的符号验证（domain 符合性、状态不变量、可解性、floor-tile 描述核对；`--gate` 时被标记的题先推理再作答）→ Fast Downward `astar(lmcut())` 求**最优**计划 → 在真实世界（标准答案的初始状态，blocksworld / gripper 再暗中改动一个事实；抽象描述题先按同构把对象重命名为模型的叫法，`docode/align.py`）中逐步执行 → 某步失败时，已执行的步骤不撤销，把为假的前置条件、一次局部观察和“预期当前状态”交给模型，在 L2 语法约束下改写；计划走完却没达成模型自己的目标时同样反馈；改写若被验证器否决，则把验证结果发回去再改 → 从当前真实状态重新规划。
+
+输出在 `experiments/agent/<运行名>/`：每题一份 `task-<id>.md`，内容包括输入、生成的 problem、验证表、最优计划及其中文动作说明、计划在 Agent 信念下的逐步证明（每条前置条件来自初始状态还是第几步的效果）、真实执行轨迹、反馈与改写 diff；另有 `summary.md` 和 `episodes.jsonl`。轨迹由 domain 的动作定义按符号推导生成，不经过模型（`docode/trace.py`、`docode/narrate.py`）。
 
 ## 支持的 PDDL 范围
 

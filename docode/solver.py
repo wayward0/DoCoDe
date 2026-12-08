@@ -20,6 +20,8 @@ import signal
 import subprocess
 import sys
 import tempfile
+import time
+from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -77,3 +79,68 @@ def solvable(domain_pddl: str, problem_pddl: str, seconds: int = 30) -> bool | N
         if code in PROVED_UNSOLVABLE:
             return False
         return None
+
+
+# A* with LM-cut: the heuristic is admissible, so the first plan found has the least
+# number of steps (all Planetarium domains have unit action costs). This is the
+# "symbolic planner recomputes the optimal path" of the course topic.
+OPTIMAL_SEARCH = "astar(lmcut())"
+
+
+@dataclass
+class PlanResult:
+    status: str  # "optimal", "unsolvable", "unknown" (timeout, unreadable) or "no planner"
+    plan: list[tuple[str, ...]] | None = None
+    cost: int | None = None
+    search: str = OPTIMAL_SEARCH
+    seconds: float = 0.0
+
+
+def optimal_plan(domain_pddl: str, problem_pddl: str, seconds: int = 60) -> PlanResult:
+    """A shortest plan from Fast Downward, or why there is none.
+
+    "unsolvable" is a proof (the search space was exhausted); "unknown" covers a
+    timeout and a file the translator cannot read, neither of which says anything
+    about the problem.
+    """
+    command = find_planner()
+    if command is None:
+        return PlanResult("no planner")
+    start = time.monotonic()
+    with tempfile.TemporaryDirectory() as directory:
+        work = Path(directory)
+        (work / "domain.pddl").write_text(domain_pddl)
+        (work / "problem.pddl").write_text(problem_pddl)
+        try:
+            process = subprocess.Popen(
+                command + ["--plan-file", str(work / "plan"), str(work / "domain.pddl"),
+                           str(work / "problem.pddl"), "--search", OPTIMAL_SEARCH],
+                cwd=work, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
+            )
+        except OSError:
+            return PlanResult("unknown")
+        try:
+            code = process.wait(timeout=seconds)
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
+            return PlanResult("unknown", seconds=time.monotonic() - start)
+        elapsed = time.monotonic() - start
+        if code in PROVED_UNSOLVABLE:
+            return PlanResult("unsolvable", seconds=elapsed)
+        # 1-3 mean "found a plan, then ran out of something": with A* the first plan
+        # found is already optimal, so only a clean 0 with a plan file counts
+        if code != 0 or not (work / "plan").is_file():
+            return PlanResult("unknown", seconds=elapsed)
+        plan = parse_plan((work / "plan").read_text())
+        return PlanResult("optimal", plan, len(plan), seconds=elapsed)
+
+
+def parse_plan(text: str) -> list[tuple[str, ...]]:
+    """Fast Downward's plan file: one "(action arg ...)" per line, "; cost = ..." at the end."""
+    steps = []
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("(") and line.endswith(")"):
+            steps.append(tuple(line[1:-1].split()))
+    return steps
