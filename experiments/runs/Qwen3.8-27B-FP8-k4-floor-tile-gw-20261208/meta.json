@@ -1,0 +1,26 @@
+{
+  "model": "Qwen3.8-27B-FP8",
+  "gateway": true,
+  "shots": 4,
+  "subset": "floor-tile",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 28.4,
+      "tokens": 20032,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 32.6,
+      "tokens": 20141,
+      "max_tokens": 1024
+    },
+    "L4": {
+      "seconds": 137.8,
+      "tokens": 116913,
+      "max_tokens": 1024
+    }
+  }
+}

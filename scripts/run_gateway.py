@@ -72,6 +72,8 @@ def main() -> int:
                         help="default 1024, or 8192 with --thinking (reasoning is charged to the "
                              "same budget, and an exhausted budget leaves the answer empty)")
     parser.add_argument("--concurrency", type=int, default=8)
+    parser.add_argument("--tag", help="appended to the run directory's name, so a repeat run "
+                                      "(e.g. on a later deployment) never overwrites an earlier one")
     parser.add_argument("--thinking", action="store_true",
                         help="let a reasoning model think first (it spends the token budget on "
                              "hidden reasoning; the grammar only constrains the visible answer). "
@@ -229,7 +231,7 @@ def main() -> int:
         "L4p": lambda: reason_then_constrain(prompted=True),
     }
 
-    suffix = "-gw-think" if args.thinking else "-gw"
+    suffix = ("-gw-think" if args.thinking else "-gw") + (f"-{args.tag}" if args.tag else "")
     out = ROOT / "experiments/runs" / f"{model.replace('/', '_')}-k{args.shots}{run_suffix(args.subset)}{suffix}"
     out.mkdir(parents=True, exist_ok=True)
     meta = {"model": model, "gateway": True, "shots": args.shots, "subset": args.subset or "",
