@@ -344,15 +344,15 @@ body.show-notes #notes{display:block}
 <!-- 9 -->
 <section class="slide">
   <div class="kicker">问题三 · 验证器门控推理</div>
-  <h2>由验证器决定何时推理：同样的正确率，三成的 token</h2>
+  <h2>由验证器决定何时推理：同样的语义等价率，三成的 token</h2>
   <div class="body">
     <div class="split" style="--a:1.75fr;--b:1fr">
       <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
-        <div class="chead"><span><b>语义等价题数</b> · 每组 100 题</span>
+        <div class="chead"><span><b>语义等价率（%）</b></span>
           <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
         <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 积木 + 搬球</small></div>
           <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 铺地砖 50 题，按 %</small></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 铺地砖 50 题</small></div>
           <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
         <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>思考模式 · 积木 + 搬球</small></div>
           <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
@@ -370,7 +370,7 @@ body.show-notes #notes{display:block}
       </div>
     </div>
   </div>
-  <div class="foot"><span class="cite">端到端：积木 + 搬球 100 题 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
+  <div class="foot"><span class="cite">积木 + 搬球每组 100 题，端到端相同 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
   <aside class="notes">（约 60 秒）问题三是核心方法：验证器门控推理。模型先直接作答，符号检查过一遍，只有被标记的题才重新推理。
 灰色是直接作答，蓝色是每题都推理，红色是门控。
 第一行 27B：门控和每题都推理同样是 96，token 只用 31%。
@@ -459,7 +459,7 @@ body.show-notes #notes{display:block}
       <tr><th style="width:25%">研究问题</th><th>回答</th><th style="width:28%">关键数字</th></tr>
       <tr><td><b>1</b>　语法约束与语义正确</td><td>语法约束保证格式合法；语义等价率不随之提高</td><td class="num"><b class="hi">+1.0</b> 个百分点 [−0.3, +2.3]</td></tr>
       <tr><td><b>2</b>　发现语义错误</td><td>三项不看答案的符号检查发现大部分语义错误，零误报</td><td class="num"><b class="hi">74%–96%</b> 被发现</td></tr>
-      <tr><td><b>3</b>　用最少的推理改对</td><td>由验证器决定哪些题重新推理；端到端同样成立</td><td class="num"><b class="hi">31%</b> 的 token 达到 96%<br>成功数 47–50 → <b class="hi">63–65</b></td></tr>
+      <tr><td><b>3</b>　用最少的推理改对</td><td>由验证器决定哪些题重新推理；端到端同样成立</td><td class="num"><b class="hi">31%</b> 的 token，等价率 96%<br>成功数 47–50 → <b class="hi">63–65</b></td></tr>
       <tr><td><b>4</b>　执行失败后恢复</td><td>一次现场观察即可恢复；最优重规划由符号规划器保证</td><td class="num">恢复数 0 → <b class="hi">65</b>（97 题）</td></tr>
     </table>
     <div class="reqs">
@@ -471,9 +471,9 @@ body.show-notes #notes{display:block}
   </div>
   <div class="foot"><span class="cite">数据：Planetarium 测试集分层抽样，积木世界、搬球、铺地砖三个领域 · [3] Zuo et al., NAACL 2025</span><span class="pg"></span></div>
   <aside class="notes">（约 45 秒）总结。
-一，语法约束保证格式，不提高语义正确率。
+一，语法约束保证格式，不提高语义等价率。
 二，符号检查不看答案就能发现大部分语义错误，零误报。
-三，由验证器决定何时推理：三成的 token 达到同样的正确率，端到端成功数提高 15 左右。
+三，由验证器决定何时推理：三成的 token 达到同样的语义等价率，端到端成功数提高 15 左右。
 四，执行失败后，一次现场观察就能恢复。
 题目的三项要求都已覆盖，对应关系在表格下面。
 合成一句话：符号系统最有用的地方，是检查模型描述的世界成不成立，并决定什么时候让它重新思考。谢谢大家。</aside>
