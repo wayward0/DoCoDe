@@ -3,7 +3,7 @@
     .venv-eval/bin/python scripts/postprocess_run.py experiments/runs/Qwen3-4B-k4-floor-tile-gw
 
 Writes a new run directory ``<run>-postprocessed`` holding the run's own levels plus PPp, PPn
-and PPa (docode.postprocess), so scripts/evaluate_run.py scores them side by side. The
+and PPa (docode.postprocess), and GP+PPp if the run has level GP, so scripts/evaluate_run.py scores them side by side. The
 original directory is only read.
 """
 
@@ -37,6 +37,10 @@ def main() -> int:
             for r in plain:
                 text = postprocess(r["text"], domains[tasks[r["task_id"]]["domain"]], step)
                 records.append({**r, "level": step, "text": text, "interventions": []})
+        # grammar prompting is as free to drop a parenthesis as L0, so it gets the same repair
+        for r in [r for r in records if r["level"] == "GP"]:
+            text = postprocess(r["text"], domains[tasks[r["task_id"]]["domain"]], "PPp")
+            records.append({**r, "level": "GP+PPp", "text": text, "interventions": []})
         out = run.with_name(run.name + "-postprocessed")
         out.mkdir(exist_ok=True)
         (out / "generations.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in records))

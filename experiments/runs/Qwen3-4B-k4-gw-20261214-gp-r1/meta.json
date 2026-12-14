@@ -1,0 +1,30 @@
+{
+  "model": "Qwen3-4B",
+  "gateway": true,
+  "shots": 4,
+  "subset": "",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 22.0,
+      "tokens": 25631,
+      "max_tokens": 1024
+    },
+    "GP": {
+      "seconds": 25.3,
+      "tokens": 30382,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 23.8,
+      "tokens": 28777,
+      "max_tokens": 1024
+    }
+  },
+  "server_fingerprints": [
+    "vllm-0.35.0-8813833d"
+  ],
+  "date": "2026-12-14 13:20"
+}

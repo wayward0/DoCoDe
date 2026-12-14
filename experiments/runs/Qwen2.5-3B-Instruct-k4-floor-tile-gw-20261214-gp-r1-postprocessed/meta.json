@@ -1,0 +1,31 @@
+{
+  "model": "Qwen2.5-3B-Instruct",
+  "gateway": true,
+  "shots": 4,
+  "subset": "floor-tile",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 9.8,
+      "tokens": 18053,
+      "max_tokens": 1024
+    },
+    "GP": {
+      "seconds": 9.6,
+      "tokens": 18063,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 15.6,
+      "tokens": 18971,
+      "max_tokens": 1024
+    }
+  },
+  "server_fingerprints": [
+    "vllm-0.35.0-4e8d17e1"
+  ],
+  "date": "2026-12-14 13:34",
+  "postprocessed_from": "Qwen2.5-3B-Instruct-k4-floor-tile-gw-20261214-gp-r1"
+}

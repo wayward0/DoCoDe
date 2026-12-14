@@ -1,0 +1,28 @@
+{
+ "model": "Qwen2.5-3B-Instruct",
+ "tasks": 100,
+ "success": 9,
+ "outcomes": {
+  "2 轮改写后仍未恢复": 42,
+  "改写后无法规划": 49,
+  "一次成功": 3,
+  "第 1 轮改写后恢复": 5,
+  "第 2 轮改写后恢复": 1
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "translation": "gold",
+ "feedback": "full",
+ "revise_grammar": "none",
+ "server_fingerprints": [
+  "vllm-0.35.0-4e8d17e1"
+ ],
+ "date": "2026-12-14 13:43",
+ "planner": "astar(lmcut())",
+ "seconds": 77.0
+}

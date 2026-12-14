@@ -1,0 +1,26 @@
+{
+ "model": "Qwen2.5-3B-Instruct",
+ "tasks": 100,
+ "success": 3,
+ "outcomes": {
+  "2 轮改写后仍未恢复": 74,
+  "改写后无法规划": 23,
+  "一次成功": 3
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "translation": "gold",
+ "feedback": "atoms",
+ "revise_grammar": "L2",
+ "server_fingerprints": [
+  "vllm-0.35.0-4e8d17e1"
+ ],
+ "date": "2026-12-14 13:39",
+ "planner": "astar(lmcut())",
+ "seconds": 92.9
+}
