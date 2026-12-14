@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoCoDe 结题汇报 · 从语法约束到符号验证</title>
+<style>
+:root{
+  --bg:#FFFFFF; --paper:#F6F3EE; --red:#9A0001; --blue:#063771; --blue2:#2F5F9E; --gold:#86662A; --gold2:#CEAB6E;
+  --ink:#1F2329; --ink2:#5F6670; --line:#D9D4CC; --base:#8E949C; --light:#C5C9CE;
+  --sans:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","FandolSong","SimSun",serif;
+  --num:"Times New Roman","Songti SC","FandolSong",serif;
+  --mono:"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace;
+  --logo-red:url(__LOGO_RED__);
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#15171A;overflow:hidden}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+.deck{position:fixed;left:50%;top:50%;width:1280px;height:720px;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center}
+.slide{position:absolute;inset:0;background:var(--bg);padding:40px 64px 56px;display:none;flex-direction:column;border-top:4px solid var(--red);overflow:hidden}
+.slide.on{display:flex}
+.slide::after{content:"";position:absolute;top:30px;right:64px;width:121px;height:30px;background:var(--logo-red) no-repeat right center/contain}
+.kicker{font-size:14px;letter-spacing:.16em;color:var(--red);font-weight:600}
+h2{font-size:33px;line-height:1.32;font-weight:700;margin-top:10px;letter-spacing:-.005em;max-width:1010px}
+.body{flex:1;margin-top:20px;min-height:0;display:flex;flex-direction:column;zoom:var(--z,1.2)}
+.foot{position:absolute;left:64px;right:64px;bottom:20px;display:flex;justify-content:space-between;align-items:baseline;gap:24px;font-size:13px;color:var(--ink2)}
+.foot .cite{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foot .pg{flex:none;font-variant-numeric:tabular-nums}
+.notes{display:none}
+code,.mono{font-family:var(--mono);font-size:.9em}
+code{white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+sup.c{font-size:.62em;color:var(--ink2);font-weight:500;margin-left:1px;vertical-align:super;line-height:0}
+
+/* layout */
+.split{display:grid;grid-template-columns:var(--a,1.6fr) var(--b,1fr);column-gap:44px;align-items:start;flex:1;min-height:0}
+.stack{display:flex;flex-direction:column;gap:var(--g,18px)}
+.lede{font-size:19px;line-height:1.65;color:var(--ink2)}
+.card{background:var(--paper);border-radius:6px;padding:16px 20px}
+.card h3{font-size:16px;color:var(--blue);margin-bottom:6px;font-weight:700}
+.card p{font-size:17px;line-height:1.6}
+.take{border-left:3px solid var(--red);padding:2px 0 2px 16px;font-size:18.5px;line-height:1.6}
+.take b{color:var(--red)}
+
+/* stat tile */
+.stat .v{font-family:var(--num);font-size:68px;line-height:1;color:var(--red);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.stat .v small{font-family:var(--sans);font-size:19px;font-weight:600;color:var(--ink);margin-left:8px;letter-spacing:0}
+.stat .l{font-size:16px;color:var(--ink2);line-height:1.55;margin-top:10px}
+.stat .l b{color:var(--ink);font-weight:600}
+
+/* charts */
+.chead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;color:var(--ink2);padding-bottom:9px;border-bottom:1.5px solid var(--ink)}
+.chead b{color:var(--ink);font-weight:600}
+.lg{display:flex;gap:18px;flex:none}
+.lg span{display:inline-flex;align-items:center;gap:7px}
+.lg i{width:12px;height:12px;border-radius:2px;display:inline-block;background:var(--base)}
+.row{display:grid;grid-template-columns:var(--lw,210px) 1fr;column-gap:16px;align-items:center;padding:var(--rp,10px) 0;border-bottom:1px solid var(--line)}
+.row.r3{grid-template-columns:var(--lw,210px) 1fr var(--rw,150px)}
+.row.r2x{grid-template-columns:var(--lw,170px) 1fr 1fr}
+.lbl{font-size:17px;line-height:1.3;font-weight:500}
+.lbl small{display:block;font-size:13.5px;color:var(--ink2);font-weight:400;margin-top:2px}
+.side{font-size:15.5px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums;line-height:1.35}
+.side small{display:block;font-size:13px;color:var(--ink2)}
+.bars{display:grid;row-gap:4px}
+.bar{display:flex;align-items:center;gap:9px;height:15px;position:relative}
+.bar i{height:13px;border-radius:0 4px 4px 0;background:var(--base);width:calc((100% - var(--tip,92px))*var(--v));min-width:2px;flex:none}
+.bar b{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar b small{font-weight:400;color:var(--ink2);font-size:13px;margin-left:4px}
+.c-red i,.lg i.c-red{background:var(--red)} .c-blue i,.lg i.c-blue{background:var(--blue2)}
+.c-light i,.lg i.c-light{background:var(--light)}
+.bar[data-tip]:hover::after{content:attr(data-tip);position:absolute;left:0;bottom:19px;background:var(--ink);color:#fff;font-size:13px;padding:4px 9px;border-radius:4px;white-space:nowrap;z-index:5}
+.colh{display:grid;grid-template-columns:var(--lw,170px) 1fr 1fr;column-gap:16px;font-size:14px;color:var(--ink2);padding:8px 0 2px}
+
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:17px}
+th{font-weight:600;color:var(--ink2);font-size:14px;text-align:left;padding:7px 12px 7px 0;border-bottom:1.5px solid var(--ink)}
+td{padding:var(--tp,9px) 12px var(--tp,9px) 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+td.k{font-weight:700;color:var(--blue);white-space:nowrap;width:1%;padding-right:22px}
+td b.hi{color:var(--red)}
+
+/* code */
+.codebox{background:var(--paper);border-radius:6px;padding:14px 18px;font-family:var(--mono);font-size:14.5px;line-height:1.65;white-space:pre;overflow:hidden}
+.codebox .dim{color:var(--ink2)} .codebox .bad{color:var(--red);font-weight:600} .codebox .ok{color:var(--blue);font-weight:600}
+.codebox .zh{font-family:var(--sans)}
+
+/* cover and closing */
+.slide.cover,.slide.end{background:var(--red);color:#fff;border-top:none;padding:64px 88px}
+.slide.cover::after,.slide.end::after{display:none}
+.cover .logo,.end .logo{height:46px;width:auto;align-self:flex-start}
+.cover .kicker{color:rgba(255,255,255,.84);letter-spacing:.04em;font-weight:500;font-size:15px;margin-top:92px;max-width:900px;line-height:1.5}
+.cover h1{font-family:var(--serif);font-size:74px;line-height:1.18;font-weight:700;margin-top:20px;letter-spacing:.01em}
+.cover .sub{font-size:26px;line-height:1.5;margin-top:18px;color:rgba(255,255,255,.94)}
+.rule{width:96px;height:2px;background:var(--gold2);margin:36px 0 22px}
+.cover .by{font-size:18px;color:rgba(255,255,255,.92)}
+.cover .facts{position:absolute;left:88px;right:88px;bottom:54px;display:flex;gap:56px;font-size:16px;color:rgba(255,255,255,.88)}
+.cover .facts b{font-family:var(--num);font-size:34px;font-weight:700;color:#fff;margin-right:8px;font-variant-numeric:tabular-nums}
+.end h1{font-family:var(--serif);font-size:64px;font-weight:700;margin-top:150px}
+.end p{font-size:22px;line-height:1.7;margin-top:8px;color:rgba(255,255,255,.94)}
+
+/* questions */
+.q{display:grid;grid-template-columns:44px 1fr auto;column-gap:16px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line)}
+.q:first-child{border-top:1.5px solid var(--ink)}
+.q .n{font-family:var(--num);font-size:30px;font-weight:700;color:var(--red)}
+.q .t{font-size:21px;line-height:1.45;font-weight:500}
+.q .t small{display:block;font-size:15.5px;color:var(--ink2);font-weight:400;margin-top:3px}
+.q .w{font-size:14px;color:var(--ink2);white-space:nowrap}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(var(--n,3),1fr);column-gap:0}
+.step{position:relative;padding:0 22px 0 0}
+.step .n{font-size:13px;letter-spacing:.14em;color:var(--red);font-weight:700}
+.step .n::after{content:"";position:absolute;left:58px;right:14px;top:9px;height:1px;background:var(--line)}
+.step h3{font-size:18px;margin:8px 0 6px;font-weight:700}
+.step p{font-size:15.5px;line-height:1.58;color:var(--ink)}
+.step p code{background:var(--paper);padding:1px 5px;border-radius:3px}
+
+/* references */
+.refs{columns:2;column-gap:44px;font-size:13.6px;line-height:1.5}
+.refs p{break-inside:avoid;margin-bottom:7px;padding-left:30px;text-indent:-30px}
+.refs p b{display:inline-block;width:30px;text-indent:0;font-weight:600;color:var(--red);font-variant-numeric:tabular-nums}
+.refs i{font-style:italic}
+
+/* diagram */
+svg text{font-family:var(--sans)}
+
+/* chrome */
+#notes{position:fixed;left:0;right:0;bottom:0;height:170px;background:#0F1113;color:#E8E6E1;font:15px/1.7 var(--sans);padding:16px 28px;overflow:auto;white-space:pre-line;display:none;border-top:1px solid #33373D}
+body.show-notes #notes{display:block}
+.hint{position:fixed;right:14px;bottom:10px;font:12px var(--sans);color:#8A9099;transition:opacity .6s}
+.hint.off{opacity:0}
+
+@page{size:1280px 720px;margin:0}
+@media print{
+  html,body{height:auto;overflow:visible;background:#fff}
+  .deck{position:static;transform:none;width:1280px;height:auto}
+  .slide{display:flex!important;position:relative;inset:auto;width:1280px;height:720px;break-after:page;page-break-after:always}
+  #notes,.hint{display:none!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 -->
+<section class="slide cover on">
+  <img class="logo" src="__LOGO_WHITE__" alt="中国人民大学">
+  <div class="kicker">课程题目十三 · Beyond the Black Box: Neuro-Symbolic Planning as the Path to Explainable and Verifiable LLM Agents</div>
+  <h1>从语法约束到符号验证</h1>
+  <p class="sub">自然语言到 PDDL 的鲁棒翻译、按需推理与可审计重规划</p>
+  <div class="rule"></div>
+  <p class="by">结题汇报 · 徐宇航 · 2026 年 12 月 15 日 · 项目代号 DoCoDe</p>
+  <div class="facts"><span><b>8</b>个模型</span><span><b>3</b>个规划领域</span><span><b>134</b>项自动测试</span></div>
+  <aside class="notes">（约 30 秒）各位老师同学好。我的题目是课程题目十三，神经符号规划。项目做的是把自然语言任务翻译成规划语言 PDDL，交给符号规划器求解，并且让整个过程可以核对。今天汇报系统、四个研究问题的答案，以及贡献。</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">系统</div>
+  <h2>系统：翻译、验证、规划、执行、重规划，每一步可核对</h2>
+  <div class="body" style="--z:1;justify-content:center">
+    <svg viewBox="0 0 1152 452" width="1152" height="452" role="img" aria-label="系统管线：自然语言任务经大模型翻译为 PDDL，符号验证通过后由 Fast Downward 求最优计划并执行；验证未通过时大模型重新推理，执行失败时依据现场观察改写状态并重新规划；全程写入审计记录。">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F2329"/></marker>
+      </defs>
+      <!-- requirement brackets -->
+      <g font-size="15" font-weight="700" fill="#9A0001" letter-spacing="1.5">
+        <text x="190" y="16">题目要求一 · 鲁棒翻译</text>
+        <text x="630" y="16">题目要求二 · 计划–执行–重规划</text>
+      </g>
+      <g stroke="#9A0001" stroke-width="1.5" fill="none">
+        <path d="M190 34V26H590V34"/><path d="M630 34V26H1152V34"/>
+      </g>
+      <!-- main row -->
+      <g font-size="20" font-weight="700" fill="#1F2329">
+        <rect x="0" y="62" width="150" height="84" rx="6" fill="#F6F3EE"/>
+        <text x="75" y="98" text-anchor="middle">自然语言任务</text>
+        <rect x="190.75" y="62.75" width="168.5" height="82.5" rx="6" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/>
+        <text x="275" y="98" text-anchor="middle">大模型翻译</text>
+        <rect x="400.75" y="62.75" width="188.5" height="82.5" rx="6" fill="#fff" stroke="#9A0001" stroke-width="1.5"/>
+        <text x="495" y="98" text-anchor="middle">符号验证</text>
+        <rect x="630.75" y="62.75" width="178.5" height="82.5" rx="6" fill="#fff" stroke="#9A0001" stroke-width="1.5"/>
+        <text x="720" y="98" text-anchor="middle">最优规划</text>
+        <rect x="850.75" y="62.75" width="128.5" height="82.5" rx="6" fill="#fff" stroke="#9A0001" stroke-width="1.5"/>
+        <text x="915" y="98" text-anchor="middle">执行</text>
+        <rect x="1020" y="62" width="132" height="84" rx="6" fill="#F6F3EE"/>
+        <text x="1086" y="110" text-anchor="middle">达到目标</text>
+      </g>
+      <g font-size="14.5" fill="#5F6670" text-anchor="middle">
+        <text x="75" y="122">描述 + domain 文件</text>
+        <text x="275" y="122">语法约束解码</text>
+        <text x="495" y="122">不变量、可解性、描述核对</text>
+        <text x="720" y="122">Fast Downward · A*</text>
+        <text x="915" y="122">逐步核对前置条件</text>
+      </g>
+      <g stroke="#1F2329" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+        <path d="M152 104H188"/><path d="M361 104H398"/><path d="M591 104H628"/><path d="M811 104H848"/><path d="M981 104H1018"/>
+      </g>
+      <!-- loops -->
+      <g font-size="20" font-weight="700" fill="#1F2329">
+        <rect x="400.75" y="238.75" width="188.5" height="76.5" rx="6" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/>
+        <text x="495" y="272" text-anchor="middle">大模型重新推理</text>
+        <rect x="630.75" y="238.75" width="178.5" height="76.5" rx="6" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/>
+        <text x="720" y="272" text-anchor="middle">大模型改写状态</text>
+        <rect x="850.75" y="238.75" width="128.5" height="76.5" rx="6" fill="#fff" stroke="#9A0001" stroke-width="1.5"/>
+        <text x="915" y="272" text-anchor="middle">现场观察</text>
+      </g>
+      <g font-size="14.5" fill="#5F6670" text-anchor="middle">
+        <text x="495" y="295">只针对被标记的题</text>
+        <text x="720" y="295">把观察写回 :init</text>
+        <text x="915" y="295">失败处的局部事实</text>
+      </g>
+      <g stroke="#1F2329" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+        <path d="M455 148V236"/><path d="M535 236V148"/>
+        <path d="M915 148V236"/><path d="M848 277H811"/><path d="M720 236V148"/>
+      </g>
+      <g font-size="14.5" fill="#1F2329" font-weight="600">
+        <text x="447" y="197" text-anchor="end">未通过</text>
+        <text x="543" y="197">再验证</text>
+        <text x="923" y="197">失败</text>
+        <text x="728" y="197">验证后重新规划</text>
+        <text x="609" y="95" text-anchor="middle" font-size="13">通过</text>
+      </g>
+      <!-- audit band -->
+      <rect x="0" y="368" width="1152" height="64" rx="6" fill="#F6F3EE"/>
+      <text x="24" y="406" font-size="15" font-weight="700" fill="#9A0001" letter-spacing="1.5">题目要求三 · 可审计的逻辑证明</text>
+      <text x="312" y="406" font-size="17.5" fill="#1F2329">每一步写入审计记录：输入、检查结果、计划、每条前置条件的来源、动作的中文说明</text>
+      <!-- legend -->
+      <g font-size="14.5" fill="#5F6670">
+        <rect x="0" y="252" width="14" height="14" rx="2" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/><text x="22" y="264">大模型（神经）</text>
+        <rect x="0" y="280" width="14" height="14" rx="2" fill="#fff" stroke="#9A0001" stroke-width="1.5"/><text x="22" y="292">符号程序（确定性）</text>
+      </g>
+    </svg>
+  </div>
+  <div class="foot"><span class="cite">文献：[1] Liu et al., 2023 · [2] Kambhampati et al., ICML 2024 · [17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）先看系统全貌。题目有三项要求，对应图上的三个标签。
+蓝框是大模型，红框是确定性的符号程序。大模型负责读懂任务、写出 PDDL；符号程序负责检查、求最优计划、执行。
+两条回路是项目的重点：验证不通过时，只让这道题重新推理；执行失败时，把现场观察交给模型改写状态，再由规划器重新求最优解。
+底部是第三项要求：每一步都写入审计记录。后面每个环节各有一组实验。</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">研究问题</div>
+  <h2>四个研究问题，对应管线的四个环节</h2>
+  <div class="body">
+    <div class="split" style="--a:1fr;--b:1.75fr">
+      <div class="stack" style="--g:26px">
+        <div class="stat"><div class="v" style="font-size:58px">96% <span style="font-size:.6em;color:var(--ink2)">→</span> 25%</div>
+          <div class="l">GPT-4o 在 Planetarium 基准上：<b>96%</b> 的输出可以解析，只有 <b>25%</b> 与标准答案语义等价<sup class="c">[3]</sup></div></div>
+        <p class="lede" style="font-size:17px">语法约束解码被列为值得检验的方向<sup class="c">[4]</sup>；在 PDDL 生成上，此前只有一项实测：一个任务上不变，另一个任务上降为零<sup class="c">[7]</sup>。</p>
+      </div>
+      <div>
+        <div class="q"><span class="n">1</span><span class="t">语法约束能让翻译在语义上正确吗？<small>五级约束，对照语法提示与生成后修补</small></span><span class="w">翻译</span></div>
+        <div class="q"><span class="n">2</span><span class="t">不看标准答案，符号检查能发现多少语义错误？<small>状态不变量、可解性、描述核对</small></span><span class="w">验证</span></div>
+        <div class="q"><span class="n">3</span><span class="t">发现错误之后，怎样用最少的推理把它改对？<small>验证器门控：只让被标记的题重新推理</small></span><span class="w">推理</span></div>
+        <div class="q"><span class="n">4</span><span class="t">计划执行失败时，模型需要什么信息才能恢复？<small>三级执行反馈，符号规划器求最优重规划</small></span><span class="w">重规划</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [4] Huang &amp; Zhang, ACL 2025 · [7] Kagitha et al., arXiv 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）问题的出发点是左边这组数字：GPT-4o 写的 PDDL，96% 格式合法，只有 25% 意思是对的。所以格式和语义是两件事。
+题目的思路是用语法约束保证翻译质量，这正是问题一要检验的。后三个问题沿着管线往下走：错误怎么发现，发现之后怎么改，执行失败之后怎么恢复。
+后面每个问题用一到两页回答。</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">实验设置</div>
+  <h2>8 个模型、3 个规划领域、两级指标，关键对比各运行两次</h2>
+  <div class="body">
+    <div class="split" style="--a:1.45fr;--b:1fr">
+      <table>
+        <tr><td class="k">数据</td><td>Planetarium 测试集<sup class="c">[3]</sup>分层抽样：积木世界与搬球共 100 题，铺地砖 100 题（带类型）</td></tr>
+        <tr><td class="k">模型</td><td>Qwen2.5-0.5B / 1.5B / 3B / 7B · Qwen3-4B · Qwen3.8-27B · Qwen4-35B-A3B · GLM-4-9B</td></tr>
+        <tr><td class="k">对照</td><td>语法写进提示<sup class="c">[6]</sup> · 生成后补括号与改谓词名 · 校验器反馈修复 · 模型自查</td></tr>
+        <tr><td class="k">指标</td><td><b>语义等价</b>：与标准答案图同构<sup class="c">[3]</sup><br><b>端到端成功</b>：计划在真实环境中逐步执行并达到目标</td></tr>
+        <tr><td class="k">统计</td><td>逐题配对，精确 McNemar 检验；配对差的 95% 置信区间<sup class="c">[19]</sup>；贪心解码，4 个示例</td></tr>
+      </table>
+      <div>
+        <div class="chead"><b>约束层级</b><span>逐级加强</span></div>
+        <table style="font-size:16px">
+          <tr><td class="k" style="color:var(--red)">L0</td><td>无约束</td></tr>
+          <tr><td class="k" style="color:var(--red)">L1</td><td>通用 PDDL 语法<sup class="c">[5]</sup></td></tr>
+          <tr><td class="k" style="color:var(--red)">L2</td><td>领域语法：只允许 domain 中的谓词与参数个数</td></tr>
+          <tr><td class="k" style="color:var(--red)">L3</td><td>对象条件：两阶段，参数限于已声明对象<sup class="c">[10,11]</sup></td></tr>
+          <tr><td class="k" style="color:var(--red)">L4</td><td>先推理，再在 L2 语法下作答<sup class="c">[9]</sup></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al. 2025 · [5] Geng et al. 2023 · [6] Wang et al. 2023 · [9] Banerjee et al. 2025 · [10] Mündler et al. 2025 · [11] Zhang et al. 2026 · [19] Newcombe 1998</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）设置只讲三点。
+第一，数据来自 Planetarium，它能自动判断生成的问题和标准答案是不是同一个意思，这是主指标。我们另加了端到端指标：计划真的执行到目标才算成功。
+第二，8 个模型，从 0.5B 到 35B，其中 GLM 是非 Qwen 家族。
+第三，右边是约束层级，从不约束到按领域、按对象约束，L4 是先推理再约束。所有对比逐题配对检验，关键对比都跑两次。</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">问题一 · 语法约束</div>
+  <h2>语法约束消除格式错误，语义等价率保持不变</h2>
+  <div class="body">
+    <div class="split" style="--a:1.9fr;--b:1fr">
+      <div class="chart" style="--tip:46px" role="img" aria-label="六个模型在无约束与对象条件约束下的格式合规率和语义等价率。格式合规率上升，语义等价率不变。">
+        <div class="chead"><span><b>无约束 L0 与对象条件约束 L3</b> · 积木世界 + 搬球，每模型 100 题</span>
+          <span class="lg"><span><i></i>L0</span><span><i class="c-red"></i>L3</span></span></div>
+        <div class="colh"><span></span><span>格式合规（题）</span><span>语义等价（题）</span></div>
+        <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen2.5-0.5B</div>
+          <div class="bars"><div class="bar" style="--v:.55"><i></i><b>55</b></div><div class="bar c-red" style="--v:.69"><i></i><b>69</b></div></div>
+          <div class="bars"><div class="bar" style="--v:0"><i></i><b>0</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+        <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen2.5-1.5B</div>
+          <div class="bars"><div class="bar" style="--v:.74"><i></i><b>74</b></div><div class="bar c-red" style="--v:.80"><i></i><b>80</b></div></div>
+          <div class="bars"><div class="bar" style="--v:.01"><i></i><b>1</b></div><div class="bar c-red" style="--v:.01"><i></i><b>1</b></div></div></div>
+        <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen2.5-3B</div>
+          <div class="bars"><div class="bar" style="--v:.88"><i></i><b>88</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div>
+          <div class="bars"><div class="bar" style="--v:.17"><i></i><b>17</b></div><div class="bar c-red" style="--v:.17"><i></i><b>17</b></div></div></div>
+        <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen2.5-7B</div>
+          <div class="bars"><div class="bar" style="--v:1"><i></i><b>100</b></div><div class="bar c-red" style="--v:.98" data-tip="2 题写到长度上限"><i></i><b>98</b></div></div>
+          <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13</b></div><div class="bar c-red" style="--v:.12"><i></i><b>12</b></div></div></div>
+        <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen3-4B</div>
+          <div class="bars"><div class="bar" style="--v:.91"><i></i><b>91</b></div><div class="bar c-red" style="--v:.93"><i></i><b>93</b></div></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-red" style="--v:.35"><i></i><b>35</b></div></div></div>
+        <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen3.8-27B</div>
+          <div class="bars"><div class="bar" style="--v:1"><i></i><b>100</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div>
+          <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-red" style="--v:.74"><i></i><b>74</b></div></div></div>
+      </div>
+      <div class="stack" style="--g:22px;padding-top:6px">
+        <div class="stat"><div class="v">+1.0<small>个百分点</small></div>
+          <div class="l">L3 对语义等价率的平均效应，95% 置信区间 <b>[−0.3, +2.3]</b><br>600 对配对输出，8 组设置合并</div></div>
+        <div class="take">27B 的 28 个错误<b>全部格式合规</b>：它们是语义错误，语法约束作用不到。</div>
+        <p class="lede" style="font-size:16px">L2 下同样不变，各两次运行：<br>GLM-4-9B 38 → 38、40 → 37<br>Qwen4 60 → 62、59 → 62</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [7] Kagitha et al., arXiv 2025 · [19] Newcombe, Statistics in Medicine 1998</span><span class="pg"></span></div>
+  <aside class="notes">（约 1.5 分钟）问题一的答案在这一页。
+左列是格式合规：红条比灰条长，约束按构造消除了格式错误，3B 从 88 到 100。
+右列是语义等价：两根条一样长，每个模型都是如此。
+把 8 组设置的 600 对输出合并，效应是 +1.0 个百分点，区间跨过零，上限约 2 个点。
+原因在右边：27B 的 28 个错误全部格式合规。模型越强，格式错误越少，剩下的都是语义错误。
+如果被问到约束有没有显著起效的设置：有一组，Qwen3-4B 在铺地砖上 44 到 52，下一页专门讲。</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">问题一 · 与简单做法对照</div>
+  <h2>硬约束显著优于语法提示，其语义收益等同于补全格式</h2>
+  <div class="body">
+    <div class="split" style="--a:1.7fr;--b:1fr">
+      <div class="chart" role="img" aria-label="Qwen3-4B 在铺地砖 100 题上，四种做法的格式合规数与语义等价数，各两次运行。">
+        <div class="chead"><span><b>Qwen3-4B · 铺地砖 100 题</b> · 两次运行</span>
+          <span class="lg"><span><i class="c-blue"></i>格式合规</span><span><i class="c-red"></i>语义等价</span></span></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">语法写进提示<sup class="c">[6]</sup><small>给模型看语法，不强制执行</small></div>
+          <div class="bars"><div class="bar c-blue" style="--v:.62"><i></i><b>62 <small>/ 62</small></b></div><div class="bar c-red" style="--v:.39"><i></i><b>40 <small>/ 38</small></b></div></div></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">无约束 L0</div>
+          <div class="bars"><div class="bar c-blue" style="--v:.705"><i></i><b>71 <small>/ 70</small></b></div><div class="bar c-red" style="--v:.455"><i></i><b>45 <small>/ 46</small></b></div></div></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">无约束 + 补括号<small>生成后补上缺少的右括号</small></div>
+          <div class="bars"><div class="bar c-blue" style="--v:.85"><i></i><b>85 <small>/ 85</small></b></div><div class="bar c-red" style="--v:.51"><i></i><b>51 <small>/ 51</small></b></div></div></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">硬约束 L2<sup class="c">[5]</sup><small>解码时只允许语法内的 token</small></div>
+          <div class="bars"><div class="bar c-blue" style="--v:1"><i></i><b>100 <small>/ 100</small></b></div><div class="bar c-red" style="--v:.52"><i></i><b>52 <small>/ 52</small></b></div></div></div>
+      </div>
+      <div class="stack" style="--g:20px;padding-top:6px">
+        <div class="card"><h3>硬约束对语法提示</h3><p>逐题改对 19、改错 7，以及改对 19、改错 5（p = 0.03 与 0.007）。</p></div>
+        <div class="card"><h3>硬约束对补括号</h3><p>两次运行都只相差 1 题。</p></div>
+        <div class="take">硬约束按构造保证格式，<b>不需要预先知道模型会错在哪里</b>。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [6] Wang et al., NeurIPS 2023</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）这一页回答“约束到底值不值”。选的是约束唯一显著起效的设置：Qwen3-4B 做铺地砖，这个模型会漏括号、照字面造谓词。
+四种做法从上到下：把语法写进提示，最差，比不提示还低；不约束；不约束再补括号；硬约束。
+两个结论：强制执行明显好于写进提示；硬约束带来的语义收益，补一个括号就能拿到。
+所以硬约束的价值是保证：它不需要事先知道模型会犯哪种格式错误。</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">问题一 · 机理</div>
+  <h2>约束放在哪里，比约束什么更重要</h2>
+  <div class="body">
+    <div class="split" style="--a:1.12fr;--b:1fr;column-gap:48px">
+      <div class="stack" style="--g:14px">
+        <div class="chead"><span><b>切分点</b> · 两阶段语法在何处结束第一阶段</span></div>
+        <div class="codebox">(:objects tile1 tile2 … tile6 - tile<span class="bad">▮</span>
+<span class="zh dim">模型要写</span>  )⏎ (:init   <span class="zh dim">一个 token，越过语法终点，被屏蔽</span>
+<span class="zh dim">只能写成</span>  <span class="bad">init ired tile1 tile2 …</span>  <span class="zh dim">直到长度上限</span></div>
+        <div class="chart" role="img" aria-label="朴素切分与对齐切分下对象段写不完的题数。">
+          <div class="chead" style="border-bottom-width:1px;border-color:var(--line)"><span>对象段写不完的题数（100 题）</span>
+            <span class="lg"><span><i></i>朴素切分</span><span><i class="c-red"></i>对齐切分</span></span></div>
+          <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">3B · 积木 + 搬球</div>
+            <div class="bars"><div class="bar" style="--v:.38" data-tip="9 月 38，12 月两次 38 / 38"><i></i><b>38</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+          <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">3B · 铺地砖</div>
+            <div class="bars"><div class="bar" style="--v:1" data-tip="9 月 100，12 月两次 100 / 100"><i></i><b>100</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+          <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">7B · 积木 + 搬球</div>
+            <div class="bars"><div class="bar" style="--v:.44" data-tip="9 月 44，12 月两次 44 / 44"><i></i><b>44</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+          <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">7B · 铺地砖</div>
+            <div class="bars"><div class="bar" style="--v:.88" data-tip="9 月 90，12 月两次 87 / 88"><i></i><b>88</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+        </div>
+      </div>
+      <div class="stack" style="--g:14px">
+        <div class="chead"><span><b>与推理的先后</b> · Qwen3.8-27B，语义等价（100 题）</span></div>
+        <div class="chart" role="img" aria-label="27B 在五种推理与约束安排下的语义等价数。">
+          <div class="row" style="--lw:214px;--rp:11px"><div class="lbl" style="font-size:16px">推理后，分两段约束作答</div>
+            <div class="bars"><div class="bar" style="--v:.69"><i></i><b>69</b></div></div></div>
+          <div class="row" style="--lw:214px;--rp:11px"><div class="lbl" style="font-size:16px">不推理</div>
+            <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div></div></div>
+          <div class="row" style="--lw:214px;--rp:11px"><div class="lbl" style="font-size:16px">推理与作答同处一段约束</div>
+            <div class="bars"><div class="bar" style="--v:.92"><i></i><b>92</b></div></div></div>
+          <div class="row" style="--lw:214px;--rp:11px"><div class="lbl" style="font-size:16px">只推理，不约束</div>
+            <div class="bars"><div class="bar c-blue" style="--v:.95"><i></i><b>95</b></div></div></div>
+          <div class="row" style="--lw:214px;--rp:11px"><div class="lbl" style="font-size:16px">先推理完，再约束作答 L4</div>
+            <div class="bars"><div class="bar c-red" style="--v:.96"><i></i><b>96</b></div></div></div>
+        </div>
+        <div class="take" style="font-size:17.5px">在该位置，朴素切分屏蔽了模型 <b>94%–100%</b> 的概率质量；把切分点移到下一段开头即可消除。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[8] Beurer-Kellner et al., ICML 2024 · [9] Banerjee et al., ICML 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 1.5 分钟）这一页解释文献里“约束时好时坏”的现象。
+左边：两阶段语法要先写对象列表。模型想写的是“右括号加换行”，在分词器里它是一个 token，正好跨过语法的终点，被屏蔽了。剩下合法的只有“再写一个对象名”，于是模型把 init 当成对象名写出来，一直写到长度上限。3B 在铺地砖上 100 题全部如此。把切分点对齐到下一段开头，这个现象消失。重复三次，数字几乎一样。
+右边是同一个道理在推理层面：推理之后把答案切成两段约束，是 69，比不推理还低；等推理完整结束再约束作答，是 96。
+结论：约束要放在不打断模型的位置。</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">问题二 · 符号验证</div>
+  <h2>不看标准答案的符号检查发现大部分语义错误，零误报</h2>
+  <div class="body" style="--z:1.15">
+    <div class="split" style="--a:1fr;--b:1.08fr;column-gap:48px">
+      <div>
+        <div class="chead"><b>三项检查</b><span>输入只有任务描述与模型的答案</span></div>
+        <table style="font-size:16.5px">
+          <tr><td class="k">状态不变量</td><td>所述世界是否可能存在。<br><code>(on-table b4)</code> 与 <code>(on b4 b1)</code> 同时出现：b4 同时在两个位置</td></tr>
+          <tr><td class="k">可解性</td><td>规划器能否从初始状态到达目标。<br>目标要求一块积木上压两块：证明无解</td></tr>
+          <tr><td class="k">描述核对</td><td>与描述中写明的内容是否一致。<br>描述为 3 行 2 列的网格，答案缺 <code>(up tile2 tile4)</code></td></tr>
+        </table>
+        <div class="stat" style="margin-top:20px"><div class="v">0<small>次误报</small></div>
+          <div class="l">300 道标准答案、6172 道铺地砖标准答案，以及全部运行中的正确答案</div></div>
+      </div>
+      <div class="chart" role="img" aria-label="格式合规但语义错误的输出中，被符号检查发现的比例。">
+        <div class="chead"><span><b>被发现的语义错误</b> · 格式合规但答错的输出</span></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen2.5-3B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.96;--tip:130px"><i></i><b>96% <small>68 / 71</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen2.5-7B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.74;--tip:130px"><i></i><b>74% <small>64 / 87</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen3-4B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.80;--tip:130px"><i></i><b>80% <small>45 / 56</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen3.8-27B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.86;--tip:130px"><i></i><b>86% <small>24 / 28</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen3.8-27B<small>铺地砖 · 描述核对</small></div>
+          <div class="bars"><div class="bar" style="--v:.04;--tip:130px"><i></i><b>4% <small>加入前</small></b></div><div class="bar c-red" style="--v:.43;--tip:130px"><i></i><b>43% <small>加入后</small></b></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [16] Rosa et al., arXiv 2026</span><span class="pg"></span></div>
+  <aside class="notes">（约 1.5 分钟）问题二：语法管不到的语义错误，能不能在运行时发现？
+我们写了三项检查，都不看标准答案，运行时就能用。第一项看世界是否可能，比如一块积木同时在两个位置；第二项让规划器判断目标能不能达到；第三项对照任务描述里明写的内容。
+右边是召回：积木和搬球上，74% 到 96% 的语义错误能被发现。铺地砖上原来只有 4%，加入描述核对后是 43%；在描述完整的题上，27B 的 10 个错误全部抓住。
+左下角最关键：零误报。正确答案一次都没有被标记，这是下一页门控能成立的前提。</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="kicker">问题三 · 验证器门控推理</div>
+  <h2>由验证器决定何时推理：同样的正确率，三成的 token</h2>
+  <div class="body">
+    <div class="split" style="--a:1.75fr;--b:1fr">
+      <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
+        <div class="chead"><span><b>语义等价题数</b> · 每组 100 题</span>
+          <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 铺地砖 50 题，按 %</small></div>
+          <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>原生思考 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>提示式分析 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.47"><i></i><b>47</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen2.5-7B<small>提示式分析 · 两次运行</small></div>
+          <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
+      </div>
+      <div class="stack" style="--g:20px;padding-top:4px">
+        <div class="stat"><div class="v">31%</div>
+          <div class="l">27B 门控所用 token 占每题都推理的比例：每题 <b>1160</b> 对 <b>3744</b></div></div>
+        <div class="card"><h3>做法</h3><p>直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。</p></div>
+        <div class="take">所有组合中，门控<b>没有改动一道原本正确的答案</b>。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 2 分钟）这是项目的核心方法：验证器门控推理。
+做法是三步：模型先直接作答；三项符号检查过一遍；只有被标记的题，才让模型重新推理。
+看图，灰色是直接作答，蓝色是每题都推理，红色是门控。
+第一行 27B：门控和每题都推理同样是 96，token 只要 31%。第二行铺地砖：门控 100，超过每题都推理的 96，因为每题都推理会把两道对的题改错。
+下面三行更有意思：Qwen3-4B 和 7B 每题都推理没有收益，甚至下降，而门控都在上升。原因是验证器零误报，推理只会落在本来就错的题上。
+相关工作里有模型级联和自适应推理，我们的不同在于用符号验证做触发条件。</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="kicker">问题三 · 端到端</div>
+  <h2>端到端：门控使任务成功数从 47–50 升至 63–65，五次对比均显著</h2>
+  <div class="body">
+    <div class="split" style="--a:1.75fr;--b:1fr">
+      <div class="chart" style="--tip:44px" role="img" aria-label="Qwen4 在五次对比中不门控与门控的端到端成功数。">
+        <div class="chead"><span><b>Qwen4-35B-A3B · 端到端成功题数</b> · 100 题</span>
+          <span class="lg"><span><i></i>不门控</span><span><i class="c-red"></i>门控</span></span></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">原生思考<small>12 月 8 日</small></div>
+          <div class="bars"><div class="bar" style="--v:.50"><i></i><b>50</b></div><div class="bar c-red" style="--v:.65"><i></i><b>65</b></div></div>
+          <div class="side">+12 / −0<small>被标记的 33 题</small></div></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">原生思考<small>12 月 14 日，第一次</small></div>
+          <div class="bars"><div class="bar" style="--v:.47"><i></i><b>47</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
+          <div class="side">+16 / −0<small>被标记的 35 题</small></div></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">原生思考<small>12 月 14 日，第二次</small></div>
+          <div class="bars"><div class="bar" style="--v:.49"><i></i><b>49</b></div><div class="bar c-red" style="--v:.64"><i></i><b>64</b></div></div>
+          <div class="side">+14 / −1<small>被标记的 40 题</small></div></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示式分析<small>12 月 14 日，第一次</small></div>
+          <div class="bars"><div class="bar" style="--v:.47"><i></i><b>47</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
+          <div class="side">+14 / −3<small>被标记的 38 题</small></div></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示式分析<small>12 月 14 日，第二次</small></div>
+          <div class="bars"><div class="bar" style="--v:.49"><i></i><b>49</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
+          <div class="side">+13 / −1<small>被标记的 42 题</small></div></div>
+      </div>
+      <div class="stack" style="--g:16px;padding-top:4px">
+        <div class="chead"><b>修复率决定收益</b></div>
+        <p class="lede" style="font-size:15.5px;margin-top:-4px">被标记的题重新推理后通过检查的比例</p>
+        <div class="row" style="--lw:104px;--rp:6px;border:none"><div class="lbl" style="font-size:16px">Qwen4</div>
+          <div class="bars"><div class="bar c-red" style="--v:.87;--tip:112px"><i></i><b>87% <small>33 / 38</small></b></div></div></div>
+        <div class="row" style="--lw:104px;--rp:6px;border:none"><div class="lbl" style="font-size:16px">GLM-4-9B</div>
+          <div class="bars"><div class="bar" style="--v:.055;--tip:112px"><i></i><b>5% <small>3 / 55</small></b></div></div></div>
+        <div class="take" style="font-size:17px">验证器指出哪道题有问题，<b>修复依靠模型的推理能力</b>：Qwen4 成功数增加 14–16，GLM-4-9B 不变（6 → 6）。</div>
+        <p class="lede" style="font-size:15.5px">五次对比 p ≤ 0.007；每题 token 约 500 → 1000。铺地砖 50 题不门控已全部成功，门控无额外收益。</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">积木 + 搬球；环境含一处与描述不符的事实，至多两轮重规划；精确 McNemar 检验 · 文献：[12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 1.5 分钟）上一页是翻译环节的指标，这一页放到完整管线里：环境里藏了一处和描述不符的事实，计划要真的执行到目标才算成功。
+Qwen4 上做了五次对比，原生思考三次、提示式两次：不门控是 47 到 50，门控是 63 到 65，每一次都显著。右列的数字说明收益确实来自门控：在被标记的题上，改对十几道，改错零到三道。
+右边回答“门控什么时候有用”：取决于模型重新推理后的修复率。Qwen4 是 87%，GLM 是 5%，所以 GLM 上门控没有变化。验证器负责指出问题，修复要靠模型自己。
+如果被问到细节：12 月 14 日提示式的两次与原生思考的两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示式门控在那里是 50 降到 44–45。</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="kicker">问题四 · 重规划</div>
+  <h2>重规划需要一次现场观察：恢复数从 0 升至 65</h2>
+  <div class="body">
+    <div class="split" style="--a:1.55fr;--b:1fr">
+      <div class="chart" role="img" aria-label="四个模型在两种反馈下的恢复题数，共 97 题。">
+        <div class="chead"><span><b>恢复的题数</b> · 共 97 题</span>
+          <span class="lg"><span><i></i>只告知不成立的前置条件</span><span><i class="c-red"></i>再给一次局部观察</span></span></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen4-35B-A3B</div>
+          <div class="bars"><div class="bar" style="--v:0;--tip:120px" data-tip="只告知失败的动作：1 / 1"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.68;--tip:120px"><i></i><b>65 <small>/ 67</small></b></div></div></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">GLM-4-9B</div>
+          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.165;--tip:120px"><i></i><b>16 <small>/ 16</small></b></div></div></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen2.5-3B</div>
+          <div class="bars"><div class="bar" style="--v:.005;--tip:120px"><i></i><b>0 <small>/ 1</small></b></div><div class="bar c-red" style="--v:.077;--tip:120px"><i></i><b>7 <small>/ 8</small></b></div></div></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen3-4B</div>
+          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.062;--tip:120px"><i></i><b>6 <small>/ 6</small></b></div></div></div>
+        <div class="codebox" style="margin-top:18px;font-size:13.5px"><span class="zh dim">反馈</span>  Step 1 cannot be executed: (on b2 b1) should be true
+<span class="zh dim">观察</span>  <span class="ok">what is actually true: (clear b1) (on-table b2)</span></div>
+      </div>
+      <div class="stack" style="--g:18px;padding-top:4px">
+        <div class="card"><h3>分工</h3><p>大模型把观察写回状态；Fast Downward 从当前状态重新求最优计划。</p></div>
+        <div class="card"><h3>执行反馈也修正翻译错误</h3><p>铺地砖 50 题：翻译语义等价 39 题，端到端成功 50 题。</p></div>
+        <div class="card"><h3>改写时的语法约束</h3><p>加约束恢复 65 / 67 题，不加 72 / 68 题，同一量级。</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">两次运行，至多两轮改写 · 文献：[14] Mahdavi et al., NeurIPS 2024 · [15] Gong et al., Findings of ACL 2026 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
+  <aside class="notes">（约 1.5 分钟）问题四：计划执行失败之后，模型需要什么才能恢复？
+实验把翻译固定为标准答案，只看重规划。97 道题，每题的环境里有一处和描述不同。
+灰条：只告诉模型哪一步失败、哪些前置条件不成立，四个模型几乎都是 0，模型把原来的状态原样交回。
+红条：再加一次失败处的局部观察，Qwen4 恢复 65 到 67 道，GLM 16 道。
+所以题目里“LLM 诊断、符号器重算”的分工，实测是这样的：大模型的作用是把观察写回状态，最优性由 Fast Downward 保证。
+右边两个补充：执行反馈还能顺带修正翻译错误，铺地砖上翻译只对 39 道，端到端 50 道全部成功；改写时加不加语法约束，结果一样。</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="kicker">可审计记录</div>
+  <h2>每一步都有出处：任务 20027 从失败到恢复的审计记录</h2>
+  <div class="body" style="--z:1.13">
+    <div class="steps" style="--n:4">
+      <div class="step"><div class="n">第一步</div><h3>翻译与验证</h3><p>输入：5 块积木分成两座塔，交换除底块外的全部积木。符号验证通过，最优计划 <b>10 步</b>，求解 0.16 秒。</p></div>
+      <div class="step"><div class="n">第二步</div><h3>执行失败</h3><p>第 1 步 <code>(unstack b2 b1)</code> 的前置条件 <code>(on b2 b1)</code> 不成立：真实环境里 b2 在桌上。</p></div>
+      <div class="step"><div class="n">第三步</div><h3>观察与改写</h3><p>观察到 <code>(clear b1)</code>、<code>(on-table b2)</code>。模型据此改写 <code>:init</code>，改动三条事实。</p></div>
+      <div class="step"><div class="n">第四步</div><h3>重新规划</h3><p>改写后的状态通过检查，最优计划 <b>8 步</b>，在真实环境中全部执行，目标达成。</p></div>
+    </div>
+    <div class="split" style="--a:1fr;--b:1.42fr;margin-top:22px;column-gap:24px;align-items:stretch">
+      <div class="codebox"><span class="zh dim">模型对 :init 的改动</span>
+<span class="ok">+ (clear b1)</span>
+<span class="bad">− (on b2 b1)</span>
+<span class="ok">+ (on-table b2)</span>
+
+<span class="zh dim">新的最优计划（8 步）</span>
+1 (unstack b5 b4)   5 (pickup b2)
+2 (putdown b5)      6 (stack b2 b3)
+3 (unstack b4 b3)   7 (pickup b5)
+4 (stack b4 b1)     8 (stack b5 b4)</div>
+      <div class="codebox"><span class="zh dim">新计划的逐步证明（节选，由符号推导生成）</span>
+<span class="ok">✓</span> <span class="zh">第 3 步</span> (unstack b4 b3)  <span class="zh">把积木 b4 从积木 b3 上取下</span>
+    (on b4 b3)    <span class="zh dim">← 改写后的当前状态</span>
+    (clear b4)    <span class="zh dim">← 第 1 步的效果</span>
+    (arm-empty)   <span class="zh dim">← 第 2 步的效果</span>
+<span class="ok">✓</span> <span class="zh">第 4 步</span> (stack b4 b1)    <span class="zh">把手中的积木 b4 叠到积木 b1 上</span>
+    (clear b1)    <span class="zh dim">← 改写后的当前状态</span>
+    (holding b4)  <span class="zh dim">← 第 3 步的效果</span>
+<span class="ok">✓</span> <span class="zh">目标</span> (on b4 b1)        <span class="zh dim">← 第 4 步的效果</span></div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">Qwen4-35B-A3B · 规划器：Fast Downward，A* + LM-cut（可采纳启发式，保证最短） · 文献：[17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）题目的第三项要求是可审计的逻辑证明，用一道真实的题来看。
+任务是两座积木塔交换。翻译通过检查，规划器给出 10 步的最优计划。执行第一步就失败了：环境里 b2 其实在桌上。
+系统把失败原因和一次观察交给模型，模型改了三条事实。规划器重新求出 8 步的最优计划，执行到目标。
+右下是审计记录的节选：每一条前置条件都标明来源，是初始状态，还是第几步的效果。这些内容完全由符号推导生成，不经过大模型；每个动作配一句中文说明。每道题都有这样一份记录。</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="kicker">结论</div>
+  <h2>约束保证格式，验证发现错误，推理与观察完成修正</h2>
+  <div class="body" style="--z:1.16">
+    <table style="font-size:18.5px;--tp:16px">
+      <tr><th style="width:25%">研究问题</th><th>回答</th><th style="width:28%">关键数字</th></tr>
+      <tr><td><b>1</b>　语法约束与语义正确</td><td>语法约束保证格式合法；语义等价率不随之提高</td><td class="num"><b class="hi">+1.0</b> 个百分点 [−0.3, +2.3]</td></tr>
+      <tr><td><b>2</b>　发现语义错误</td><td>三项不看答案的符号检查发现大部分语义错误，零误报</td><td class="num"><b class="hi">74%–96%</b> 被发现</td></tr>
+      <tr><td><b>3</b>　用最少的推理改对</td><td>由验证器决定哪些题重新推理；端到端同样成立</td><td class="num"><b class="hi">31%</b> 的 token 达到 96%<br>成功数 47–50 → <b class="hi">63–65</b></td></tr>
+      <tr><td><b>4</b>　执行失败后恢复</td><td>一次现场观察即可恢复；最优重规划由符号规划器保证</td><td class="num">恢复数 0 → <b class="hi">65</b>（97 题）</td></tr>
+    </table>
+    <div class="take" style="margin-top:40px;font-size:24px;line-height:1.55">符号系统最有效的位置：<b>检查模型描述的世界是否成立，并决定何时让它重新思考。</b></div>
+  </div>
+  <div class="foot"><span class="cite">数据：Planetarium 测试集分层抽样，积木世界、搬球、铺地砖三个领域 · [3] Zuo et al., NAACL 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）四个问题，四个答案。
+一，语法约束保证格式，不提高语义正确率，效应上限约 2 个点。
+二，符号检查不看答案就能发现大部分语义错误，零误报。
+三，让验证器决定什么时候推理：三成的 token 达到同样的正确率，端到端成功数提高 15 左右。
+四，执行失败后，一次现场观察就能恢复。
+合成一句话：符号系统最有用的地方，是检查模型描述的世界成不成立，并决定什么时候让它重新思考。</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="kicker">贡献</div>
+  <h2>四项贡献，覆盖题目的三项要求</h2>
+  <div class="body">
+    <div class="split" style="--a:1.5fr;--b:1fr;column-gap:40px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div class="card"><h3>一　系统评测</h3><p>8 个模型、3 个领域；硬约束、语法提示、后处理与反馈修复同台比较，给出约束效应的上界。</p></div>
+        <div class="card"><h3>二　失控机理</h3><p>切分点与分词不对齐会屏蔽模型 94%–100% 的概率质量；对齐切分消除该问题。</p></div>
+        <div class="card"><h3>三　验证器门控推理</h3><p>以不看答案的符号检查触发推理，对正确答案零误报，翻译与端到端两级均有效。</p></div>
+        <div class="card"><h3>四　可审计的端到端 Agent</h3><p>最优重规划、逐步前提溯源、动作中文说明；134 项自动测试，结果可由原始输出重算。</p></div>
+      </div>
+      <div>
+        <div class="chead"><b>题目要求</b><span>本项目的对应部分</span></div>
+        <table style="font-size:16.5px">
+          <tr><td class="k">鲁棒翻译</td><td>约束层级、符号验证、门控推理</td></tr>
+          <tr><td class="k">混合规划循环</td><td>按观察改写状态 + 最优重规划</td></tr>
+          <tr><td class="k">可审计证明</td><td>每题一份带来源的逐步证明</td></tr>
+        </table>
+        <p class="lede" style="font-size:16px;margin-top:18px">基准层面：指出 Planetarium 中 3086 道铺地砖题的描述模板缺陷。<br>下一步：自由文本描述、更多规划领域。</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">代码、全部实验输出与逐题审计记录：github.com/wayward0/DoCoDe</span><span class="pg"></span></div>
+  <aside class="notes">（约 1 分钟）贡献四项。
+一是系统评测，把四类做法放在同一套设置下，并给出效应上界。
+二是机理：解释了约束为什么会失控，以及怎么消除。
+三是方法：验证器门控推理，这是最核心的一项。
+四是系统：端到端、可审计，有 134 项自动测试，所有数字都能从原始输出重新算出来。
+右边是和题目三项要求的对应。另外我们在基准里发现了一个模板缺陷，影响 3086 道题。
+下一步是把描述从模板换成自由文本，并扩展到更多领域。</aside>
+</section>
+
+<!-- 15 -->
+<section class="slide end">
+  <img class="logo" src="__LOGO_WHITE__" alt="中国人民大学">
+  <h1>谢谢，请各位老师同学提问</h1>
+  <div class="rule"></div>
+  <p>代码与全部实验记录：github.com/wayward0/DoCoDe<br>徐宇航 · 课程题目十三 · 2026 年 12 月 15 日</p>
+  <aside class="notes">谢谢大家。后面有参考文献和三页备用材料：评测方法上的发现、小模型的重复实验、各模型的推理效果。</aside>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <div class="kicker">参考文献</div>
+  <h2 style="font-size:28px">参考文献</h2>
+  <div class="body" style="margin-top:16px;--z:1.07">
+    <div class="refs">
+      <p><b>[1]</b>Liu et al. LLM+P: Empowering Large Language Models with Optimal Planning Proficiency. <i>arXiv:2304.11477</i>, 2023.</p>
+      <p><b>[2]</b>Kambhampati et al. LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. <i>ICML</i>, 2024.</p>
+      <p><b>[3]</b>Zuo et al. Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages. <i>NAACL</i>, 2025.</p>
+      <p><b>[4]</b>Huang &amp; Zhang. On the Limit of Language Models as Planning Formalizers. <i>ACL</i>, 2025.</p>
+      <p><b>[5]</b>Geng et al. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning. <i>EMNLP</i>, 2023.</p>
+      <p><b>[6]</b>Wang et al. Grammar Prompting for Domain-Specific Language Generation with Large Language Models. <i>NeurIPS</i>, 2023.</p>
+      <p><b>[7]</b>Kagitha et al. Unifying Inference-Time Planning Language Generation. <i>arXiv:2505.14763</i>, 2025.</p>
+      <p><b>[8]</b>Beurer-Kellner et al. Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation. <i>ICML</i>, 2024.</p>
+      <p><b>[9]</b>Banerjee et al. CRANE: Reasoning with Constrained LLM Generation. <i>ICML</i>, 2025.</p>
+      <p><b>[10]</b>Mündler et al. Type-Constrained Code Generation with Language Models. <i>PLDI</i>, 2025.</p>
+      <p><b>[11]</b>Zhang et al. Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments. <i>arXiv:2607.18357</i>, 2026.</p>
+      <p><b>[12]</b>Yue et al. Large Language Model Cascades with Mixture of Thoughts Representations for Cost-efficient Reasoning. <i>ICLR</i>, 2024.</p>
+      <p><b>[13]</b>Tu et al. Learning When to Think: Shaping Adaptive Reasoning in R1-Style Models via Multi-Stage RL. <i>NeurIPS</i>, 2025.</p>
+      <p><b>[14]</b>Mahdavi et al. Leveraging Environment Interaction for Automated PDDL Translation and Planning with Large Language Models. <i>NeurIPS</i>, 2024.</p>
+      <p><b>[15]</b>Gong et al. Iterative Formalization and Planning in Partially Observable Environments (PDDLego+). <i>Findings of ACL</i>, 2026.</p>
+      <p><b>[16]</b>Rosa et al. Grounded Evaluation and Repair for NL-to-PDDL Problem Generation. <i>arXiv:2609.09898</i>, 2026.</p>
+      <p><b>[17]</b>Helmert. The Fast Downward Planning System. <i>Journal of Artificial Intelligence Research</i> 26, 2006.</p>
+      <p><b>[18]</b>Helmert &amp; Domshlak. Landmarks, Critical Paths and Abstractions: What's the Difference Anyway? <i>ICAPS</i>, 2009.</p>
+      <p><b>[19]</b>Newcombe. Improved Confidence Intervals for the Difference between Binomial Proportions Based on Paired Data. <i>Statistics in Medicine</i> 17, 1998.</p>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">模型：Qwen2.5 / Qwen3 / Qwen3.8 / Qwen4 系列（阿里云），GLM-4-9B-0414（智谱）；推理服务：vLLM</span><span class="pg"></span></div>
+  <aside class="notes">页面上的引用编号都对应这一页。按出现顺序：形式化管线 [1]–[4]，解码时约束 [5]–[11]，按需推理 [12][13]，反馈与重规划 [14]–[16]，规划器与统计方法 [17]–[19]。</aside>
+</section>
+
+<!-- B1 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 评测方法</div>
+  <h2>评测方法上的三个发现</h2>
+  <div class="body">
+    <table style="font-size:18px">
+      <tr><th style="width:24%">发现</th><th>事实</th><th style="width:30%">本项目的处理</th></tr>
+      <tr><td><b>基准的模板缺陷</b></td><td>Planetarium 的铺地砖模板把机器人所在格子写成了机器人名（“The robot is at tile robot2”），涉及测试集中 3086 道题，占该领域的 50%</td><td>铺地砖的结果在描述完整的 50 题上报告</td></tr>
+      <tr><td><b>自带计划不确定</b></td><td>Planetarium 自带的计划生成器对同一道题给出的计划随哈希种子变化</td><td>规划统一使用 Fast Downward，对同一输入给出确定的最优计划</td></tr>
+      <tr><td><b>温度 0 仍有波动</b></td><td>同一配置连续运行两次，100 题中有 7–14 题的判定翻转</td><td>关键对比各运行两次，两次都成立才作为结论</td></tr>
+    </table>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到“数字可靠吗”“为什么铺地砖只用 50 题”时使用。三点：基准有模板缺陷；自带的计划生成器不确定，所以换成 Fast Downward；温度 0 也有波动，所以关键对比跑两次。</aside>
+</section>
+
+<!-- B2 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 重复实验</div>
+  <h2>小模型结果的重复实验：约束层级与朴素切分逐格重现</h2>
+  <div class="body" style="--z:1.1">
+    <table class="num" style="font-size:17px">
+      <tr><th>语义等价（100 题）</th><th>运行</th><th>L0</th><th>L2</th><th>L3</th><th>朴素切分<br>（写不完的题数）</th><th>提示式推理后作答</th></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 积木 + 搬球</td><td>9 月</td><td>17</td><td>16</td><td>17</td><td>14（38）</td><td>8</td></tr>
+      <tr><td>12 月两次</td><td>17 / 17</td><td>17 / 18</td><td>18 / 18</td><td>17 / 17（38 / 38）</td><td>8 / 6</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 铺地砖</td><td>9 月</td><td>32</td><td>30</td><td>30</td><td>0（100）</td><td>11</td></tr>
+      <tr><td>12 月两次</td><td>29 / 30</td><td>29 / 28</td><td>30 / 30</td><td>0 / 0（100 / 100）</td><td>11 / 13</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 积木 + 搬球</td><td>9 月</td><td>13</td><td>13</td><td>12</td><td>9（44）</td><td>7</td></tr>
+      <tr><td>12 月两次</td><td>13 / 13</td><td>13 / 13</td><td>13 / 13</td><td>10 / 11（44 / 44）</td><td><b class="hi">13 / 12</b></td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 铺地砖</td><td>9 月</td><td>29</td><td>28</td><td>30</td><td>1（90）</td><td>16</td></tr>
+      <tr><td>12 月两次</td><td>29 / 29</td><td>28 / 30</td><td>29 / 28</td><td>1 / 1（87 / 88）</td><td>17 / 17</td></tr>
+    </table>
+  </div>
+  <div class="foot"><span class="cite">9 月本地 vLLM 直接调用，12 月 OpenAI 兼容接口 · 红色一格与 9 月不同，以 12 月两次为准 · 计分核验：6408 份与标准答案事实一致的输出全部判为等价</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到“早期小模型实验有没有复查”时使用。9 月和 12 月用了两套互相独立的运行程序，约束层级和朴素切分的结果几乎逐格相同。只有红色那一格不同：7B 在积木和搬球上先推理再作答，9 月是 7，12 月两次是 13 和 12，结论以 12 月的两次为准。计分也核对过：事实与标准答案完全一致的 6408 份输出，没有一份被误判。</aside>
+</section>
+
+<!-- B3 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 推理效果</div>
+  <h2>每题都推理的效果因模型而异，这正是需要门控的原因</h2>
+  <div class="body">
+    <div class="chart" role="img" aria-label="六个模型直接作答、提示式分析后作答、原生思考后作答的语义等价数。" style="max-width:940px">
+      <div class="chead"><span><b>语义等价</b> · 积木 + 搬球，每模型 100 题</span>
+        <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>提示式分析后作答</span><span><i class="c-red"></i>原生思考后作答</span></span></div>
+      <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-3B</div>
+        <div class="bars"><div class="bar" style="--v:.17"><i></i><b>17</b></div><div class="bar c-blue" style="--v:.08"><i></i><b>8</b></div></div></div>
+      <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-7B<small>12 月两次</small></div>
+        <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div></div></div>
+      <div class="row" style="--rp:8px"><div class="lbl">Qwen3-4B</div>
+        <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.29"><i></i><b>29</b></div></div></div>
+      <div class="row" style="--rp:8px"><div class="lbl">GLM-4-9B<small>两次</small></div>
+        <div class="bars"><div class="bar" style="--v:.39"><i></i><b>38 <small>/ 40</small></b></div><div class="bar c-blue" style="--v:.265"><i></i><b>26 <small>/ 27</small></b></div></div></div>
+      <div class="row" style="--rp:8px"><div class="lbl">Qwen3.8-27B</div>
+        <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.88"><i></i><b>88</b></div><div class="bar c-red" style="--v:.96"><i></i><b>96</b></div></div></div>
+      <div class="row" style="--rp:8px"><div class="lbl">Qwen4-35B-A3B</div>
+        <div class="bars"><div class="bar" style="--v:.56"><i></i><b>56</b></div><div class="bar c-blue" style="--v:.78"><i></i><b>78</b></div><div class="bar c-red" style="--v:.85"><i></i><b>85</b></div></div></div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[9] Banerjee et al., ICML 2025</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到“为什么不直接每题都推理”时使用。大模型推理收益很大；3B 和 GLM 每题都推理反而下降。门控的作用是只在验证器标记的题上推理，避开下降的部分。</aside>
+</section>
+
+</main>
+<div id="notes"></div>
+<div class="hint" id="hint">→ / 空格 翻页 · N 讲稿 · F 全屏</div>
+<script>
+const S=[...document.querySelectorAll('.slide')],deck=document.getElementById('deck'),notes=document.getElementById('notes');
+const main=S.filter(s=>!s.hasAttribute('data-backup')).length;let i=0;
+S.forEach((s,j)=>{const p=s.querySelector('.pg');if(p)p.textContent=s.hasAttribute('data-backup')?'备用 '+(j-main+1):(j+1)+' / '+main});
+function fit(){const nh=document.body.classList.contains('show-notes')?170:0;
+  document.documentElement.style.setProperty('--k',Math.min(innerWidth/1280,(innerHeight-nh)/720));
+  deck.style.top=((innerHeight-nh)/2)+'px'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+  const a=S[i].querySelector('.notes');notes.textContent=a?a.textContent.trim():'';history.replaceState(null,'','#'+(i+1))}
+addEventListener('keydown',e=>{const k=e.key;
+  if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'||k===' '||k==='Enter'){go(i+1);e.preventDefault()}
+  else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace'){go(i-1);e.preventDefault()}
+  else if(k==='Home')go(0);else if(k==='End')go(S.length-1)
+  else if(k==='n'||k==='N'){document.body.classList.toggle('show-notes');fit()}
+  else if(k==='f'||k==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+  document.getElementById('hint').classList.add('off')});
+addEventListener('resize',fit);addEventListener('hashchange',()=>go((parseInt(location.hash.slice(1))||1)-1));
+fit();go((parseInt(location.hash.slice(1))||1)-1);setTimeout(()=>document.getElementById('hint').classList.add('off'),6000);
+</script>
+</body>
+</html>
