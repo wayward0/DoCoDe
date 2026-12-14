@@ -1,6 +1,7 @@
 """Think only when the verifier objects: L0 first, L4 for the tasks it flags (CPU, offline).
 
     .venv-eval/bin/python scripts/gated_reasoning.py
+    .venv-eval/bin/python scripts/gated_reasoning.py LEVEL RUN [RUN ...]   # print only, e.g. L4p for repeats
 
 For each model: answer every task directly (L0); check each answer with the
 checker and the gold-free verifiers of docode.verify; only where one of them
@@ -87,7 +88,20 @@ def gate(run: Path, level: str, keep: set[int] | None = None, description: bool 
     }
 
 
+def show_runs(level: str, names: list[str]) -> int:
+    for name in names:
+        floor_tile = "floor-tile" in name
+        r = gate(ROOT / "experiments/runs" / name, level, intact_floor_tile() if floor_tile else None,
+                 description=floor_tile)
+        print(f"{name}: flagged {r['flagged']} (right {r['flagged_right']}), L0 / always / gated "
+              + " / ".join(f"{r['equiv'][k]:.0f}%" for k in ("L0", "always", "gated"))
+              + f", +{r['fixed']}/-{r['broken']}, p={r['p']:.2g}")
+    return 0
+
+
 def main() -> int:
+    if len(sys.argv) > 2:
+        return show_runs(sys.argv[1], sys.argv[2:])
     results, lines = [], ["| model | reasoning | verifier | flagged | L0 | always reason | **gated** "
                           "| tokens/task L0 / always / gated | gated vs L0 |", "|---|---|---|---|---|---|---|---|---|"]
     for label, run_name, variants in MODELS:

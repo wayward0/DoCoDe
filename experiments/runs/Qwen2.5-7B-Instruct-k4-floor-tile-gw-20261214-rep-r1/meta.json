@@ -1,0 +1,45 @@
+{
+  "model": "Qwen2.5-7B-Instruct",
+  "gateway": true,
+  "shots": 4,
+  "subset": "floor-tile",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 15.2,
+      "tokens": 17550,
+      "max_tokens": 1024
+    },
+    "L1": {
+      "seconds": 17.2,
+      "tokens": 17551,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 16.1,
+      "tokens": 17583,
+      "max_tokens": 1024
+    },
+    "L3": {
+      "seconds": 14.6,
+      "tokens": 17677,
+      "max_tokens": 1024
+    },
+    "L3n": {
+      "seconds": 73.1,
+      "tokens": 91368,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 32.7,
+      "tokens": 34970,
+      "max_tokens": 1024
+    }
+  },
+  "server_fingerprints": [
+    "vllm-0.35.0-380aa16c"
+  ],
+  "date": "2026-12-14 19:50"
+}

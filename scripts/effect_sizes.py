@@ -91,6 +91,10 @@ def main() -> int:
     lines = ["| setting | " + " | ".join(f"{l} − L0 [95% CI]" for l in levels) + " |",
              "|---|" + "---|" * len(levels)]
     pooled = {level: [0, 0, 0, 0] for level in levels}
+    # A model that gets 0-1 of 100 tasks right cannot show a change either way; its pairs
+    # only narrow the pooled interval. The second pooled row leaves such models out.
+    floor = {"Qwen2.5-0.5B", "Qwen2.5-1.5B"}
+    informative = {level: [0, 0, 0, 0] for level in levels}
     for label, run, keep in settings:
         if run in missing:
             continue
@@ -101,12 +105,15 @@ def main() -> int:
                 row.append("-")
                 continue
             pooled[level] = [a + b for a, b in zip(pooled[level], c)]
+            if label not in floor:
+                informative[level] = [a + b for a, b in zip(informative[level], c)]
             d, lo, hi = paired_difference(*c)
             row.append(f"{100 * d:+.0f} [{100 * lo:+.0f}, {100 * hi:+.0f}]")
         lines.append(f"| {label} | " + " | ".join(row) + " |")
-    lines.append("| **all settings pooled** | " + " | ".join(
-        "{:+.1f} [{:+.1f}, {:+.1f}] (n={})".format(*(100 * x for x in paired_difference(*pooled[l])), sum(pooled[l]))
-        for l in levels) + " |")
+    for title, cell in (("all settings pooled", pooled), ("pooled without 0.5B / 1.5B", informative)):
+        lines.append(f"| **{title}** | " + " | ".join(
+            "{:+.1f} [{:+.1f}, {:+.1f}] (n={})".format(*(100 * x for x in paired_difference(*cell[l])), sum(cell[l]))
+            for l in levels) + " |")
     text = "\n".join(lines)
     (ROOT / "experiments/effect_sizes.md").write_text(text + "\n")
     print(text)
