@@ -106,6 +106,11 @@ td b.hi{color:var(--red)}
 .q .t small{display:block;font-size:15.5px;color:var(--ink2);font-weight:400;margin-top:3px}
 .q .w{font-size:14px;color:var(--ink2);white-space:nowrap}
 
+/* requirement strip */
+.reqs{display:grid;grid-template-columns:repeat(3,1fr);column-gap:28px;margin-top:20px;padding-top:14px;border-top:1.5px solid var(--ink)}
+.reqs h3{font-size:15px;color:var(--blue);font-weight:700;margin-bottom:4px}
+.reqs p{font-size:16px;line-height:1.5}
+
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(var(--n,3),1fr);column-gap:0}
 .step{position:relative;padding:0 22px 0 0}
@@ -152,13 +157,12 @@ body.show-notes #notes{display:block}
   <div class="rule"></div>
   <p class="by">结题汇报 · 徐宇航 · 2026 年 12 月 15 日 · 项目代号 DoCoDe</p>
   <div class="facts"><span><b>8</b>个模型</span><span><b>3</b>个规划领域</span><span><b>134</b>项自动测试</span></div>
-  <aside class="notes">（约 30 秒）各位老师同学好。我的题目是课程题目十三，神经符号规划。项目做的是把自然语言任务翻译成规划语言 PDDL，交给符号规划器求解，并且让整个过程可以核对。今天汇报系统、四个研究问题的答案，以及贡献。</aside>
+  <aside class="notes">（约 15 秒）各位老师同学好，我汇报题目十三：神经符号规划。项目把自然语言任务翻译成规划语言 PDDL，交给符号规划器求解，并让全过程可以核对。</aside>
 </section>
-
 <!-- 2 -->
 <section class="slide">
-  <div class="kicker">系统</div>
-  <h2>系统：翻译、验证、规划、执行、重规划，每一步可核对</h2>
+  <div class="kicker">系统与研究问题</div>
+  <h2>一条可核对的管线，沿途四个研究问题</h2>
   <div class="body" style="--z:1;justify-content:center">
     <svg viewBox="0 0 1152 452" width="1152" height="452" role="img" aria-label="系统管线：自然语言任务经大模型翻译为 PDDL，符号验证通过后由 Fast Downward 求最优计划并执行；验证未通过时大模型重新推理，执行失败时依据现场观察改写状态并重新规划；全程写入审计记录。">
       <defs>
@@ -228,75 +232,33 @@ body.show-notes #notes{display:block}
       <text x="312" y="406" font-size="17.5" fill="#1F2329">每一步写入审计记录：输入、检查结果、计划、每条前置条件的来源、动作的中文说明</text>
       <!-- legend -->
       <g font-size="14.5" fill="#5F6670">
-        <rect x="0" y="252" width="14" height="14" rx="2" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/><text x="22" y="264">大模型（神经）</text>
-        <rect x="0" y="280" width="14" height="14" rx="2" fill="#fff" stroke="#9A0001" stroke-width="1.5"/><text x="22" y="292">符号程序（确定性）</text>
+        <rect x="1024" y="252" width="14" height="14" rx="2" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/><text x="1046" y="264">大模型</text>
+        <rect x="1024" y="280" width="14" height="14" rx="2" fill="#fff" stroke="#9A0001" stroke-width="1.5"/><text x="1046" y="292">符号程序</text>
+      </g>
+      <!-- research questions -->
+      <text x="0" y="200" font-size="15" font-weight="700" fill="#9A0001" letter-spacing="1.5">四个研究问题</text>
+      <g font-size="15.5" fill="#1F2329">
+        <text x="30" y="232">语法约束能让翻译语义正确吗？</text>
+        <text x="30" y="261">不看答案，能发现多少语义错误？</text>
+        <text x="30" y="290">怎样用最少的推理把错误改对？</text>
+        <text x="30" y="319">执行失败后，需要什么信息才能恢复？</text>
+      </g>
+      <g fill="#9A0001">
+        <circle cx="11" cy="227" r="10.5"/><circle cx="11" cy="256" r="10.5"/><circle cx="11" cy="285" r="10.5"/><circle cx="11" cy="314" r="10.5"/>
+        <circle cx="190.75" cy="62.75" r="12"/><circle cx="400.75" cy="62.75" r="12"/><circle cx="400.75" cy="238.75" r="12"/><circle cx="630.75" cy="238.75" r="12"/>
+      </g>
+      <g fill="#fff" font-weight="700" text-anchor="middle" font-size="13">
+        <text x="11" y="231.5">1</text><text x="11" y="260.5">2</text><text x="11" y="289.5">3</text><text x="11" y="318.5">4</text>
+        <text x="190.75" y="67.5" font-size="14">1</text><text x="400.75" y="67.5" font-size="14">2</text><text x="400.75" y="243.5" font-size="14">3</text><text x="630.75" y="243.5" font-size="14">4</text>
       </g>
     </svg>
   </div>
-  <div class="foot"><span class="cite">文献：[1] Liu et al., 2023 · [2] Kambhampati et al., ICML 2024 · [17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）先看系统全貌。题目有三项要求，对应图上的三个标签。
-蓝框是大模型，红框是确定性的符号程序。大模型负责读懂任务、写出 PDDL；符号程序负责检查、求最优计划、执行。
-两条回路是项目的重点：验证不通过时，只让这道题重新推理；执行失败时，把现场观察交给模型改写状态，再由规划器重新求最优解。
-底部是第三项要求：每一步都写入审计记录。后面每个环节各有一组实验。</aside>
+  <div class="foot"><span class="cite">文献：[1] Liu et al., 2023 · [2] Kambhampati et al., ICML 2024 · [3] Zuo et al., NAACL 2025 · [17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
+  <aside class="notes">（约 50 秒）先看系统和问题。出发点是 Planetarium 基准的发现：GPT-4o 写的 PDDL，96% 格式合法，只有 25% 意思正确。
+图上蓝框是大模型，红框是确定性的符号程序。模型把任务翻译成 PDDL；符号程序检查、求最优计划并执行。
+两条回路是重点：验证不通过，只让这道题重新推理；执行失败，把现场观察交给模型改写状态，再重新规划。全程写入审计记录。
+沿这条管线有四个研究问题，就是图上的 1 到 4，下面每个问题一页。</aside>
 </section>
-
-<!-- 3 -->
-<section class="slide">
-  <div class="kicker">研究问题</div>
-  <h2>四个研究问题，对应管线的四个环节</h2>
-  <div class="body">
-    <div class="split" style="--a:1fr;--b:1.75fr">
-      <div class="stack" style="--g:26px">
-        <div class="stat"><div class="v" style="font-size:58px">96% <span style="font-size:.6em;color:var(--ink2)">→</span> 25%</div>
-          <div class="l">GPT-4o 在 Planetarium 基准上：<b>96%</b> 的输出可以解析，只有 <b>25%</b> 与标准答案语义等价<sup class="c">[3]</sup></div></div>
-        <p class="lede" style="font-size:17px">语法约束解码被列为值得检验的方向<sup class="c">[4]</sup>；在 PDDL 生成上，此前只有一项实测：一个任务上不变，另一个任务上降为零<sup class="c">[7]</sup>。</p>
-      </div>
-      <div>
-        <div class="q"><span class="n">1</span><span class="t">语法约束能让翻译在语义上正确吗？<small>五级约束，对照语法提示与生成后修补</small></span><span class="w">翻译</span></div>
-        <div class="q"><span class="n">2</span><span class="t">不看标准答案，符号检查能发现多少语义错误？<small>状态不变量、可解性、描述核对</small></span><span class="w">验证</span></div>
-        <div class="q"><span class="n">3</span><span class="t">发现错误之后，怎样用最少的推理把它改对？<small>验证器门控：只让被标记的题重新推理</small></span><span class="w">推理</span></div>
-        <div class="q"><span class="n">4</span><span class="t">计划执行失败时，模型需要什么信息才能恢复？<small>三级执行反馈，符号规划器求最优重规划</small></span><span class="w">重规划</span></div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [4] Huang &amp; Zhang, ACL 2025 · [7] Kagitha et al., arXiv 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）问题的出发点是左边这组数字：GPT-4o 写的 PDDL，96% 格式合法，只有 25% 意思是对的。所以格式和语义是两件事。
-题目的思路是用语法约束保证翻译质量，这正是问题一要检验的。后三个问题沿着管线往下走：错误怎么发现，发现之后怎么改，执行失败之后怎么恢复。
-后面每个问题用一到两页回答。</aside>
-</section>
-
-<!-- 4 -->
-<section class="slide">
-  <div class="kicker">实验设置</div>
-  <h2>8 个模型、3 个规划领域、两级指标，关键对比各运行两次</h2>
-  <div class="body">
-    <div class="split" style="--a:1.45fr;--b:1fr">
-      <table>
-        <tr><td class="k">数据</td><td>Planetarium 测试集<sup class="c">[3]</sup>分层抽样：积木世界与搬球共 100 题，铺地砖 100 题（带类型）</td></tr>
-        <tr><td class="k">模型</td><td>Qwen2.5-0.5B / 1.5B / 3B / 7B · Qwen3-4B · Qwen3.8-27B · Qwen4-35B-A3B · GLM-4-9B</td></tr>
-        <tr><td class="k">对照</td><td>语法写进提示<sup class="c">[6]</sup> · 生成后补括号与改谓词名 · 校验器反馈修复 · 模型自查</td></tr>
-        <tr><td class="k">指标</td><td><b>语义等价</b>：与标准答案图同构<sup class="c">[3]</sup><br><b>端到端成功</b>：计划在真实环境中逐步执行并达到目标</td></tr>
-        <tr><td class="k">统计</td><td>逐题配对，精确 McNemar 检验；配对差的 95% 置信区间<sup class="c">[19]</sup>；贪心解码，4 个示例</td></tr>
-      </table>
-      <div>
-        <div class="chead"><b>约束层级</b><span>逐级加强</span></div>
-        <table style="font-size:16px">
-          <tr><td class="k" style="color:var(--red)">L0</td><td>无约束</td></tr>
-          <tr><td class="k" style="color:var(--red)">L1</td><td>通用 PDDL 语法<sup class="c">[5]</sup></td></tr>
-          <tr><td class="k" style="color:var(--red)">L2</td><td>领域语法：只允许 domain 中的谓词与参数个数</td></tr>
-          <tr><td class="k" style="color:var(--red)">L3</td><td>对象条件：两阶段，参数限于已声明对象<sup class="c">[10,11]</sup></td></tr>
-          <tr><td class="k" style="color:var(--red)">L4</td><td>先推理，再在 L2 语法下作答<sup class="c">[9]</sup></td></tr>
-        </table>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">文献：[3] Zuo et al. 2025 · [5] Geng et al. 2023 · [6] Wang et al. 2023 · [9] Banerjee et al. 2025 · [10] Mündler et al. 2025 · [11] Zhang et al. 2026 · [19] Newcombe 1998</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）设置只讲三点。
-第一，数据来自 Planetarium，它能自动判断生成的问题和标准答案是不是同一个意思，这是主指标。我们另加了端到端指标：计划真的执行到目标才算成功。
-第二，8 个模型，从 0.5B 到 35B，其中 GLM 是非 Qwen 家族。
-第三，右边是约束层级，从不约束到按领域、按对象约束，L4 是先推理再约束。所有对比逐题配对检验，关键对比都跑两次。</aside>
-</section>
-
 <!-- 5 -->
 <section class="slide">
   <div class="kicker">问题一 · 语法约束</div>
@@ -335,17 +297,286 @@ body.show-notes #notes{display:block}
     </div>
   </div>
   <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [7] Kagitha et al., arXiv 2025 · [19] Newcombe, Statistics in Medicine 1998</span><span class="pg"></span></div>
-  <aside class="notes">（约 1.5 分钟）问题一的答案在这一页。
-左列是格式合规：红条比灰条长，约束按构造消除了格式错误，3B 从 88 到 100。
-右列是语义等价：两根条一样长，每个模型都是如此。
-把 8 组设置的 600 对输出合并，效应是 +1.0 个百分点，区间跨过零，上限约 2 个点。
-原因在右边：27B 的 28 个错误全部格式合规。模型越强，格式错误越少，剩下的都是语义错误。
-如果被问到约束有没有显著起效的设置：有一组，Qwen3-4B 在铺地砖上 44 到 52，下一页专门讲。</aside>
+  <aside class="notes">（约 45 秒）问题一：语法约束能让翻译在语义上正确吗？
+左列是格式合规：红条比灰条长，约束消除了格式错误。右列是语义等价：两根条一样长，六个模型都如此。
+合并 600 对输出，效应是加 1.0 个百分点，区间跨过零。
+原因在右边：27B 的 28 个错误全部格式合规，它们是语义错误，语法作用不到。
+如果被问到细节：与语法提示、补括号的对照在备用 13，约束何时有害的机理在备用 14。</aside>
 </section>
-
-<!-- 6 -->
+<!-- 8 -->
 <section class="slide">
-  <div class="kicker">问题一 · 与简单做法对照</div>
+  <div class="kicker">问题二 · 符号验证</div>
+  <h2>不看标准答案的符号检查发现大部分语义错误，零误报</h2>
+  <div class="body" style="--z:1.15">
+    <div class="split" style="--a:1fr;--b:1.08fr;column-gap:48px">
+      <div>
+        <div class="chead"><b>三项检查</b><span>输入只有任务描述与模型的答案</span></div>
+        <table style="font-size:16.5px">
+          <tr><td class="k">状态不变量</td><td>所述世界是否可能存在。<br><code>(on-table b4)</code> 与 <code>(on b4 b1)</code> 同时出现：b4 同时在两个位置</td></tr>
+          <tr><td class="k">可解性</td><td>规划器能否从初始状态到达目标。<br>目标要求一块积木上压两块：证明无解</td></tr>
+          <tr><td class="k">描述核对</td><td>与描述中写明的内容是否一致。<br>描述为 3 行 2 列的网格，答案缺 <code>(up tile2 tile4)</code></td></tr>
+        </table>
+        <div class="stat" style="margin-top:20px"><div class="v">0<small>次误报</small></div>
+          <div class="l">300 道标准答案、6172 道铺地砖标准答案，以及全部运行中的正确答案</div></div>
+      </div>
+      <div class="chart" role="img" aria-label="格式合规但语义错误的输出中，被符号检查发现的比例。">
+        <div class="chead"><span><b>被发现的语义错误</b> · 格式合规但答错的输出</span></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen2.5-3B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.96;--tip:130px"><i></i><b>96% <small>68 / 71</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen2.5-7B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.74;--tip:130px"><i></i><b>74% <small>64 / 87</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen3-4B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.80;--tip:130px"><i></i><b>80% <small>45 / 56</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen3.8-27B<small>积木 + 搬球</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.86;--tip:130px"><i></i><b>86% <small>24 / 28</small></b></div></div></div>
+        <div class="row" style="--lw:190px"><div class="lbl">Qwen3.8-27B<small>铺地砖 · 描述核对</small></div>
+          <div class="bars"><div class="bar" style="--v:.04;--tip:130px"><i></i><b>4% <small>加入前</small></b></div><div class="bar c-red" style="--v:.43;--tip:130px"><i></i><b>43% <small>加入后</small></b></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [16] Rosa et al., arXiv 2026</span><span class="pg"></span></div>
+  <aside class="notes">（约 40 秒）问题二：这些语义错误能不能在运行时发现？
+我们用三项不看标准答案的符号检查：世界是否可能存在，目标能否达到，是否与描述一致。
+右边：积木和搬球上，74% 到 96% 的语义错误被发现。
+左下角更关键：零误报。正确答案一次都没有被标记，这是下一页的前提。</aside>
+</section>
+<!-- 9 -->
+<section class="slide">
+  <div class="kicker">问题三 · 验证器门控推理</div>
+  <h2>由验证器决定何时推理：同样的正确率，三成的 token</h2>
+  <div class="body">
+    <div class="split" style="--a:1.75fr;--b:1fr">
+      <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
+        <div class="chead"><span><b>语义等价题数</b> · 每组 100 题</span>
+          <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 铺地砖 50 题，按 %</small></div>
+          <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>原生思考 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>提示式分析 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.47"><i></i><b>47</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen2.5-7B<small>提示式分析 · 两次运行</small></div>
+          <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
+        <p class="lede" style="font-size:15.5px;margin-top:12px">门控：直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。</p>
+      </div>
+      <div class="stack" style="--g:20px;padding-top:4px">
+        <div class="stat"><div class="v">31%</div>
+          <div class="l">27B 门控所用 token 占每题都推理的比例：每题 <b>1160</b> 对 <b>3744</b></div></div>
+        <div class="card"><h3>端到端同样成立</h3><p>Qwen4 任务成功数 47–50 → <b style="color:var(--red)">63–65</b>，五次对比 p ≤ 0.007。</p></div>
+        <div class="take">验证器零误报，推理<b>只落在答错的题上</b>。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">端到端：积木 + 搬球 100 题 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 60 秒）问题三是核心方法：验证器门控推理。模型先直接作答，符号检查过一遍，只有被标记的题才重新推理。
+灰色是直接作答，蓝色是每题都推理，红色是门控。
+第一行 27B：门控和每题都推理同样是 96，token 只用 31%。
+下面的小模型，每题都推理没有收益甚至下降，门控仍然上升。原因是验证器零误报，推理只落在答错的题上。
+放到完整管线里同样成立：Qwen4 的任务成功数从 47 到 50，提高到 63 到 65，五次对比都显著。
+如果被问到细节：端到端的五次对比和 GLM 的结果在备用 15，各模型每题都推理的效果在备用 16。</aside>
+</section>
+<!-- 11 -->
+<section class="slide">
+  <div class="kicker">问题四 · 重规划</div>
+  <h2>重规划需要一次现场观察：恢复数从 0 升至 65</h2>
+  <div class="body">
+    <div class="split" style="--a:1.55fr;--b:1fr">
+      <div class="chart" role="img" aria-label="四个模型在两种反馈下的恢复题数，共 97 题。">
+        <div class="chead"><span><b>恢复的题数</b> · 共 97 题</span>
+          <span class="lg"><span><i></i>只告知不成立的前置条件</span><span><i class="c-red"></i>再给一次局部观察</span></span></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen4-35B-A3B</div>
+          <div class="bars"><div class="bar" style="--v:0;--tip:120px" data-tip="只告知失败的动作：1 / 1"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.68;--tip:120px"><i></i><b>65 <small>/ 67</small></b></div></div></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">GLM-4-9B</div>
+          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.165;--tip:120px"><i></i><b>16 <small>/ 16</small></b></div></div></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen2.5-3B</div>
+          <div class="bars"><div class="bar" style="--v:.005;--tip:120px"><i></i><b>0 <small>/ 1</small></b></div><div class="bar c-red" style="--v:.077;--tip:120px"><i></i><b>7 <small>/ 8</small></b></div></div></div>
+        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen3-4B</div>
+          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.062;--tip:120px"><i></i><b>6 <small>/ 6</small></b></div></div></div>
+        <div class="codebox" style="margin-top:18px;font-size:13.5px"><span class="zh dim">反馈</span>  Step 1 cannot be executed: (on b2 b1) should be true
+<span class="zh dim">观察</span>  <span class="ok">what is actually true: (clear b1) (on-table b2)</span></div>
+      </div>
+      <div class="stack" style="--g:18px;padding-top:4px">
+        <div class="card"><h3>分工</h3><p>大模型把观察写回状态；Fast Downward 从当前状态重新求最优计划。</p></div>
+        <div class="card"><h3>执行反馈也修正翻译错误</h3><p>铺地砖 50 题：翻译语义等价 39 题，端到端成功 50 题。</p></div>
+        <div class="card"><h3>改写时的语法约束</h3><p>加约束恢复 65 / 67 题，不加 72 / 68 题，同一量级。</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">两次运行，至多两轮改写 · 文献：[14] Mahdavi et al., NeurIPS 2024 · [15] Gong et al., Findings of ACL 2026 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
+  <aside class="notes">（约 40 秒）问题四：计划执行失败后，模型需要什么才能恢复？
+灰条：只告诉模型哪条前置条件不成立，四个模型几乎都是 0。
+红条：再给一次失败处的局部观察，Qwen4 恢复 65 到 67 道。
+所以分工是：大模型把观察写回状态，最优计划由 Fast Downward 重新求出。</aside>
+</section>
+<!-- 12 -->
+<section class="slide">
+  <div class="kicker">可审计记录</div>
+  <h2>每一步都有出处：任务 20027 从失败到恢复的审计记录</h2>
+  <div class="body" style="--z:1.13">
+    <div class="steps" style="--n:4">
+      <div class="step"><div class="n">第一步</div><h3>翻译与验证</h3><p>输入：5 块积木分成两座塔，交换除底块外的全部积木。符号验证通过，最优计划 <b>10 步</b>，求解 0.16 秒。</p></div>
+      <div class="step"><div class="n">第二步</div><h3>执行失败</h3><p>第 1 步 <code>(unstack b2 b1)</code> 的前置条件 <code>(on b2 b1)</code> 不成立：真实环境里 b2 在桌上。</p></div>
+      <div class="step"><div class="n">第三步</div><h3>观察与改写</h3><p>观察到 <code>(clear b1)</code>、<code>(on-table b2)</code>。模型据此改写 <code>:init</code>，改动三条事实。</p></div>
+      <div class="step"><div class="n">第四步</div><h3>重新规划</h3><p>改写后的状态通过检查，最优计划 <b>8 步</b>，在真实环境中全部执行，目标达成。</p></div>
+    </div>
+    <div class="split" style="--a:1fr;--b:1.42fr;margin-top:22px;column-gap:24px;align-items:stretch">
+      <div class="codebox"><span class="zh dim">模型对 :init 的改动</span>
+<span class="ok">+ (clear b1)</span>
+<span class="bad">− (on b2 b1)</span>
+<span class="ok">+ (on-table b2)</span>
+
+<span class="zh dim">新的最优计划（8 步）</span>
+1 (unstack b5 b4)   5 (pickup b2)
+2 (putdown b5)      6 (stack b2 b3)
+3 (unstack b4 b3)   7 (pickup b5)
+4 (stack b4 b1)     8 (stack b5 b4)</div>
+      <div class="codebox"><span class="zh dim">新计划的逐步证明（节选，由符号推导生成）</span>
+<span class="ok">✓</span> <span class="zh">第 3 步</span> (unstack b4 b3)  <span class="zh">把积木 b4 从积木 b3 上取下</span>
+    (on b4 b3)    <span class="zh dim">← 改写后的当前状态</span>
+    (clear b4)    <span class="zh dim">← 第 1 步的效果</span>
+    (arm-empty)   <span class="zh dim">← 第 2 步的效果</span>
+<span class="ok">✓</span> <span class="zh">第 4 步</span> (stack b4 b1)    <span class="zh">把手中的积木 b4 叠到积木 b1 上</span>
+    (clear b1)    <span class="zh dim">← 改写后的当前状态</span>
+    (holding b4)  <span class="zh dim">← 第 3 步的效果</span>
+<span class="ok">✓</span> <span class="zh">目标</span> (on b4 b1)        <span class="zh dim">← 第 4 步的效果</span>
+<span class="zh dim">每题一份这样的记录，全部运行共 4400 份</span></div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">Qwen4-35B-A3B · 规划器：Fast Downward，A* + LM-cut（可采纳启发式，保证最短） · 文献：[17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
+  <aside class="notes">（约 35 秒）题目的第三项要求是可审计的逻辑证明，用一道真实的题来看。
+计划第一步就失败了：环境里 b2 其实在桌上。模型根据观察改了三条事实，规划器重新给出 8 步的最优计划，执行到目标。
+右下是证明的节选：每一条前置条件都标明来源，是当前状态，还是第几步的效果。这些内容全部由符号推导生成，不经过大模型。每道题一份，全部运行共 4400 份。</aside>
+</section>
+<!-- 13 -->
+<section class="slide">
+  <div class="kicker">结论</div>
+  <h2>约束保证格式，验证发现错误，推理与观察完成修正</h2>
+  <div class="body" style="--z:1.16">
+    <table style="font-size:18.5px;--tp:10px">
+      <tr><th style="width:25%">研究问题</th><th>回答</th><th style="width:28%">关键数字</th></tr>
+      <tr><td><b>1</b>　语法约束与语义正确</td><td>语法约束保证格式合法；语义等价率不随之提高</td><td class="num"><b class="hi">+1.0</b> 个百分点 [−0.3, +2.3]</td></tr>
+      <tr><td><b>2</b>　发现语义错误</td><td>三项不看答案的符号检查发现大部分语义错误，零误报</td><td class="num"><b class="hi">74%–96%</b> 被发现</td></tr>
+      <tr><td><b>3</b>　用最少的推理改对</td><td>由验证器决定哪些题重新推理；端到端同样成立</td><td class="num"><b class="hi">31%</b> 的 token 达到 96%<br>成功数 47–50 → <b class="hi">63–65</b></td></tr>
+      <tr><td><b>4</b>　执行失败后恢复</td><td>一次现场观察即可恢复；最优重规划由符号规划器保证</td><td class="num">恢复数 0 → <b class="hi">65</b>（97 题）</td></tr>
+    </table>
+    <div class="reqs">
+      <div><h3>题目要求一 · 鲁棒翻译</h3><p>语法约束保证格式；验证与门控修正语义</p></div>
+      <div><h3>题目要求二 · 计划–执行–重规划</h3><p>按现场观察改写状态，再求最优计划</p></div>
+      <div><h3>题目要求三 · 可审计证明</h3><p>每题一份逐步证明，共 4400 份</p></div>
+    </div>
+    <div class="take" style="margin-top:24px;font-size:21.5px;line-height:1.5">符号系统最有效的位置：<b>检查模型描述的世界是否成立，并决定何时让它重新思考。</b></div>
+  </div>
+  <div class="foot"><span class="cite">数据：Planetarium 测试集分层抽样，积木世界、搬球、铺地砖三个领域 · [3] Zuo et al., NAACL 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 45 秒）总结。
+一，语法约束保证格式，不提高语义正确率。
+二，符号检查不看答案就能发现大部分语义错误，零误报。
+三，由验证器决定何时推理：三成的 token 达到同样的正确率，端到端成功数提高 15 左右。
+四，执行失败后，一次现场观察就能恢复。
+题目的三项要求都已覆盖，对应关系在表格下面。
+合成一句话：符号系统最有用的地方，是检查模型描述的世界成不成立，并决定什么时候让它重新思考。谢谢大家。</aside>
+</section>
+<!-- 15 -->
+<section class="slide end">
+  <img class="logo" src="data:image/png;base64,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" alt="中国人民大学">
+  <h1>谢谢，请各位老师同学提问</h1>
+  <div class="rule"></div>
+  <p>代码与全部实验记录：github.com/wayward0/DoCoDe<br>徐宇航 · 课程题目十三 · 2026 年 12 月 15 日</p>
+  <aside class="notes">谢谢大家，请提问。
+备用页（输入页码再按回车可直接跳转）：
+11 研究问题与出发点　12 实验设置　13 与语法提示、补括号的对照　14 约束的位置（机理）
+15 端到端五次对比与 GLM　16 各模型每题都推理的效果　17 四项贡献
+18 评测方法上的三个发现　19 小模型重复实验</aside>
+</section>
+<!-- 16 -->
+<section class="slide">
+  <div class="kicker">参考文献</div>
+  <h2 style="font-size:28px">参考文献</h2>
+  <div class="body" style="margin-top:16px;--z:1.07">
+    <div class="refs">
+      <p><b>[1]</b>Liu et al. LLM+P: Empowering Large Language Models with Optimal Planning Proficiency. <i>arXiv:2304.11477</i>, 2023.</p>
+      <p><b>[2]</b>Kambhampati et al. LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. <i>ICML</i>, 2024.</p>
+      <p><b>[3]</b>Zuo et al. Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages. <i>NAACL</i>, 2025.</p>
+      <p><b>[4]</b>Huang &amp; Zhang. On the Limit of Language Models as Planning Formalizers. <i>ACL</i>, 2025.</p>
+      <p><b>[5]</b>Geng et al. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning. <i>EMNLP</i>, 2023.</p>
+      <p><b>[6]</b>Wang et al. Grammar Prompting for Domain-Specific Language Generation with Large Language Models. <i>NeurIPS</i>, 2023.</p>
+      <p><b>[7]</b>Kagitha et al. Unifying Inference-Time Planning Language Generation. <i>arXiv:2505.14763</i>, 2025.</p>
+      <p><b>[8]</b>Beurer-Kellner et al. Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation. <i>ICML</i>, 2024.</p>
+      <p><b>[9]</b>Banerjee et al. CRANE: Reasoning with Constrained LLM Generation. <i>ICML</i>, 2025.</p>
+      <p><b>[10]</b>Mündler et al. Type-Constrained Code Generation with Language Models. <i>PLDI</i>, 2025.</p>
+      <p><b>[11]</b>Zhang et al. Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments. <i>arXiv:2607.18357</i>, 2026.</p>
+      <p><b>[12]</b>Yue et al. Large Language Model Cascades with Mixture of Thoughts Representations for Cost-efficient Reasoning. <i>ICLR</i>, 2024.</p>
+      <p><b>[13]</b>Tu et al. Learning When to Think: Shaping Adaptive Reasoning in R1-Style Models via Multi-Stage RL. <i>NeurIPS</i>, 2025.</p>
+      <p><b>[14]</b>Mahdavi et al. Leveraging Environment Interaction for Automated PDDL Translation and Planning with Large Language Models. <i>NeurIPS</i>, 2024.</p>
+      <p><b>[15]</b>Gong et al. Iterative Formalization and Planning in Partially Observable Environments (PDDLego+). <i>Findings of ACL</i>, 2026.</p>
+      <p><b>[16]</b>Rosa et al. Grounded Evaluation and Repair for NL-to-PDDL Problem Generation. <i>arXiv:2609.09898</i>, 2026.</p>
+      <p><b>[17]</b>Helmert. The Fast Downward Planning System. <i>Journal of Artificial Intelligence Research</i> 26, 2006.</p>
+      <p><b>[18]</b>Helmert &amp; Domshlak. Landmarks, Critical Paths and Abstractions: What's the Difference Anyway? <i>ICAPS</i>, 2009.</p>
+      <p><b>[19]</b>Newcombe. Improved Confidence Intervals for the Difference between Binomial Proportions Based on Paired Data. <i>Statistics in Medicine</i> 17, 1998.</p>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">模型：Qwen2.5 / Qwen3 / Qwen3.8 / Qwen4 系列（阿里云），GLM-4-9B-0414（智谱）；推理服务：vLLM</span><span class="pg"></span></div>
+  <aside class="notes">页面上的引用编号都对应这一页。按出现顺序：形式化管线 [1]–[4]，解码时约束 [5]–[11]，按需推理 [12][13]，反馈与重规划 [14]–[16]，规划器与统计方法 [17]–[19]。</aside>
+</section>
+<!-- 3 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 研究问题</div>
+  <h2>四个研究问题，对应管线的四个环节</h2>
+  <div class="body">
+    <div class="split" style="--a:1fr;--b:1.75fr">
+      <div class="stack" style="--g:26px">
+        <div class="stat"><div class="v" style="font-size:58px">96% <span style="font-size:.6em;color:var(--ink2)">→</span> 25%</div>
+          <div class="l">GPT-4o 在 Planetarium 基准上：<b>96%</b> 的输出可以解析，只有 <b>25%</b> 与标准答案语义等价<sup class="c">[3]</sup></div></div>
+        <p class="lede" style="font-size:17px">语法约束解码被列为值得检验的方向<sup class="c">[4]</sup>；在 PDDL 生成上，此前只有一项实测：一个任务上不变，另一个任务上降为零<sup class="c">[7]</sup>。</p>
+      </div>
+      <div>
+        <div class="q"><span class="n">1</span><span class="t">语法约束能让翻译在语义上正确吗？<small>五级约束，对照语法提示与生成后修补</small></span><span class="w">翻译</span></div>
+        <div class="q"><span class="n">2</span><span class="t">不看标准答案，符号检查能发现多少语义错误？<small>状态不变量、可解性、描述核对</small></span><span class="w">验证</span></div>
+        <div class="q"><span class="n">3</span><span class="t">发现错误之后，怎样用最少的推理把它改对？<small>验证器门控：只让被标记的题重新推理</small></span><span class="w">推理</span></div>
+        <div class="q"><span class="n">4</span><span class="t">计划执行失败时，模型需要什么信息才能恢复？<small>三级执行反馈，符号规划器求最优重规划</small></span><span class="w">重规划</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [4] Huang &amp; Zhang, ACL 2025 · [7] Kagitha et al., arXiv 2025</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到选题出发点或四个问题的由来时使用。问题的出发点是左边这组数字：GPT-4o 写的 PDDL，96% 格式合法，只有 25% 意思是对的。所以格式和语义是两件事。
+题目的思路是用语法约束保证翻译质量，这正是问题一要检验的。后三个问题沿着管线往下走：错误怎么发现，发现之后怎么改，执行失败之后怎么恢复。
+后面每个问题用一到两页回答。</aside>
+</section>
+<!-- 4 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 实验设置</div>
+  <h2>8 个模型、3 个规划领域、两级指标，关键对比各运行两次</h2>
+  <div class="body">
+    <div class="split" style="--a:1.45fr;--b:1fr">
+      <table>
+        <tr><td class="k">数据</td><td>Planetarium 测试集<sup class="c">[3]</sup>分层抽样：积木世界与搬球共 100 题，铺地砖 100 题（带类型）</td></tr>
+        <tr><td class="k">模型</td><td>Qwen2.5-0.5B / 1.5B / 3B / 7B · Qwen3-4B · Qwen3.8-27B · Qwen4-35B-A3B · GLM-4-9B</td></tr>
+        <tr><td class="k">对照</td><td>语法写进提示<sup class="c">[6]</sup> · 生成后补括号与改谓词名 · 校验器反馈修复 · 模型自查</td></tr>
+        <tr><td class="k">指标</td><td><b>语义等价</b>：与标准答案图同构<sup class="c">[3]</sup><br><b>端到端成功</b>：计划在真实环境中逐步执行并达到目标</td></tr>
+        <tr><td class="k">统计</td><td>逐题配对，精确 McNemar 检验；配对差的 95% 置信区间<sup class="c">[19]</sup>；贪心解码，4 个示例</td></tr>
+      </table>
+      <div>
+        <div class="chead"><b>约束层级</b><span>逐级加强</span></div>
+        <table style="font-size:16px">
+          <tr><td class="k" style="color:var(--red)">L0</td><td>无约束</td></tr>
+          <tr><td class="k" style="color:var(--red)">L1</td><td>通用 PDDL 语法<sup class="c">[5]</sup></td></tr>
+          <tr><td class="k" style="color:var(--red)">L2</td><td>领域语法：只允许 domain 中的谓词与参数个数</td></tr>
+          <tr><td class="k" style="color:var(--red)">L3</td><td>对象条件：两阶段，参数限于已声明对象<sup class="c">[10,11]</sup></td></tr>
+          <tr><td class="k" style="color:var(--red)">L4</td><td>先推理，再在 L2 语法下作答<sup class="c">[9]</sup></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al. 2025 · [5] Geng et al. 2023 · [6] Wang et al. 2023 · [9] Banerjee et al. 2025 · [10] Mündler et al. 2025 · [11] Zhang et al. 2026 · [19] Newcombe 1998</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到数据、模型、指标或统计方法时使用。设置只讲三点。
+第一，数据来自 Planetarium，它能自动判断生成的问题和标准答案是不是同一个意思，这是主指标。我们另加了端到端指标：计划真的执行到目标才算成功。
+第二，8 个模型，从 0.5B 到 35B，其中 GLM 是非 Qwen 家族。
+第三，右边是约束层级，从不约束到按领域、按对象约束，L4 是先推理再约束。所有对比逐题配对检验，关键对比都跑两次。</aside>
+</section>
+<!-- 6 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 与简单做法对照</div>
   <h2>硬约束显著优于语法提示，其语义收益等同于补全格式</h2>
   <div class="body">
     <div class="split" style="--a:1.7fr;--b:1fr">
@@ -369,15 +600,14 @@ body.show-notes #notes{display:block}
     </div>
   </div>
   <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [6] Wang et al., NeurIPS 2023</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）这一页回答“约束到底值不值”。选的是约束唯一显著起效的设置：Qwen3-4B 做铺地砖，这个模型会漏括号、照字面造谓词。
+  <aside class="notes">备用页。被问到约束解码值不值、与语法提示的比较时使用。这一页回答“约束到底值不值”。选的是约束唯一显著起效的设置：Qwen3-4B 做铺地砖，这个模型会漏括号、照字面造谓词。
 四种做法从上到下：把语法写进提示，最差，比不提示还低；不约束；不约束再补括号；硬约束。
 两个结论：强制执行明显好于写进提示；硬约束带来的语义收益，补一个括号就能拿到。
 所以硬约束的价值是保证：它不需要事先知道模型会犯哪种格式错误。</aside>
 </section>
-
 <!-- 7 -->
-<section class="slide">
-  <div class="kicker">问题一 · 机理</div>
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 约束的位置</div>
   <h2>约束放在哪里，比约束什么更重要</h2>
   <div class="body">
     <div class="split" style="--a:1.12fr;--b:1fr;column-gap:48px">
@@ -418,90 +648,14 @@ body.show-notes #notes{display:block}
     </div>
   </div>
   <div class="foot"><span class="cite">文献：[8] Beurer-Kellner et al., ICML 2024 · [9] Banerjee et al., ICML 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 1.5 分钟）这一页解释文献里“约束时好时坏”的现象。
+  <aside class="notes">备用页。被问到约束为什么有时有害时使用。这一页解释文献里“约束时好时坏”的现象。
 左边：两阶段语法要先写对象列表。模型想写的是“右括号加换行”，在分词器里它是一个 token，正好跨过语法的终点，被屏蔽了。剩下合法的只有“再写一个对象名”，于是模型把 init 当成对象名写出来，一直写到长度上限。3B 在铺地砖上 100 题全部如此。把切分点对齐到下一段开头，这个现象消失。重复三次，数字几乎一样。
 右边是同一个道理在推理层面：推理之后把答案切成两段约束，是 69，比不推理还低；等推理完整结束再约束作答，是 96。
 结论：约束要放在不打断模型的位置。</aside>
 </section>
-
-<!-- 8 -->
-<section class="slide">
-  <div class="kicker">问题二 · 符号验证</div>
-  <h2>不看标准答案的符号检查发现大部分语义错误，零误报</h2>
-  <div class="body" style="--z:1.15">
-    <div class="split" style="--a:1fr;--b:1.08fr;column-gap:48px">
-      <div>
-        <div class="chead"><b>三项检查</b><span>输入只有任务描述与模型的答案</span></div>
-        <table style="font-size:16.5px">
-          <tr><td class="k">状态不变量</td><td>所述世界是否可能存在。<br><code>(on-table b4)</code> 与 <code>(on b4 b1)</code> 同时出现：b4 同时在两个位置</td></tr>
-          <tr><td class="k">可解性</td><td>规划器能否从初始状态到达目标。<br>目标要求一块积木上压两块：证明无解</td></tr>
-          <tr><td class="k">描述核对</td><td>与描述中写明的内容是否一致。<br>描述为 3 行 2 列的网格，答案缺 <code>(up tile2 tile4)</code></td></tr>
-        </table>
-        <div class="stat" style="margin-top:20px"><div class="v">0<small>次误报</small></div>
-          <div class="l">300 道标准答案、6172 道铺地砖标准答案，以及全部运行中的正确答案</div></div>
-      </div>
-      <div class="chart" role="img" aria-label="格式合规但语义错误的输出中，被符号检查发现的比例。">
-        <div class="chead"><span><b>被发现的语义错误</b> · 格式合规但答错的输出</span></div>
-        <div class="row" style="--lw:190px"><div class="lbl">Qwen2.5-3B<small>积木 + 搬球</small></div>
-          <div class="bars"><div class="bar c-red" style="--v:.96;--tip:130px"><i></i><b>96% <small>68 / 71</small></b></div></div></div>
-        <div class="row" style="--lw:190px"><div class="lbl">Qwen2.5-7B<small>积木 + 搬球</small></div>
-          <div class="bars"><div class="bar c-red" style="--v:.74;--tip:130px"><i></i><b>74% <small>64 / 87</small></b></div></div></div>
-        <div class="row" style="--lw:190px"><div class="lbl">Qwen3-4B<small>积木 + 搬球</small></div>
-          <div class="bars"><div class="bar c-red" style="--v:.80;--tip:130px"><i></i><b>80% <small>45 / 56</small></b></div></div></div>
-        <div class="row" style="--lw:190px"><div class="lbl">Qwen3.8-27B<small>积木 + 搬球</small></div>
-          <div class="bars"><div class="bar c-red" style="--v:.86;--tip:130px"><i></i><b>86% <small>24 / 28</small></b></div></div></div>
-        <div class="row" style="--lw:190px"><div class="lbl">Qwen3.8-27B<small>铺地砖 · 描述核对</small></div>
-          <div class="bars"><div class="bar" style="--v:.04;--tip:130px"><i></i><b>4% <small>加入前</small></b></div><div class="bar c-red" style="--v:.43;--tip:130px"><i></i><b>43% <small>加入后</small></b></div></div></div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [16] Rosa et al., arXiv 2026</span><span class="pg"></span></div>
-  <aside class="notes">（约 1.5 分钟）问题二：语法管不到的语义错误，能不能在运行时发现？
-我们写了三项检查，都不看标准答案，运行时就能用。第一项看世界是否可能，比如一块积木同时在两个位置；第二项让规划器判断目标能不能达到；第三项对照任务描述里明写的内容。
-右边是召回：积木和搬球上，74% 到 96% 的语义错误能被发现。铺地砖上原来只有 4%，加入描述核对后是 43%；在描述完整的题上，27B 的 10 个错误全部抓住。
-左下角最关键：零误报。正确答案一次都没有被标记，这是下一页门控能成立的前提。</aside>
-</section>
-
-<!-- 9 -->
-<section class="slide">
-  <div class="kicker">问题三 · 验证器门控推理</div>
-  <h2>由验证器决定何时推理：同样的正确率，三成的 token</h2>
-  <div class="body">
-    <div class="split" style="--a:1.75fr;--b:1fr">
-      <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
-        <div class="chead"><span><b>语义等价题数</b> · 每组 100 题</span>
-          <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 积木 + 搬球</small></div>
-          <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 铺地砖 50 题，按 %</small></div>
-          <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>原生思考 · 积木 + 搬球</small></div>
-          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>提示式分析 · 积木 + 搬球</small></div>
-          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.47"><i></i><b>47</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen2.5-7B<small>提示式分析 · 两次运行</small></div>
-          <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
-      </div>
-      <div class="stack" style="--g:20px;padding-top:4px">
-        <div class="stat"><div class="v">31%</div>
-          <div class="l">27B 门控所用 token 占每题都推理的比例：每题 <b>1160</b> 对 <b>3744</b></div></div>
-        <div class="card"><h3>做法</h3><p>直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。</p></div>
-        <div class="take">所有组合中，门控<b>没有改动一道原本正确的答案</b>。</div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 2 分钟）这是项目的核心方法：验证器门控推理。
-做法是三步：模型先直接作答；三项符号检查过一遍；只有被标记的题，才让模型重新推理。
-看图，灰色是直接作答，蓝色是每题都推理，红色是门控。
-第一行 27B：门控和每题都推理同样是 96，token 只要 31%。第二行铺地砖：门控 100，超过每题都推理的 96，因为每题都推理会把两道对的题改错。
-下面三行更有意思：Qwen3-4B 和 7B 每题都推理没有收益，甚至下降，而门控都在上升。原因是验证器零误报，推理只会落在本来就错的题上。
-相关工作里有模型级联和自适应推理，我们的不同在于用符号验证做触发条件。</aside>
-</section>
-
 <!-- 10 -->
-<section class="slide">
-  <div class="kicker">问题三 · 端到端</div>
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 端到端</div>
   <h2>端到端：门控使任务成功数从 47–50 升至 63–65，五次对比均显著</h2>
   <div class="body">
     <div class="split" style="--a:1.75fr;--b:1fr">
@@ -537,221 +691,11 @@ body.show-notes #notes{display:block}
     </div>
   </div>
   <div class="foot"><span class="cite">积木 + 搬球；环境含一处与描述不符的事实，至多两轮重规划；精确 McNemar 检验 · 文献：[12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 1.5 分钟）上一页是翻译环节的指标，这一页放到完整管线里：环境里藏了一处和描述不符的事实，计划要真的执行到目标才算成功。
+  <aside class="notes">备用页。被问到端到端结果的细节时使用。门控页的图是翻译环节的指标，这一页放到完整管线里：环境里藏了一处和描述不符的事实，计划要真的执行到目标才算成功。
 Qwen4 上做了五次对比，原生思考三次、提示式两次：不门控是 47 到 50，门控是 63 到 65，每一次都显著。右列的数字说明收益确实来自门控：在被标记的题上，改对十几道，改错零到三道。
 右边回答“门控什么时候有用”：取决于模型重新推理后的修复率。Qwen4 是 87%，GLM 是 5%，所以 GLM 上门控没有变化。验证器负责指出问题，修复要靠模型自己。
 如果被问到细节：12 月 14 日提示式的两次与原生思考的两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示式门控在那里是 50 降到 44–45。</aside>
 </section>
-
-<!-- 11 -->
-<section class="slide">
-  <div class="kicker">问题四 · 重规划</div>
-  <h2>重规划需要一次现场观察：恢复数从 0 升至 65</h2>
-  <div class="body">
-    <div class="split" style="--a:1.55fr;--b:1fr">
-      <div class="chart" role="img" aria-label="四个模型在两种反馈下的恢复题数，共 97 题。">
-        <div class="chead"><span><b>恢复的题数</b> · 共 97 题</span>
-          <span class="lg"><span><i></i>只告知不成立的前置条件</span><span><i class="c-red"></i>再给一次局部观察</span></span></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen4-35B-A3B</div>
-          <div class="bars"><div class="bar" style="--v:0;--tip:120px" data-tip="只告知失败的动作：1 / 1"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.68;--tip:120px"><i></i><b>65 <small>/ 67</small></b></div></div></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">GLM-4-9B</div>
-          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.165;--tip:120px"><i></i><b>16 <small>/ 16</small></b></div></div></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen2.5-3B</div>
-          <div class="bars"><div class="bar" style="--v:.005;--tip:120px"><i></i><b>0 <small>/ 1</small></b></div><div class="bar c-red" style="--v:.077;--tip:120px"><i></i><b>7 <small>/ 8</small></b></div></div></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen3-4B</div>
-          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.062;--tip:120px"><i></i><b>6 <small>/ 6</small></b></div></div></div>
-        <div class="codebox" style="margin-top:18px;font-size:13.5px"><span class="zh dim">反馈</span>  Step 1 cannot be executed: (on b2 b1) should be true
-<span class="zh dim">观察</span>  <span class="ok">what is actually true: (clear b1) (on-table b2)</span></div>
-      </div>
-      <div class="stack" style="--g:18px;padding-top:4px">
-        <div class="card"><h3>分工</h3><p>大模型把观察写回状态；Fast Downward 从当前状态重新求最优计划。</p></div>
-        <div class="card"><h3>执行反馈也修正翻译错误</h3><p>铺地砖 50 题：翻译语义等价 39 题，端到端成功 50 题。</p></div>
-        <div class="card"><h3>改写时的语法约束</h3><p>加约束恢复 65 / 67 题，不加 72 / 68 题，同一量级。</p></div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">两次运行，至多两轮改写 · 文献：[14] Mahdavi et al., NeurIPS 2024 · [15] Gong et al., Findings of ACL 2026 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
-  <aside class="notes">（约 1.5 分钟）问题四：计划执行失败之后，模型需要什么才能恢复？
-实验把翻译固定为标准答案，只看重规划。97 道题，每题的环境里有一处和描述不同。
-灰条：只告诉模型哪一步失败、哪些前置条件不成立，四个模型几乎都是 0，模型把原来的状态原样交回。
-红条：再加一次失败处的局部观察，Qwen4 恢复 65 到 67 道，GLM 16 道。
-所以题目里“LLM 诊断、符号器重算”的分工，实测是这样的：大模型的作用是把观察写回状态，最优性由 Fast Downward 保证。
-右边两个补充：执行反馈还能顺带修正翻译错误，铺地砖上翻译只对 39 道，端到端 50 道全部成功；改写时加不加语法约束，结果一样。</aside>
-</section>
-
-<!-- 12 -->
-<section class="slide">
-  <div class="kicker">可审计记录</div>
-  <h2>每一步都有出处：任务 20027 从失败到恢复的审计记录</h2>
-  <div class="body" style="--z:1.13">
-    <div class="steps" style="--n:4">
-      <div class="step"><div class="n">第一步</div><h3>翻译与验证</h3><p>输入：5 块积木分成两座塔，交换除底块外的全部积木。符号验证通过，最优计划 <b>10 步</b>，求解 0.16 秒。</p></div>
-      <div class="step"><div class="n">第二步</div><h3>执行失败</h3><p>第 1 步 <code>(unstack b2 b1)</code> 的前置条件 <code>(on b2 b1)</code> 不成立：真实环境里 b2 在桌上。</p></div>
-      <div class="step"><div class="n">第三步</div><h3>观察与改写</h3><p>观察到 <code>(clear b1)</code>、<code>(on-table b2)</code>。模型据此改写 <code>:init</code>，改动三条事实。</p></div>
-      <div class="step"><div class="n">第四步</div><h3>重新规划</h3><p>改写后的状态通过检查，最优计划 <b>8 步</b>，在真实环境中全部执行，目标达成。</p></div>
-    </div>
-    <div class="split" style="--a:1fr;--b:1.42fr;margin-top:22px;column-gap:24px;align-items:stretch">
-      <div class="codebox"><span class="zh dim">模型对 :init 的改动</span>
-<span class="ok">+ (clear b1)</span>
-<span class="bad">− (on b2 b1)</span>
-<span class="ok">+ (on-table b2)</span>
-
-<span class="zh dim">新的最优计划（8 步）</span>
-1 (unstack b5 b4)   5 (pickup b2)
-2 (putdown b5)      6 (stack b2 b3)
-3 (unstack b4 b3)   7 (pickup b5)
-4 (stack b4 b1)     8 (stack b5 b4)</div>
-      <div class="codebox"><span class="zh dim">新计划的逐步证明（节选，由符号推导生成）</span>
-<span class="ok">✓</span> <span class="zh">第 3 步</span> (unstack b4 b3)  <span class="zh">把积木 b4 从积木 b3 上取下</span>
-    (on b4 b3)    <span class="zh dim">← 改写后的当前状态</span>
-    (clear b4)    <span class="zh dim">← 第 1 步的效果</span>
-    (arm-empty)   <span class="zh dim">← 第 2 步的效果</span>
-<span class="ok">✓</span> <span class="zh">第 4 步</span> (stack b4 b1)    <span class="zh">把手中的积木 b4 叠到积木 b1 上</span>
-    (clear b1)    <span class="zh dim">← 改写后的当前状态</span>
-    (holding b4)  <span class="zh dim">← 第 3 步的效果</span>
-<span class="ok">✓</span> <span class="zh">目标</span> (on b4 b1)        <span class="zh dim">← 第 4 步的效果</span></div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">Qwen4-35B-A3B · 规划器：Fast Downward，A* + LM-cut（可采纳启发式，保证最短） · 文献：[17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）题目的第三项要求是可审计的逻辑证明，用一道真实的题来看。
-任务是两座积木塔交换。翻译通过检查，规划器给出 10 步的最优计划。执行第一步就失败了：环境里 b2 其实在桌上。
-系统把失败原因和一次观察交给模型，模型改了三条事实。规划器重新求出 8 步的最优计划，执行到目标。
-右下是审计记录的节选：每一条前置条件都标明来源，是初始状态，还是第几步的效果。这些内容完全由符号推导生成，不经过大模型；每个动作配一句中文说明。每道题都有这样一份记录。</aside>
-</section>
-
-<!-- 13 -->
-<section class="slide">
-  <div class="kicker">结论</div>
-  <h2>约束保证格式，验证发现错误，推理与观察完成修正</h2>
-  <div class="body" style="--z:1.16">
-    <table style="font-size:18.5px;--tp:16px">
-      <tr><th style="width:25%">研究问题</th><th>回答</th><th style="width:28%">关键数字</th></tr>
-      <tr><td><b>1</b>　语法约束与语义正确</td><td>语法约束保证格式合法；语义等价率不随之提高</td><td class="num"><b class="hi">+1.0</b> 个百分点 [−0.3, +2.3]</td></tr>
-      <tr><td><b>2</b>　发现语义错误</td><td>三项不看答案的符号检查发现大部分语义错误，零误报</td><td class="num"><b class="hi">74%–96%</b> 被发现</td></tr>
-      <tr><td><b>3</b>　用最少的推理改对</td><td>由验证器决定哪些题重新推理；端到端同样成立</td><td class="num"><b class="hi">31%</b> 的 token 达到 96%<br>成功数 47–50 → <b class="hi">63–65</b></td></tr>
-      <tr><td><b>4</b>　执行失败后恢复</td><td>一次现场观察即可恢复；最优重规划由符号规划器保证</td><td class="num">恢复数 0 → <b class="hi">65</b>（97 题）</td></tr>
-    </table>
-    <div class="take" style="margin-top:40px;font-size:24px;line-height:1.55">符号系统最有效的位置：<b>检查模型描述的世界是否成立，并决定何时让它重新思考。</b></div>
-  </div>
-  <div class="foot"><span class="cite">数据：Planetarium 测试集分层抽样，积木世界、搬球、铺地砖三个领域 · [3] Zuo et al., NAACL 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）四个问题，四个答案。
-一，语法约束保证格式，不提高语义正确率，效应上限约 2 个点。
-二，符号检查不看答案就能发现大部分语义错误，零误报。
-三，让验证器决定什么时候推理：三成的 token 达到同样的正确率，端到端成功数提高 15 左右。
-四，执行失败后，一次现场观察就能恢复。
-合成一句话：符号系统最有用的地方，是检查模型描述的世界成不成立，并决定什么时候让它重新思考。</aside>
-</section>
-
-<!-- 14 -->
-<section class="slide">
-  <div class="kicker">贡献</div>
-  <h2>四项贡献，覆盖题目的三项要求</h2>
-  <div class="body">
-    <div class="split" style="--a:1.5fr;--b:1fr;column-gap:40px">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-        <div class="card"><h3>一　系统评测</h3><p>8 个模型、3 个领域；硬约束、语法提示、后处理与反馈修复同台比较，给出约束效应的上界。</p></div>
-        <div class="card"><h3>二　失控机理</h3><p>切分点与分词不对齐会屏蔽模型 94%–100% 的概率质量；对齐切分消除该问题。</p></div>
-        <div class="card"><h3>三　验证器门控推理</h3><p>以不看答案的符号检查触发推理，对正确答案零误报，翻译与端到端两级均有效。</p></div>
-        <div class="card"><h3>四　可审计的端到端 Agent</h3><p>最优重规划、逐步前提溯源、动作中文说明；134 项自动测试，结果可由原始输出重算。</p></div>
-      </div>
-      <div>
-        <div class="chead"><b>题目要求</b><span>本项目的对应部分</span></div>
-        <table style="font-size:16.5px">
-          <tr><td class="k">鲁棒翻译</td><td>约束层级、符号验证、门控推理</td></tr>
-          <tr><td class="k">混合规划循环</td><td>按观察改写状态 + 最优重规划</td></tr>
-          <tr><td class="k">可审计证明</td><td>每题一份带来源的逐步证明</td></tr>
-        </table>
-        <p class="lede" style="font-size:16px;margin-top:18px">基准层面：指出 Planetarium 中 3086 道铺地砖题的描述模板缺陷。<br>下一步：自由文本描述、更多规划领域。</p>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">代码、全部实验输出与逐题审计记录：github.com/wayward0/DoCoDe</span><span class="pg"></span></div>
-  <aside class="notes">（约 1 分钟）贡献四项。
-一是系统评测，把四类做法放在同一套设置下，并给出效应上界。
-二是机理：解释了约束为什么会失控，以及怎么消除。
-三是方法：验证器门控推理，这是最核心的一项。
-四是系统：端到端、可审计，有 134 项自动测试，所有数字都能从原始输出重新算出来。
-右边是和题目三项要求的对应。另外我们在基准里发现了一个模板缺陷，影响 3086 道题。
-下一步是把描述从模板换成自由文本，并扩展到更多领域。</aside>
-</section>
-
-<!-- 15 -->
-<section class="slide end">
-  <img class="logo" src="data:image/png;base64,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" alt="中国人民大学">
-  <h1>谢谢，请各位老师同学提问</h1>
-  <div class="rule"></div>
-  <p>代码与全部实验记录：github.com/wayward0/DoCoDe<br>徐宇航 · 课程题目十三 · 2026 年 12 月 15 日</p>
-  <aside class="notes">谢谢大家。后面有参考文献和三页备用材料：评测方法上的发现、小模型的重复实验、各模型的推理效果。</aside>
-</section>
-
-<!-- 16 -->
-<section class="slide">
-  <div class="kicker">参考文献</div>
-  <h2 style="font-size:28px">参考文献</h2>
-  <div class="body" style="margin-top:16px;--z:1.07">
-    <div class="refs">
-      <p><b>[1]</b>Liu et al. LLM+P: Empowering Large Language Models with Optimal Planning Proficiency. <i>arXiv:2304.11477</i>, 2023.</p>
-      <p><b>[2]</b>Kambhampati et al. LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks. <i>ICML</i>, 2024.</p>
-      <p><b>[3]</b>Zuo et al. Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages. <i>NAACL</i>, 2025.</p>
-      <p><b>[4]</b>Huang &amp; Zhang. On the Limit of Language Models as Planning Formalizers. <i>ACL</i>, 2025.</p>
-      <p><b>[5]</b>Geng et al. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning. <i>EMNLP</i>, 2023.</p>
-      <p><b>[6]</b>Wang et al. Grammar Prompting for Domain-Specific Language Generation with Large Language Models. <i>NeurIPS</i>, 2023.</p>
-      <p><b>[7]</b>Kagitha et al. Unifying Inference-Time Planning Language Generation. <i>arXiv:2505.14763</i>, 2025.</p>
-      <p><b>[8]</b>Beurer-Kellner et al. Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation. <i>ICML</i>, 2024.</p>
-      <p><b>[9]</b>Banerjee et al. CRANE: Reasoning with Constrained LLM Generation. <i>ICML</i>, 2025.</p>
-      <p><b>[10]</b>Mündler et al. Type-Constrained Code Generation with Language Models. <i>PLDI</i>, 2025.</p>
-      <p><b>[11]</b>Zhang et al. Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments. <i>arXiv:2607.18357</i>, 2026.</p>
-      <p><b>[12]</b>Yue et al. Large Language Model Cascades with Mixture of Thoughts Representations for Cost-efficient Reasoning. <i>ICLR</i>, 2024.</p>
-      <p><b>[13]</b>Tu et al. Learning When to Think: Shaping Adaptive Reasoning in R1-Style Models via Multi-Stage RL. <i>NeurIPS</i>, 2025.</p>
-      <p><b>[14]</b>Mahdavi et al. Leveraging Environment Interaction for Automated PDDL Translation and Planning with Large Language Models. <i>NeurIPS</i>, 2024.</p>
-      <p><b>[15]</b>Gong et al. Iterative Formalization and Planning in Partially Observable Environments (PDDLego+). <i>Findings of ACL</i>, 2026.</p>
-      <p><b>[16]</b>Rosa et al. Grounded Evaluation and Repair for NL-to-PDDL Problem Generation. <i>arXiv:2609.09898</i>, 2026.</p>
-      <p><b>[17]</b>Helmert. The Fast Downward Planning System. <i>Journal of Artificial Intelligence Research</i> 26, 2006.</p>
-      <p><b>[18]</b>Helmert &amp; Domshlak. Landmarks, Critical Paths and Abstractions: What's the Difference Anyway? <i>ICAPS</i>, 2009.</p>
-      <p><b>[19]</b>Newcombe. Improved Confidence Intervals for the Difference between Binomial Proportions Based on Paired Data. <i>Statistics in Medicine</i> 17, 1998.</p>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">模型：Qwen2.5 / Qwen3 / Qwen3.8 / Qwen4 系列（阿里云），GLM-4-9B-0414（智谱）；推理服务：vLLM</span><span class="pg"></span></div>
-  <aside class="notes">页面上的引用编号都对应这一页。按出现顺序：形式化管线 [1]–[4]，解码时约束 [5]–[11]，按需推理 [12][13]，反馈与重规划 [14]–[16]，规划器与统计方法 [17]–[19]。</aside>
-</section>
-
-<!-- B1 -->
-<section class="slide" data-backup>
-  <div class="kicker">备用 · 评测方法</div>
-  <h2>评测方法上的三个发现</h2>
-  <div class="body">
-    <table style="font-size:18px">
-      <tr><th style="width:24%">发现</th><th>事实</th><th style="width:30%">本项目的处理</th></tr>
-      <tr><td><b>基准的模板缺陷</b></td><td>Planetarium 的铺地砖模板把机器人所在格子写成了机器人名（“The robot is at tile robot2”），涉及测试集中 3086 道题，占该领域的 50%</td><td>铺地砖的结果在描述完整的 50 题上报告</td></tr>
-      <tr><td><b>自带计划不确定</b></td><td>Planetarium 自带的计划生成器对同一道题给出的计划随哈希种子变化</td><td>规划统一使用 Fast Downward，对同一输入给出确定的最优计划</td></tr>
-      <tr><td><b>温度 0 仍有波动</b></td><td>同一配置连续运行两次，100 题中有 7–14 题的判定翻转</td><td>关键对比各运行两次，两次都成立才作为结论</td></tr>
-    </table>
-  </div>
-  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
-  <aside class="notes">备用页。被问到“数字可靠吗”“为什么铺地砖只用 50 题”时使用。三点：基准有模板缺陷；自带的计划生成器不确定，所以换成 Fast Downward；温度 0 也有波动，所以关键对比跑两次。</aside>
-</section>
-
-<!-- B2 -->
-<section class="slide" data-backup>
-  <div class="kicker">备用 · 重复实验</div>
-  <h2>小模型结果的重复实验：约束层级与朴素切分逐格重现</h2>
-  <div class="body" style="--z:1.1">
-    <table class="num" style="font-size:17px">
-      <tr><th>语义等价（100 题）</th><th>运行</th><th>L0</th><th>L2</th><th>L3</th><th>朴素切分<br>（写不完的题数）</th><th>提示式推理后作答</th></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 积木 + 搬球</td><td>9 月</td><td>17</td><td>16</td><td>17</td><td>14（38）</td><td>8</td></tr>
-      <tr><td>12 月两次</td><td>17 / 17</td><td>17 / 18</td><td>18 / 18</td><td>17 / 17（38 / 38）</td><td>8 / 6</td></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 铺地砖</td><td>9 月</td><td>32</td><td>30</td><td>30</td><td>0（100）</td><td>11</td></tr>
-      <tr><td>12 月两次</td><td>29 / 30</td><td>29 / 28</td><td>30 / 30</td><td>0 / 0（100 / 100）</td><td>11 / 13</td></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 积木 + 搬球</td><td>9 月</td><td>13</td><td>13</td><td>12</td><td>9（44）</td><td>7</td></tr>
-      <tr><td>12 月两次</td><td>13 / 13</td><td>13 / 13</td><td>13 / 13</td><td>10 / 11（44 / 44）</td><td><b class="hi">13 / 12</b></td></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 铺地砖</td><td>9 月</td><td>29</td><td>28</td><td>30</td><td>1（90）</td><td>16</td></tr>
-      <tr><td>12 月两次</td><td>29 / 29</td><td>28 / 30</td><td>29 / 28</td><td>1 / 1（87 / 88）</td><td>17 / 17</td></tr>
-    </table>
-  </div>
-  <div class="foot"><span class="cite">9 月本地 vLLM 直接调用，12 月 OpenAI 兼容接口 · 红色一格与 9 月不同，以 12 月两次为准 · 计分核验：6408 份与标准答案事实一致的输出全部判为等价</span><span class="pg"></span></div>
-  <aside class="notes">备用页。被问到“早期小模型实验有没有复查”时使用。9 月和 12 月用了两套互相独立的运行程序，约束层级和朴素切分的结果几乎逐格相同。只有红色那一格不同：7B 在积木和搬球上先推理再作答，9 月是 7，12 月两次是 13 和 12，结论以 12 月的两次为准。计分也核对过：事实与标准答案完全一致的 6408 份输出，没有一份被误判。</aside>
-</section>
-
 <!-- B3 -->
 <section class="slide" data-backup>
   <div class="kicker">备用 · 推理效果</div>
@@ -777,20 +721,91 @@ Qwen4 上做了五次对比，原生思考三次、提示式两次：不门控�
   <div class="foot"><span class="cite">文献：[9] Banerjee et al., ICML 2025</span><span class="pg"></span></div>
   <aside class="notes">备用页。被问到“为什么不直接每题都推理”时使用。大模型推理收益很大；3B 和 GLM 每题都推理反而下降。门控的作用是只在验证器标记的题上推理，避开下降的部分。</aside>
 </section>
+<!-- 14 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 贡献</div>
+  <h2>四项贡献，覆盖题目的三项要求</h2>
+  <div class="body">
+    <div class="split" style="--a:1.5fr;--b:1fr;column-gap:40px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div class="card"><h3>一　系统评测</h3><p>8 个模型、3 个领域；硬约束、语法提示、后处理与反馈修复同台比较，给出约束效应的上界。</p></div>
+        <div class="card"><h3>二　失控机理</h3><p>切分点与分词不对齐会屏蔽模型 94%–100% 的概率质量；对齐切分消除该问题。</p></div>
+        <div class="card"><h3>三　验证器门控推理</h3><p>以不看答案的符号检查触发推理，对正确答案零误报，翻译与端到端两级均有效。</p></div>
+        <div class="card"><h3>四　可审计的端到端 Agent</h3><p>最优重规划、逐步前提溯源、动作中文说明；134 项自动测试，结果可由原始输出重算。</p></div>
+      </div>
+      <div>
+        <div class="chead"><b>题目要求</b><span>本项目的对应部分</span></div>
+        <table style="font-size:16.5px">
+          <tr><td class="k">鲁棒翻译</td><td>约束层级、符号验证、门控推理</td></tr>
+          <tr><td class="k">混合规划循环</td><td>按观察改写状态 + 最优重规划</td></tr>
+          <tr><td class="k">可审计证明</td><td>每题一份带来源的逐步证明</td></tr>
+        </table>
+        <p class="lede" style="font-size:16px;margin-top:18px">基准层面：指出 Planetarium 中 3086 道铺地砖题的描述模板缺陷。<br>下一步：自由文本描述、更多规划领域。</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">代码、全部实验输出与逐题审计记录：github.com/wayward0/DoCoDe</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到贡献或与题目要求的对应时使用。贡献四项。
+一是系统评测，把四类做法放在同一套设置下，并给出效应上界。
+二是机理：解释了约束为什么会失控，以及怎么消除。
+三是方法：验证器门控推理，这是最核心的一项。
+四是系统：端到端、可审计，有 134 项自动测试，所有数字都能从原始输出重新算出来。
+右边是和题目三项要求的对应。另外我们在基准里发现了一个模板缺陷，影响 3086 道题。
+下一步是把描述从模板换成自由文本，并扩展到更多领域。</aside>
+</section>
+<!-- B1 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 评测方法</div>
+  <h2>评测方法上的三个发现</h2>
+  <div class="body">
+    <table style="font-size:18px">
+      <tr><th style="width:24%">发现</th><th>事实</th><th style="width:30%">本项目的处理</th></tr>
+      <tr><td><b>基准的模板缺陷</b></td><td>Planetarium 的铺地砖模板把机器人所在格子写成了机器人名（“The robot is at tile robot2”），涉及测试集中 3086 道题，占该领域的 50%</td><td>铺地砖的结果在描述完整的 50 题上报告</td></tr>
+      <tr><td><b>自带计划不确定</b></td><td>Planetarium 自带的计划生成器对同一道题给出的计划随哈希种子变化</td><td>规划统一使用 Fast Downward，对同一输入给出确定的最优计划</td></tr>
+      <tr><td><b>温度 0 仍有波动</b></td><td>同一配置连续运行两次，100 题中有 7–14 题的判定翻转</td><td>关键对比各运行两次，两次都成立才作为结论</td></tr>
+    </table>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到“数字可靠吗”“为什么铺地砖只用 50 题”时使用。三点：基准有模板缺陷；自带的计划生成器不确定，所以换成 Fast Downward；温度 0 也有波动，所以关键对比跑两次。</aside>
+</section>
+<!-- B2 -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 重复实验</div>
+  <h2>小模型结果的重复实验：约束层级与朴素切分逐格重现</h2>
+  <div class="body" style="--z:1.1">
+    <table class="num" style="font-size:17px">
+      <tr><th>语义等价（100 题）</th><th>运行</th><th>L0</th><th>L2</th><th>L3</th><th>朴素切分<br>（写不完的题数）</th><th>提示式推理后作答</th></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 积木 + 搬球</td><td>9 月</td><td>17</td><td>16</td><td>17</td><td>14（38）</td><td>8</td></tr>
+      <tr><td>12 月两次</td><td>17 / 17</td><td>17 / 18</td><td>18 / 18</td><td>17 / 17（38 / 38）</td><td>8 / 6</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 铺地砖</td><td>9 月</td><td>32</td><td>30</td><td>30</td><td>0（100）</td><td>11</td></tr>
+      <tr><td>12 月两次</td><td>29 / 30</td><td>29 / 28</td><td>30 / 30</td><td>0 / 0（100 / 100）</td><td>11 / 13</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 积木 + 搬球</td><td>9 月</td><td>13</td><td>13</td><td>12</td><td>9（44）</td><td>7</td></tr>
+      <tr><td>12 月两次</td><td>13 / 13</td><td>13 / 13</td><td>13 / 13</td><td>10 / 11（44 / 44）</td><td><b class="hi">13 / 12</b></td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 铺地砖</td><td>9 月</td><td>29</td><td>28</td><td>30</td><td>1（90）</td><td>16</td></tr>
+      <tr><td>12 月两次</td><td>29 / 29</td><td>28 / 30</td><td>29 / 28</td><td>1 / 1（87 / 88）</td><td>17 / 17</td></tr>
+    </table>
+  </div>
+  <div class="foot"><span class="cite">9 月本地 vLLM 直接调用，12 月 OpenAI 兼容接口 · 红色一格与 9 月不同，以 12 月两次为准 · 计分核验：6408 份与标准答案事实一致的输出全部判为等价</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到“早期小模型实验有没有复查”时使用。9 月和 12 月用了两套互相独立的运行程序，约束层级和朴素切分的结果几乎逐格相同。只有红色那一格不同：7B 在积木和搬球上先推理再作答，9 月是 7，12 月两次是 13 和 12，结论以 12 月的两次为准。计分也核对过：事实与标准答案完全一致的 6408 份输出，没有一份被误判。</aside>
+</section>
 
 </main>
 <div id="notes"></div>
-<div class="hint" id="hint">→ / 空格 翻页 · N 讲稿 · F 全屏</div>
+<div class="hint" id="hint">→ / 空格 翻页 · 页码 + 回车 跳转 · N 讲稿 · F 全屏</div>
 <script>
 const S=[...document.querySelectorAll('.slide')],deck=document.getElementById('deck'),notes=document.getElementById('notes');
 const main=S.filter(s=>!s.hasAttribute('data-backup')).length;let i=0;
-S.forEach((s,j)=>{const p=s.querySelector('.pg');if(p)p.textContent=s.hasAttribute('data-backup')?'备用 '+(j-main+1):(j+1)+' / '+main});
+S.forEach((s,j)=>{const p=s.querySelector('.pg');if(p)p.textContent=s.hasAttribute('data-backup')?'备用 '+(j+1):(j+1)+' / '+main});
 function fit(){const nh=document.body.classList.contains('show-notes')?170:0;
   document.documentElement.style.setProperty('--k',Math.min(innerWidth/1280,(innerHeight-nh)/720));
   deck.style.top=((innerHeight-nh)/2)+'px'}
 function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
   const a=S[i].querySelector('.notes');notes.textContent=a?a.textContent.trim():'';history.replaceState(null,'','#'+(i+1))}
+let buf='';
 addEventListener('keydown',e=>{const k=e.key;
+  if(/^[0-9]$/.test(k)){buf+=k;return}
+  if(k==='Enter'&&buf){go(parseInt(buf)-1);buf='';e.preventDefault();return}
+  buf='';
   if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'||k===' '||k==='Enter'){go(i+1);e.preventDefault()}
   else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace'){go(i-1);e.preventDefault()}
   else if(k==='Home')go(0);else if(k==='End')go(S.length-1)
