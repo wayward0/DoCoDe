@@ -266,9 +266,9 @@ body.show-notes #notes{display:block}
   <div class="body">
     <div class="split" style="--a:1.9fr;--b:1fr">
       <div class="chart" style="--tip:46px" role="img" aria-label="六个模型在无约束与对象条件约束下的格式合规率和语义等价率。格式合规率上升，语义等价率不变。">
-        <div class="chead"><span><b>无约束 L0 与对象条件约束 L3</b> · 积木世界 + 搬球，每模型 100 题</span>
-          <span class="lg"><span><i></i>L0</span><span><i class="c-red"></i>L3</span></span></div>
-        <div class="colh"><span></span><span>格式合规（题）</span><span>语义等价（题）</span></div>
+        <div class="chead"><span><b>不约束 与 语法约束</b> · 积木世界 + 搬球，每模型 100 题</span>
+          <span class="lg"><span><i></i>不约束</span><span><i class="c-red"></i>语法约束</span></span></div>
+        <div class="colh"><span></span><span>格式合规：语法合法</span><span>语义等价：与标准答案同义</span></div>
         <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen2.5-0.5B</div>
           <div class="bars"><div class="bar" style="--v:.55"><i></i><b>55</b></div><div class="bar c-red" style="--v:.69"><i></i><b>69</b></div></div>
           <div class="bars"><div class="bar" style="--v:0"><i></i><b>0</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
@@ -287,17 +287,18 @@ body.show-notes #notes{display:block}
         <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen3.8-27B</div>
           <div class="bars"><div class="bar" style="--v:1"><i></i><b>100</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div>
           <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-red" style="--v:.74"><i></i><b>74</b></div></div></div>
+        <p class="lede" style="font-size:15.5px;margin-top:12px">语法约束：解码时屏蔽不合语法的 token，谓词和对象只能用已声明的。</p>
       </div>
       <div class="stack" style="--g:22px;padding-top:6px">
         <div class="stat"><div class="v">+1.0<small>个百分点</small></div>
-          <div class="l">L3 对语义等价率的平均效应，95% 置信区间 <b>[−0.3, +2.3]</b><br>600 对配对输出，8 组设置合并</div></div>
+          <div class="l">语法约束对语义等价率的平均效应，95% 置信区间 <b>[−0.3, +2.3]</b><br>600 对配对输出，8 组设置合并</div></div>
         <div class="take">27B 的 28 个错误<b>全部格式合规</b>：它们是语义错误，语法约束作用不到。</div>
-        <p class="lede" style="font-size:16px">L2 下同样不变，各两次运行：<br>GLM-4-9B 38 → 38、40 → 37<br>Qwen4 60 → 62、59 → 62</p>
+        <p class="lede" style="font-size:16px">另两个模型同样不变，各两次运行：<br>GLM-4-9B 38 → 38、40 → 37<br>Qwen4 60 → 62、59 → 62</p>
       </div>
     </div>
   </div>
   <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [7] Kagitha et al., arXiv 2025 · [19] Newcombe, Statistics in Medicine 1998</span><span class="pg"></span></div>
-  <aside class="notes">（约 45 秒）问题一：语法约束能让翻译在语义上正确吗？
+  <aside class="notes">（约 50 秒）问题一：语法约束能让翻译在语义上正确吗？语法约束的做法是：模型逐个生成 token 时，把不合语法的 token 屏蔽掉。灰条是不约束，红条是加约束。
 左列是格式合规：红条比灰条长，约束消除了格式错误。右列是语义等价：两根条一样长，六个模型都如此。
 合并 600 对输出，效应是加 1.0 个百分点，区间跨过零。
 原因在右边：27B 的 28 个错误全部格式合规，它们是语义错误，语法作用不到。
@@ -349,17 +350,17 @@ body.show-notes #notes{display:block}
       <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
         <div class="chead"><span><b>语义等价题数</b> · 每组 100 题</span>
           <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 积木 + 搬球</small></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 积木 + 搬球</small></div>
           <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3.8-27B<small>原生思考 · 铺地砖 50 题，按 %</small></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 铺地砖 50 题，按 %</small></div>
           <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>原生思考 · 积木 + 搬球</small></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>思考模式 · 积木 + 搬球</small></div>
           <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen3-4B<small>提示式分析 · 积木 + 搬球</small></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>提示先分析 · 积木 + 搬球</small></div>
           <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.47"><i></i><b>47</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:8px"><div class="lbl">Qwen2.5-7B<small>提示式分析 · 两次运行</small></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen2.5-7B<small>提示先分析 · 两次运行</small></div>
           <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
-        <p class="lede" style="font-size:15.5px;margin-top:12px">门控：直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。</p>
+        <p class="lede" style="font-size:15.5px;margin-top:12px">门控：直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。<br>思考模式：模型自带的推理；提示先分析：在提示中要求先分析再作答。</p>
       </div>
       <div class="stack" style="--g:20px;padding-top:4px">
         <div class="stat"><div class="v">31%</div>
@@ -662,19 +663,19 @@ body.show-notes #notes{display:block}
       <div class="chart" style="--tip:44px" role="img" aria-label="Qwen4 在五次对比中不门控与门控的端到端成功数。">
         <div class="chead"><span><b>Qwen4-35B-A3B · 端到端成功题数</b> · 100 题</span>
           <span class="lg"><span><i></i>不门控</span><span><i class="c-red"></i>门控</span></span></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">原生思考<small>12 月 8 日</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>12 月 8 日</small></div>
           <div class="bars"><div class="bar" style="--v:.50"><i></i><b>50</b></div><div class="bar c-red" style="--v:.65"><i></i><b>65</b></div></div>
           <div class="side">+12 / −0<small>被标记的 33 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">原生思考<small>12 月 14 日，第一次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>12 月 14 日，第一次</small></div>
           <div class="bars"><div class="bar" style="--v:.47"><i></i><b>47</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
           <div class="side">+16 / −0<small>被标记的 35 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">原生思考<small>12 月 14 日，第二次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>12 月 14 日，第二次</small></div>
           <div class="bars"><div class="bar" style="--v:.49"><i></i><b>49</b></div><div class="bar c-red" style="--v:.64"><i></i><b>64</b></div></div>
           <div class="side">+14 / −1<small>被标记的 40 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示式分析<small>12 月 14 日，第一次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示先分析<small>12 月 14 日，第一次</small></div>
           <div class="bars"><div class="bar" style="--v:.47"><i></i><b>47</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
           <div class="side">+14 / −3<small>被标记的 38 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示式分析<small>12 月 14 日，第二次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示先分析<small>12 月 14 日，第二次</small></div>
           <div class="bars"><div class="bar" style="--v:.49"><i></i><b>49</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
           <div class="side">+13 / −1<small>被标记的 42 题</small></div></div>
       </div>
@@ -692,18 +693,18 @@ body.show-notes #notes{display:block}
   </div>
   <div class="foot"><span class="cite">积木 + 搬球；环境含一处与描述不符的事实，至多两轮重规划；精确 McNemar 检验 · 文献：[12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
   <aside class="notes">备用页。被问到端到端结果的细节时使用。门控页的图是翻译环节的指标，这一页放到完整管线里：环境里藏了一处和描述不符的事实，计划要真的执行到目标才算成功。
-Qwen4 上做了五次对比，原生思考三次、提示式两次：不门控是 47 到 50，门控是 63 到 65，每一次都显著。右列的数字说明收益确实来自门控：在被标记的题上，改对十几道，改错零到三道。
+Qwen4 上做了五次对比，思考模式三次、提示先分析两次：不门控是 47 到 50，门控是 63 到 65，每一次都显著。右列的数字说明收益确实来自门控：在被标记的题上，改对十几道，改错零到三道。
 右边回答“门控什么时候有用”：取决于模型重新推理后的修复率。Qwen4 是 87%，GLM 是 5%，所以 GLM 上门控没有变化。验证器负责指出问题，修复要靠模型自己。
-如果被问到细节：12 月 14 日提示式的两次与原生思考的两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示式门控在那里是 50 降到 44–45。</aside>
+如果被问到细节：12 月 14 日提示先分析的两次与思考模式的两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示先分析的门控在那里是 50 降到 44–45。</aside>
 </section>
 <!-- B3 -->
 <section class="slide" data-backup>
   <div class="kicker">备用 · 推理效果</div>
   <h2>每题都推理的效果因模型而异，这正是需要门控的原因</h2>
   <div class="body">
-    <div class="chart" role="img" aria-label="六个模型直接作答、提示式分析后作答、原生思考后作答的语义等价数。" style="max-width:940px">
+    <div class="chart" role="img" aria-label="六个模型直接作答、提示先分析后作答、思考模式后作答的语义等价数。" style="max-width:940px">
       <div class="chead"><span><b>语义等价</b> · 积木 + 搬球，每模型 100 题</span>
-        <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>提示式分析后作答</span><span><i class="c-red"></i>原生思考后作答</span></span></div>
+        <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>提示先分析后作答</span><span><i class="c-red"></i>开启思考模式后作答</span></span></div>
       <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-3B</div>
         <div class="bars"><div class="bar" style="--v:.17"><i></i><b>17</b></div><div class="bar c-blue" style="--v:.08"><i></i><b>8</b></div></div></div>
       <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-7B<small>12 月两次</small></div>
@@ -774,7 +775,7 @@ Qwen4 上做了五次对比，原生思考三次、提示式两次：不门控�
   <h2>小模型结果的重复实验：约束层级与朴素切分逐格重现</h2>
   <div class="body" style="--z:1.1">
     <table class="num" style="font-size:17px">
-      <tr><th>语义等价（100 题）</th><th>运行</th><th>L0</th><th>L2</th><th>L3</th><th>朴素切分<br>（写不完的题数）</th><th>提示式推理后作答</th></tr>
+      <tr><th>语义等价（100 题）</th><th>运行</th><th>L0 不约束</th><th>L2 领域语法</th><th>L3 对象条件</th><th>朴素切分<br>（写不完的题数）</th><th>提示先分析后作答</th></tr>
       <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 积木 + 搬球</td><td>9 月</td><td>17</td><td>16</td><td>17</td><td>14（38）</td><td>8</td></tr>
       <tr><td>12 月两次</td><td>17 / 17</td><td>17 / 18</td><td>18 / 18</td><td>17 / 17（38 / 38）</td><td>8 / 6</td></tr>
       <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 铺地砖</td><td>9 月</td><td>32</td><td>30</td><td>30</td><td>0（100）</td><td>11</td></tr>
