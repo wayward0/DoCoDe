@@ -32,13 +32,25 @@ RECALL = ("This is the analysis you have already made of the task:\n\n{analysis}
           "Now write the problem file only, in the layout of the previous answers.")
 
 
+# The grammar-prompting baseline (level GP): the model is shown the grammar that L2 enforces,
+# and nothing enforces it. Simpler than Wang et al. (2023), who have the model first predict
+# a specialised grammar for each task.
+GRAMMAR_NOTE = ("\n\nYour answer must be derivable from this grammar (GBNF notation, start symbol "
+                "root). Use no predicate, type or layout that it does not allow, and close every "
+                "parenthesis it opens:\n{grammar}")
+
+
 def build_messages(domain_text: str, domain: Domain, example_description: str | None,
                    example_problem: Problem | None, task_description: str,
-                   more_examples: list[tuple[str, Problem]] = ()) -> list[dict[str, str]]:
+                   more_examples: list[tuple[str, Problem]] = (),
+                   shown_grammar: str | None = None) -> list[dict[str, str]]:
     """One worked example, or several: benchmarks have conventions (facts that the
     description leaves implicit, such as type predicates) that only examples convey."""
     shots = ([(example_description, example_problem)] if example_problem is not None else []) + list(more_examples)
-    messages = [{"role": "system", "content": SYSTEM.format(domain=domain_text.strip())}]
+    system = SYSTEM.format(domain=domain_text.strip())
+    if shown_grammar:
+        system += GRAMMAR_NOTE.format(grammar=shown_grammar.strip())
+    messages = [{"role": "system", "content": system}]
     for description, problem in shots:
         messages.append({"role": "user", "content": description.strip()})
         messages.append({"role": "assistant", "content": problem_text(problem, domain)})

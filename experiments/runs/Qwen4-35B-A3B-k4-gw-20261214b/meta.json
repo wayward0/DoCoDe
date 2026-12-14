@@ -1,0 +1,26 @@
+{
+  "model": "Qwen4-35B-A3B",
+  "gateway": true,
+  "shots": 4,
+  "subset": "",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 29.0,
+      "tokens": 27940,
+      "max_tokens": 1024
+    },
+    "L1": {
+      "seconds": 33.7,
+      "tokens": 24283,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 41.8,
+      "tokens": 24605,
+      "max_tokens": 1024
+    }
+  }
+}

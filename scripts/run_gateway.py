@@ -28,6 +28,9 @@ in a turn of its own (docode.prompt.ANALYSE) - which is how L4 has to be done
 on a model with no thinking mode, so comparing L4 with L4p on one model
 separates "the model reasons" from "the model is asked to write its reasoning
 down". The analysis is kept in the output for both.
+
+GP is the grammar-prompting baseline: the grammar of L2 is shown in the prompt and
+nothing enforces it.
 """
 
 from __future__ import annotations
@@ -43,7 +46,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from docode.gateway import GatewayError, complete, credentials, pick_model  # noqa: E402
+from docode.gateway import FINGERPRINTS, GatewayError, complete, credentials, pick_model  # noqa: E402
 from docode.grammar import (  # noqa: E402
     body_grammar, domain_problem_grammar, generic_problem_grammar, header_grammar, objects_from_header,
 )
@@ -51,7 +54,7 @@ from docode.pddl import parse_domain, parse_problem  # noqa: E402
 from docode.data import load_subset, run_suffix  # noqa: E402
 from docode.prompt import ANALYSE, RECALL, build_messages  # noqa: E402
 
-LEVELS = ("L0", "L1", "L2", "L3", "L3n", "L4", "L4p")
+LEVELS = ("L0", "GP", "L1", "L2", "L3", "L3n", "L4", "L4p")
 THINK_BUDGET = 8192  # first stage of L4: enough that the analysis is rarely cut off
 
 _print_lock = threading.Lock()
@@ -96,12 +99,14 @@ def main() -> int:
     domain_texts = {path.stem: path.read_text() for path in (data / "domains").glob("*.pddl")}
     domains = {name: parse_domain(text) for name, text in domain_texts.items()}
 
-    conversations = []
+    conversations, shown = [], []
     for task in tasks:
         name = task["domain"]
         shots = [(e["natural_language"], parse_problem(e["problem_pddl"])) for e in examples[name][:args.shots]]
         conversations.append(build_messages(domain_texts[name], domains[name], None, None,
                                             task["natural_language"], shots))
+        shown.append(build_messages(domain_texts[name], domains[name], None, None, task["natural_language"], shots,
+                                    domain_problem_grammar(domains[name]).to_gbnf(comments=False)))
 
     def ask(messages, grammar: str | None, partial: str | None = None,
             thinking: bool | None = None, max_tokens: int | None = None):
@@ -223,6 +228,7 @@ def main() -> int:
 
     runners = {
         "L0": lambda: single_stage(lambda domain: None),
+        "GP": lambda: in_parallel([(lambda m=messages: ask(m, None)) for messages in shown]),
         "L1": lambda: single_stage(lambda domain: generic_problem_grammar()),
         "L2": lambda: single_stage(domain_problem_grammar),
         "L3": lambda: two_stage(True),
@@ -277,6 +283,7 @@ def main() -> int:
                   f"header failed {sum(r[2] == 'header_failed' for r in results)}"
                   + (f"  hidden reasoning {thought // max(len(results), 1)} chars/task" if thought else ""),
                   flush=True)
+    meta["server_fingerprints"], meta["date"] = sorted(FINGERPRINTS), time.strftime("%Y-%m-%d %H:%M")
     (out / "meta.json").write_text(json.dumps(meta, indent=2))
     print(f"\nwritten to {out.relative_to(ROOT)}/ ; next: "
           f".venv-eval/bin/python scripts/evaluate_run.py {out.relative_to(ROOT)}")

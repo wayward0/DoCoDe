@@ -18,6 +18,13 @@ class GatewayError(RuntimeError):
     pass
 
 
+# What the servers that answered called themselves (vLLM's system_fingerprint). The
+# requested model name proves nothing: on 2026-12-08 the gateway served Qwen4-35B-A3B
+# under the name Qwen3.8-27B-FP8 as well. Runners write this set into meta.json, so a
+# changed deployment at least leaves a mark. It is not proof of identity either.
+FINGERPRINTS: set[str] = set()
+
+
 def credentials(base_url_var: str, key_var: str) -> tuple[str, str]:
     base_url, key = os.environ.get(base_url_var), os.environ.get(key_var)
     if not base_url or not key:
@@ -56,6 +63,8 @@ def complete(base_url: str, key: str, body: dict, timeout: int = 600,
                 reply = json.loads(response.read())
             choice = reply["choices"][0]
             message = choice["message"]
+            if reply.get("system_fingerprint"):
+                FINGERPRINTS.add(str(reply["system_fingerprint"]))
         except urllib.error.HTTPError as error:
             detail = error.read().decode(errors="replace")[:300]
             if error.code < 500 or attempt == attempts:

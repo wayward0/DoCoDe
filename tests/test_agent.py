@@ -74,6 +74,18 @@ class EpisodeTests(unittest.TestCase):
         # the same belief again: same plan, same failure, budget spent
         self.assertEqual(episode["outcome"], "1 轮改写后仍未恢复")
 
+    def test_the_feedback_levels_differ_only_in_what_is_told(self):
+        told = {}
+        for level in ("action", "atoms", "full"):
+            model = Scripted("never used", revisions=[GOLD])
+            episode = self.run_one(model, rounds=1, translation="gold", feedback=level)
+            self.assertEqual(episode["rounds"][0]["grammar"], "gold")
+            told[level] = episode["rounds"][0]["told"], episode["rounds"][0]["outcome"]
+        self.assertEqual(len({outcome for _, outcome in told.values()}), 1)  # same plan, same failure
+        self.assertNotIn("should be", told["action"][0])
+        self.assertIn("should be", told["atoms"][0])
+        self.assertGreater(len(told["full"][0]), len(told["atoms"][0]))
+
     def test_without_a_surprise_the_gold_translation_just_works(self):
         episode = self.run_one(Scripted(GOLD), no_surprise=True)
         self.assertEqual(episode["outcome"], "一次成功")

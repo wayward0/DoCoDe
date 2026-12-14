@@ -54,6 +54,16 @@ class RunGatewayTests(unittest.TestCase):
         self.assertEqual(sorted(r["finish_reason"] for r in records), ["error", "stop"])
         self.assertIn("1 request(s) failed", printed)
 
+    def test_grammar_prompting_shows_the_grammar_and_does_not_enforce_it(self):
+        fake_bodies = []
+        original = self.module.complete
+        self.module.complete = lambda url, key, body: fake_bodies.append(body) or original(url, key, body)
+        records, _ = self.run_levels([reply(GOOD)] * 4, "L0", "GP")
+        self.assertEqual({r["level"] for r in records}, {"L0", "GP"})
+        self.assertFalse(any("structured_outputs" in body for body in fake_bodies))
+        self.assertEqual(sorted("root ::=" in body["messages"][0]["content"] for body in fake_bodies),
+                         [False, False, True, True])
+
     def test_a_level_the_gateway_refuses_outright_is_skipped(self):
         records, printed = self.run_levels([reply(GOOD), reply(GOOD), (400, "no")], "L0", "L2")
         self.assertEqual({r["level"] for r in records}, {"L0"})

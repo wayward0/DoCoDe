@@ -55,7 +55,7 @@ from docode.align import align, rename_atom, renamed  # noqa: E402
 from docode.conformance import check_problem_text  # noqa: E402
 from docode.data import garbled, load_subset  # noqa: E402
 from docode.extract import extract_pddl  # noqa: E402
-from docode.gateway import GatewayError, complete, credentials  # noqa: E402
+from docode.gateway import FINGERPRINTS, GatewayError, complete, credentials  # noqa: E402
 from docode.grammar import domain_problem_grammar, generic_problem_grammar  # noqa: E402
 from docode.narrate import pddl, say_action  # noqa: E402
 from docode.pddl import Problem, parse_domain, parse_problem  # noqa: E402
@@ -228,10 +228,12 @@ def _goal_literals(formula, positive=True):
     return [lit for child in formula[1:] for lit in _goal_literals(child, positive)]
 
 
-def why_failed(step) -> str:
+def why_failed(step, feedback: str = "full") -> str:
     """The executor's message for a failed step, in run_plan's wording (execution_report expects it)."""
     if step.error:
         return f"step {step.index}: {step.error}"
+    if feedback == "action":
+        return f"step {step.index}: precondition of {pddl(step.action)} does not hold"
     detail = ", ".join(f"({' '.join(lit.atom)}) should be {'true' if lit.positive else 'false'}"
                        for lit in step.preconditions if not lit.holds)
     return f"step {step.index}: precondition of {pddl(step.action)} does not hold ({detail})"
@@ -258,12 +260,19 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
                 truth, episode["hidden"] = hidden
         episode["world"] = "gold" + ("+hidden" if "hidden" in episode else "")
 
+    feedback = getattr(args, "feedback", "full")
+    revise_grammar = grammars[name] if getattr(args, "revise_grammar", "L2") == "L2" else None
     try:
-        text, used = model.translate(task.get("id"), messages, translate_grammar)
+        if getattr(args, "translation", "model") == "gold":
+            # isolates the replanning half: every condition starts from the right belief,
+            # gets the same (deterministic) first plan and so trips over the same step
+            problem_text, used = serialize_problem(gold, domain), 0
+        else:
+            text, used = model.translate(task.get("id"), messages, translate_grammar)
+            problem_text = extract_pddl(text)
         episode["tokens"] += used
-        problem_text = extract_pddl(text)
         stage = {"round": 0, "kind": "translate", "problem": problem_text, "tokens": used,
-                 "grammar": args.grammar}
+                 "grammar": args.grammar if used or getattr(args, "translation", "model") == "model" else "gold"}
         history = messages  # the revision conversation; reset at every execution failure
         now = None  # the true current state, once the world is known
         for round_no in range(1 + args.rounds):
@@ -308,7 +317,7 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
                 history = history + [{"role": "user", "content": VERIFY_FEEDBACK.format(
                     report=report, problem=problem_text or "(empty)")}]
                 try:
-                    text, used = model.revise(task.get("id"), round_no + 1, history, grammars[name], "verifier")
+                    text, used = model.revise(task.get("id"), round_no + 1, history, revise_grammar, "verifier")
                 except ReplayMissing:
                     stage.pop("told")  # never sent: the recorded run had no such answer
                     break
@@ -316,7 +325,7 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
                 history = history + [{"role": "assistant", "content": text}]
                 previous, problem_text = problem_text, extract_pddl(text)
                 stage = {"round": round_no + 1, "kind": "repair", "problem": problem_text, "tokens": used,
-                         "grammar": "L2", "previous": previous}
+                         "grammar": "L2" if revise_grammar else "none", "previous": previous}
                 continue
             plan = planned.plan
             stage["plan"] = [list(s) for s in plan]
@@ -370,10 +379,15 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
                 expected_text = serialize_problem(Problem(belief.name, belief.domain_name, belief.objects,
                                                           expected, belief.goal), domain)
                 touched = {term for atom, _ in own_unmet for term in atom[1:]}
-                revealed = [pddl(a) for a in sorted(set(final) - set(expected)) if touched & set(a[1:])][:4]
-                lines = [f"Your plan of {len(plan)} steps was carried out to its end, but checking the "
-                         "situation, these facts of your goal do not hold:"]
-                lines += [f"  - {pddl(atom) if positive else '(not ' + pddl(atom) + ')'}" for atom, positive in own_unmet]
+                revealed = [pddl(a) for a in sorted(set(final) - set(expected)) if touched & set(a[1:])][:4] \
+                    if feedback == "full" else []
+                if feedback == "action":
+                    lines = [f"Your plan of {len(plan)} steps was carried out to its end, but your goal does not hold."]
+                else:
+                    lines = [f"Your plan of {len(plan)} steps was carried out to its end, but checking the "
+                             "situation, these facts of your goal do not hold:"]
+                    lines += [f"  - {pddl(atom) if positive else '(not ' + pddl(atom) + ')'}"
+                              for atom, positive in own_unmet]
                 if revealed:
                     lines += ["Looking at the situation, what is actually true:"] + [f"  - {fact}" for fact in revealed]
                 report = "\n".join(lines)
@@ -381,12 +395,12 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
                 episode["rounds"].append(stage)
                 history = messages + [{"role": "user", "content": DIAGNOSE_NOW.format(
                     report=report, problem=expected_text, description=task["natural_language"])}]
-                text, used = model.revise(task.get("id"), round_no + 1, history, grammars[name])
+                text, used = model.revise(task.get("id"), round_no + 1, history, revise_grammar)
                 episode["tokens"] += used
                 history = history + [{"role": "assistant", "content": text}]
                 previous, problem_text = expected_text, extract_pddl(text)
                 stage = {"round": round_no + 1, "kind": "revise", "problem": problem_text, "tokens": used,
-                         "grammar": "L2", "previous": previous}
+                         "grammar": "L2" if revise_grammar else "none", "previous": previous}
                 continue
             failed = executed.steps[-1]
             stage["outcome"] = f"step {failed.index} failed"
@@ -402,20 +416,20 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
             expected = progress(actions, belief.init, done)
             expected_text = serialize_problem(Problem(belief.name, belief.domain_name, belief.objects,
                                                       expected, belief.goal), domain)
-            revealed = sense(set(now), set(expected), plan, failed.index)
-            report = execution_report(failed.index, why_failed(failed), plan, revealed)
+            revealed = sense(set(now), set(expected), plan, failed.index) if feedback == "full" else []
+            report = execution_report(failed.index, why_failed(failed, feedback), plan, revealed)
             stage["told"], stage["revealed"], stage["carried_out"] = report, revealed, len(done)
             episode["rounds"].append(stage)
             # each execution failure starts a fresh request; a verifier objection to the
             # revision continues that conversation
             history = messages + [{"role": "user", "content": DIAGNOSE_NOW.format(
                 report=report, problem=expected_text, description=task["natural_language"])}]
-            text, used = model.revise(task.get("id"), round_no + 1, history, grammars[name])
+            text, used = model.revise(task.get("id"), round_no + 1, history, revise_grammar)
             episode["tokens"] += used
             history = history + [{"role": "assistant", "content": text}]
             previous, problem_text = expected_text, extract_pddl(text)
             stage = {"round": round_no + 1, "kind": "revise", "problem": problem_text, "tokens": used,
-                     "grammar": "L2", "previous": previous}
+                     "grammar": "L2" if revise_grammar else "none", "previous": previous}
     except ReplayMissing as error:
         episode["outcome"] = "回放无记录"
         episode["error"] = str(error)
@@ -466,7 +480,7 @@ def render_episode(episode: dict) -> str:
         if stage["kind"] in ("revise", "repair"):
             source = "执行反馈" if stage["kind"] == "revise" else "符号验证器的反馈"
             base = "预期当前状态" if stage["kind"] == "revise" else "上一版"
-            lines += [f"模型根据{source}改写 `:init`（L2 domain 语法约束下解码）。相对{base}的改动：", "",
+            lines += [f"模型根据{source}改写 `:init`（解码约束：{stage.get('grammar', 'L2')}）。相对{base}的改动：", "",
                       "```diff", *_diff(stage.get("previous") or "", stage.get("problem") or ""), "```", ""]
         else:
             lines += [f"解码约束：{stage.get('grammar', 'none')}，生成 token：{stage.get('tokens', 0) if not episode['model'].startswith('replay:') else '（回放记录，未计）'}", ""]
@@ -533,7 +547,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--base-url-var", default="OPENAI_BASE_URL")
     parser.add_argument("--key-var", default="OPENAI_API_KEY")
-    parser.add_argument("--model", default="Qwen3.8-27B-FP8")
+    parser.add_argument("--model", default="Qwen4-35B-A3B")
     parser.add_argument("--replay", type=Path, help="a run_loop.py run directory to replay instead of a gateway")
     parser.add_argument("--subset", help="data/planetarium/subset-<name>.jsonl (default: blocksworld + gripper)")
     parser.add_argument("--domain", help="only this domain's tasks (needed with --text)")
@@ -547,6 +561,14 @@ def main() -> int:
     parser.add_argument("--gate", choices=("off", "native", "prompted"), default="off",
                         help="reconsider a translation the verifiers flag (native thinking or prompted analysis)")
     parser.add_argument("--rounds", type=int, default=2, help="revision rounds after an execution failure")
+    parser.add_argument("--translation", choices=("model", "gold"), default="model",
+                        help="gold: start from the gold problem file, to measure replanning on its own")
+    parser.add_argument("--feedback", choices=("action", "atoms", "full"), default="full",
+                        help="what a failure reports: action = which action failed; atoms = also which "
+                             "facts were false; full = also one look at the objects involved")
+    parser.add_argument("--revise-grammar", choices=("L2", "none"), default="L2",
+                        help="constraint on the revisions (none = the ablation)")
+    parser.add_argument("--tag", help="appended to the run directory's name, so a repeat never overwrites a run")
     parser.add_argument("--no-surprise", action="store_true", help="execute in the gold world as described")
     parser.add_argument("--planner-seconds", type=int, default=60)
     parser.add_argument("--concurrency", type=int, default=4)
@@ -605,7 +627,10 @@ def main() -> int:
         model.label.replace("replay:", "replay-").replace("/", "_"), args.subset,
         args.domain or (only.pop() if len(only) == 1 and only != {args.subset} else None),
         args.cell if args.cell != "all" else None, f"grammar-{args.grammar}" if args.grammar != "none" else None,
-        f"gate-{args.gate}" if args.gate != "off" else None, "nosurprise" if args.no_surprise else None]))
+        f"gate-{args.gate}" if args.gate != "off" else None, "nosurprise" if args.no_surprise else None,
+        "goldstart" if args.translation == "gold" else None,
+        f"feedback-{args.feedback}" if args.feedback != "full" else None,
+        "revise-nogrammar" if args.revise_grammar == "none" else None, args.tag]))
     out = ROOT / "experiments/agent" / name
     out.mkdir(parents=True, exist_ok=True)
     print(f"{model.label}: {len(tasks)} task(s), planner {OPTIMAL_SEARCH}, writing {out.relative_to(ROOT)}", flush=True)
@@ -630,6 +655,8 @@ def main() -> int:
             "outcomes": dict(Counter(e["outcome"] for e in episodes)), "rounds": args.rounds,
             "grammar": args.grammar, "gate": args.gate, "no_surprise": args.no_surprise,
             "shots": args.shots, "subset": args.subset or "", "cell": args.cell,
+            "translation": args.translation, "feedback": args.feedback, "revise_grammar": args.revise_grammar,
+            "server_fingerprints": sorted(FINGERPRINTS), "date": time.strftime("%Y-%m-%d %H:%M"),
             "planner": OPTIMAL_SEARCH, "seconds": round(time.monotonic() - start, 1)}
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     (out / "summary.md").write_text(render_summary(episodes, meta))

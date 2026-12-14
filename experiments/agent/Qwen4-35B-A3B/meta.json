@@ -1,0 +1,25 @@
+{
+ "model": "Qwen4-35B-A3B",
+ "tasks": 100,
+ "success": 50,
+ "outcomes": {
+  "第 1 轮改写后恢复": 35,
+  "2 轮改写后仍未恢复": 14,
+  "一次成功": 2,
+  "第 2 轮改写后恢复": 13,
+  "翻译无法规划": 24,
+  "目标理解错误": 8,
+  "改写后无法规划": 4
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "planner": "astar(lmcut())",
+ "seconds": 73.0,
+ "requested_model": "Qwen3.8-27B-FP8",
+ "identity_note": "Relabelled 2026-12-14. Requested as Qwen3.8-27B-FP8, but on this date the server ran one vLLM process (started 2026-12-04) whose --served-model-name listed both names for one set of weights, and it rejected continuation requests with 'Qwen4 native chat encoding does not support ...'. See PLAN.md, 2026-12-14."
+}

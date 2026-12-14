@@ -1,0 +1,38 @@
+{
+  "model": "Qwen4-35B-A3B",
+  "gateway": true,
+  "shots": 4,
+  "subset": "",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 27.7,
+      "tokens": 26724,
+      "max_tokens": 1024
+    },
+    "L1": {
+      "seconds": 28.9,
+      "tokens": 24440,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 28.4,
+      "tokens": 24562,
+      "max_tokens": 1024
+    },
+    "L4": {
+      "seconds": 119.4,
+      "tokens": 97594,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 83.5,
+      "tokens": 71180,
+      "max_tokens": 1024
+    }
+  },
+  "requested_model": "Qwen3.8-27B-FP8",
+  "identity_note": "Relabelled 2026-12-14. Requested as Qwen3.8-27B-FP8, but on this date the server ran one vLLM process (started 2026-12-04) whose --served-model-name listed both names for one set of weights, and it rejected continuation requests with 'Qwen4 native chat encoding does not support ...'. See PLAN.md, 2026-12-14."
+}
