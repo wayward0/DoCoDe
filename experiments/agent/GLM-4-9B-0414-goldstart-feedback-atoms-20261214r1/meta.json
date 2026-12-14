@@ -1,0 +1,27 @@
+{
+ "model": "GLM-4-9B-0414",
+ "tasks": 100,
+ "success": 3,
+ "outcomes": {
+  "2 轮改写后仍未恢复": 87,
+  "一次成功": 3,
+  "改写后无法规划": 9,
+  "目标理解错误": 1
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "translation": "gold",
+ "feedback": "atoms",
+ "revise_grammar": "L2",
+ "server_fingerprints": [
+  "vllm-0.35.0-7966bb5c"
+ ],
+ "date": "2026-12-14 15:02",
+ "planner": "astar(lmcut())",
+ "seconds": 156.7
+}

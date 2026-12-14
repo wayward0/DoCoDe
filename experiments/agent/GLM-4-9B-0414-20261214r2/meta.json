@@ -1,0 +1,30 @@
+{
+ "model": "GLM-4-9B-0414",
+ "tasks": 100,
+ "success": 5,
+ "outcomes": {
+  "2 轮改写后仍未恢复": 24,
+  "翻译无法规划": 43,
+  "改写后无法规划": 24,
+  "一次成功": 2,
+  "第 2 轮改写后恢复": 1,
+  "目标理解错误": 4,
+  "第 1 轮改写后恢复": 2
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "translation": "model",
+ "feedback": "full",
+ "revise_grammar": "L2",
+ "server_fingerprints": [
+  "vllm-0.35.0-7966bb5c"
+ ],
+ "date": "2026-12-14 15:22",
+ "planner": "astar(lmcut())",
+ "seconds": 133.6
+}

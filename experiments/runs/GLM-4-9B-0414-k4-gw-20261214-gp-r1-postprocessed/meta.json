@@ -1,0 +1,36 @@
+{
+  "model": "GLM-4-9B-0414",
+  "gateway": true,
+  "shots": 4,
+  "subset": "",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 24.4,
+      "tokens": 23726,
+      "max_tokens": 1024
+    },
+    "GP": {
+      "seconds": 23.6,
+      "tokens": 23264,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 30.0,
+      "tokens": 26938,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 58.7,
+      "tokens": 51524,
+      "max_tokens": 1024
+    }
+  },
+  "server_fingerprints": [
+    "vllm-0.35.0-7966bb5c"
+  ],
+  "date": "2026-12-14 14:55",
+  "postprocessed_from": "GLM-4-9B-0414-k4-gw-20261214-gp-r1"
+}

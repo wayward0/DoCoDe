@@ -1,0 +1,27 @@
+{
+ "model": "Qwen4-35B-A3B",
+ "tasks": 50,
+ "success": 44,
+ "outcomes": {
+  "一次成功": 44,
+  "2 轮改写后仍未恢复": 1,
+  "目标理解错误": 2,
+  "翻译无法规划": 3
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "prompted",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "floor-tile",
+ "cell": "all",
+ "translation": "model",
+ "feedback": "full",
+ "revise_grammar": "L2",
+ "server_fingerprints": [
+  "vllm-0.1.dev26393+gf247de72b-tp2-e197d8d2"
+ ],
+ "date": "2026-12-14 15:35",
+ "planner": "astar(lmcut())",
+ "seconds": 43.3
+}

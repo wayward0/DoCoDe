@@ -1,0 +1,36 @@
+{
+  "model": "GLM-4-9B-0414",
+  "gateway": true,
+  "shots": 4,
+  "subset": "floor-tile",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 19.3,
+      "tokens": 18281,
+      "max_tokens": 1024
+    },
+    "GP": {
+      "seconds": 19.1,
+      "tokens": 18220,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 20.6,
+      "tokens": 18208,
+      "max_tokens": 1024
+    },
+    "L4p": {
+      "seconds": 50.1,
+      "tokens": 45919,
+      "max_tokens": 1024
+    }
+  },
+  "server_fingerprints": [
+    "vllm-0.35.0-7966bb5c"
+  ],
+  "date": "2026-12-14 14:52",
+  "postprocessed_from": "GLM-4-9B-0414-k4-floor-tile-gw-20261214-gp-r1"
+}

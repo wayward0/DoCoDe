@@ -1,0 +1,30 @@
+{
+ "model": "Qwen4-35B-A3B",
+ "tasks": 100,
+ "success": 49,
+ "outcomes": {
+  "第 1 轮改写后恢复": 32,
+  "2 轮改写后仍未恢复": 13,
+  "第 2 轮改写后恢复": 15,
+  "一次成功": 2,
+  "翻译无法规划": 28,
+  "目标理解错误": 7,
+  "改写后无法规划": 3
+ },
+ "rounds": 2,
+ "grammar": "none",
+ "gate": "off",
+ "no_surprise": false,
+ "shots": 4,
+ "subset": "",
+ "cell": "all",
+ "translation": "model",
+ "feedback": "full",
+ "revise_grammar": "L2",
+ "server_fingerprints": [
+  "vllm-0.1.dev26393+gf247de72b-tp2-e197d8d2"
+ ],
+ "date": "2026-12-14 14:27",
+ "planner": "astar(lmcut())",
+ "seconds": 114.9
+}
