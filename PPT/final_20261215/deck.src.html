@@ -347,20 +347,42 @@ body.show-notes #notes{display:block}
   <h2>由验证器决定何时推理：同样的语义等价率，三成的 token</h2>
   <div class="body">
     <div class="split" style="--a:1.75fr;--b:1fr">
-      <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
-        <div class="chead"><span><b>语义等价率（%）</b></span>
-          <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
-        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 积木 + 搬球</small></div>
-          <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 铺地砖 50 题</small></div>
-          <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>思考模式 · 积木 + 搬球</small></div>
-          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>提示先分析 · 积木 + 搬球</small></div>
-          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.47"><i></i><b>47</b></div></div></div>
-        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen2.5-7B<small>提示先分析 · 两次运行</small></div>
-          <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
-        <p class="lede" style="font-size:15.5px;margin-top:12px">门控：直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。<br>思考模式：模型自带的推理；提示先分析：在提示中要求先分析再作答。</p>
+      <div>
+        <div class="chead"><span><b>门控怎么做</b> · 以 Qwen3.8-27B 的 100 题为例</span></div>
+        <svg viewBox="0 0 584 120" width="100%" style="display:block;margin:14px 0 18px" role="img" aria-label="门控流程：100 题先直接作答，经符号验证，76 题通过并保留答案，24 题未通过并重新推理后全部改对，语义等价从 72 题升到 96 题。">
+          <defs><marker id="ar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F2329"/></marker></defs>
+          <g font-size="14.5" font-weight="700" fill="#1F2329" text-anchor="middle">
+            <rect x="0" y="38" width="130" height="44" rx="6" fill="#F6F3EE"/>
+            <text x="65" y="65">100 题直接作答</text>
+            <rect x="160.75" y="38.75" width="102.5" height="42.5" rx="6" fill="#fff" stroke="#9A0001" stroke-width="1.5"/>
+            <text x="212" y="65">符号验证</text>
+            <rect x="304" y="4" width="128" height="44" rx="6" fill="#F6F3EE"/>
+            <text x="368" y="23">76 题通过</text>
+            <rect x="304.75" y="72.75" width="126.5" height="42.5" rx="6" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/>
+            <text x="368" y="91">24 题未通过</text>
+            <rect x="470" y="38" width="114" height="44" rx="6" fill="#9A0001"/>
+            <text x="527" y="65.5" fill="#fff" font-size="15.5">96 题等价</text>
+          </g>
+          <g font-size="12.5" fill="#5F6670" text-anchor="middle">
+            <text x="368" y="40">保留答案</text>
+            <text x="368" y="108">重新推理，全部改对</text>
+            <text x="527" y="101">直接作答为 72 题</text>
+          </g>
+          <g stroke="#1F2329" stroke-width="1.5" fill="none" marker-end="url(#ar5)">
+            <path d="M132 60H158"/><path d="M265 60H284V26H302"/><path d="M284 60V94H302"/><path d="M450 60H468"/>
+          </g>
+          <path d="M434 26H450V94H434" stroke="#1F2329" stroke-width="1.5" fill="none"/>
+        </svg>
+        <div class="chart" role="img" aria-label="三个模型在直接作答、每题都推理与门控三种做法下的语义等价率。">
+          <div class="chead"><span><b>语义等价率（%）</b> · 每组 100 题</span>
+            <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
+          <div class="row" style="--lw:200px;--rp:7px"><div class="lbl">Qwen3.8-27B<small>思考模式</small></div>
+            <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
+          <div class="row" style="--lw:200px;--rp:7px"><div class="lbl">Qwen3-4B<small>思考模式</small></div>
+            <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
+          <div class="row" style="--lw:200px;--rp:7px"><div class="lbl">Qwen2.5-7B<small>提示先分析 · 两次运行</small></div>
+            <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
+        </div>
       </div>
       <div class="stack" style="--g:20px;padding-top:4px">
         <div class="stat"><div class="v">31%</div>
@@ -370,13 +392,12 @@ body.show-notes #notes{display:block}
       </div>
     </div>
   </div>
-  <div class="foot"><span class="cite">积木 + 搬球每组 100 题，端到端相同 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 60 秒）问题三是核心方法：验证器门控推理。模型先直接作答，符号检查过一遍，只有被标记的题才重新推理。
-灰色是直接作答，蓝色是每题都推理，红色是门控。
-第一行 27B：门控和每题都推理同样是 96，token 只用 31%。
-下面的小模型，每题都推理没有收益甚至下降，门控仍然上升。原因是验证器零误报，推理只落在答错的题上。
+  <div class="foot"><span class="cite">数据：积木 + 搬球，端到端相同 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 65 秒）问题三是核心方法：验证器门控推理。
+先看上面的例子：27B 直接回答 100 道题，符号验证标记出 24 道，只有这 24 道重新推理，结果全部改对，等价数从 72 到 96。“门”就是符号验证，通过的题不再花推理。
+下面比较三种做法：灰色直接作答，蓝色每题都推理，红色门控。27B 上门控和每题都推理同样是 96，token 只用 31%。小模型每题都推理没有收益甚至下降，门控仍然上升，因为验证器零误报，推理只落在答错的题上。
 放到完整管线里同样成立：Qwen4 的任务成功数从 47 到 50，提高到 63 到 65，五次对比都显著。
-如果被问到细节：端到端的五次对比和 GLM 的结果在备用 15，各模型每题都推理的效果在备用 16。</aside>
+如果被问到细节：端到端的五次对比和 GLM 的结果在备用 15，门控的全部五组结果在备用 16，各模型每题都推理的效果在备用 17。</aside>
 </section>
 <!-- 11 -->
 <section class="slide">
@@ -487,8 +508,8 @@ body.show-notes #notes{display:block}
   <aside class="notes">谢谢大家，请提问。
 备用页（输入页码再按回车可直接跳转）：
 11 研究问题与出发点　12 实验设置　13 与语法提示、补括号的对照　14 约束的位置（机理）
-15 端到端五次对比与 GLM　16 各模型每题都推理的效果　17 四项贡献
-18 评测方法上的三个发现　19 小模型重复实验</aside>
+15 端到端五次对比与 GLM　16 门控的全部五组结果　17 各模型每题都推理的效果　18 四项贡献
+19 评测方法上的三个发现　20 小模型重复实验</aside>
 </section>
 <!-- 16 -->
 <section class="slide">
@@ -696,6 +717,37 @@ body.show-notes #notes{display:block}
 Qwen4 上做了五次对比，思考模式三次、提示先分析两次：不门控是 47 到 50，门控是 63 到 65，每一次都显著。右列的数字说明收益确实来自门控：在被标记的题上，改对十几道，改错零到三道。
 右边回答“门控什么时候有用”：取决于模型重新推理后的修复率。Qwen4 是 87%，GLM 是 5%，所以 GLM 上门控没有变化。验证器负责指出问题，修复要靠模型自己。
 如果被问到细节：12 月 14 日提示先分析的两次与思考模式的两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示先分析的门控在那里是 50 降到 44–45。</aside>
+</section>
+<!-- B gate all -->
+<section class="slide" data-backup>
+  <div class="kicker">备用 · 门控的全部组合</div>
+  <h2>五组设置下，门控的语义等价率都不低于每题都推理</h2>
+  <div class="body">
+    <div class="split" style="--a:1.75fr;--b:1fr">
+      <div class="chart" role="img" aria-label="五组设置下直接作答、每题都推理与门控三种策略的语义等价数。">
+        <div class="chead"><span><b>语义等价率（%）</b></span>
+          <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3.8-27B<small>思考模式 · 铺地砖 50 题</small></div>
+          <div class="bars"><div class="bar" style="--v:.80"><i></i><b>80</b></div><div class="bar c-blue" style="--v:.96"><i></i><b>96</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>思考模式 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen3-4B<small>提示先分析 · 积木 + 搬球</small></div>
+          <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.47"><i></i><b>47</b></div></div></div>
+        <div class="row" style="--lw:232px;--rp:6px"><div class="lbl">Qwen2.5-7B<small>提示先分析 · 两次运行</small></div>
+          <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
+        <p class="lede" style="font-size:15.5px;margin-top:12px">门控：直接作答 → 三项符号检查 → 只让被标记的题重新推理后作答。<br>思考模式：模型自带的推理；提示先分析：在提示中要求先分析再作答。</p>
+      </div>
+      <div class="stack" style="--g:20px;padding-top:4px">
+        <div class="stat"><div class="v">31%</div>
+          <div class="l">27B 门控所用 token 占每题都推理的比例：每题 <b>1160</b> 对 <b>3744</b></div></div>
+        <div class="take">五组设置中，门控<b>没有改动一道原本正确的答案</b>。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">积木 + 搬球每组 100 题，端到端相同 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到门控在其他模型和领域上的结果时使用。五组设置：27B 在积木和搬球、铺地砖上，Qwen3-4B 用思考模式和提示先分析，Qwen2.5-7B 用提示先分析（两次运行）。每一组门控都不低于直接作答，也不低于每题都推理；相对直接作答，改对的题数是 24、10、6、12、10，改错都是 0。</aside>
 </section>
 <!-- B3 -->
 <section class="slide" data-backup>
