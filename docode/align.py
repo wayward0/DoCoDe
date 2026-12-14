@@ -62,14 +62,17 @@ def align(gold: Problem, translation: Problem) -> dict[str, str] | None:
     matcher = DiGraphMatcher(left, right, node_match=lambda a, b: a["kind"] == b["kind"],
                              edge_match=lambda a, b: a["position"] == b["position"])
     their_goal = set(iter_atoms(translation.goal))
-    best, best_score = None, -1
+    best, best_score, best_order = None, -1, []
     for tried, pairs in enumerate(matcher.isomorphisms_iter()):
         if tried >= LIMIT:
             break
         mapping = {g[1]: t[1] for g, t in pairs.items() if g[0] == "object"}
         score = sum(rename_atom(atom, mapping) in their_goal for atom in iter_atoms(gold.goal))
-        if score > best_score:
-            best, best_score = mapping, score
+        # ties go to the first mapping in sorted order: networkx enumerates in hash order,
+        # which changes from one process to the next
+        order = sorted(mapping.items())
+        if score > best_score or (score == best_score and order < best_order):
+            best, best_score, best_order = mapping, score, order
     return best
 
 

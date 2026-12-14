@@ -340,7 +340,9 @@ def run_episode(task: dict, args, model, domain_texts, domains, actions_of, exam
             if now is None:
                 # an abstract description leaves the names open: execute in the gold world
                 # renamed to the translation's names, if the two worlds are the same up to names
-                if gold is not None and task.get("init_is_abstract"):
+                # (a gold start has the gold names already; aligning it could only swap symmetric objects)
+                if gold is not None and task.get("init_is_abstract") \
+                        and getattr(args, "translation", "model") != "gold":
                     mapping = align(gold, belief)
                     episode["aligned"] = mapping is not None
                     if mapping:

@@ -1,0 +1,30 @@
+{
+  "model": "Qwen4-35B-A3B",
+  "gateway": true,
+  "shots": 4,
+  "subset": "",
+  "thinking": false,
+  "max_tokens": 1024,
+  "tasks": 100,
+  "levels": {
+    "L0": {
+      "seconds": 26.5,
+      "tokens": 24658,
+      "max_tokens": 1024
+    },
+    "GP": {
+      "seconds": 31.2,
+      "tokens": 24308,
+      "max_tokens": 1024
+    },
+    "L2": {
+      "seconds": 28.3,
+      "tokens": 24606,
+      "max_tokens": 1024
+    }
+  },
+  "server_fingerprints": [
+    "vllm-0.1.dev26393+gf247de72b-tp2-e197d8d2"
+  ],
+  "date": "2026-12-14 12:21"
+}
