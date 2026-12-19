@@ -46,7 +46,7 @@ Language models are unreliable planners \citep{valmeekam2023planbench,kambhampat
 
 The guarantee covers the problem file, not the user's intent. On the Planetarium benchmark, 96\% of the problem files written by GPT-4o parse and 94\% are solvable, but only 25\% mean the same as the reference \citep{zuo2025planetarium}. The translation step is therefore where symbolic knowledge of the domain should be able to help, and there are several places to put it.
 
-The most direct is the decoder. Because the domain file declares every predicate and type, a grammar compiled from it can make it impossible to write an undeclared predicate. \citet{huang2025limit} name constrained decoding as a future direction for planning formalizers, and the one result we know of is inconclusive: \citet{kagitha2025unifying} report that a PDDL grammar leaves BlocksWorld unchanged and drives Logistics to zero, without an explanation. The other two places are later in the pipeline. The same domain knowledge can check a finished answer, and it can interpret a failed execution.
+The most direct is the decoder. Because the domain file declares every predicate and type, a grammar compiled from it can make it impossible to write an undeclared predicate. \citet{huang2025limit} name constrained decoding as a future direction for planning formalizers, and the one result we know of is inconclusive: \citet{kagitha2025unifying} report that a PDDL grammar leaves BlocksWorld about level (38\% against 36\%) and drives Logistics to zero, and they leave a full evaluation to future work. The other two places are later in the pipeline. The same domain knowledge can check a finished answer, and it can interpret a failed execution.
 
 We build one pipeline that contains all three (Figure~\ref{fig:pipeline}) and measure what each contributes to meaning, not only to form. Our findings are:
 
@@ -139,7 +139,7 @@ While inspecting errors we found a defect in the benchmark. Every floor-tile tes
 
 \paragraph{Metrics.} \emph{Conformance} is the share of outputs that parse and respect the domain. \emph{Equivalence}, our main metric, is Planetarium's test of whether the output and the reference describe the same problem up to renaming. \emph{Task success} means that execution in the simulator reaches the reference goal. Since all translation sets in \S\ref{sec:grammar} have 100 tasks, counts there are also percentages.
 
-\paragraph{Models.} Qwen2.5-Instruct at 0.5B, 1.5B, 3B and 7B \citep{qwen25}, Qwen3-4B \citep{qwen3}, Qwen3.8-27B (FP8), Qwen4-35B-A3B, and GLM-4-9B-0414 \citep{glm4} as a model from another family. All are served with vLLM \citep{kwon2023efficient}. Prompts contain the domain file and four worked examples; decoding is greedy. The 27B model was replaced by Qwen4 on our server during the project, so the two are never compared directly.
+\paragraph{Models.} Qwen2.5-Instruct at 0.5B, 1.5B, 3B and 7B \citep{qwen25}, Qwen3-4B \citep{qwen3}, Qwen3.8-27B (FP8) \citep{qwen38}, Qwen4-35B-A3B \citep{qwen4}, and GLM-4-9B-0414, a later release of the GLM-4 series \citep{glm4}, as a model from another family. All are served with vLLM \citep{kwon2023efficient}. Prompts contain the domain file and four worked examples; decoding is greedy. The 27B model was replaced by Qwen4 on our server during the project, so the two are never compared directly.
 
 \paragraph{Statistics.} All comparisons are paired by task. We write \fixbreak{f}{b} for $f$ tasks fixed and $b$ broken, and test with the exact McNemar test \citep{mcnemar1947}; \sig{} marks $p<0.05$, without correction for multiple comparisons. Intervals for paired differences use Newcombe's method 10 with a continuity correction \citep{newcombe1998}. Greedy decoding on a batched server is not deterministic: two identical runs of the 27B model differed by two points, and two of Qwen4 disagreed on 7--14 of 100 verdicts. Experiments on GLM-4 and Qwen4, and the baselines and replanning experiments on the small models, were therefore run at least twice. We report both values, and for these we claim an effect only if it holds in both.
 
@@ -498,7 +498,7 @@ In the second stage of \Lthree, \texttt{name} inside an atom is replaced by the 
 \section{Example Episode}
 \label{app:audit}
 
-Task 91312 with Qwen4 and observation feedback. The goal is to turn over the tower b4--b7, which starts with b4 on top. In the simulator, b1 is secretly on b4 instead of on the table.
+Task 91312 with Qwen4 and observation feedback: turn over the tower b4--b7 (b4 on top). In the simulator, b1 is secretly on b4 instead of on the table.
 \begin{lstlisting}
 plan 1 (optimal, 8 steps)
  1 (unstack b4 b5)     FAILS
