@@ -43,6 +43,64 @@ sup.c{font-size:.62em;color:var(--ink2);font-weight:500;margin-left:1px;vertical
 .take{border-left:3px solid var(--red);padding:2px 0 2px 16px;font-size:18.5px;line-height:1.6}
 .take b{color:var(--red)}
 
+.glead{font-size:16.5px;line-height:1.5;margin-bottom:12px}
+.glead b{color:var(--red);font-weight:700}
+.gs svg{display:block;width:100%}
+.gs .res{font-size:15px;line-height:1.3;white-space:nowrap}
+.gs .res b{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.gs .res small{display:block;font-size:13px;color:var(--ink2);margin-top:2px}
+.lg i.o{background:#fff;box-shadow:inset 0 0 0 1.5px var(--base)}
+.lg i.o.c-red{background:#F6E3E3;box-shadow:inset 0 0 0 1.5px var(--red)}
+.lg i+i{margin-left:-3px}
+.row.rz,.rp .colh{grid-template-columns:var(--lw,138px) var(--mw,152px) 1fr}
+.rp .colh{padding:9px 0 7px;border-bottom:1px solid var(--line);align-items:center}
+.rp .colh i{width:11px;height:11px;border-radius:2px;display:inline-block;background:var(--base);margin-right:6px}
+.rp .colh i.c-red{background:var(--red)}
+.rp .row .lbl{font-size:15.5px}
+.rp-setup{display:grid;grid-template-columns:340px 1fr;column-gap:22px;align-items:center;padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.rp-setup svg{display:block;width:100%}
+.rp-txt{font-size:15.5px;line-height:1.55}
+.rp-txt p+p{margin-top:6px}
+.rp-txt b{color:var(--red)}
+.rp-txt strong{font-weight:700}
+.fb{font-size:14.5px;line-height:1.4;font-weight:500}
+.fb small{display:block;font-size:13px;font-weight:400;color:var(--ink2);margin-top:3px;line-height:1.45}
+.fb small b{color:var(--red)}
+.num{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.num small{font-weight:400;color:var(--ink2);font-size:13px;margin-left:4px}
+.subh{font-size:14px;color:var(--ink2);padding:10px 0 2px}
+.subh b{color:var(--ink);font-weight:600}
+.why{display:grid;grid-template-columns:316px 1fr;column-gap:56px;align-items:center}
+.why-n{display:flex;gap:36px;align-items:flex-end;margin-bottom:11px}
+.why-n div{display:flex;flex-direction:column}
+.why-n b{font-family:var(--num);font-size:46px;line-height:1;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.why-n .r b{color:var(--red)}
+.why-n span{font-size:14.5px;color:var(--ink2);margin-top:6px}
+.why-v svg{display:block;width:100%}
+.why-k{font-size:13px;color:var(--ink2);margin-top:9px;gap:13px;white-space:nowrap}
+.why-t p{font-size:18.5px;line-height:1.62}
+.why-t p+p{margin-top:12px;color:var(--ink2);font-size:16.5px}
+.qs{display:grid;grid-template-columns:repeat(4,1fr);column-gap:30px;margin-top:18px}
+.qh{display:flex;align-items:center;gap:9px;font-size:14px;letter-spacing:.14em;color:var(--red);font-weight:700}
+.qh em{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:0;flex:none}
+.qh::after{content:"";flex:1;height:1px;background:var(--line);margin-left:4px}
+.qc h3{font-size:18px;line-height:1.45;font-weight:500;margin:11px 0 7px}
+.qc p{font-size:14.5px;line-height:1.55;color:var(--ink2)}
+.bg-flow{display:grid;grid-template-columns:226px 58px 1fr 58px 214px;align-items:stretch}
+.bg-col{display:flex;flex-direction:column;min-width:0}
+.bg-col>.card,.bg-col>.codebox{flex:1}
+.bg-h{font-size:14px;letter-spacing:.12em;color:var(--ink2);font-weight:700;margin-bottom:8px}
+.bg-nl{padding:14px 18px}
+.bg-nl p{font-size:16px;line-height:1.6}
+.bg-nl p+p{margin-top:6px;font-weight:600}
+.bg-nl svg{display:block;width:150px;margin-top:10px}
+.bg-ar{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-size:13.5px;font-weight:700;line-height:1.3;text-align:center;padding-top:24px}
+.bg-ar svg{width:36px;height:12px}
+.bg-ar.blue{color:var(--blue2)}
+.bg-ar.red{color:var(--red)}
+.bg-defs{grid-template-columns:repeat(3,1fr);margin-top:24px}
+.bg-defs .qh{letter-spacing:.1em}
+.bg-defs .qc p{font-size:15px;line-height:1.6;color:var(--ink);margin-top:10px}
 /* stat tile */
 .stat .v{font-family:var(--num);font-size:68px;line-height:1;color:var(--red);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .stat .v small{font-family:var(--sans);font-size:19px;font-weight:600;color:var(--ink);margin-left:8px;letter-spacing:0}
@@ -93,8 +151,6 @@ td b.hi{color:var(--red)}
 .cover .sub{font-size:26px;line-height:1.5;margin-top:18px;color:rgba(255,255,255,.94)}
 .rule{width:96px;height:2px;background:var(--gold2);margin:36px 0 22px}
 .cover .by{font-size:18px;color:rgba(255,255,255,.92)}
-.cover .facts{position:absolute;left:88px;right:88px;bottom:54px;display:flex;gap:56px;font-size:16px;color:rgba(255,255,255,.88)}
-.cover .facts b{font-family:var(--num);font-size:34px;font-weight:700;color:#fff;margin-right:8px;font-variant-numeric:tabular-nums}
 .end h1{font-family:var(--serif);font-size:64px;font-weight:700;margin-top:150px}
 .end p{font-size:22px;line-height:1.7;margin-top:8px;color:rgba(255,255,255,.94)}
 
@@ -156,8 +212,78 @@ body.show-notes #notes{display:block}
   <p class="sub">自然语言到 PDDL 的鲁棒翻译、按需推理与可审计重规划</p>
   <div class="rule"></div>
   <p class="by">结题汇报 · 徐宇航 · 2026 年 12 月 15 日 · 项目代号 DoCoDe</p>
-  <div class="facts"><span><b>8</b>个模型</span><span><b>3</b>个规划领域</span><span><b>134</b>项自动测试</span></div>
   <aside class="notes">（约 15 秒）各位老师同学好，我汇报题目十三：神经符号规划。项目把自然语言任务翻译成规划语言 PDDL，交给符号规划器求解，并让全过程可以核对。</aside>
+</section>
+<!-- background -->
+<section class="slide">
+  <div class="kicker">背景 · PDDL（规划领域定义语言）<sup class="c">[20]</sup></div>
+  <h2>PDDL 是规划器读的语言，大模型负责把任务翻译成它</h2>
+  <div class="body">
+    <div class="bg-flow">
+      <div class="bg-col"><div class="bg-h">自然语言任务</div>
+        <div class="card bg-nl"><p>你有 2 块积木。b1 在桌上，b2 在 b1 上，机械臂是空的。</p><p>目标：b1 在 b2 上。</p><svg viewBox="0 0 132 62" role="img" aria-label="开始时 b2 在 b1 上，目标是 b1 在 b2 上。"><g font-size="10" font-weight="600" text-anchor="middle" font-family="var(--sans)"><rect x="8.5" y="26.5" width="19" height="19" rx="2.5" fill="#fff" stroke="#8E949C"/><text x="18" y="40" fill="#1F2329">b1</text><rect x="8.5" y="6.5" width="19" height="19" rx="2.5" fill="#fff" stroke="#8E949C"/><text x="18" y="20" fill="#1F2329">b2</text><rect x="94.5" y="26.5" width="19" height="19" rx="2.5" fill="#fff" stroke="#8E949C"/><text x="104" y="40" fill="#1F2329">b2</text><rect x="94" y="6" width="20" height="20" rx="2.5" fill="#9A0001"/><text x="104" y="20" fill="#fff">b1</text></g><path d="M2 46.5H34M88 46.5H120" stroke="#1F2329" stroke-width="1.2"/><path d="M46 27h28m-6-5l6 5l-6 5" stroke="#5F6670" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g font-size="10" fill="#5F6670" text-anchor="middle"><text x="18" y="59">开始</text><text x="104" y="59">目标</text></g></svg></div></div>
+      <div class="bg-ar blue"><span>大模型<br>翻译</span><svg viewBox="0 0 38 12"><path d="M1 6H36M30 1l6 5l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="bg-col"><div class="bg-h">PDDL 问题文件</div>
+        <div class="codebox" style="font-size:13.5px">(define (problem demo)
+  (:domain blocksworld)
+  (:objects b1 b2)           <span class="zh dim">对象</span>
+  (:init (arm-empty)         <span class="zh dim">机械臂是空的</span>
+         (on-table b1)       <span class="zh dim">b1 在桌上</span>
+         (on b2 b1)          <span class="zh dim">b2 在 b1 上</span>
+         (clear b2))         <span class="zh dim">b2 上面是空的</span>
+  (:goal (and (on b1 b2))))  <span class="zh dim">目标</span></div></div>
+      <div class="bg-ar red"><span>规划器<br>求解</span><svg viewBox="0 0 38 12"><path d="M1 6H36M30 1l6 5l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="bg-col"><div class="bg-h">计划</div>
+        <div class="codebox" style="font-size:13.5px">1 (unstack b2 b1)
+  <span class="zh dim">把 b2 从 b1 上取下</span>
+2 (putdown b2)
+  <span class="zh dim">把 b2 放到桌上</span>
+3 (pickup b1)
+  <span class="zh dim">从桌上拿起 b1</span>
+4 (stack b1 b2)
+  <span class="zh dim">把 b1 叠到 b2 上</span></div></div>
+    </div>
+    <div class="qs bg-defs">
+      <div class="qc"><div class="qh">领域文件 DOMAIN</div><p>一个世界的规则，事先给定：有哪些谓词，每个动作的<b>前置条件</b>和<b>效果</b>。例：把 x 从 y 上取下，要求 x 在 y 上、x 上面是空的、机械臂是空的。</p></div>
+      <div class="qc"><div class="qh">问题文件 PROBLEM</div><p>一道具体的题：有哪些<b>对象</b>，<b>初始状态</b>是什么，<b>目标</b>是什么。本项目让大模型生成的就是这个文件。</p></div>
+      <div class="qc"><div class="qh">为什么这样分工</div><p>大模型直接做规划并不可靠<sup class="c">[2]</sup>。让它只负责翻译，计划由规划器求出<sup class="c">[1]</sup>，可执行和最短都有保证。前提是<b>翻译不能错</b>。</p></div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">示例：积木世界，计划由 Fast Downward 求出 · 文献：[1] Liu et al., 2023 · [2] Kambhampati et al., ICML 2024 · [17] Helmert, JAIR 2006 · [20] McDermott et al., 1998</span><span class="pg"></span></div>
+  <aside class="notes">（约 40 秒）先补一点背景。PDDL 是经典规划器读的语言，分两个文件。领域文件写规则：每个动作需要什么前置条件、产生什么效果。问题文件写一道具体的题：有哪些对象，初始状态，目标。
+上面是一个例子：左边是自然语言描述，中间是对应的问题文件，右边是规划器求出的计划，四步，保证可执行而且最短。
+大模型直接做规划不可靠，所以现在的做法是让它只负责翻译，把自然语言写成问题文件，计划交给规划器。这样一来，整件事是否可靠就取决于翻译对不对，这是下一页的出发点。</aside>
+</section>
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">出发点与研究问题</div>
+  <h2>格式合法不等于语义正确，四个问题由此而来</h2>
+  <div class="body">
+    <div class="why">
+      <div class="why-v">
+        <div class="why-n">
+          <div><b>96%</b><span>的输出可以解析</span></div>
+          <div class="r"><b>25%</b><span>与标准答案语义等价</span></div>
+        </div>
+        <svg viewBox="0 0 198.4 48.4" role="img" aria-label="每 100 份输出中，96 份可以解析，其中 25 份与标准答案语义等价。"><g fill="#9A0001"><rect x="0" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="40" width="8.4" height="8.4" rx="1.5"/></g><g fill="#8E949C"><rect x="50" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="40" width="8.4" height="8.4" rx="1.5"/><rect x="190" y="0" width="8.4" height="8.4" rx="1.5"/></g><g fill="#fff" stroke="#8E949C" stroke-width="1.2"><rect x="190.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="40.6" width="7.2" height="7.2" rx="1.5"/></g></svg>
+        <div class="lg why-k"><span><i class="c-red"></i>语义等价</span><span><i></i>可解析但语义不等价</span><span><i class="o"></i>不可解析</span></div>
+      </div>
+      <div class="why-t">
+        <p>GPT-4o 在 Planetarium 基准上写出的 PDDL，格式几乎全部合法，意思对的只有四分之一<sup class="c">[3]</sup>。</p>
+        <p>语法约束解码被列为值得检验的方向<sup class="c">[4]</sup>；在 PDDL 生成上，此前只有一项实测：一个任务上不变，另一个任务上降为零<sup class="c">[7]</sup>。</p>
+      </div>
+    </div>
+    <div class="chead" style="margin-top:34px"><span><b>四个研究问题</b> · 沿管线的四个环节依次提出</span></div>
+    <div class="qs">
+      <div class="qc"><div class="qh"><em>1</em>翻译</div><h3>语法约束能让翻译在语义上正确吗？</h3><p>解码时的硬约束，对照语法提示与生成后补括号</p></div>
+      <div class="qc"><div class="qh"><em>2</em>验证</div><h3>不看标准答案，符号检查能发现多少语义错误？</h3><p>状态不变量、可解性、描述核对</p></div>
+      <div class="qc"><div class="qh"><em>3</em>推理</div><h3>发现错误之后，怎样用最少的推理把它改对？</h3><p>验证器门控：只让被标记的题重新推理</p></div>
+      <div class="qc"><div class="qh"><em>4</em>重规划</div><h3>计划执行失败时，模型需要什么信息才能恢复？</h3><p>比较执行反馈的内容，符号规划器求最优重规划</p></div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [4] Huang &amp; Zhang, ACL 2025 · [7] Kagitha et al., arXiv 2025</span><span class="pg"></span></div>
+  <aside class="notes">（约 30 秒）再看出发点。上面这组数字来自 Planetarium 基准：GPT-4o 写的 PDDL，96% 可以解析，但意思对的只有 25%，就是图上红色的部分。格式和语义是两件事。
+题目的思路是用语法约束保证翻译质量，这正是问题一要检验的。后三个问题沿着管线往下走：错误怎么发现，发现之后怎么改，执行失败之后怎么恢复。</aside>
 </section>
 <!-- 2 -->
 <section class="slide">
@@ -254,10 +380,9 @@ body.show-notes #notes{display:block}
     </svg>
   </div>
   <div class="foot"><span class="cite">文献：[1] Liu et al., 2023 · [2] Kambhampati et al., ICML 2024 · [3] Zuo et al., NAACL 2025 · [17] Helmert, JAIR 2006 · [18] Helmert &amp; Domshlak, ICAPS 2009</span><span class="pg"></span></div>
-  <aside class="notes">（约 50 秒）先看系统和问题。出发点是 Planetarium 基准的发现：GPT-4o 写的 PDDL，96% 格式合法，只有 25% 意思正确。
-图上蓝框是大模型，红框是确定性的符号程序。模型把任务翻译成 PDDL；符号程序检查、求最优计划并执行。
+  <aside class="notes">（约 40 秒）这是整个系统。图上蓝框是大模型，红框是确定性的符号程序。模型把任务翻译成 PDDL；符号程序检查、求最优计划并执行。
 两条回路是重点：验证不通过，只让这道题重新推理；执行失败，把现场观察交给模型改写状态，再重新规划。全程写入审计记录。
-沿这条管线有四个研究问题，就是图上的 1 到 4，下面每个问题一页。</aside>
+刚才的四个问题就在图上 1 到 4 的位置，下面依次回答。</aside>
 </section>
 <!-- 5 -->
 <section class="slide">
@@ -287,7 +412,7 @@ body.show-notes #notes{display:block}
         <div class="row r2x" style="--rp:7px"><div class="lbl">Qwen3.8-27B</div>
           <div class="bars"><div class="bar" style="--v:1"><i></i><b>100</b></div><div class="bar c-red" style="--v:1"><i></i><b>100</b></div></div>
           <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-red" style="--v:.74"><i></i><b>74</b></div></div></div>
-        <p class="lede" style="font-size:15.5px;margin-top:12px">语法约束：解码时屏蔽不合语法的 token，谓词和对象只能用已声明的。</p>
+        <p class="lede" style="font-size:15.5px;margin-top:12px">语法约束是硬约束：解码时屏蔽不合语法的 token，谓词和对象只能用已声明的。</p>
       </div>
       <div class="stack" style="--g:22px;padding-top:6px">
         <div class="stat"><div class="v">+1.0<small>个百分点</small></div>
@@ -302,7 +427,38 @@ body.show-notes #notes{display:block}
 左列是格式合规：红条比灰条长，约束消除了格式错误。右列是语义等价：两根条一样长，六个模型都如此。
 合并 600 对输出，效应是加 1.0 个百分点，区间跨过零。
 原因在右边：27B 的 28 个错误全部格式合规，它们是语义错误，语法作用不到。
-如果被问到细节：与语法提示、补括号的对照在备用 13，约束何时有害的机理在备用 14。</aside>
+如果被问到细节：这一页的语法约束都是解码时的硬约束，六个模型用对象条件语法，GLM 和 Qwen4 用领域语法；把语法写进提示的软做法和补括号的对照在下一页，约束何时有害的机理在备用 15。</aside>
+</section>
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">问题一 · 与简单做法对照</div>
+  <h2>硬约束显著优于语法提示，其语义收益等同于补全格式</h2>
+  <div class="body">
+    <div class="split" style="--a:1.7fr;--b:1fr">
+      <div class="chart" role="img" aria-label="Qwen3-4B 在铺地砖 100 题上，四种做法的格式合规数与语义等价数，各两次运行。">
+        <div class="chead"><span><b>Qwen3-4B · 铺地砖 100 题</b> · 题数，两次运行的范围</span>
+          <span class="lg"><span><i class="c-blue"></i>格式合规</span><span><i class="c-red"></i>语义等价</span></span></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">语法写进提示<sup class="c">[6]</sup><small>给模型看语法，不强制执行</small></div>
+          <div class="bars"><div class="bar c-blue" style="--v:.62"><i></i><b>62</b></div><div class="bar c-red" style="--v:.39"><i></i><b>38–40</b></div></div></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">不约束</div>
+          <div class="bars"><div class="bar c-blue" style="--v:.705"><i></i><b>70–71</b></div><div class="bar c-red" style="--v:.455"><i></i><b>45–46</b></div></div></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">不约束 + 补括号<small>生成后补上缺少的右括号</small></div>
+          <div class="bars"><div class="bar c-blue" style="--v:.85"><i></i><b>85</b></div><div class="bar c-red" style="--v:.51"><i></i><b>51</b></div></div></div>
+        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">硬约束<sup class="c">[5]</sup><small>解码时只允许语法内的 token</small></div>
+          <div class="bars"><div class="bar c-blue" style="--v:1"><i></i><b>100</b></div><div class="bar c-red" style="--v:.52"><i></i><b>52</b></div></div></div>
+      </div>
+      <div class="stack" style="--g:20px;padding-top:6px">
+        <div class="card"><h3>硬约束对语法提示</h3><p>逐题改对 19、改错 7，以及改对 19、改错 5（p = 0.03 与 0.007）。</p></div>
+        <div class="card"><h3>硬约束对补括号</h3><p>两次运行都只相差 1 题。</p></div>
+        <div class="take">硬约束按构造保证格式，<b>不需要预先知道模型会错在哪里</b>。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [6] Wang et al., NeurIPS 2023</span><span class="pg"></span></div>
+  <aside class="notes">（约 30 秒）既然语义等价率不变，硬约束还值不值？这一页选的是约束唯一显著起效的设置：Qwen3-4B 做铺地砖，这个模型会漏括号、照字面造谓词。
+四种做法从上到下：把语法写进提示，最差，比不提示还低；不约束；不约束再补括号；硬约束。
+两个结论：强制执行明显好于写进提示；硬约束带来的语义收益，补一个括号就能拿到。
+所以硬约束的价值是保证：它不需要事先知道模型会犯哪种格式错误。</aside>
 </section>
 <!-- 8 -->
 <section class="slide">
@@ -348,89 +504,91 @@ body.show-notes #notes{display:block}
   <div class="body">
     <div class="split" style="--a:1.75fr;--b:1fr">
       <div>
-        <div class="chead"><span><b>门控怎么做</b> · 以 Qwen3.8-27B 的 100 题为例</span></div>
-        <svg viewBox="0 0 584 120" width="100%" style="display:block;margin:14px 0 18px" role="img" aria-label="门控流程：100 题先直接作答，经符号验证，76 题通过并保留答案，24 题未通过并重新推理后全部改对，语义等价从 72 题升到 96 题。">
-          <defs><marker id="ar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F2329"/></marker></defs>
-          <g font-size="14.5" font-weight="700" fill="#1F2329" text-anchor="middle">
-            <rect x="0" y="38" width="130" height="44" rx="6" fill="#F6F3EE"/>
-            <text x="65" y="65">100 题直接作答</text>
-            <rect x="160.75" y="38.75" width="102.5" height="42.5" rx="6" fill="#fff" stroke="#9A0001" stroke-width="1.5"/>
-            <text x="212" y="65">符号验证</text>
-            <rect x="304" y="4" width="128" height="44" rx="6" fill="#F6F3EE"/>
-            <text x="368" y="23">76 题通过</text>
-            <rect x="304.75" y="72.75" width="126.5" height="42.5" rx="6" fill="#fff" stroke="#2F5F9E" stroke-width="1.5"/>
-            <text x="368" y="91">24 题未通过</text>
-            <rect x="470" y="38" width="114" height="44" rx="6" fill="#9A0001"/>
-            <text x="527" y="65.5" fill="#fff" font-size="15.5">96 题等价</text>
-          </g>
-          <g font-size="12.5" fill="#5F6670" text-anchor="middle">
-            <text x="368" y="40">保留答案</text>
-            <text x="368" y="108">重新推理，全部改对</text>
-            <text x="527" y="101">直接作答为 72 题</text>
-          </g>
-          <g stroke="#1F2329" stroke-width="1.5" fill="none" marker-end="url(#ar5)">
-            <path d="M132 60H158"/><path d="M265 60H284V26H302"/><path d="M284 60V94H302"/><path d="M450 60H468"/>
-          </g>
-          <path d="M434 26H450V94H434" stroke="#1F2329" stroke-width="1.5" fill="none"/>
-        </svg>
-        <div class="chart" role="img" aria-label="三个模型在直接作答、每题都推理与门控三种做法下的语义等价率。">
+        <p class="glead"><b>门控</b>：每道题先直接作答，符号验证通过就采用，不通过才开启推理重答。</p>
+        <div class="chart gs">
+          <div class="chead"><span><b>Qwen3.8-27B 的 100 题</b> · 每格一题</span>
+            <span class="lg"><span><i></i>等价</span><span><i class="o"></i>不等价</span><span><i class="o c-red"></i><i class="c-red"></i>被验证器标记</span></span></div>
+          <div class="row r3" style="--lw:172px;--rw:118px;--rp:7px"><div class="lbl">① 先全部直接作答<small>不开思考模式</small></div>
+            <svg viewBox="0 0 248.4 38.4" role="img" aria-label="100 题直接作答：72 题等价，28 题不等价"><g fill="#8E949C"><rect x="0" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="30" width="8.4" height="8.4" rx="1.5"/></g><g fill="#fff" stroke="#8E949C" stroke-width="1.2"><rect x="180.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="180.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="180.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="180.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="190.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="200.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="200.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="200.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="200.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="210.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="210.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="210.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="210.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="220.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="220.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="220.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="220.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="230.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="230.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="230.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="230.6" y="30.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="30.6" width="7.2" height="7.2" rx="1.5"/></g></svg>
+            <div class="res"><b>72</b> 题等价<small>28 题不等价</small></div></div>
+          <div class="row r3" style="--lw:172px;--rw:118px;--rp:7px"><div class="lbl">② 符号验证逐题检查<small>不看标准答案</small></div>
+            <svg viewBox="0 0 248.4 38.4" role="img" aria-label="符号验证标记 24 题，全部在不等价的 28 题中"><g fill="#8E949C"><rect x="0" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="30" width="8.4" height="8.4" rx="1.5"/></g><g fill="#fff" stroke="#8E949C" stroke-width="1.2"><rect x="240.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="30.6" width="7.2" height="7.2" rx="1.5"/></g><g fill="#F6E3E3" stroke="#9A0001" stroke-width="1.4"><rect x="180.7" y="0.7" width="7" height="7" rx="1.5"/><rect x="180.7" y="10.7" width="7" height="7" rx="1.5"/><rect x="180.7" y="20.7" width="7" height="7" rx="1.5"/><rect x="180.7" y="30.7" width="7" height="7" rx="1.5"/><rect x="190.7" y="0.7" width="7" height="7" rx="1.5"/><rect x="190.7" y="10.7" width="7" height="7" rx="1.5"/><rect x="190.7" y="20.7" width="7" height="7" rx="1.5"/><rect x="190.7" y="30.7" width="7" height="7" rx="1.5"/><rect x="200.7" y="0.7" width="7" height="7" rx="1.5"/><rect x="200.7" y="10.7" width="7" height="7" rx="1.5"/><rect x="200.7" y="20.7" width="7" height="7" rx="1.5"/><rect x="200.7" y="30.7" width="7" height="7" rx="1.5"/><rect x="210.7" y="0.7" width="7" height="7" rx="1.5"/><rect x="210.7" y="10.7" width="7" height="7" rx="1.5"/><rect x="210.7" y="20.7" width="7" height="7" rx="1.5"/><rect x="210.7" y="30.7" width="7" height="7" rx="1.5"/><rect x="220.7" y="0.7" width="7" height="7" rx="1.5"/><rect x="220.7" y="10.7" width="7" height="7" rx="1.5"/><rect x="220.7" y="20.7" width="7" height="7" rx="1.5"/><rect x="220.7" y="30.7" width="7" height="7" rx="1.5"/><rect x="230.7" y="0.7" width="7" height="7" rx="1.5"/><rect x="230.7" y="10.7" width="7" height="7" rx="1.5"/><rect x="230.7" y="20.7" width="7" height="7" rx="1.5"/><rect x="230.7" y="30.7" width="7" height="7" rx="1.5"/></g></svg>
+            <div class="res">标记 <b>24</b> 题<small>全部是答错的题</small></div></div>
+          <div class="row r3" style="--lw:172px;--rw:118px;--rp:7px"><div class="lbl">③ 只让这 24 题推理<small>开启思考模式重答</small></div>
+            <svg viewBox="0 0 248.4 38.4" role="img" aria-label="被标记的 24 题重新推理后全部等价，合计 96 题等价"><g fill="#8E949C"><rect x="0" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="0" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="10" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="20" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="30" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="40" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="50" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="60" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="70" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="80" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="90" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="100" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="110" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="120" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="130" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="140" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="150" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="160" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="170" y="30" width="8.4" height="8.4" rx="1.5"/></g><g fill="#9A0001"><rect x="180" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="180" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="190" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="190" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="190" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="190" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="200" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="200" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="200" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="200" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="210" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="210" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="210" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="210" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="220" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="220" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="220" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="220" y="30" width="8.4" height="8.4" rx="1.5"/><rect x="230" y="0" width="8.4" height="8.4" rx="1.5"/><rect x="230" y="10" width="8.4" height="8.4" rx="1.5"/><rect x="230" y="20" width="8.4" height="8.4" rx="1.5"/><rect x="230" y="30" width="8.4" height="8.4" rx="1.5"/></g><g fill="#fff" stroke="#8E949C" stroke-width="1.2"><rect x="240.6" y="0.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="10.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="20.6" width="7.2" height="7.2" rx="1.5"/><rect x="240.6" y="30.6" width="7.2" height="7.2" rx="1.5"/></g></svg>
+            <div class="res"><b style="color:var(--red)">96</b> 题等价<small>24 题全部改对</small></div></div>
+        </div>
+        <div class="chart" style="margin-top:16px" role="img" aria-label="两个模型在直接作答、每题都推理与门控三种做法下的语义等价率。">
           <div class="chead"><span><b>语义等价率（%）</b> · 每组 100 题</span>
             <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>每题都推理</span><span><i class="c-red"></i>门控</span></span></div>
-          <div class="row" style="--lw:200px;--rp:7px"><div class="lbl">Qwen3.8-27B<small>思考模式</small></div>
+          <div class="row" style="--lw:172px;--rp:7px"><div class="lbl">Qwen3.8-27B<small>思考模式</small></div>
             <div class="bars"><div class="bar" style="--v:.72"><i></i><b>72</b></div><div class="bar c-blue" style="--v:.96" data-tip="每题 3744 token"><i></i><b>96</b></div><div class="bar c-red" style="--v:.96" data-tip="每题 1160 token"><i></i><b>96</b></div></div></div>
-          <div class="row" style="--lw:200px;--rp:7px"><div class="lbl">Qwen3-4B<small>思考模式</small></div>
+          <div class="row" style="--lw:172px;--rp:7px"><div class="lbl">Qwen3-4B<small>思考模式</small></div>
             <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.29"><i></i><b>29</b></div><div class="bar c-red" style="--v:.41"><i></i><b>41</b></div></div></div>
-          <div class="row" style="--lw:200px;--rp:7px"><div class="lbl">Qwen2.5-7B<small>提示先分析 · 两次运行</small></div>
-            <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div><div class="bar c-red" style="--v:.225"><i></i><b>23 <small>/ 22</small></b></div></div></div>
         </div>
       </div>
       <div class="stack" style="--g:20px;padding-top:4px">
         <div class="stat"><div class="v">31%</div>
-          <div class="l">27B 门控所用 token 占每题都推理的比例：每题 <b>1160</b> 对 <b>3744</b></div></div>
+          <div class="l">27B 上只有 24 题用了推理，token 是每题都推理的 31%：每题 <b>1160</b> 对 <b>3744</b></div></div>
         <div class="card"><h3>端到端同样成立</h3><p>Qwen4 任务成功数 47–50 → <b style="color:var(--red)">63–65</b>，五次对比 p ≤ 0.007。</p></div>
         <div class="take">验证器零误报，推理<b>只落在答错的题上</b>。</div>
       </div>
     </div>
   </div>
   <div class="foot"><span class="cite">数据：积木 + 搬球，端到端相同 · 文献：[9] Banerjee et al., ICML 2025 · [12] Yue et al., ICLR 2024 · [13] Tu et al., NeurIPS 2025</span><span class="pg"></span></div>
-  <aside class="notes">（约 65 秒）问题三是核心方法：验证器门控推理。
-先看上面的例子：27B 直接回答 100 道题，符号验证标记出 24 道，只有这 24 道重新推理，结果全部改对，等价数从 72 到 96。“门”就是符号验证，通过的题不再花推理。
-下面比较三种做法：灰色直接作答，蓝色每题都推理，红色门控。27B 上门控和每题都推理同样是 96，token 只用 31%。小模型每题都推理没有收益甚至下降，门控仍然上升，因为验证器零误报，推理只落在答错的题上。
+  <aside class="notes">（约 70 秒）问题三是核心方法：验证器门控推理。
+门控的意思是：每道题先让模型直接作答，符号验证通过就采用这个答案，不通过才让模型开启推理重答一次。
+看上面的图，一格是一道题，实心表示与标准答案等价。第一步，27B 直接作答，100 题里 72 题等价。第二步，符号验证不看标准答案，标记出 24 题，这 24 题全部是答错的。第三步，只让这 24 题重新推理，全部改对，等价数到 96。
+下面是三种做法的比较：灰色直接作答，蓝色每题都推理，红色门控。27B 上门控和每题都推理同样是 96，token 只用 31%，因为只有 24 题用了推理。4B 每题都推理反而下降，门控仍然上升。
 放到完整管线里同样成立：Qwen4 的任务成功数从 47 到 50，提高到 63 到 65，五次对比都显著。
-如果被问到细节：端到端的五次对比和 GLM 的结果在备用 15，门控的全部五组结果在备用 16，各模型每题都推理的效果在备用 17。</aside>
+如果被问到细节：图里最后一列的 4 题是答错但验证器没有标记的，所以是 96 而不是 100；端到端的五次对比和 GLM 的结果在备用 16，门控的全部五组结果（含 7B）在备用 17，各模型每题都推理的效果在备用 18。</aside>
 </section>
 <!-- 11 -->
 <section class="slide">
   <div class="kicker">问题四 · 重规划</div>
   <h2>重规划需要一次现场观察：恢复数从 0 升至 65</h2>
-  <div class="body">
-    <div class="split" style="--a:1.55fr;--b:1fr">
-      <div class="chart" role="img" aria-label="四个模型在两种反馈下的恢复题数，共 97 题。">
-        <div class="chead"><span><b>恢复的题数</b> · 共 97 题</span>
-          <span class="lg"><span><i></i>只告知不成立的前置条件</span><span><i class="c-red"></i>再给一次局部观察</span></span></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen4-35B-A3B</div>
-          <div class="bars"><div class="bar" style="--v:0;--tip:120px" data-tip="只告知失败的动作：1 / 1"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.68;--tip:120px"><i></i><b>65 <small>/ 67</small></b></div></div></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">GLM-4-9B</div>
-          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.165;--tip:120px"><i></i><b>16 <small>/ 16</small></b></div></div></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen2.5-3B</div>
-          <div class="bars"><div class="bar" style="--v:.005;--tip:120px"><i></i><b>0 <small>/ 1</small></b></div><div class="bar c-red" style="--v:.077;--tip:120px"><i></i><b>7 <small>/ 8</small></b></div></div></div>
-        <div class="row" style="--lw:176px;--rp:12px"><div class="lbl">Qwen3-4B</div>
-          <div class="bars"><div class="bar" style="--v:0;--tip:120px"><i></i><b>0 <small>/ 0</small></b></div><div class="bar c-red" style="--v:.062;--tip:120px"><i></i><b>6 <small>/ 6</small></b></div></div></div>
-        <div class="codebox" style="margin-top:18px;font-size:13.5px"><span class="zh dim">反馈</span>  Step 1 cannot be executed: (on b2 b1) should be true
-<span class="zh dim">观察</span>  <span class="ok">what is actually true: (clear b1) (on-table b2)</span></div>
+  <div class="body" style="--z:1.15">
+    <div class="split" style="--a:1.75fr;--b:1fr">
+      <div class="chart rp">
+        <div class="chead"><span><b>实验</b> · 97 题，模拟环境里各藏一处与描述不符的事实</span><span>例：任务 91312</span></div>
+        <div class="rp-setup">
+          <svg viewBox="-4 0 319 100" role="img" aria-label="描述里 b1 在桌上，b4、b5、b6、b7 从上到下叠成一摞；实际上 b1 压在 b4 上；目标是把这一摞倒过来，b4 在底、b7 在顶，b1、b2、b3 在桌上。"><g font-size="8.8" font-weight="600" text-anchor="middle" font-family="var(--sans)"><path d="M-3 82.5H82" stroke="#1F2329" stroke-width="1.2"/><rect x="0.7" y="66.7" width="14.6" height="14.6" rx="2" fill="#F6E3E3" stroke="#9A0001" stroke-width="1.4"/><text x="8.0" y="77.4" fill="#9A0001">b1</text><rect x="21.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="29.0" y="77.4" fill="#1F2329">b2</text><rect x="42.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="50.0" y="77.4" fill="#1F2329">b3</text><rect x="63.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="71.0" y="77.4" fill="#1F2329">b7</text><rect x="63.5" y="50.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="71.0" y="61.4" fill="#1F2329">b6</text><rect x="63.5" y="34.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="71.0" y="45.4" fill="#1F2329">b5</text><rect x="63.5" y="18.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="71.0" y="29.4" fill="#1F2329">b4</text><path d="M110 82.5H195" stroke="#1F2329" stroke-width="1.2"/><rect x="113.5" y="66.5" width="15" height="15" rx="2" fill="none" stroke="#8E949C" stroke-width="1" stroke-dasharray="2.5 2"/><rect x="134.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="142.0" y="77.4" fill="#1F2329">b2</text><rect x="155.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="163.0" y="77.4" fill="#1F2329">b3</text><rect x="176.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="184.0" y="77.4" fill="#1F2329">b7</text><rect x="176.5" y="50.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="184.0" y="61.4" fill="#1F2329">b6</text><rect x="176.5" y="34.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="184.0" y="45.4" fill="#1F2329">b5</text><rect x="176.5" y="18.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="184.0" y="29.4" fill="#1F2329">b4</text><rect x="176" y="2" width="16" height="16" rx="2" fill="#9A0001"/><text x="184.0" y="13.4" fill="#fff">b1</text><path d="M229 82.5H314" stroke="#1F2329" stroke-width="1.2"/><rect x="232.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="240.0" y="77.4" fill="#1F2329">b1</text><rect x="253.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="261.0" y="77.4" fill="#1F2329">b2</text><rect x="274.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="282.0" y="77.4" fill="#1F2329">b3</text><rect x="295.5" y="66.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="303.0" y="77.4" fill="#1F2329">b4</text><rect x="295.5" y="50.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="303.0" y="61.4" fill="#1F2329">b5</text><rect x="295.5" y="34.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="303.0" y="45.4" fill="#1F2329">b6</text><rect x="295.5" y="18.5" width="15" height="15" rx="2" fill="#F6F3EE" stroke="#8E949C" stroke-width="1"/><text x="303.0" y="29.4" fill="#1F2329">b7</text></g><g font-size="10.5" fill="#5F6670" text-anchor="middle"><text x="39.5" y="96">描述里</text><text x="152.5" y="96">实际上</text><text x="271.5" y="96" fill="#1F2329" font-weight="600">目标</text><text x="96" y="56" font-size="15">≠</text></g><path d="M201 51h20m-5.5-4.5l5.5 4.5l-5.5 4.5" stroke="#5F6670" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="rp-txt"><p><strong>目标</strong>：把 b4–b7 这一摞倒过来。</p>
+            <p>描述说 b1 在桌上，实际上 <b>b1 压在 b4 上</b>。</p>
+            <p>计划第 1 步“取下 b4”<b>执行失败</b>。</p></div>
+        </div>
+        <div class="colh"><span>失败后告诉模型</span><span><i></i>只告知不成立的条件</span><span><i class="c-red"></i>再给一次局部观察</span></div>
+        <div class="row rz" style="--rp:8px"><div class="lbl">这道题</div>
+          <div class="fb">“b4 上面应是空的”<small>→ 状态原样交回<br>同一步再次失败</small></div>
+          <div class="fb">“实际看到：b1 在 b4 上”<small>→ 改写 3 条事实，新计划先移开 b1<br><b>10 步完成任务</b></small></div></div>
+        <div class="subh"><b>97 题中恢复的题数</b> · 两次运行的范围</div>
+        <div class="row rz" style="--rp:4.5px"><div class="lbl">Qwen4-35B-A3B</div><div class="num">0 <small>题</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.68;--tip:84px"><i></i><b>65–67 <small>题</small></b></div></div></div>
+        <div class="row rz" style="--rp:4.5px"><div class="lbl">GLM-4-9B</div><div class="num">0 <small>题</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.165;--tip:84px"><i></i><b>16 <small>题</small></b></div></div></div>
+        <div class="row rz" style="--rp:4.5px"><div class="lbl">Qwen2.5-3B</div><div class="num">0–1 <small>题</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.077;--tip:84px"><i></i><b>7–8 <small>题</small></b></div></div></div>
+        <div class="row rz" style="--rp:4.5px"><div class="lbl">Qwen3-4B</div><div class="num">0 <small>题</small></div>
+          <div class="bars"><div class="bar c-red" style="--v:.062;--tip:84px"><i></i><b>6 <small>题</small></b></div></div></div>
       </div>
-      <div class="stack" style="--g:18px;padding-top:4px">
-        <div class="card"><h3>分工</h3><p>大模型把观察写回状态；Fast Downward 从当前状态重新求最优计划。</p></div>
-        <div class="card"><h3>执行反馈也修正翻译错误</h3><p>铺地砖 50 题：翻译语义等价 39 题，端到端成功 50 题。</p></div>
-        <div class="card"><h3>改写时的语法约束</h3><p>加约束恢复 65 / 67 题，不加 72 / 68 题，同一量级。</p></div>
+      <div class="stack" style="--g:20px;padding-top:4px">
+        <div class="stat"><div class="v">85%</div>
+          <div class="l">只告知条件时，Qwen4 的改写有 85% 把状态<b style="white-space:nowrap">原样交回</b>；给出观察后是 13%</div></div>
+        <div class="card"><h3>观察也修正翻译错误</h3>
+          <p style="font-size:15.5px">铺地砖 50 题：模型的翻译 39 题等价，执行并重规划后 50 题全部成功。</p>
+          <h3 style="margin-top:12px">改写时的语法约束：没有可靠差别</h3>
+          <p style="font-size:15.5px">加约束恢复 65–67 题，不加 68–72 题。</p></div>
+        <div class="take">大模型把观察写回状态，<b>最优计划由规划器重新求出</b>。</div>
       </div>
     </div>
   </div>
   <div class="foot"><span class="cite">两次运行，至多两轮改写 · 文献：[14] Mahdavi et al., NeurIPS 2024 · [15] Gong et al., Findings of ACL 2026 · [17] Helmert, JAIR 2006</span><span class="pg"></span></div>
-  <aside class="notes">（约 40 秒）问题四：计划执行失败后，模型需要什么才能恢复？
-灰条：只告诉模型哪条前置条件不成立，四个模型几乎都是 0。
-红条：再给一次失败处的局部观察，Qwen4 恢复 65 到 67 道。
-所以分工是：大模型把观察写回状态，最优计划由 Fast Downward 重新求出。</aside>
+  <aside class="notes">（约 55 秒）问题四：计划执行失败后，模型需要什么才能恢复？
+实验是这样的：97 道题，每道题的模拟环境里都有一处和描述不一样，模型事先不知道。左上是其中一道：目标是把右边这一摞积木倒过来。描述说 b1 在桌上，实际上 b1 压在 b4 上，所以计划第一步“取下 b4”就失败了。
+失败后比较两种反馈。第一种只告诉模型哪个条件不成立：“b4 上面应该是空的”。模型不知道该改什么，85% 的改写把状态原样交回，同一步再次失败。第二种再给一条现场观察：“b1 在 b4 上”。模型把它写进状态，规划器重新求出最优计划，先移开 b1，10 步完成。
+97 道题上，Qwen4 恢复的题数从 0 升到 65 和 67，四个模型方向一致。
+所以分工是：大模型把观察写回状态，最优计划由 Fast Downward 重新求出。
+如果被问到细节：每组跑两次，图上的数是两次结果的范围，改写至多两轮；小模型拿到观察也只恢复 6 到 8 题；铺地砖上翻译只有 39 题等价，端到端 50 题全部成功，因为翻译写错的事实会在执行失败时被观察到；改写状态时加不加语法约束，恢复数没有可靠差别。</aside>
 </section>
 <!-- 12 -->
 <section class="slide">
@@ -439,9 +597,9 @@ body.show-notes #notes{display:block}
   <div class="body" style="--z:1.13">
     <div class="steps" style="--n:4">
       <div class="step"><div class="n">第一步</div><h3>翻译与验证</h3><p>输入：5 块积木分成两座塔，交换除底块外的全部积木。符号验证通过，最优计划 <b>10 步</b>，求解 0.16 秒。</p></div>
-      <div class="step"><div class="n">第二步</div><h3>执行失败</h3><p>第 1 步 <code>(unstack b2 b1)</code> 的前置条件 <code>(on b2 b1)</code> 不成立：真实环境里 b2 在桌上。</p></div>
+      <div class="step"><div class="n">第二步</div><h3>执行失败</h3><p>第 1 步 <code>(unstack b2 b1)</code> 的前置条件 <code>(on b2 b1)</code> 不成立：模拟环境里 b2 在桌上。</p></div>
       <div class="step"><div class="n">第三步</div><h3>观察与改写</h3><p>观察到 <code>(clear b1)</code>、<code>(on-table b2)</code>。模型据此改写 <code>:init</code>，改动三条事实。</p></div>
-      <div class="step"><div class="n">第四步</div><h3>重新规划</h3><p>改写后的状态通过检查，最优计划 <b>8 步</b>，在真实环境中全部执行，目标达成。</p></div>
+      <div class="step"><div class="n">第四步</div><h3>重新规划</h3><p>改写后的状态通过检查，最优计划 <b>8 步</b>，在模拟环境中全部执行，目标达成。</p></div>
     </div>
     <div class="split" style="--a:1fr;--b:1.42fr;margin-top:22px;column-gap:24px;align-items:stretch">
       <div class="codebox"><span class="zh dim">模型对 :init 的改动</span>
@@ -502,14 +660,13 @@ body.show-notes #notes{display:block}
 <!-- 15 -->
 <section class="slide end">
   <img class="logo" src="__LOGO_WHITE__" alt="中国人民大学">
-  <h1>谢谢，请各位老师同学提问</h1>
+  <h1>感谢各位老师同学的聆听</h1>
   <div class="rule"></div>
   <p>代码与全部实验记录：github.com/wayward0/DoCoDe<br>徐宇航 · 课程题目十三 · 2026 年 12 月 15 日</p>
-  <aside class="notes">谢谢大家，请提问。
+  <aside class="notes">感谢各位老师同学的聆听，欢迎提问。
 备用页（输入页码再按回车可直接跳转）：
-11 研究问题与出发点　12 实验设置　13 与语法提示、补括号的对照　14 约束的位置（机理）
-15 端到端五次对比与 GLM　16 门控的全部五组结果　17 各模型每题都推理的效果　18 四项贡献
-19 评测方法上的三个发现　20 小模型重复实验</aside>
+14 实验设置　15 约束的位置（机理）　16 端到端五次对比与 GLM　17 门控的全部五组结果
+18 各模型每题都推理的效果　19 四项贡献　20 评测方法上的三个发现　21 小模型重复实验</aside>
 </section>
 <!-- 16 -->
 <section class="slide">
@@ -536,34 +693,11 @@ body.show-notes #notes{display:block}
       <p><b>[17]</b>Helmert. The Fast Downward Planning System. <i>Journal of Artificial Intelligence Research</i> 26, 2006.</p>
       <p><b>[18]</b>Helmert &amp; Domshlak. Landmarks, Critical Paths and Abstractions: What's the Difference Anyway? <i>ICAPS</i>, 2009.</p>
       <p><b>[19]</b>Newcombe. Improved Confidence Intervals for the Difference between Binomial Proportions Based on Paired Data. <i>Statistics in Medicine</i> 17, 1998.</p>
+      <p><b>[20]</b>McDermott et al. PDDL: The Planning Domain Definition Language. <i>Yale CVC Technical Report TR-98-003</i>, 1998.</p>
     </div>
   </div>
   <div class="foot"><span class="cite">模型：Qwen2.5 / Qwen3 / Qwen3.8 / Qwen4 系列（阿里云），GLM-4-9B-0414（智谱）；推理服务：vLLM</span><span class="pg"></span></div>
-  <aside class="notes">页面上的引用编号都对应这一页。按出现顺序：形式化管线 [1]–[4]，解码时约束 [5]–[11]，按需推理 [12][13]，反馈与重规划 [14]–[16]，规划器与统计方法 [17]–[19]。</aside>
-</section>
-<!-- 3 -->
-<section class="slide" data-backup>
-  <div class="kicker">备用 · 研究问题</div>
-  <h2>四个研究问题，对应管线的四个环节</h2>
-  <div class="body">
-    <div class="split" style="--a:1fr;--b:1.75fr">
-      <div class="stack" style="--g:26px">
-        <div class="stat"><div class="v" style="font-size:58px">96% <span style="font-size:.6em;color:var(--ink2)">→</span> 25%</div>
-          <div class="l">GPT-4o 在 Planetarium 基准上：<b>96%</b> 的输出可以解析，只有 <b>25%</b> 与标准答案语义等价<sup class="c">[3]</sup></div></div>
-        <p class="lede" style="font-size:17px">语法约束解码被列为值得检验的方向<sup class="c">[4]</sup>；在 PDDL 生成上，此前只有一项实测：一个任务上不变，另一个任务上降为零<sup class="c">[7]</sup>。</p>
-      </div>
-      <div>
-        <div class="q"><span class="n">1</span><span class="t">语法约束能让翻译在语义上正确吗？<small>五级约束，对照语法提示与生成后修补</small></span><span class="w">翻译</span></div>
-        <div class="q"><span class="n">2</span><span class="t">不看标准答案，符号检查能发现多少语义错误？<small>状态不变量、可解性、描述核对</small></span><span class="w">验证</span></div>
-        <div class="q"><span class="n">3</span><span class="t">发现错误之后，怎样用最少的推理把它改对？<small>验证器门控：只让被标记的题重新推理</small></span><span class="w">推理</span></div>
-        <div class="q"><span class="n">4</span><span class="t">计划执行失败时，模型需要什么信息才能恢复？<small>三级执行反馈，符号规划器求最优重规划</small></span><span class="w">重规划</span></div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">文献：[3] Zuo et al., NAACL 2025 · [4] Huang &amp; Zhang, ACL 2025 · [7] Kagitha et al., arXiv 2025</span><span class="pg"></span></div>
-  <aside class="notes">备用页。被问到选题出发点或四个问题的由来时使用。问题的出发点是左边这组数字：GPT-4o 写的 PDDL，96% 格式合法，只有 25% 意思是对的。所以格式和语义是两件事。
-题目的思路是用语法约束保证翻译质量，这正是问题一要检验的。后三个问题沿着管线往下走：错误怎么发现，发现之后怎么改，执行失败之后怎么恢复。
-后面每个问题用一到两页回答。</aside>
+  <aside class="notes">页面上的引用编号都对应这一页。按出现顺序：形式化管线 [1]–[4]，解码时约束 [5]–[11]，按需推理 [12][13]，反馈与重规划 [14]–[16]，规划器与统计方法 [17]–[19]，PDDL 语言本身 [20]。</aside>
 </section>
 <!-- 4 -->
 <section class="slide" data-backup>
@@ -575,7 +709,7 @@ body.show-notes #notes{display:block}
         <tr><td class="k">数据</td><td>Planetarium 测试集<sup class="c">[3]</sup>分层抽样：积木世界与搬球共 100 题，铺地砖 100 题（带类型）</td></tr>
         <tr><td class="k">模型</td><td>Qwen2.5-0.5B / 1.5B / 3B / 7B · Qwen3-4B · Qwen3.8-27B · Qwen4-35B-A3B · GLM-4-9B</td></tr>
         <tr><td class="k">对照</td><td>语法写进提示<sup class="c">[6]</sup> · 生成后补括号与改谓词名 · 校验器反馈修复 · 模型自查</td></tr>
-        <tr><td class="k">指标</td><td><b>语义等价</b>：与标准答案图同构<sup class="c">[3]</sup><br><b>端到端成功</b>：计划在真实环境中逐步执行并达到目标</td></tr>
+        <tr><td class="k">指标</td><td><b>语义等价</b>：与标准答案图同构<sup class="c">[3]</sup><br><b>端到端成功</b>：计划在模拟环境中逐步执行并达到目标</td></tr>
         <tr><td class="k">统计</td><td>逐题配对，精确 McNemar 检验；配对差的 95% 置信区间<sup class="c">[19]</sup>；贪心解码，4 个示例</td></tr>
       </table>
       <div>
@@ -596,37 +730,6 @@ body.show-notes #notes{display:block}
 第二，8 个模型，从 0.5B 到 35B，其中 GLM 是非 Qwen 家族。
 第三，右边是约束层级，从不约束到按领域、按对象约束，L4 是先推理再约束。所有对比逐题配对检验，关键对比都跑两次。</aside>
 </section>
-<!-- 6 -->
-<section class="slide" data-backup>
-  <div class="kicker">备用 · 与简单做法对照</div>
-  <h2>硬约束显著优于语法提示，其语义收益等同于补全格式</h2>
-  <div class="body">
-    <div class="split" style="--a:1.7fr;--b:1fr">
-      <div class="chart" role="img" aria-label="Qwen3-4B 在铺地砖 100 题上，四种做法的格式合规数与语义等价数，各两次运行。">
-        <div class="chead"><span><b>Qwen3-4B · 铺地砖 100 题</b> · 两次运行</span>
-          <span class="lg"><span><i class="c-blue"></i>格式合规</span><span><i class="c-red"></i>语义等价</span></span></div>
-        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">语法写进提示<sup class="c">[6]</sup><small>给模型看语法，不强制执行</small></div>
-          <div class="bars"><div class="bar c-blue" style="--v:.62"><i></i><b>62 <small>/ 62</small></b></div><div class="bar c-red" style="--v:.39"><i></i><b>40 <small>/ 38</small></b></div></div></div>
-        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">无约束 L0</div>
-          <div class="bars"><div class="bar c-blue" style="--v:.705"><i></i><b>71 <small>/ 70</small></b></div><div class="bar c-red" style="--v:.455"><i></i><b>45 <small>/ 46</small></b></div></div></div>
-        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">无约束 + 补括号<small>生成后补上缺少的右括号</small></div>
-          <div class="bars"><div class="bar c-blue" style="--v:.85"><i></i><b>85 <small>/ 85</small></b></div><div class="bar c-red" style="--v:.51"><i></i><b>51 <small>/ 51</small></b></div></div></div>
-        <div class="row" style="--lw:230px;--rp:18px"><div class="lbl">硬约束 L2<sup class="c">[5]</sup><small>解码时只允许语法内的 token</small></div>
-          <div class="bars"><div class="bar c-blue" style="--v:1"><i></i><b>100 <small>/ 100</small></b></div><div class="bar c-red" style="--v:.52"><i></i><b>52 <small>/ 52</small></b></div></div></div>
-      </div>
-      <div class="stack" style="--g:20px;padding-top:6px">
-        <div class="card"><h3>硬约束对语法提示</h3><p>逐题改对 19、改错 7，以及改对 19、改错 5（p = 0.03 与 0.007）。</p></div>
-        <div class="card"><h3>硬约束对补括号</h3><p>两次运行都只相差 1 题。</p></div>
-        <div class="take">硬约束按构造保证格式，<b>不需要预先知道模型会错在哪里</b>。</div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span class="cite">文献：[5] Geng et al., EMNLP 2023 · [6] Wang et al., NeurIPS 2023</span><span class="pg"></span></div>
-  <aside class="notes">备用页。被问到约束解码值不值、与语法提示的比较时使用。这一页回答“约束到底值不值”。选的是约束唯一显著起效的设置：Qwen3-4B 做铺地砖，这个模型会漏括号、照字面造谓词。
-四种做法从上到下：把语法写进提示，最差，比不提示还低；不约束；不约束再补括号；硬约束。
-两个结论：强制执行明显好于写进提示；硬约束带来的语义收益，补一个括号就能拿到。
-所以硬约束的价值是保证：它不需要事先知道模型会犯哪种格式错误。</aside>
-</section>
 <!-- 7 -->
 <section class="slide" data-backup>
   <div class="kicker">备用 · 约束的位置</div>
@@ -642,13 +745,13 @@ body.show-notes #notes{display:block}
           <div class="chead" style="border-bottom-width:1px;border-color:var(--line)"><span>对象段写不完的题数（100 题）</span>
             <span class="lg"><span><i></i>朴素切分</span><span><i class="c-red"></i>对齐切分</span></span></div>
           <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">3B · 积木 + 搬球</div>
-            <div class="bars"><div class="bar" style="--v:.38" data-tip="9 月 38，12 月两次 38 / 38"><i></i><b>38</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+            <div class="bars"><div class="bar" style="--v:.38" data-tip="首次 38，重复两次 38 / 38"><i></i><b>38</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
           <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">3B · 铺地砖</div>
-            <div class="bars"><div class="bar" style="--v:1" data-tip="9 月 100，12 月两次 100 / 100"><i></i><b>100</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+            <div class="bars"><div class="bar" style="--v:1" data-tip="首次 100，重复两次 100 / 100"><i></i><b>100</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
           <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">7B · 积木 + 搬球</div>
-            <div class="bars"><div class="bar" style="--v:.44" data-tip="9 月 44，12 月两次 44 / 44"><i></i><b>44</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+            <div class="bars"><div class="bar" style="--v:.44" data-tip="首次 44，重复两次 44 / 44"><i></i><b>44</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
           <div class="row" style="--lw:176px;--rp:7px"><div class="lbl" style="font-size:16px">7B · 铺地砖</div>
-            <div class="bars"><div class="bar" style="--v:.88" data-tip="9 月 90，12 月两次 87 / 88"><i></i><b>88</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
+            <div class="bars"><div class="bar" style="--v:.88" data-tip="首次 90，重复两次 87 / 88"><i></i><b>88</b></div><div class="bar c-red" style="--v:0"><i></i><b>0</b></div></div></div>
         </div>
       </div>
       <div class="stack" style="--g:14px">
@@ -684,19 +787,19 @@ body.show-notes #notes{display:block}
       <div class="chart" style="--tip:44px" role="img" aria-label="Qwen4 在五次对比中不门控与门控的端到端成功数。">
         <div class="chead"><span><b>Qwen4-35B-A3B · 端到端成功题数</b> · 100 题</span>
           <span class="lg"><span><i></i>不门控</span><span><i class="c-red"></i>门控</span></span></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>12 月 8 日</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>第一次运行</small></div>
           <div class="bars"><div class="bar" style="--v:.50"><i></i><b>50</b></div><div class="bar c-red" style="--v:.65"><i></i><b>65</b></div></div>
           <div class="side">+12 / −0<small>被标记的 33 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>12 月 14 日，第一次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>第二次运行</small></div>
           <div class="bars"><div class="bar" style="--v:.47"><i></i><b>47</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
           <div class="side">+16 / −0<small>被标记的 35 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>12 月 14 日，第二次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">思考模式<small>第三次运行</small></div>
           <div class="bars"><div class="bar" style="--v:.49"><i></i><b>49</b></div><div class="bar c-red" style="--v:.64"><i></i><b>64</b></div></div>
           <div class="side">+14 / −1<small>被标记的 40 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示先分析<small>12 月 14 日，第一次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示先分析<small>第一次运行</small></div>
           <div class="bars"><div class="bar" style="--v:.47"><i></i><b>47</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
           <div class="side">+14 / −3<small>被标记的 38 题</small></div></div>
-        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示先分析<small>12 月 14 日，第二次</small></div>
+        <div class="row r3" style="--lw:176px;--rw:142px;--rp:9px"><div class="lbl">提示先分析<small>第二次运行</small></div>
           <div class="bars"><div class="bar" style="--v:.49"><i></i><b>49</b></div><div class="bar c-red" style="--v:.63"><i></i><b>63</b></div></div>
           <div class="side">+13 / −1<small>被标记的 42 题</small></div></div>
       </div>
@@ -716,7 +819,7 @@ body.show-notes #notes{display:block}
   <aside class="notes">备用页。被问到端到端结果的细节时使用。门控页的图是翻译环节的指标，这一页放到完整管线里：环境里藏了一处和描述不符的事实，计划要真的执行到目标才算成功。
 Qwen4 上做了五次对比，思考模式三次、提示先分析两次：不门控是 47 到 50，门控是 63 到 65，每一次都显著。右列的数字说明收益确实来自门控：在被标记的题上，改对十几道，改错零到三道。
 右边回答“门控什么时候有用”：取决于模型重新推理后的修复率。Qwen4 是 87%，GLM 是 5%，所以 GLM 上门控没有变化。验证器负责指出问题，修复要靠模型自己。
-如果被问到细节：12 月 14 日提示先分析的两次与思考模式的两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示先分析的门控在那里是 50 降到 44–45。</aside>
+如果被问到细节：提示先分析的两次与思考模式的后两次共用同一组不门控运行，独立的不门控运行是三次。铺地砖上执行反馈已经把 50 题全部做对，门控没有空间；提示先分析的门控在那里是 50 降到 44–45。</aside>
 </section>
 <!-- B gate all -->
 <section class="slide" data-backup>
@@ -759,7 +862,7 @@ Qwen4 上做了五次对比，思考模式三次、提示先分析两次：不�
         <span class="lg"><span><i></i>直接作答</span><span><i class="c-blue"></i>提示先分析后作答</span><span><i class="c-red"></i>开启思考模式后作答</span></span></div>
       <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-3B</div>
         <div class="bars"><div class="bar" style="--v:.17"><i></i><b>17</b></div><div class="bar c-blue" style="--v:.08"><i></i><b>8</b></div></div></div>
-      <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-7B<small>12 月两次</small></div>
+      <div class="row" style="--rp:8px"><div class="lbl">Qwen2.5-7B<small>两次运行</small></div>
         <div class="bars"><div class="bar" style="--v:.13"><i></i><b>13 <small>/ 13</small></b></div><div class="bar c-blue" style="--v:.125"><i></i><b>13 <small>/ 12</small></b></div></div></div>
       <div class="row" style="--rp:8px"><div class="lbl">Qwen3-4B</div>
         <div class="bars"><div class="bar" style="--v:.35"><i></i><b>35</b></div><div class="bar c-blue" style="--v:.40"><i></i><b>40</b></div><div class="bar c-red" style="--v:.29"><i></i><b>29</b></div></div></div>
@@ -828,18 +931,18 @@ Qwen4 上做了五次对比，思考模式三次、提示先分析两次：不�
   <div class="body" style="--z:1.1">
     <table class="num" style="font-size:17px">
       <tr><th>语义等价（100 题）</th><th>运行</th><th>L0 不约束</th><th>L2 领域语法</th><th>L3 对象条件</th><th>朴素切分<br>（写不完的题数）</th><th>提示先分析后作答</th></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 积木 + 搬球</td><td>9 月</td><td>17</td><td>16</td><td>17</td><td>14（38）</td><td>8</td></tr>
-      <tr><td>12 月两次</td><td>17 / 17</td><td>17 / 18</td><td>18 / 18</td><td>17 / 17（38 / 38）</td><td>8 / 6</td></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 铺地砖</td><td>9 月</td><td>32</td><td>30</td><td>30</td><td>0（100）</td><td>11</td></tr>
-      <tr><td>12 月两次</td><td>29 / 30</td><td>29 / 28</td><td>30 / 30</td><td>0 / 0（100 / 100）</td><td>11 / 13</td></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 积木 + 搬球</td><td>9 月</td><td>13</td><td>13</td><td>12</td><td>9（44）</td><td>7</td></tr>
-      <tr><td>12 月两次</td><td>13 / 13</td><td>13 / 13</td><td>13 / 13</td><td>10 / 11（44 / 44）</td><td><b class="hi">13 / 12</b></td></tr>
-      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 铺地砖</td><td>9 月</td><td>29</td><td>28</td><td>30</td><td>1（90）</td><td>16</td></tr>
-      <tr><td>12 月两次</td><td>29 / 29</td><td>28 / 30</td><td>29 / 28</td><td>1 / 1（87 / 88）</td><td>17 / 17</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 积木 + 搬球</td><td>首次实验</td><td>17</td><td>16</td><td>17</td><td>14（38）</td><td>8</td></tr>
+      <tr><td>重复实验，两次</td><td>17 / 17</td><td>17 / 18</td><td>18 / 18</td><td>17 / 17（38 / 38）</td><td>8 / 6</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-3B</b> · 铺地砖</td><td>首次实验</td><td>32</td><td>30</td><td>30</td><td>0（100）</td><td>11</td></tr>
+      <tr><td>重复实验，两次</td><td>29 / 30</td><td>29 / 28</td><td>30 / 30</td><td>0 / 0（100 / 100）</td><td>11 / 13</td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 积木 + 搬球</td><td>首次实验</td><td>13</td><td>13</td><td>12</td><td>9（44）</td><td>7</td></tr>
+      <tr><td>重复实验，两次</td><td>13 / 13</td><td>13 / 13</td><td>13 / 13</td><td>10 / 11（44 / 44）</td><td><b class="hi">13 / 12</b></td></tr>
+      <tr><td rowspan="2"><b>Qwen2.5-7B</b> · 铺地砖</td><td>首次实验</td><td>29</td><td>28</td><td>30</td><td>1（90）</td><td>16</td></tr>
+      <tr><td>重复实验，两次</td><td>29 / 29</td><td>28 / 30</td><td>29 / 28</td><td>1 / 1（87 / 88）</td><td>17 / 17</td></tr>
     </table>
   </div>
-  <div class="foot"><span class="cite">9 月本地 vLLM 直接调用，12 月 OpenAI 兼容接口 · 红色一格与 9 月不同，以 12 月两次为准 · 计分核验：6408 份与标准答案事实一致的输出全部判为等价</span><span class="pg"></span></div>
-  <aside class="notes">备用页。被问到“早期小模型实验有没有复查”时使用。9 月和 12 月用了两套互相独立的运行程序，约束层级和朴素切分的结果几乎逐格相同。只有红色那一格不同：7B 在积木和搬球上先推理再作答，9 月是 7，12 月两次是 13 和 12，结论以 12 月的两次为准。计分也核对过：事实与标准答案完全一致的 6408 份输出，没有一份被误判。</aside>
+  <div class="foot"><span class="cite">首次实验本地 vLLM 直接调用，重复实验走 OpenAI 兼容接口 · 红色一格与首次不同，以重复实验为准 · 计分核验：6408 份与标准答案事实一致的输出全部判为等价</span><span class="pg"></span></div>
+  <aside class="notes">备用页。被问到“小模型实验有没有复查”时使用。首次实验和重复实验用了两套互相独立的运行程序，约束层级和朴素切分的结果几乎逐格相同。只有红色那一格不同：7B 在积木和搬球上先推理再作答，首次是 7，重复的两次是 13 和 12，结论以重复实验为准。计分也核对过：事实与标准答案完全一致的 6408 份输出，没有一份被误判。</aside>
 </section>
 
 </main>
