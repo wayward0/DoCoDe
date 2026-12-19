@@ -34,9 +34,9 @@
 | C4 | [Language Model as Planner and Formalizer under Constraints](https://arxiv.org/abs/2510.05486) | Huang et al. | arXiv 2025 | `C4-cope-constraints-2510.05486.pdf` | 只加一句自然语言约束，规划和形式化的表现就普遍减半。说明问题远未解决。 |
 | C5 | [Leveraging Pre-trained Large Language Models to Construct and Utilize World Models for Model-based Task Planning](https://arxiv.org/abs/2305.14909) | Guan et al. | NeurIPS 2023 | `C5-guan-world-models-2305.14909.pdf` | 让 LLM 生成 domain 文件的代表作。我们不做这个设定，但相关工作里要提。 |
 | C6 | [Language Models as Higher-Order Planning Formalizers](https://arxiv.org/abs/2603.23844) | Jiang et al. | arXiv 2026 | `C6-higher-order-formalizers-2603.23844.pdf` | 指出现有基准题目与 PDDL 一一对应、过于简单；大规模问题上直接生成会失败。 |
-| C7 | [Dynamic Planning with a LLM](https://arxiv.org/abs/2308.06391) | Dagan et al. | arXiv 2023 | `C7-llm-dp-2308.06391.pdf` | LLM + 符号规划器的闭环重规划（ALFWorld）。重规划实验 的背景。 |
-| C8 | [Iterative Formalization and Planning in Partially Observable Environments](https://arxiv.org/abs/2505.13126) | Gong et al. | Findings of ACL 2026 | `C8-pddlego-plus-2505.13126.pdf` | 部分可观测环境下的迭代形式化（PDDLego+）。做重规划实验 之前读。 |
-| C9 | [Leveraging Environment Interaction for Automated PDDL Translation and Planning with Large Language Models](https://arxiv.org/abs/2407.12979) | Mahdavi et al. | NeurIPS 2024 | `C9-env-interaction-pddl-2407.12979.pdf` | 用环境交互的反馈迭代修正 LLM 生成的 PDDL。重规划实验 的背景。 |
+| C7 | [Dynamic Planning with a LLM](https://arxiv.org/abs/2308.06391) | Dagan et al. | arXiv 2023 | `C7-llm-dp-2308.06391.pdf` | LLM + 符号规划器的闭环重规划（ALFWorld）。重规划实验的背景。 |
+| C8 | [Iterative Formalization and Planning in Partially Observable Environments](https://arxiv.org/abs/2505.13126) | Gong et al. | Findings of ACL 2026 | `C8-pddlego-plus-2505.13126.pdf` | 部分可观测环境下的迭代形式化（PDDLego+）。做重规划实验之前读。 |
+| C9 | [Leveraging Environment Interaction for Automated PDDL Translation and Planning with Large Language Models](https://arxiv.org/abs/2407.12979) | Mahdavi et al. | NeurIPS 2024 | `C9-env-interaction-pddl-2407.12979.pdf` | 用环境交互的反馈迭代修正 LLM 生成的 PDDL。重规划实验的背景。 |
 
 ## D. 2026 年的直接竞争工作（读摘要，知道别人做到哪了）
 
