@@ -11,7 +11,7 @@ replace answers that were already wrong.
 
 Computed from runs that already exist - the L0 and reasoning outputs of each
 model - rather than by running the policy live. Decoding is greedy, so a live
-run would write the same answers, up to the run-to-run noise noted in PLAN.md.
+run would write the same answers, up to the run-to-run noise of a batched server.
 Cost counts L0's tokens for every task plus the reasoning run's tokens for the
 flagged ones; the verifier itself costs milliseconds of CPU.
 

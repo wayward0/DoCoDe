@@ -50,7 +50,7 @@ _print_lock = threading.Lock()
 
 def oracle_plan(domain_name: str, problem_text: str) -> list[tuple[str, ...]] | None:
     """A plan, or None when the planner cannot solve it (or cannot read it)."""
-    # the planetarium source is vendored under vendor/ (see PLAN 2026-11-23): the
+    # the planetarium source is vendored under vendor/: the
     # workspace cannot pip-install it from GitHub, whose DNS comes and goes
     vendor = ROOT / "vendor"
     if vendor.exists() and str(vendor) not in sys.path:

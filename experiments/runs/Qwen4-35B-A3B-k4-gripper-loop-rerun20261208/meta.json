@@ -18,5 +18,5 @@
   "feedback": "atoms",
   "recovered_of_effective": "18/45",
   "requested_model": "Qwen3.8-27B-FP8",
-  "identity_note": "Relabelled 2026-12-14. Requested as Qwen3.8-27B-FP8, but on this date the server ran one vLLM process (started 2026-12-04) whose --served-model-name listed both names for one set of weights, and it rejected continuation requests with 'Qwen4 native chat encoding does not support ...'. See PLAN.md, 2026-12-14."
+  "identity_note": "Relabelled 2026-12-14. Requested as Qwen3.8-27B-FP8, but on this date the server ran one vLLM process (started 2026-12-04) whose --served-model-name listed both names for one set of weights, and it rejected continuation requests with 'Qwen4 native chat encoding does not support ...'."
 }

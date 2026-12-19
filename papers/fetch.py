@@ -23,10 +23,10 @@ USER_AGENT = "docode-reading-list/0.1 (course project; polite, 1 request per 3 s
 ATOM = {"a": "http://www.w3.org/2005/Atom"}
 
 TIERS = {
-    "A": "开题前精读（9/29 之前）",
-    "B": "方法相关：约束解码（开题前读摘要和方法节，10 月精读）",
-    "C": "背景与相关工作（写开题动机和相关工作时查阅）",
-    "D": "2026 年的直接竞争工作（读摘要，知道别人做到哪了）",
+    "A": "核心文献",
+    "B": "方法相关：约束解码",
+    "C": "背景与相关工作",
+    "D": "2026 年的相关工作",
 }
 
 # (tier, arXiv id, keyword the real title must contain, file slug, venue, why read it)
@@ -36,7 +36,7 @@ PAPERS = [
     ("A", "2407.03321", "Planetarium", "planetarium", "NAACL 2025",
      "主数据集和主指标（语义等价性）的来源。重点：等价性怎么判定；GPT-4o 的 96% 可解析 / 94% 可求解 / 25% 语义正确。"),
     ("A", "2412.09879", "Limit of Language Models", "limit-of-formalizers", "ACL 2025",
-     "错误类型分析；弱模型普遍死于语法错误；把 constrained decoding 列为未来方向——开题里'研究空白'的直接依据。"),
+     "错误类型分析；弱模型普遍死于语法错误；把 constrained decoding 列为未来方向。"),
     ("A", "2505.14763", "Unifying Inference-Time", "unifying-inference-time", "arXiv 2025",
      "PDDL 语法约束解码目前唯一的已有结果（BlocksWorld 持平、Logistics 归零），也是最强基线（中间表示、求解器反馈）的来源。"),
     ("A", "2305.13971", "Grammar-Constrained Decoding", "gcd-geng", "EMNLP 2023",
@@ -59,7 +59,7 @@ PAPERS = [
     ("C", "2503.18971", "Planning Formalizers", "formalizers-survey", "Findings of ACL 2025",
      "本方向的综述。不用通读，写相关工作时按图索骥。"),
     ("C", "2402.01817", "LLM-Modulo", "llm-modulo", "ICML 2024",
-     "'LLM 不能规划，但能帮助规划'的立场论文。开题动机部分的核心引用。"),
+     "'LLM 不能规划，但能帮助规划'的立场论文。"),
     ("C", "2409.13373", "Can LRMs", "lrm-o1-planbench", "arXiv 2024",
      "推理模型（o1）在规划上改变了什么、没改变什么。用来回应'现在的模型已经会规划了'这类质疑。"),
     ("C", "2510.05486", "under Constraints", "cope-constraints", "arXiv 2025",

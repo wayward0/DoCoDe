@@ -10,7 +10,7 @@ stage-1 grammars:
   naive    the grammar ends at the ')' closing (:objects
   aligned  the grammar runs on through the fixed text up to '(:init'
 
-Hypothesis (PLAN.md section 11, finding A): the model's preferred token is ')'
+Hypothesis: the model's preferred token is ')'
 fused with the following newline. The naive grammar masks it, because it spans
 past the end of the grammar; greedy constrained decoding then falls through to
 the next legal token, and for a small model that is "one more object".
