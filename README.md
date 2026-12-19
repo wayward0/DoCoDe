@@ -2,7 +2,7 @@
 
 **Do**main-**Co**nditioned **De**coding：面向"自然语言 → PDDL problem 文件"翻译的领域条件化约束解码。
 
-思路：从 domain 文件自动编译出解码语法，让 LLM 在生成 problem 文件时不可能写出与 domain 不符的内容（虚构谓词、参数个数错、未声明对象、类型错）。研究问题、实验设计和时间表见 [PLAN.md](PLAN.md)。
+思路：从 domain 文件自动编译出解码语法，让 LLM 在生成 problem 文件时不可能写出与 domain 不符的内容（虚构谓词、参数个数错、未声明对象、类型错）。研究问题和实验设计见 [PLAN.md](PLAN.md)。
 
 ## 当前状态
 
@@ -16,7 +16,7 @@
 | `docode/grammar/problem_grammar.py` | 三个约束层级的语法：L1 通用、L2 domain 条件、L3 对象条件（两阶段） |
 | `docode/serialize.py` | 把 problem 写成语法所接受的固定排版 |
 
-此后又加入了推理后端（vLLM / 网关）、Planetarium 评测、反馈修复与门控推理、重规划循环，以及端到端 Agent（见下文“端到端 Agent”）。实验记录见 [PLAN.md](PLAN.md) 第 11 节。
+此后又加入了推理后端（vLLM / 网关）、Planetarium 评测、反馈修复与门控推理、重规划循环，以及端到端 Agent（见下文“端到端 Agent”）。实验记录见 [PLAN.md](PLAN.md) 第 9 节。
 
 ## 用法
 
