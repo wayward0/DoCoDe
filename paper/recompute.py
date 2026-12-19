@@ -1,6 +1,6 @@
 """Every number in the paper, recomputed from the stored runs (CPU, standard library only).
 
-    python3 paper/numbers.py            # print the report that main.tex was written from
+    python3 paper/recompute.py          # print the report that main.tex was written from
 
 Reads experiments/runs/*/{results,verify}.json and experiments/agent/*/episodes.jsonl. Nothing
 is typed in by hand here; if a run is rescored, run this again and compare with main.tex.
@@ -9,6 +9,7 @@ is typed in by hand here; if a run is rescored, run this again and compare with 
 from __future__ import annotations
 
 import json
+import random
 import sys
 from functools import lru_cache
 from math import comb
@@ -121,6 +122,25 @@ def main() -> int:
                             ("27B ft", "Qwen3.8-27B-FP8-k4-floor-tile-gw", INTACT)]:
         print(f"{name:8s} L2 {effect(run, 'L2', keep)}  L3 {effect(run, 'L3', keep)}")
 
+    # The 600 pairs reuse 150 tasks across models, so resample tasks, not pairs.
+    eight = [(q.format("3B"), None), (q.format("7B"), None), ("Qwen3-4B-k4-gw", None), ("Qwen3.8-27B-FP8-k4-gw", None)]
+    eight += [(r + "-floor-tile" if "Qwen2.5" in r else r.replace("-gw", "-floor-tile-gw"), INTACT) for r, _ in eight]
+    qwen4 = [(p.name, None) for p in sorted(RUNS.glob("Qwen4-35B-A3B-k4-gw-*"))]
+    for title, group, level in (("eight settings", eight, "L2"), ("eight settings", eight, "L3"), ("Qwen4, all runs", qwen4, "L2")):
+        diffs: dict[int, list[int]] = {}
+        for run, keep in group:
+            for t, r in results(run)[level].items():
+                if keep is None or t in keep:
+                    diffs.setdefault(t, []).append(bool(r["equiv"]) - bool(results(run)["L0"][t]["equiv"]))
+        ids, rng, means = list(diffs), random.Random(0), []
+        for _ in range(10000):
+            draw = [diffs[rng.choice(ids)] for _ in ids]
+            means.append(100 * sum(map(sum, draw)) / sum(map(len, draw)))
+        means.sort()
+        n = sum(map(len, diffs.values()))
+        print(f"{title} {level}: n={n} over {len(ids)} tasks, mean {100 * sum(map(sum, diffs.values())) / n:+.1f},"
+              f" task bootstrap [{means[249]:+.1f}, {means[9749]:+.1f}]")
+
     print("\n## Verifier recall on wrong-but-conforming L0 answers; false alarms on right ones")
     for p in sorted(RUNS.glob("*/verify.json")):
         rows = json.loads(p.read_text())
@@ -183,6 +203,10 @@ def main() -> int:
           ("Qwen3-4B-k4-floor-tile-gw", "L4p"), ("Qwen3-4B-k4-floor-tile-gw", "L4"),
           ("Qwen3.8-27B-FP8-k4-floor-tile-gw", "L4p"), ("Qwen3.8-27B-FP8-k4-floor-tile-gw", "L4")]
     ft += [(f"Qwen2.5-{s}-Instruct-k4-floor-tile-gw-20261214-rep-r{i}", "L4p") for s in ("3B", "7B") for i in (1, 2)]
+    gates += [("Qwen4-35B-A3B-k4-gw-20261208", "L4p"), ("Qwen4-35B-A3B-k4-gw-20261208", "L4")]
+    gates += [(f"GLM-4-9B-0414-k4-gw-20261214-gp-r{i}", "L4p") for i in (1, 2)]
+    ft += [("Qwen4-35B-A3B-k4-floor-tile-gw-20261208", "L4")]
+    ft += [(f"GLM-4-9B-0414-k4-floor-tile-gw-20261214-gp-r{i}", "L4p") for i in (1, 2)]
     for run, level in gates + ft:
         res, keep = results(run), INTACT if "floor-tile" in run else None
         ver = {r["task_id"]: r for r in json.loads((RUNS / run / "verify.json").read_text()) if r["level"] == "L0"}

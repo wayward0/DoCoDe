@@ -37,7 +37,7 @@ Language Models Translate Tasks into PDDL}
 \maketitle
 
 \begin{abstract}
-A language model can hand planning over to a symbolic planner by translating a task description into PDDL, but a translation that parses may still describe the wrong task. We study three places where symbolic knowledge of the planning domain can enter this pipeline: in the decoder, as a grammar compiled from the domain file; after the answer, as a verifier that needs no reference solution; and during execution, as feedback for replanning. On 200 Planetarium tasks from three domains and with models from 0.5B to 35B parameters, grammar constraints remove almost all errors of form but change semantic equivalence by only $+1.0$ points (95\% CI $[-0.3,+2.3]$). In the one setting with a significant gain, appending missing parentheses recovers nearly all of it. The verifier is more useful. It flags 24 of the 28 wrong translations of a 27B model and no correct ones, and letting the model reason only on flagged tasks matches reasoning on every task (96\% equivalent) with 31\% of the tokens. In an end-to-end agent the same gate raises task success from 47--50\% to 63--65\% in three runs, though it does not help a 9B model that cannot repair the tasks it is given back. When a plan fails because the world differs from its description, naming the violated precondition almost never leads to recovery in any of four models; one local observation does, for 65--67 of 97 tasks with the strongest.
+A language model can hand planning over to a symbolic planner by translating a task description into PDDL, but a translation that parses may still describe the wrong task. We study three places where symbolic knowledge of the planning domain can enter this pipeline: in the decoder, as a grammar compiled from the domain file; after the answer, as a verifier that needs no reference solution; and during execution, as feedback for replanning. On 200 Planetarium tasks from three domains and with models from 0.5B to 35B parameters, grammar constraints remove almost all errors of form but barely change meaning: pooled over four models from 3B to 27B, semantic equivalence moves by $+1.0$ points (95\% CI $[-0.3,+2.3]$). In the one setting with a significant gain, appending missing parentheses recovers nearly all of it. The verifier is more useful. On two of the domains it flags 24 of the 28 wrong translations of a 27B model and no correct ones, and letting the model reason only on flagged tasks matches reasoning on every task (96\% equivalent) with 31\% of the tokens. In an end-to-end agent the same gate raises task success from 47--50\% to 63--65\% in three runs. It does not help a 9B model that cannot repair the tasks it is given back, and on one domain it makes that model worse. When a plan fails because the world differs from its description, naming the violated precondition almost never leads to recovery in any of four models; one local observation does, for 65--67 of 97 tasks with the strongest.
 \end{abstract}
 
 \section{Introduction}
@@ -52,10 +52,10 @@ We build one pipeline that contains all three (Figure~\ref{fig:pipeline}) and me
 
 \begin{enumerate}
 \setlength{\itemsep}{1pt}
-\item \textbf{Grammar constraints fix form, not meaning} (\S\ref{sec:grammar}). Across eight settings the strictest grammar changes equivalence by $+1.0$ points, with a 95\% interval of $[-0.3,+2.3]$. The share of failures that contain an error of form predicts where a gain is possible.
+\item \textbf{Grammar constraints fix form, not meaning} (\S\ref{sec:grammar}). Across eight settings (four models on two groups of domains) the strictest grammar changes equivalence by $+1.0$ points, with a 95\% interval of $[-0.3,+2.3]$. The only significant gain appears where half of the failures contain an error of form.
 \item \textbf{Where a constraint is placed matters more than what it allows} (\S\ref{sec:placement}). Ending a grammar one token too early makes up to 100\% of outputs run away. Splitting a reasoned answer into two constrained stages loses the reasoning, and equivalence falls from 95 to 69.
-\item \textbf{Most semantic errors describe impossible worlds, and a verifier without reference answers can see them} (\S\ref{sec:verifier}). It works best as a \emph{gate} that decides when to reason. The gate never replaces a correct answer in our runs, and it often beats reasoning on every task.
-\item \textbf{Replanning needs an observation, not a diagnosis} (\S\ref{sec:replan}). Told which precondition is false, four models recover 0--1 of 97 tasks. With one local observation they recover 6--67.
+\item \textbf{Many semantic errors describe worlds that cannot exist or goals that cannot be reached, and a verifier without reference answers can see them} (\S\ref{sec:verifier}). It works best as a \emph{gate} that decides when to reason. The gate never replaced an equivalent translation in our runs, and it often beats reasoning on every task.
+\item \textbf{Replanning needs an observation, not a diagnosis} (\S\ref{sec:replan}). Told which precondition is false, four models recover 0--1 of 97 tasks. With one local observation they recover 5--72, depending on the model.
 \end{enumerate}
 
 The code, all model outputs and an audit record for every episode are available.\footnote{\url{https://github.com/wayward0/DoCoDe}}
@@ -90,7 +90,7 @@ The code, all model outputs and an audit record for every episode are available.
 
 \paragraph{LLMs as planning formalizers.} LLM+P \citep{liu2023llmp} introduced the translate-then-plan pipeline; \citet{tantakoun2025survey} survey what followed. Planetarium \citep{zuo2025planetarium} showed that solvable is not the same as correct and supplied the equivalence test we use. Others let the model write the domain file too \citep{guan2023leveraging}; we keep it fixed. Recent work trains models with planner feedback \citep{jiang2026secure,zhang2026solver}, or evaluates and repairs translations with structured checks \citep{rosa2026grounded}. Our verifier is in the spirit of the latter, but we use it to decide when to reason rather than to guide a repair.
 
-\paragraph{Constrained decoding.} Masking tokens that would leave a grammar is well established \citep{willard2023efficient,geng2023grammar,dong2025xgrammar} and has been extended to types \citep{mundler2025type} and to grammars that depend on symbols declared earlier in the output \citep{zhang2026decode}, the mechanism behind our strictest level. Constraints can also distort the output distribution \citep{park2024grammar,beurerkellner2024guiding} and hurt reasoning \citep{tam2024speak}; CRANE \citep{banerjee2025crane} therefore reasons freely first and constrains only the answer. Grammar prompting \citep{wang2023grammar} shows the grammar to the model without enforcing it.
+\paragraph{Constrained decoding.} Masking tokens that would leave a grammar is well established \citep{willard2023efficient,geng2023grammar,dong2025xgrammar} and has been extended to types \citep{mundler2025type} and to grammars that depend on symbols declared earlier in the output \citep{zhang2026decode}, a mechanism close to our strictest level. Constraints can also distort the output distribution \citep{park2024grammar,beurerkellner2024guiding} and hurt reasoning \citep{tam2024speak}; CRANE \citep{banerjee2025crane} therefore reasons freely first and constrains only the answer. Grammar prompting \citep{wang2023grammar} shows the grammar to the model without enforcing it.
 
 \paragraph{Feedback and selective reasoning.} Models rarely correct themselves without external information \citep{huang2024cannot}, whereas tool feedback can help \citep{gou2024critic}. In LLM-Modulo \citep{kambhampati2024llmmodulo}, sound external critics check what the model proposes. Cascades \citep{yue2024cascades} and adaptive thinking \citep{tu2025learning} spend computation only where needed, based on answer consistency or a learned policy; our trigger is a symbolic check. Closed-loop systems revise PDDL from interaction with an environment \citep{dagan2023dynamic,mahdavi2024leveraging,gong2026iterative}; we separate the kinds of feedback and measure which one matters.
 
@@ -107,7 +107,7 @@ Given a domain file and a task description, the model writes a problem file. We 
 \item \Ltwo: predicate names, their arity and type names come from the domain file. Rules out invented predicates.
 \item \Lthree: arguments must also be declared objects of a fitting type.
 \end{itemize}
-The first two grammars are context-free and fixed per domain. \Lthree{} depends on objects the model declares while writing, so it runs in two stages: the first stage writes the header under \Ltwo, we read the objects back, compile a grammar for exactly those objects, and the second stage continues with the initial state and the goal. All reference problem files we use are accepted by every grammar, so a constraint never excludes the correct answer.
+The grammars for \Lone{} and \Ltwo{} are context-free and fixed per domain. \Lthree{} depends on objects the model declares while writing, so it runs in two stages: the first stage writes the header under \Ltwo, we read the objects back, compile a grammar for exactly those objects, and the second stage continues with the initial state and the goal. We sampled only tasks whose reference problem file is accepted by every grammar, so a constraint never excludes the correct answer.
 
 \subsection{A verifier without reference answers}
 
@@ -126,14 +126,14 @@ We use the verifier as a gate. Every task is first answered directly. If all che
 
 \subsection{Execution, replanning and audit}
 
-Fast Downward \citep{helmert2006fast} computes an optimal plan with A$^*$ and the LM-cut heuristic \citep{helmert2009landmarks}. The plan is executed in a simulator whose true state may differ from the description. When a step fails, the model receives a report and rewrites the problem file so that its initial state describes the present situation; the planner then plans again from where the agent stands. Steps already executed are not undone.
+Fast Downward \citep{helmert2006fast} computes an optimal plan with A$^*$ and the LM-cut heuristic \citep{helmert2009landmarks}. The plan is executed in a simulator whose true state may differ from the description. When a step fails, the model receives a report and its own problem file, in which the effects of the steps already executed have been filled in. It rewrites the file so that the initial state describes the present situation, and the planner plans again from where the agent stands. Executed steps are not undone. There are at most two rewrites; if the first cannot be planned on, the second is requested with the verifier's findings instead of a new execution report.
 
 Each episode leaves an audit record: the translation, the result of each check, the plan, and for every step the source of each precondition, either the initial state or the earlier step that made it true. The record is derived from the action definitions, so no statement in it comes from the model. Appendix~\ref{app:audit} shows one.
 
 \section{Experimental Setup}
 \label{sec:setup}
 
-\paragraph{Data.} We draw 200 tasks from Planetarium \citep{zuo2025planetarium}, stratified by whether the initial state and the goal are described explicitly (``b1 is on b2'') or abstractly (``one tower of three blocks''): 50 from blocksworld, 50 from gripper and 100 from floor-tile. Blocksworld and gripper tasks are explicit or abstract throughout; floor-tile covers all four combinations. Floor-tile is typed and absent from Planetarium's training split. Tasks have 3--10 objects.
+\paragraph{Data.} We draw 200 tasks from Planetarium \citep{zuo2025planetarium}, stratified by whether the initial state and the goal are described explicitly (``b1 is on b2'') or abstractly (``one tower of three blocks''): 50 from blocksworld, 50 from gripper and 100 from floor-tile. Blocksworld and gripper tasks are explicit or abstract throughout; floor-tile covers all four combinations. Tasks have 3--10 objects and at most 40 facts. Floor-tile is typed and absent from Planetarium's training split, so its worked examples come from test tasks outside our sample; those of the other domains come from the training split.
 
 While inspecting errors we found a defect in the benchmark. Every floor-tile test task with an explicit initial state (3{,}086 tasks, half of that domain) prints the robot's name where its tile should be (``The robot is at tile robot2''), so the reference cannot be derived from the text. Our sample contains 50 such tasks. They affect all constraint levels alike, so Table~\ref{tab:grammar} keeps them, but results on reasoning, gating and execution, and the intervals in Figure~\ref{fig:effects}, use the 50 intact floor-tile tasks.
 
@@ -141,7 +141,7 @@ While inspecting errors we found a defect in the benchmark. Every floor-tile tes
 
 \paragraph{Models.} Qwen2.5-Instruct at 0.5B, 1.5B, 3B and 7B \citep{qwen25}, Qwen3-4B \citep{qwen3}, Qwen3.8-27B (FP8) \citep{qwen38}, Qwen4-35B-A3B \citep{qwen4}, and GLM-4-9B-0414, a later release of the GLM-4 series \citep{glm4}, as a model from another family. All are served with vLLM \citep{kwon2023efficient}. Prompts contain the domain file and four worked examples; decoding is greedy. The 27B model was replaced by Qwen4 on our server during the project, so the two are never compared directly.
 
-\paragraph{Statistics.} All comparisons are paired by task. We write \fixbreak{f}{b} for $f$ tasks fixed and $b$ broken, and test with the exact McNemar test \citep{mcnemar1947}; \sig{} marks $p<0.05$, without correction for multiple comparisons. Intervals for paired differences use Newcombe's method 10 with a continuity correction \citep{newcombe1998}. Greedy decoding on a batched server is not deterministic: two identical runs of the 27B model differed by two points, and two of Qwen4 disagreed on 7--14 of 100 verdicts. Experiments on GLM-4 and Qwen4, and the baselines and replanning experiments on the small models, were therefore run at least twice. We report both values, and for these we claim an effect only if it holds in both.
+\paragraph{Statistics.} All comparisons are paired by task. We write \fixbreak{f}{b} for $f$ tasks fixed and $b$ broken, and test with the exact McNemar test \citep{mcnemar1947}; \sig{} marks $p<0.05$, without correction for multiple comparisons. Intervals for paired differences use Newcombe's method 10 with a continuity correction \citep{newcombe1998}. Greedy decoding on a batched server is not deterministic: any two of our runs of Qwen4 disagree on 7--17 of 100 verdicts. Served models can also change: when we repeated the unconstrained floor-tile run of the 27B model two months later, nine tasks were lost and none gained (77 to 68). We therefore compare only outputs collected in the same period. Experiments on GLM-4 and Qwen4, and the baselines and replanning experiments on the small models, were run at least twice, except for the translation-level reasoning of Qwen4 (Table~\ref{tab:gate}). For repeated experiments we claim an effect only if it holds in every run.
 
 \section{Constraints on Form}
 \label{sec:grammar}
@@ -172,7 +172,7 @@ floor-tile & Qwen2.5-3B & 1/68 & 99 & 99 & 32 & 33 & 30 & 30 & 1 & 100 \\
 \label{tab:grammar}
 \end{table*}
 
-\paragraph{Form improves, meaning does not.} Table~\ref{tab:grammar} shows the constraints working as designed: for Qwen2.5-3B, conformance rises from 88 to 100. Where \Lthree{} stays below 100, the remaining outputs were all cut off at the length limit. Equivalence barely moves. In nine of ten settings no level fixes more than three tasks, and no difference is significant. Pooling the eight settings in which the model solves more than 1\% of tasks, \Lthree{} changes equivalence by $+1.0$ points $[-0.3,+2.3]$ and \Ltwo{} by $+0.5$ $[-0.7,+1.7]$ (Figure~\ref{fig:effects}). If there is an average benefit, it is about two points at most. Two later runs each of Qwen2.5-3B, Qwen2.5-7B, GLM-4-9B and Qwen4 agree: no significant gain holds in both (Table~\ref{tab:repeats} in the appendix).
+\paragraph{Form improves, meaning does not.} Table~\ref{tab:grammar} shows the constraints working as designed: for Qwen2.5-3B, conformance rises from 88 to 100. Where \Lthree{} stays below 100, the remaining outputs were all cut off at the length limit. Equivalence barely moves. In nine of ten settings no level fixes more than three tasks, and no difference is significant. Pooling the eight settings in which the model solves more than 1\% of tasks, \Lthree{} changes equivalence by $+1.0$ points $[-0.3,+2.3]$ and \Ltwo{} by $+0.5$ $[-0.7,+1.7]$ (Figure~\ref{fig:effects}). Resampling tasks instead of outputs, since the models share tasks, gives nearly the same interval for \Lthree, $[-0.2,+2.2]$. If there is an average benefit for these models, it is about two points at most. Later runs of Qwen2.5-3B, Qwen2.5-7B, GLM-4-9B and Qwen4 agree: no significant gain is repeated (Table~\ref{tab:repeats} in the appendix). For Qwen4 a small gain cannot be excluded: over five runs on blocksworld and gripper, \Ltwo{} averages $+2.6$ points $[-0.6,+5.8]$.
 
 The reason is visible in the second column. In these runs, \emph{no} failure of the 7B and 27B models contains an error of form. Smaller models do make such errors, but mostly in files whose content is also wrong, and correcting the form of a wrong file leaves it wrong.
 
@@ -211,9 +211,9 @@ The reason is visible in the second column. In these runs, \emph{no} failure of 
 
 \paragraph{The exception.} Qwen3-4B on floor-tile is the one setting where half of the failures contain an error of form, and the one setting with a gain: \fixbreak{8}{0} for \Ltwo{} ($p=0.008$). The model makes two kinds of error. It names a predicate after the description (\texttt{above}, where the domain says \texttt{up}), and it stops before the final closing parenthesis. The share of failures with errors of form is thus a cheap test, computed from unconstrained outputs, of whether a grammar can help at all.
 
-\paragraph{Simpler alternatives.} We compare the grammar in this setting with two baselines: showing the same grammar in the prompt, and a one-line repair that appends missing parentheses (Table~\ref{tab:baselines}). The hard constraint clearly beats grammar prompting on the raw outputs (\fixbreak{19}{7}, \fixbreak{19}{5}, both $p<0.05$). But the one-line repair is as good as the constraint: \fixbreak{1}{0} in both runs. The predicate errors occur almost only in tasks with the garbled description, which nearly always stay wrong whatever the predicate is called.
+\paragraph{Simpler alternatives.} We compare the grammar in this setting with two baselines: showing the same grammar in the prompt, a simpler variant of grammar prompting \citep{wang2023grammar}, in which the model would first predict a grammar for each task; and a one-line repair that appends missing parentheses (Table~\ref{tab:baselines}). The hard constraint clearly beats the prompted grammar on the raw outputs (\fixbreak{19}{7}, \fixbreak{19}{5}, both $p<0.05$). But the one-line repair is as good as the constraint, \fixbreak{1}{0} in both runs, and it also brings the prompted grammar level with it (\fixbreak{6}{9}, \fixbreak{6}{7}). The predicate errors occur almost only in tasks with the garbled description, which nearly always stay wrong whatever the predicate is called.
 
-Grammar prompting is also unreliable elsewhere. It lowers the equivalence of GLM-4 on floor-tile (\fixbreak{1}{9} and \fixbreak{1}{8}, both $p<0.05$) although GLM-4 makes no errors of form there. On Qwen4 it has no effect that holds in both runs.
+The prompted grammar is also unreliable elsewhere. It lowers the equivalence of GLM-4 on floor-tile (\fixbreak{1}{9} and \fixbreak{1}{8}, both $p<0.05$) although GLM-4 makes no errors of form there, and that of Qwen3-4B on blocksworld and gripper (\fixbreak{2}{11}, $p=0.022$; \fixbreak{3}{11}, $p=0.057$). On Qwen4 it has no effect that holds in both runs.
 
 \begin{table}[t]
 \centering\small
@@ -271,9 +271,9 @@ no thinking, any level & 72--74 & \\
 
 Errors that conform to the domain are invisible to a grammar. Table~\ref{tab:recall} shows that most of them are visible to the verifier. On blocksworld and gripper it catches 74--96\% of the wrong but conforming answers, mainly through state invariants: a block that is in two places, or a goal that puts two blocks on one. These answers are well-formed descriptions of worlds that cannot exist.
 
-Floor-tile errors are different. A missing grid edge or a swapped direction gives a consistent but wrong world, and for the 27B model the state checks find only 1 of 10. The description check finds all 10. Since it reads sentence templates, this result shows what is possible when the input can be checked against the output. It is not evidence about free text.
+Floor-tile errors are different. A missing grid edge or a swapped direction gives a consistent but wrong world, and the state checks find only 1 of 10 for the 27B model and none of 16 for Qwen4. The description check finds all of these. Since it reads sentence templates, this result shows what is possible when the input can be checked against the output. It is not evidence about free text.
 
-The verifier raised no false alarm on any of the 3{,}141 equivalent outputs collected over all runs and settings. The state rules also accept every reference problem in our sample, and the description check accepts all 6{,}172 floor-tile references in the test set. Part of this is by design: an early version of the description check assumed an order of robots and colors and flagged three correct answers, so we restricted it to properties that renaming cannot change.
+The verifier raised no false alarm on any of the 4{,}279 equivalent outputs we ran it on, from all eight models. The state rules also accept every reference problem in our sample, and the description check accepts all 6{,}172 floor-tile references in the test set. Part of this is by design: an early version of the description check assumed an order of robots and colors and flagged three correct answers, so we restricted it to properties that renaming cannot change.
 
 \begin{table}[t]
 \centering\small
@@ -288,11 +288,15 @@ blocksw. & Qwen2.5-3B & 71 & 66 & 68 & 68 \\
 + gripper & Qwen2.5-7B & 87 & 64 & 64 & 64 \\
 & Qwen3-4B & 56 & 43 & 45 & 45 \\
 & Qwen3.8-27B & 28 & 24 & 24 & 24 \\
+& GLM-4-9B & 59 & 54 & 54 & 54 \\
+& Qwen4-35B & 41 & 28 & 31 & 31 \\
 \midrule
 floor-tile & Qwen2.5-3B & 38 & 4 & 29 & 38 \\
 (intact) & Qwen2.5-7B & 40 & 0 & 34 & 39 \\
 & Qwen3-4B & 14 & 0 & 3 & 14 \\
 & Qwen3.8-27B & 10 & 0 & 1 & 10 \\
+& GLM-4-9B & 28 & 0 & 10 & 28 \\
+& Qwen4-35B & 16 & 0 & 0 & 16 \\
 \bottomrule
 \end{tabular}
 \caption{Wrong but conforming answers caught without a reference. \emph{State}: invariants or solvability. \emph{All}: also the description check, which exists only for floor-tile.}
@@ -320,6 +324,9 @@ blocksworld & Qwen2.5-3B & prompted & 80\% & 17 & 8 & \textbf{17} & \fixbreak{0}
 & Qwen3-4B & native & 54\% & 35 & 29 & \textbf{41} & \fixbreak{6}{0}\sig & \fixbreak{16}{4}\sig & 4484 & 3213 \\
 & Qwen3.8-27B & prompted & 24\% & 72 & 88 & \textbf{88} & \fixbreak{16}{0}\sig & \fixbreak{1}{1} & 641 & 430 \\
 & Qwen3.8-27B & native & 24\% & 72 & 96 & \textbf{96} & \fixbreak{24}{0}\sig & \fixbreak{1}{1} & 3744 & 1160 \\
+& GLM-4-9B & prompted & 57\% & 38 & 26 & \textbf{43} & \fixbreak{5}{0} & \fixbreak{17}{0}\sig & 515 & 541 \\
+& Qwen4-35B & prompted & 34\% & 56 & 78 & \textbf{78} & \fixbreak{22}{0}\sig & \fixbreak{4}{4} & 712 & 560 \\
+& Qwen4-35B & native & 34\% & 56 & \textbf{85} & 82 & \fixbreak{26}{0}\sig & \fixbreak{4}{7} & 976 & 646 \\
 \midrule
 floor-tile & Qwen2.5-3B & prompted & 78\% & 22 & 4 & \textbf{22} & \fixbreak{0}{0} & \fixbreak{9}{0}\sig & 330 & 422 \\
 (intact) & Qwen2.5-7B & prompted & 78\% & 20 & 2 & \textbf{22} & \fixbreak{1}{0} & \fixbreak{10}{0}\sig & 289 & 397 \\
@@ -327,17 +334,23 @@ floor-tile & Qwen2.5-3B & prompted & 78\% & 22 & 4 & \textbf{22} & \fixbreak{0}{
 & Qwen3-4B & native & 42\% & 58 & 66 & \textbf{78} & \fixbreak{10}{0}\sig & \fixbreak{6}{0}\sig & 5963 & 2554 \\
 & Qwen3.8-27B & prompted & 20\% & 80 & 62 & \textbf{82} & \fixbreak{1}{0} & \fixbreak{10}{0}\sig & 438 & 288 \\
 & Qwen3.8-27B & native & 20\% & 80 & 96 & \textbf{100} & \fixbreak{10}{0}\sig & \fixbreak{2}{0} & 4938 & 1478 \\
+& GLM-4-9B & prompted & 56\% & 44 & 12 & \textbf{44} & \fixbreak{0}{0} & \fixbreak{16}{0}\sig & 334 & 366 \\
+& Qwen4-35B & native & 32\% & 68 & 76 & \textbf{94} & \fixbreak{13}{0}\sig & \fixbreak{9}{0}\sig & 876 & 557 \\
 \bottomrule
 \end{tabular}
-\caption{Translation with reasoning never, always, or only on tasks the verifier flags. Fixed and broken counts are tasks (out of 100 above, 50 below). The gate is composed from stored direct and reasoned outputs; its tokens include the direct attempt on every task.}
+\caption{Translation with reasoning never, always, or only on tasks the verifier flags. Fixed and broken counts are tasks (out of 100 above, 50 below). The gate is composed from stored direct and reasoned outputs; its tokens include the direct attempt on every task. For GLM-4 the first of two runs is shown.}
 \label{tab:gate}
 \end{table*}
 
 Reasoning helps where feedback does not, but it is expensive, and it can damage answers that were right. Table~\ref{tab:gate} compares never reasoning, always reasoning, and reasoning only on flagged tasks. For the 27B model on blocksworld and gripper, the gate reaches the 96\% of full reasoning with 1{,}160 instead of 3{,}744 tokens per task.
 
-The broader pattern is that the gate breaks nothing. Reasoning on every task makes small models worse, most of all the Qwen2.5 models on floor-tile, partly because the analysis drops conventions that only the examples convey, such as type facts. The gate leaves correct answers alone, so it is never below direct answering, and in nine of twelve rows it is significantly better than always reasoning. Two repeated runs of the Qwen2.5 models confirm the comparison with full reasoning, and in them the gain over direct answering for the 7B model on blocksworld and gripper becomes significant (\fixbreak{10}{0}, \fixbreak{9}{0}).
+The broader pattern is that the gate breaks nothing. Reasoning on every task often makes the smaller models worse, most of all the Qwen2.5 models on floor-tile, partly because the analysis drops conventions that only the examples convey, such as type facts. The gate leaves correct answers alone, so it is never below direct answering, and in 12 of 17 rows it is significantly better than always reasoning. In one row it is lower, though not significantly: with native thinking on blocksworld and gripper, Qwen4 reaches 82\% with the gate and 85\% when it always reasons, because some wrong answers pass the checks.
 
-Since Table~\ref{tab:gate} combines stored outputs, we also ran the gate live on all 100 floor-tile tasks with the 27B model. It flagged 17 tasks. Native reasoning fixed all 17, and equivalence rose from 68 to 85; prompted reasoning, in a separate run, fixed only 2 of 17.
+The gate does not always save tokens. With short prompted analyses and more than half of the tasks flagged, the extra first attempt makes it 5--38\% more expensive than always reasoning. It saves when few tasks are flagged or when thinking is long.
+
+Two repeated runs of the Qwen2.5 models confirm the comparison with full reasoning, and in them the gain over direct answering for the 7B model on blocksworld and gripper becomes significant (\fixbreak{10}{0}, \fixbreak{9}{0}). The second GLM-4 run agrees with the first.
+
+Since Table~\ref{tab:gate} combines stored outputs, we also ran the gate live on all 100 floor-tile tasks with the 27B model. It flagged 17 tasks. Native reasoning fixed all 17, and equivalence rose from 68 to 85 (the direct score is below the 77 of Table~\ref{tab:grammar} because the served model had changed, see \S\ref{sec:setup}). Prompted reasoning fixed only 2 of 17 and 3 of 16 in two separate runs.
 
 \subsection{Effect on task success}
 
@@ -370,7 +383,7 @@ GLM-4-9B & prompted & 32 & 26\sig & \fixbreak{0}{6}\sig \\
 \label{tab:agent}
 \end{table}
 
-The gate has two limits. First, it finds errors but the model must fix them. After prompted reasoning, Qwen4 turns 33 of 38 and 35 of 42 flagged blocksworld and gripper tasks into answers that pass the checks and can be solved; GLM-4 manages 3 and 2 of 55. For GLM-4 the gate therefore brings nothing, and on floor-tile it replaces answers that execution would have repaired. Second, the gate is redundant when execution already corrects the translation. On floor-tile, Qwen4 solves 50 of 50 tasks without it, although only 39 of its translations were equivalent in the run where we counted them, because a wrong grid edge makes a move fail and the observation that follows supplies the right one.
+The gate has two limits. First, it finds errors but the model must fix them. After prompted reasoning, Qwen4 turns 33 of 38 and 35 of 42 flagged blocksworld and gripper tasks into answers that pass the checks and can be solved; GLM-4 manages 3 and 2 of 55. For GLM-4 the gate therefore brings nothing, and on floor-tile it replaces answers that execution would have repaired. Second, the gate is at best redundant when execution already corrects the translation. On floor-tile, Qwen4 solves 50 of 50 tasks without it in all three runs, although only 35--39 of its translations are equivalent, because a wrong grid edge makes a move fail and the observation that follows supplies the right one. There prompted reasoning even costs 5 and 6 tasks ($p=0.06$ and $0.03$): a wrong translation that execution could repair is replaced by one that it cannot.
 
 \section{Replanning after a Failed Step}
 \label{sec:replan}
@@ -422,9 +435,9 @@ We compared three uses of symbolic domain knowledge in translating language into
 
 \textbf{Scope.} We use three small, classical domains with a given domain file, at most 10 objects, and template-generated descriptions. The state invariants are written by hand for each domain, and the description check depends on the templates. A new domain needs new rules, and the recall we report may not carry over to free text.
 
-\textbf{Sample size.} Each setting has 50 or 100 tasks, so effects of a few points cannot be detected in a single setting. The pooled interval treats outputs of different models on the same tasks as independent. We made many comparisons without correcting for them; the main effects are far below the 0.05 threshold, but isolated results near it should be read with care.
+\textbf{Sample size.} Each setting has 50 or 100 tasks, so effects of a few points cannot be detected in a single setting. We made many comparisons without correcting for them; the main effects are far below the 0.05 threshold, but isolated results near it should be read with care.
 
-\textbf{Replication.} Seven of the eight models are from the Qwen family. The results for the 0.5B and 1.5B models, the reasoning and gating results for Qwen3-4B, and those for the 27B model in Tables~\ref{tab:placement}--\ref{tab:gate} come from one run each, apart from the live test of the gate, and the 27B model is no longer available to us. The gating gain in task success was shown for one model and was absent for the other.
+\textbf{Replication.} Seven of the eight models are from the Qwen family. The results for the 0.5B and 1.5B models, the translation-level reasoning and gating results for Qwen3-4B and Qwen4, and those for the 27B model in Tables~\ref{tab:placement}--\ref{tab:gate} come from one run each, apart from the live test of the gate, and the 27B model is no longer available to us. The gating gain in task success was shown for one model and was absent for the other.
 
 \textbf{Simulation.} Execution takes place in a PDDL simulator with one changed fact and noise-free observations that point at the relevant objects. Real perception would be harder. For abstract descriptions, the simulated world is renamed to match the model's object names when the two are isomorphic, so that correct translations are not penalized for their choice of names.
 
@@ -443,9 +456,9 @@ Four worked examples follow as earlier turns. Prompted reasoning adds one turn b
 \begin{lstlisting}
 Before writing anything, work the task out in words: list the objects the description names, then every fact it states about the starting situation, then every fact it asks for at the end. Do not write the problem file yet.
 \end{lstlisting}
-After a failed step, the model receives the execution report, the description and its own problem file, and is asked:
+After a failed step, the model receives the execution report, its problem file updated by the executed steps, and the description, and is asked:
 \begin{lstlisting}
-Rewrite the problem file so that :init describes the actual situation as you now understand it. Keep the objects and the goal as they are, and keep the layout of the previous answer. Reply with the problem file only.
+Rewrite this problem file so that :init describes the actual situation right now, as you now understand it. Keep the objects and the goal as they are, and keep the layout of the previous answer. Reply with the problem file only.
 \end{lstlisting}
 Answers are limited to 1{,}024 tokens. Native thinking has a separate budget of 8{,}192 tokens.
 

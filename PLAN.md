@@ -1221,3 +1221,13 @@ Qwen4 的主阶梯在 12-14 连跑两次（`…-k4-gw-20261214{,b}`，设置完�
 **仍未重复**：0.5B 与 1.5B 的全部结果；Qwen3-4B 的 L3、L4、L4p。
 
 复现：`run_gateway.py --levels L0 L1 L2 L3 L3n L4p --tag 20261214-rep-r1`，然后 `evaluate_run.py`、`verify_run.py`，门控用 `gated_reasoning.py L4p <运行目录…>`。日志 `logs/local-rep-*-20261214.log`。
+
+### 2026-12-19 论文初稿复查：补回漏写的结果，更正四处
+
+对照原始输出逐条复查 `paper/main.tex`，重算脚本改名为 `paper/recompute.py`（原名 `numbers.py` 与标准库重名）。
+
+1. **补回 Qwen4 与 GLM 的翻译级推理和门控**（新增 6 个运行的 `verify.json`）。blocksworld + gripper：Qwen4 原生 56 → 门控 82、每题都思考 85（门控对每题思考 +4/−7，不显著）；GLM 38 / 43 / 26。floor-tile 完好 50 题：Qwen4 34 → 47、每题都思考 38；GLM 22 / 22 / 6。验证器累计 4279 个等价输出零误报。
+2. **门控不总是省 token**：标记超过一半且用提示式分析时，比每题都推理贵 5–38%。
+3. **写明部署漂移**：27B floor-tile L0 从 77 降到 68（0 题变好、9 题变坏）。Qwen4 任意两次运行有 7–17 题判定不同。
+4. **合并区间按题重采样**：L3 +1.0 [−0.2, +2.2]，与 Newcombe 区间几乎相同。Qwen4 五次运行 L2 平均 +2.6 [−0.6, +5.8]。
+5. 附录的改写提示词此前引的是 11 月旧闭环的版本，已换成 `run_agent.py` 的 `DIAGNOSE_NOW`；正文补写第二次改写可由验证器触发、floor-tile 示例取自样本外的测试题、GP 是 Wang 等人方法的简化版。
