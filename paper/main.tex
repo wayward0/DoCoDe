@@ -58,7 +58,7 @@ We build one pipeline that contains all three (Figure~\ref{fig:pipeline}) and me
 \item \textbf{Replanning needs an observation, not a diagnosis} (\S\ref{sec:replan}). Told which precondition is false, four models recover 0--1 of 97 tasks. With one local observation they recover 5--72, depending on the model.
 \end{enumerate}
 
-The code, all model outputs and an audit record for every episode are available.\footnote{\url{https://github.com/wayward0/DoCoDe}}
+The code, all model outputs and an audit record for every episode are available;\footnote{\url{https://github.com/wayward0/DoCoDe}} Appendix~\ref{app:repro} gives the project page and the steps to reproduce the results.
 
 \begin{figure*}[t]
 \centering
@@ -534,5 +534,86 @@ plan 2 (optimal, 10 steps)
  goal reached after step 10
 \end{lstlisting}
 With condition feedback only, the model returned the same file twice and the task failed.
+
+\section{Project Page and Reproduction}
+\label{app:repro}
+
+The experiment project is hosted on OpenI:
+\begin{center}
+{\urlstyle{same}\url{https://openi.pcl.ac.cn/wayward/DoCoDe}}
+\end{center}
+It contains the code, all model outputs with their scores (\texttt{experiments/runs}) and the audit record of every agent episode (\texttt{experiments/agent}). The benchmark tasks, the planner and the model weights are not included; the steps below obtain them. All commands run from the project root. The README gives further options.
+
+\paragraph{Checking the reported numbers.} This needs neither a GPU nor a model. Steps 1 and 2 install the evaluation environment and draw the tasks from Planetarium; the seed is fixed, and the drawn files are identical to ours. Step 3 recomputes the results in our tables from the stored outputs.
+\begin{lstlisting}
+git clone https://openi.pcl.ac.cn/wayward/DoCoDe.git
+cd DoCoDe
+# 1. evaluation environment (CPU)
+bash scripts/setup_eval.sh
+PY=.venv-eval/bin/python
+# 2. tasks: blocksworld + gripper, then floor-tile
+$PY scripts/make_subset.py --per-cell 25
+$PY scripts/make_subset.py --domains floor-tile \
+    --name floor-tile
+# 3. recompute the results
+python3 paper/recompute.py
+\end{lstlisting}
+
+\paragraph{Running the experiments again.} Step 4 builds the planner, which needs \texttt{cmake} and a C++ compiler. Step 5 expects a model behind an OpenAI-compatible server that enforces grammars, such as vLLM, with its address and key in \texttt{LLM\_URL} and \texttt{LLM\_KEY}. \texttt{MODEL} is the served name.
+\begin{lstlisting}
+# 4. planner (Fast Downward)
+bash scripts/setup_planner.sh
+# 5. translation; for floor-tile, repeat with
+#    --subset floor-tile
+API="--base-url-var LLM_URL --key-var LLM_KEY"
+API="$API --model $MODEL"
+$PY scripts/run_gateway.py $API --tag r1 \
+    --levels L0 GP L1 L2 L3 L3n L4p
+#    native thinking, for models that have it
+$PY scripts/run_gateway.py $API --tag r1 \
+    --levels L4
+$PY scripts/run_gateway.py $API --tag r1 \
+    --levels L0 L2 L3 --thinking
+# 6. scoring, verifier, parenthesis repair, gate
+NAME=$MODEL-k4-gw-r1
+RUN=experiments/runs/$NAME
+$PY scripts/evaluate_run.py $RUN
+$PY scripts/verify_run.py $RUN
+$PY scripts/postprocess_run.py $RUN
+$PY scripts/evaluate_run.py ${RUN}-postprocessed
+$PY scripts/gated_reasoning.py L4p $NAME
+# 7. agent without and with the gate; for
+#    floor-tile, repeat with --subset floor-tile
+$PY scripts/run_agent.py $API --tag r1
+$PY scripts/run_agent.py $API --tag r1 \
+    --gate prompted
+$PY scripts/compare_gate.py $MODEL prompted -r1
+# 8. replanning from the reference translation;
+#    --feedback is action, atoms or full
+$PY scripts/run_agent.py $API --tag r1 \
+    --translation gold --feedback full
+\end{lstlisting}
+In the code, L0--L3 are \Lz, \Lone, \Ltwo{} and \Lthree; L3n is \Lthree{} with the naive split; GP shows the grammar in the prompt without enforcing it; L4 and L4p are native and prompted reasoning followed by an answer under \Ltwo. The feedback settings \texttt{action}, \texttt{atoms} and \texttt{full} are the action, condition and observation feedback of Table~\ref{tab:replan}. Table~\ref{tab:repro} lists the steps behind each table.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+results & steps & settings \\
+\midrule
+Tables~\ref{tab:grammar}, \ref{tab:repeats} & 5, 6 & L0--L3, L3n \\
+Table~\ref{tab:baselines} & 5, 6 & L0, GP, L2, repair \\
+Table~\ref{tab:placement} & 5, 6 & L4, L4p, \texttt{-{}-thinking} \\
+Table~\ref{tab:recall} & 6 & \texttt{verify\_run.py} \\
+Table~\ref{tab:gate} & 5, 6 & L0, L4, L4p, gate \\
+Table~\ref{tab:agent} & 7 & with and without gate \\
+Table~\ref{tab:replan} & 8 & three kinds of feedback \\
+\bottomrule
+\end{tabular}
+\caption{Steps that reproduce each table.}
+\label{tab:repro}
+\end{table}
+
+\paragraph{What to expect.} Scoring the stored outputs again gives the same verdicts. Running a model again does not reproduce every output, because greedy decoding on a batched server is not deterministic (\S\ref{sec:setup}); each configuration should be run at least twice, with a new \texttt{-{}-tag} each time so that no earlier run is overwritten. The Qwen3.8-27B results can only be checked from the stored outputs, as that model is no longer served to us.
 
 \end{document}
