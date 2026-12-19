@@ -640,7 +640,7 @@ Qwen3-4B 与 27B 同属 Qwen3 系、同样有思考开关，尺寸却与 Qwen2.5
 
 **管道故障（已修）**：vLLM 已把 `reasoning_content` 改名为 `reasoning`，平台网关仍发旧名，本地 vLLM 0.29 发新名。只读旧名导致 Qwen3-4B 的第一次 L4 读到的思考全为空，第二阶段实际是"照着自己的答案再抄一遍"（22 题抄进死循环）。`docode/gateway.py` 现在两个名字都认；那次 L4 作废重跑。27B 的结果读的是旧名，不受影响。
 
-新图 `fig6_reasoning.png`：每个模型一行，L0 与推理后作答并排，右侧附配对检验。
+新图 `fig6_reasoning.png`（`experiments/figures/` 已于 2026-12-19 删除，图由 `scripts/make_figures.py` 生成）：每个模型一行，L0 与推理后作答并排，右侧附配对检验。
 
 ### 2026-09-22 bug 排查（全量代码审查）
 
